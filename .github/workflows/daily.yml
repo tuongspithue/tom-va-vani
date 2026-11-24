@@ -1,10 +1,13 @@
 name: Tom va Vani daily
 on:
-  schedule: [{cron: "0 12 * * *"}]   # 19:00 giờ Việt Nam
+  schedule:   # 3 video/ngày: 08:00, 13:00, 19:00 giờ Việt Nam
+    - cron: "0 1 * * *"
+    - cron: "0 6 * * *"
+    - cron: "0 12 * * *"
   workflow_dispatch:
   push: {paths: ['.run-now']}   # sửa file .run-now để chạy ngay
 permissions: {contents: write}
-concurrency: {group: tomvani, cancel-in-progress: true}
+concurrency: {group: tomvani, cancel-in-progress: false}
 jobs:
   make:
     runs-on: ubuntu-latest
@@ -12,6 +15,9 @@ jobs:
     env:
       FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
       FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,9 +29,14 @@ jobs:
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
       - name: Đăng Facebook Reels (bỏ qua nếu chưa có token)
         if: env.FB_PAGE_TOKEN != ''
+        continue-on-error: true
         run: python publish_fb.py
+      - name: Đăng YouTube Shorts (bỏ qua nếu chưa có khoá)
+        if: env.YT_REFRESH_TOKEN != ''
+        continue-on-error: true
+        run: python publish_youtube.py
       - uses: actions/upload-artifact@v4
         with: {name: tom-va-vani, path: out/}
       - run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          git add state/ && git commit -m "state: tap moi" && git push || true
+          git add state/ && git commit -m "state: tap moi" && git pull --rebase -X theirs && git push || true

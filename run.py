@@ -3,6 +3,7 @@ python run.py --topic "..."     → chủ đề tự chọn
 python run.py --demo --fake-tts → chạy thử không cần mạng/khoá"""
 import argparse, datetime, json, os, shutil
 import render, script_gen
+from characters import OUTFITS, ITEMS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state", "used.json")
@@ -10,6 +11,19 @@ STATE = os.path.join(HERE, "state", "used.json")
 
 def load_state():
     return json.load(open(STATE)) if os.path.exists(STATE) else {"n": 0, "episodes": []}
+
+
+def fix_looks(sc, n):
+    """Đảm bảo trang phục/đồ cầm hợp lệ; thiếu thì luân phiên theo số tập để mỗi video một vẻ."""
+    outs = [o for o in OUTFITS if o != "default"]
+    for i, who in enumerate(("tom", "vani")):
+        if sc.get(f"{who}_outfit") not in OUTFITS:
+            sc[f"{who}_outfit"] = outs[(n + i) % len(outs)]
+        if sc.get(f"{who}_item") not in ITEMS:
+            sc[f"{who}_item"] = ITEMS[(n * 3 + i * 4 + n // 8) % len(ITEMS)]
+    if sc["tom_item"] == sc["vani_item"]:
+        sc["vani_item"] = ITEMS[(ITEMS.index(sc["tom_item"]) + 3) % len(ITEMS)]
+    return sc
 
 
 def main():
@@ -24,7 +38,7 @@ def main():
     mode = "fake" if a.fake_tts else "gtts" if a.gtts else "edge"
 
     if a.demo:
-        script = json.load(open(os.path.join(HERE, "demo_script.json")))
+        script = fix_looks(json.load(open(os.path.join(HERE, "demo_script.json"))), st["n"])
     else:
         topics = json.load(open(os.path.join(HERE, "topics.json")))
         if a.topic: topic, age = a.topic, a.age
@@ -33,7 +47,7 @@ def main():
         recent = [e["title"] for e in st["episodes"]]
         fb, script = "", None
         for attempt in range(3):
-            sc = script_gen.generate(topic, age, recent, fb)
+            sc = fix_looks(script_gen.generate(topic, age, recent, fb), st["n"])
             errs = script_gen.validate(sc)
             if errs: fb = "LẦN TRƯỚC LỖI, hãy sửa: " + "; ".join(errs); print("  retry:", fb); continue
             total = render.render(sc, os.path.join(a.out, "tmp.mp4"), mode)
@@ -48,7 +62,7 @@ def main():
     shutil.copy(mp4.replace(".mp4", "_cover.jpg"), os.path.join(a.out, "cover.jpg"))
     shutil.copy(mp4, os.path.join(a.out, "latest.mp4"))
     meta = dict(code=code, duration=round(total, 1), **{k: script.get(k) for k in
-                ("title", "topic", "age_group", "goal", "parent_tip", "description", "hashtags")})
+                ("title", "topic", "age_group", "goal", "parent_tip", "description", "hashtags", "tom_outfit", "vani_outfit")})
     meta["caption"] = f"{script['title']}\n\n{script.get('description', '')}\n\nGợi ý cho ba mẹ: {script.get('parent_tip', '')}\n\n" + " ".join(script.get("hashtags", []))
     json.dump(meta, open(os.path.join(a.out, "meta.json"), "w"), ensure_ascii=False, indent=2)
     json.dump(script, open(os.path.join(a.out, f"{code}.json"), "w"), ensure_ascii=False, indent=2)

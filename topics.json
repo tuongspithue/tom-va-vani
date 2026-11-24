@@ -1,32 +1,322 @@
 [
- {"cat":"Thế giới màu sắc","age":"A (2–3 tuổi)","topic":"Nhận biết màu đỏ qua quả táo, quả dâu, xe cứu hỏa"},
- {"cat":"Kỹ năng sống","age":"A (2–3 tuổi)","topic":"Rửa tay bằng xà phòng trước khi ăn"},
- {"cat":"Bé khám phá thế giới","age":"A (2–3 tuổi)","topic":"Tiếng kêu của con vật: mèo, chó, gà"},
- {"cat":"Bé học đếm","age":"A (2–3 tuổi)","topic":"Đếm từ 1 đến 3 bằng đồ chơi"},
- {"cat":"Bé học nói và giao tiếp","age":"A (2–3 tuổi)","topic":"Nói xin chào và cảm ơn"},
- {"cat":"Toán học và logic","age":"A (2–3 tuổi)","topic":"To – nhỏ: so sánh hai quả bóng"},
- {"cat":"Kỹ năng sống","age":"A (2–3 tuổi)","topic":"Cất đồ chơi vào hộp"},
- {"cat":"Cảm xúc và tình cảm","age":"A (2–3 tuổi)","topic":"Nhận biết vui và buồn"},
- {"cat":"Thế giới màu sắc","age":"B (4–5 tuổi)","topic":"Trộn màu: vàng và xanh thành xanh lá (dùng màu nước)"},
- {"cat":"Bé học đếm","age":"B (4–5 tuổi)","topic":"Đếm đến 10 và đếm đúng từng món một"},
- {"cat":"An toàn cho bé","age":"B (4–5 tuổi)","topic":"Không nghịch ổ điện, tìm người lớn khi cần"},
- {"cat":"Khoa học và khám phá","age":"B (4–5 tuổi)","topic":"Vì sao đá lạnh tan ra khi để ngoài nắng"},
- {"cat":"Bé chơi và tư duy","age":"B (4–5 tuổi)","topic":"Tìm điểm khác nhau giữa hai bức tranh"},
- {"cat":"Cảm xúc và tình cảm","age":"B (4–5 tuổi)","topic":"Bình tĩnh khi tức giận: hít sâu đếm đến ba"},
- {"cat":"Kỹ năng sống","age":"B (4–5 tuổi)","topic":"Đánh răng đúng cách sáng và tối"},
- {"cat":"Văn hóa Việt Nam","age":"B (4–5 tuổi)","topic":"Trung thu: lồng đèn và bánh trung thu"},
- {"cat":"Toán học và logic","age":"B (4–5 tuổi)","topic":"Hình tròn, vuông, tam giác trong đồ vật quanh nhà"},
- {"cat":"Thói quen tốt","age":"B (4–5 tuổi)","topic":"Ngủ đúng giờ để ngày mai khoẻ"},
- {"cat":"Bé học nói và giao tiếp","age":"B (4–5 tuổi)","topic":"Chia sẻ đồ chơi với bạn"},
- {"cat":"Khoa học và khám phá","age":"B (4–5 tuổi)","topic":"Vì sao cây cần nước"},
- {"cat":"Toán học và logic","age":"C (6–7 tuổi)","topic":"Cộng trong phạm vi 10 bằng đồ vật"},
- {"cat":"Bé chơi và tư duy","age":"C (6–7 tuổi)","topic":"Tìm quy luật dãy hình: đỏ-xanh-đỏ-xanh-?"},
- {"cat":"An toàn cho bé","age":"C (6–7 tuổi)","topic":"Qua đường: dừng, nhìn, nắm tay người lớn"},
- {"cat":"Khoa học và khám phá","age":"C (6–7 tuổi)","topic":"Vì sao có cầu vồng"},
- {"cat":"Toán học và logic","age":"C (6–7 tuổi)","topic":"Trừ trong phạm vi 10: ăn mất mấy cái bánh"},
- {"cat":"Thói quen tốt","age":"C (6–7 tuổi)","topic":"Phân loại rác: giấy, nhựa, thức ăn thừa"},
- {"cat":"Cảm xúc và tình cảm","age":"C (6–7 tuổi)","topic":"Biết xin lỗi và tha thứ cho em"},
- {"cat":"Văn hóa Việt Nam","age":"C (6–7 tuổi)","topic":"Tết: lì xì, chúc Tết ông bà lễ phép"},
- {"cat":"Bé chơi và tư duy","age":"C (6–7 tuổi)","topic":"Câu đố vui: đoán đồ vật qua gợi ý"},
- {"cat":"Kỹ năng sống","age":"C (6–7 tuổi)","topic":"Tự chuẩn bị cặp sách trước khi đi ngủ"}
+ {
+  "cat": "Thế giới màu sắc",
+  "age": "A (2–3 tuổi)",
+  "topic": "Nhận biết màu đỏ qua quả táo, quả dâu, xe cứu hỏa"
+ },
+ {
+  "cat": "Kỹ năng sống",
+  "age": "A (2–3 tuổi)",
+  "topic": "Rửa tay bằng xà phòng trước khi ăn"
+ },
+ {
+  "cat": "Bé khám phá thế giới",
+  "age": "A (2–3 tuổi)",
+  "topic": "Tiếng kêu của con vật: mèo, chó, gà"
+ },
+ {
+  "cat": "Bé học đếm",
+  "age": "A (2–3 tuổi)",
+  "topic": "Đếm từ 1 đến 3 bằng đồ chơi"
+ },
+ {
+  "cat": "Bé học nói và giao tiếp",
+  "age": "A (2–3 tuổi)",
+  "topic": "Nói xin chào và cảm ơn"
+ },
+ {
+  "cat": "Toán học và logic",
+  "age": "A (2–3 tuổi)",
+  "topic": "To – nhỏ: so sánh hai quả bóng"
+ },
+ {
+  "cat": "Kỹ năng sống",
+  "age": "A (2–3 tuổi)",
+  "topic": "Cất đồ chơi vào hộp"
+ },
+ {
+  "cat": "Cảm xúc và tình cảm",
+  "age": "A (2–3 tuổi)",
+  "topic": "Nhận biết vui và buồn"
+ },
+ {
+  "cat": "Thế giới màu sắc",
+  "age": "B (4–5 tuổi)",
+  "topic": "Trộn màu: vàng và xanh thành xanh lá (dùng màu nước)"
+ },
+ {
+  "cat": "Bé học đếm",
+  "age": "B (4–5 tuổi)",
+  "topic": "Đếm đến 10 và đếm đúng từng món một"
+ },
+ {
+  "cat": "An toàn cho bé",
+  "age": "B (4–5 tuổi)",
+  "topic": "Không nghịch ổ điện, tìm người lớn khi cần"
+ },
+ {
+  "cat": "Khoa học và khám phá",
+  "age": "B (4–5 tuổi)",
+  "topic": "Vì sao đá lạnh tan ra khi để ngoài nắng"
+ },
+ {
+  "cat": "Bé chơi và tư duy",
+  "age": "B (4–5 tuổi)",
+  "topic": "Tìm điểm khác nhau giữa hai bức tranh"
+ },
+ {
+  "cat": "Cảm xúc và tình cảm",
+  "age": "B (4–5 tuổi)",
+  "topic": "Bình tĩnh khi tức giận: hít sâu đếm đến ba"
+ },
+ {
+  "cat": "Kỹ năng sống",
+  "age": "B (4–5 tuổi)",
+  "topic": "Đánh răng đúng cách sáng và tối"
+ },
+ {
+  "cat": "Văn hóa Việt Nam",
+  "age": "B (4–5 tuổi)",
+  "topic": "Trung thu: lồng đèn và bánh trung thu"
+ },
+ {
+  "cat": "Toán học và logic",
+  "age": "B (4–5 tuổi)",
+  "topic": "Hình tròn, vuông, tam giác trong đồ vật quanh nhà"
+ },
+ {
+  "cat": "Thói quen tốt",
+  "age": "B (4–5 tuổi)",
+  "topic": "Ngủ đúng giờ để ngày mai khoẻ"
+ },
+ {
+  "cat": "Bé học nói và giao tiếp",
+  "age": "B (4–5 tuổi)",
+  "topic": "Chia sẻ đồ chơi với bạn"
+ },
+ {
+  "cat": "Khoa học và khám phá",
+  "age": "B (4–5 tuổi)",
+  "topic": "Vì sao cây cần nước"
+ },
+ {
+  "cat": "Toán học và logic",
+  "age": "C (6–7 tuổi)",
+  "topic": "Cộng trong phạm vi 10 bằng đồ vật"
+ },
+ {
+  "cat": "Bé chơi và tư duy",
+  "age": "C (6–7 tuổi)",
+  "topic": "Tìm quy luật dãy hình: đỏ-xanh-đỏ-xanh-?"
+ },
+ {
+  "cat": "An toàn cho bé",
+  "age": "C (6–7 tuổi)",
+  "topic": "Qua đường: dừng, nhìn, nắm tay người lớn"
+ },
+ {
+  "cat": "Khoa học và khám phá",
+  "age": "C (6–7 tuổi)",
+  "topic": "Vì sao có cầu vồng"
+ },
+ {
+  "cat": "Toán học và logic",
+  "age": "C (6–7 tuổi)",
+  "topic": "Trừ trong phạm vi 10: ăn mất mấy cái bánh"
+ },
+ {
+  "cat": "Thói quen tốt",
+  "age": "C (6–7 tuổi)",
+  "topic": "Phân loại rác: giấy, nhựa, thức ăn thừa"
+ },
+ {
+  "cat": "Cảm xúc và tình cảm",
+  "age": "C (6–7 tuổi)",
+  "topic": "Biết xin lỗi và tha thứ cho em"
+ },
+ {
+  "cat": "Văn hóa Việt Nam",
+  "age": "C (6–7 tuổi)",
+  "topic": "Tết: lì xì, chúc Tết ông bà lễ phép"
+ },
+ {
+  "cat": "Bé chơi và tư duy",
+  "age": "C (6–7 tuổi)",
+  "topic": "Câu đố vui: đoán đồ vật qua gợi ý"
+ },
+ {
+  "cat": "Kỹ năng sống",
+  "age": "C (6–7 tuổi)",
+  "topic": "Tự chuẩn bị cặp sách trước khi đi ngủ"
+ },
+ {
+  "cat": "Thế giới màu sắc",
+  "age": "A (2–3 tuổi)",
+  "topic": "Nhận biết màu vàng qua quả chuối, mặt trời, vịt con"
+ },
+ {
+  "cat": "Thế giới màu sắc",
+  "age": "A (2–3 tuổi)",
+  "topic": "Nhận biết màu xanh lá qua lá cây, con ếch, quả dưa"
+ },
+ {
+  "cat": "Thế giới màu sắc",
+  "age": "B (4–5 tuổi)",
+  "topic": "Trộn màu: vàng và xanh dương thành xanh lá"
+ },
+ {
+  "cat": "Kỹ năng sống",
+  "age": "A (2–3 tuổi)",
+  "topic": "Đánh răng sáng và tối cho răng sạch"
+ },
+ {
+  "cat": "Kỹ năng sống",
+  "age": "B (4–5 tuổi)",
+  "topic": "Tự mặc áo và cài cúc"
+ },
+ {
+  "cat": "Kỹ năng sống",
+  "age": "B (4–5 tuổi)",
+  "topic": "Dọn đồ chơi vào hộp sau khi chơi"
+ },
+ {
+  "cat": "Kỹ năng sống",
+  "age": "C (6–7 tuổi)",
+  "topic": "Uống đủ nước mỗi ngày"
+ },
+ {
+  "cat": "Bé khám phá thế giới",
+  "age": "A (2–3 tuổi)",
+  "topic": "Con vật sống ở đâu: cá, chim, thỏ"
+ },
+ {
+  "cat": "Bé khám phá thế giới",
+  "age": "B (4–5 tuổi)",
+  "topic": "Vì sao trời mưa: mây, giọt nước, cầu vồng"
+ },
+ {
+  "cat": "Bé khám phá thế giới",
+  "age": "B (4–5 tuổi)",
+  "topic": "Cây lớn lên cần gì: nước, nắng, đất"
+ },
+ {
+  "cat": "Bé khám phá thế giới",
+  "age": "C (6–7 tuổi)",
+  "topic": "Ngày và đêm: Mặt Trời và Mặt Trăng"
+ },
+ {
+  "cat": "Bé học đếm",
+  "age": "A (2–3 tuổi)",
+  "topic": "Đếm từ 1 đến 5 bằng quả bóng"
+ },
+ {
+  "cat": "Bé học đếm",
+  "age": "B (4–5 tuổi)",
+  "topic": "Đếm đến 10 và so sánh nhiều hơn, ít hơn"
+ },
+ {
+  "cat": "Bé học đếm",
+  "age": "C (6–7 tuổi)",
+  "topic": "Cộng đơn giản trong phạm vi 10 bằng kẹo"
+ },
+ {
+  "cat": "Bé học nói và giao tiếp",
+  "age": "A (2–3 tuổi)",
+  "topic": "Nói xin lỗi khi lỡ làm sai"
+ },
+ {
+  "cat": "Bé học nói và giao tiếp",
+  "age": "B (4–5 tuổi)",
+  "topic": "Biết nhờ giúp đỡ bằng câu lịch sự: cho con xin, được không ạ"
+ },
+ {
+  "cat": "Cảm xúc và tình cảm",
+  "age": "A (2–3 tuổi)",
+  "topic": "Khi buồn thì ôm một cái: gọi tên cảm xúc buồn"
+ },
+ {
+  "cat": "Cảm xúc và tình cảm",
+  "age": "B (4–5 tuổi)",
+  "topic": "Chia sẻ đồ chơi với bạn"
+ },
+ {
+  "cat": "Cảm xúc và tình cảm",
+  "age": "C (6–7 tuổi)",
+  "topic": "Khi giận thì hít thở sâu rồi nói ra"
+ },
+ {
+  "cat": "An toàn cho bé",
+  "age": "B (4–5 tuổi)",
+  "topic": "Không đi theo người lạ, chạy lại tìm người thân"
+ },
+ {
+  "cat": "An toàn cho bé",
+  "age": "C (6–7 tuổi)",
+  "topic": "Biết số điện thoại của ba mẹ và nơi nhờ giúp đỡ"
+ },
+ {
+  "cat": "Toán học và logic",
+  "age": "A (2–3 tuổi)",
+  "topic": "To và nhỏ: so sánh hai quả bóng"
+ },
+ {
+  "cat": "Toán học và logic",
+  "age": "B (4–5 tuổi)",
+  "topic": "Hình tròn, hình vuông, hình tam giác quanh nhà"
+ },
+ {
+  "cat": "Toán học và logic",
+  "age": "C (6–7 tuổi)",
+  "topic": "Quy luật lặp lại: đỏ, xanh, đỏ, xanh, tiếp theo là gì"
+ },
+ {
+  "cat": "Văn hóa Việt Nam",
+  "age": "B (4–5 tuổi)",
+  "topic": "Trung thu: rước đèn ông sao, bánh trung thu"
+ },
+ {
+  "cat": "Văn hóa Việt Nam",
+  "age": "C (6–7 tuổi)",
+  "topic": "Kính trọng người lớn: chào hỏi, mời cơm ông bà"
+ },
+ {
+  "cat": "Thói quen tốt",
+  "age": "B (4–5 tuổi)",
+  "topic": "Ăn rau xanh cho khoẻ"
+ },
+ {
+  "cat": "Thói quen tốt",
+  "age": "C (6–7 tuổi)",
+  "topic": "Đi ngủ đúng giờ để mai tỉnh táo"
+ },
+ {
+  "cat": "Khoa học và khám phá",
+  "age": "B (4–5 tuổi)",
+  "topic": "Vật nổi, vật chìm trong nước"
+ },
+ {
+  "cat": "Khoa học và khám phá",
+  "age": "C (6–7 tuổi)",
+  "topic": "Nam châm hút những đồ vật nào"
+ },
+ {
+  "cat": "Bé chơi và tư duy",
+  "age": "B (4–5 tuổi)",
+  "topic": "Tìm điểm khác nhau giữa hai con vật"
+ },
+ {
+  "cat": "Bé chơi và tư duy",
+  "age": "C (6–7 tuổi)",
+  "topic": "Đoán con vật qua tiếng kêu và gợi ý"
+ },
+ {
+  "cat": "Thế giới màu sắc",
+  "age": "C (6–7 tuổi)",
+  "topic": "Cầu vồng có bảy màu theo thứ tự"
+ },
+ {
+  "cat": "Khoa học và khám phá",
+  "age": "A (2–3 tuổi)",
+  "topic": "Nóng và lạnh: cốc nước nóng, cục đá"
+ }
 ]

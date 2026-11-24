@@ -21,3 +21,8 @@ Gemini free (kịch bản) → edge-tts (2 giọng) → PIL + ffmpeg (nhân vậ
 - `sprites/`: muốn nhân vật đẹp hơn, bỏ PNG theo tên `tom_happy_open.png`, `vani_sad_closed.png`… (5 cảm xúc × open/closed); không có thì dùng hình vẽ code.
 - Đổi giọng: `VOICES` trong `render.py`. Nếu edge-tts bị chặn trên GitHub, tự chuyển sang gTTS.
 - Đổi model: biến môi trường `GEMINI_MODEL`.
+
+## 3 video/ngày + YouTube
+- Lịch: 08:00, 13:00, 19:00 (giờ VN) trong `.github/workflows/daily.yml`. Repo công khai nên Actions miễn phí.
+- Trang phục (`*_outfit`) và đồ cầm tay (`*_item`) do Gemini chọn theo chủ đề; thiếu thì tự luân phiên. Danh sách trong `characters.py` (`OUTFITS`, `ITEMS`).
+- YouTube Shorts: thêm secret `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (cách lấy: xem tài liệu dự án). Mặc định đăng ở chế độ riêng tư; muốn đổi thêm secret `YT_PRIVACY` = `unlisted` hoặc `public`.

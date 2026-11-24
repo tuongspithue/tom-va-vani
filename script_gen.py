@@ -35,10 +35,11 @@ CẤU TRÚC: hook(0-5s: tình huống bất ngờ/hài) → problem(5-15s) → e
 QUY TẮC: một mục tiêu giáo dục duy nhất; lời thoại tự nhiên như anh em nói chuyện, câu ngắn, không giọng sách giáo khoa, không thuật ngữ khó; không bài giảng; không bắt like/đăng ký; không hù doạ; không tình huống nguy hiểm trẻ có thể bắt chước; không chê trẻ trả lời sai; không hỏi thông tin cá nhân; không bạo lực/chế giễu; kiến thức phải chính xác.
 HÌNH ẢNH TỐI GIẢN: mỗi cảnh chỉ có 2 nhân vật cố định + 1-6 emoji làm đồ vật (props) ở giữa. Emoji phải rõ nghĩa và đúng nội dung (đếm 3 thì đúng 3 emoji).
 ĐỘ DÀI: tổng lời thoại 110-140 từ, 12-18 câu, mỗi câu tối đa 14 từ.
+TRANG PHỤC & PHỤ KIỆN (bắt buộc chọn, hợp chủ đề): tom_outfit, vani_outfit ∈ default|chef (nấu ăn, đồ ăn)|doctor (sức khoẻ, rửa tay, răng miệng)|explorer (thiên nhiên, con vật, khám phá)|rain (thời tiết, nước, mưa)|pajama (ngủ, buổi tối)|sport (vận động, thi đấu)|party (sinh nhật, lễ hội, chia sẻ); hai bé nên cùng chủ đề hoặc khác nhau cho vui. tom_item, vani_item ∈ magnifier (khám phá)|balloon (vui, sinh nhật)|wand (điều ước, phép màu)|flower (thiên nhiên)|book (chữ, học)|flag (đếm, thi đua)|brush (màu sắc, vẽ)|umbrella (mưa); mỗi bé một món khác nhau, có thể bỏ trống "" . Có thể đổi đồ cầm riêng từng cảnh bằng "tom_item"/"vani_item" trong scene.
 bg chọn trong: sky, peach, mint, lilac, lemon. emotion chọn trong: happy, excited, surprised, thinking, sad. who: tom hoặc vani.
 count_up=true khi đang đếm (emoji hiện dần, có số). pause_seconds chỉ đặt >0 ở cảnh interact (cho bé nghĩ).
 CHỈ TRẢ VỀ JSON đúng mẫu:
-{"title":"≤45 ký tự, gợi tò mò","topic":"","age_group":"","goal":"","parent_tip":"1-2 câu gợi ý cha mẹ làm cùng bé","description":"1-2 câu mô tả đăng bài","hashtags":["#TômVàVani","..."],"cover_text":"≤25 ký tự",
+{"title":"≤45 ký tự, gợi tò mò","topic":"","age_group":"","goal":"","parent_tip":"1-2 câu gợi ý cha mẹ làm cùng bé","description":"1-2 câu mô tả đăng bài","hashtags":["#TômVàVani","..."],"cover_text":"≤25 ký tự","tom_outfit":"explorer","vani_outfit":"explorer","tom_item":"magnifier","vani_item":"flower",
 "scenes":[{"phase":"hook","bg":"peach","props":["🧁"],"count_up":false,"pause_seconds":0,"lines":[{"who":"vani","text":"...","emotion":"excited"}]}],
 "self_check":{"kien_thuc_chinh_xac":true,"an_toan":true,"mot_muc_tieu":true}}"""
 

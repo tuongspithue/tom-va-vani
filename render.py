@@ -214,7 +214,7 @@ def frame(script, segs, t, total, nosub=False):
                                                           ("happy" if seg["kind"] == "line" else "happy"))
         opened = is_sp and int(t * 8) % 2 == 0
         blink = (t + (0.7 if who == "vani" else 0)) % 3.2 < 0.14
-        sp = draw_char(who, emo, opened, blink)
+        sp = draw_char(who, emo, opened, blink, script.get(f'{who}_outfit', 'default'), sc.get(f'{who}_item', script.get(f'{who}_item', '')))
         sw, sh = int(sp.width * scale), int(sp.height * scale)
         sp = sp.resize((sw, sh), Image.BILINEAR)
         bob = int(14 * abs(math.sin(t * 9))) if is_sp else int(4 * math.sin(t * 2 + (1 if who == "vani" else 0)))
