@@ -1,10 +1,17 @@
 {
- "n": 1,
+ "n": 2,
  "episodes": [
   {
    "code": "TV001",
    "title": "Bí Mật Màu Đỏ Của Tôm Và Vani",
    "topic": "Thế giới màu sắc: Nhận biết màu đỏ qua quả táo, quả dâu, xe cứu hỏa",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-24"
+  },
+  {
+   "code": "TV002",
+   "title": "Bí Mật Tay Sạch Ăn Bánh Ngon",
+   "topic": "Kỹ năng sống: Rửa tay bằng xà phòng trước khi ăn",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-24"
   }
