@@ -208,7 +208,7 @@ def frame(script, segs, t, total, nosub=False):
 
     # nhân vật
     speaking = seg["kind"] == "line" and seg["start"] <= t < seg["end"]
-    for who, cx, scale in (("tom", 195, 0.76), ("vani", 535, 0.64)):
+    for who, cx, scale in (("tom", 195, 0.70), ("vani", 535, 0.62)):
         is_sp = speaking and seg["who"] == who
         emo = seg.get("emotion", "happy") if is_sp else ("thinking" if seg["kind"] == "pause" else
                                                           ("happy" if seg["kind"] == "line" else "happy"))
@@ -225,15 +225,15 @@ def frame(script, segs, t, total, nosub=False):
 
     # phụ đề
     if seg["kind"] == "line" and not nosub:
-        f = font(40)
-        ls = wrap(seg["text"], f, 590)
-        bh = 40 + len(ls) * 54
-        y = 505
+        f = font(38)
+        ls = wrap(seg["text"], f, 600)
+        bh = 36 + len(ls) * 50
+        y = 488
         d.rounded_rectangle([40, y, W - 40, y + bh + 36], 34, fill=(255, 255, 255, 235), outline=TAG[seg["who"]] + (255,), width=5)
         d.rounded_rectangle([60, y - 22, 60 + 130, y + 24], 22, fill=TAG[seg["who"]] + (255,))
         d.text((125, y + 1), NAME[seg["who"]], font=font(30), fill="white", anchor="mm")
         for i, ln in enumerate(ls):
-            d.text((W // 2, y + 48 + 22 + i * 54), ln, font=f, fill=(60, 40, 30), anchor="mm")
+            d.text((W // 2, y + 44 + 22 + i * 50), ln, font=f, fill=(60, 40, 30), anchor="mm")
     return img
 
 
