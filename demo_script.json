@@ -1,0 +1,33 @@
+{
+  "title": "Vani đếm bánh: ba hay bốn?",
+  "topic": "Bé học đếm",
+  "age_group": "B (4–5 tuổi)",
+  "goal": "Đếm đúng 3 đồ vật bằng cách chỉ từng cái một",
+  "parent_tip": "Cho bé đếm bánh, kẹo hoặc đồ chơi trong nhà, chạm vào từng món khi đếm.",
+  "description": "Vani đếm bánh mà ra bốn. Tôm giúp em đếm lại thật chậm nhé!",
+  "hashtags": ["#TômVàVani", "#BéHọcĐếm", "#HoạtHìnhThiếuNhi"],
+  "cover_text": "Mấy cái bánh?",
+  "scenes": [
+    {"phase": "hook", "bg": "peach", "props": ["🧁", "🧁", "🧁"], "count_up": false, "pause_seconds": 0,
+     "lines": [
+       {"who": "vani", "text": "Oa! Có bốn cái bánh!", "emotion": "excited"},
+       {"who": "tom", "text": "Ôi? Bốn thật sao Vani?", "emotion": "surprised"}]},
+    {"phase": "explore", "bg": "lemon", "props": ["🧁", "🧁", "🧁"], "count_up": true, "pause_seconds": 0,
+     "lines": [
+       {"who": "tom", "text": "Mình cùng đếm chậm nhé. Mỗi lần chỉ một cái thôi.", "emotion": "happy"},
+       {"who": "vani", "text": "Một... hai... ba!", "emotion": "excited"},
+       {"who": "tom", "text": "Chỉ có ba cái bánh thôi đó!", "emotion": "happy"},
+       {"who": "vani", "text": "Ơ, Vani đếm nhầm rồi. Vani đếm lại nha!", "emotion": "thinking"}]},
+    {"phase": "answer", "bg": "mint", "props": ["🧁", "🧁", "🧁"], "count_up": true, "pause_seconds": 0,
+     "lines": [
+       {"who": "vani", "text": "Một, hai, ba. Đúng rồi, ba cái bánh!", "emotion": "excited"},
+       {"who": "tom", "text": "Giỏi quá! Đếm đúng là phải chạm từng cái một.", "emotion": "happy"}]},
+    {"phase": "interact", "bg": "sky", "props": ["🍓", "🍓", "🍓", "🍓", "🍓"], "count_up": false, "pause_seconds": 3,
+     "lines": [
+       {"who": "vani", "text": "Các bạn ơi, có bao nhiêu quả dâu nào?", "emotion": "happy"}]},
+    {"phase": "end", "bg": "sky", "props": ["🍓", "🍓", "🍓", "🍓", "🍓"], "count_up": true, "pause_seconds": 0,
+     "lines": [
+       {"who": "tom", "text": "Một, hai, ba, bốn, năm. Năm quả dâu!", "emotion": "excited"},
+       {"who": "vani", "text": "Hẹn gặp lại các bạn nhé!", "emotion": "happy"}]}
+  ]
+}

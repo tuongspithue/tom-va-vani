@@ -1,0 +1,52 @@
+"""Sinh kịch bản 60 giây bằng Gemini (gói miễn phí) — đã nén từ Master Prompt."""
+import json, os, re, requests
+
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+
+RULES = """Bạn là biên kịch hoạt hình thiếu nhi + chuyên gia giáo dục mầm non Việt Nam. Viết kịch bản video ~60 giây cho series TÔM VÀ VANI.
+NHÂN VẬT: Tôm (anh trai 6 tuổi: hiếu động, tinh nghịch, hay hấp tấp/hiểu nhầm, biết nhận lỗi, không ra lệnh cho em) và Vani (em gái 3,5 tuổi: ngây thơ, tò mò, hay hỏi "tại sao", nhưng cũng tự nghĩ và đóng góp, đôi khi phát hiện điều anh bỏ sót). Hai anh em luôn yêu thương nhau.
+CẤU TRÚC: hook(0-5s: tình huống bất ngờ/hài) → problem(5-15s) → explore(15-35s: học bằng hành động, đồ vật trực quan) → answer(35-48s: giải thích cực ngắn, chính xác) → interact(48-60s: hỏi bé 1 câu đơn giản, có pause_seconds 3-4) → kết vui, có thể thêm 1 cảnh end.
+QUY TẮC: một mục tiêu giáo dục duy nhất; lời thoại tự nhiên như anh em nói chuyện, câu ngắn, không giọng sách giáo khoa, không thuật ngữ khó; không bài giảng; không bắt like/đăng ký; không hù doạ; không tình huống nguy hiểm trẻ có thể bắt chước; không chê trẻ trả lời sai; không hỏi thông tin cá nhân; không bạo lực/chế giễu; kiến thức phải chính xác.
+HÌNH ẢNH TỐI GIẢN: mỗi cảnh chỉ có 2 nhân vật cố định + 1-6 emoji làm đồ vật (props) ở giữa. Emoji phải rõ nghĩa và đúng nội dung (đếm 3 thì đúng 3 emoji).
+ĐỘ DÀI: tổng lời thoại 110-140 từ, 12-18 câu, mỗi câu tối đa 14 từ.
+bg chọn trong: sky, peach, mint, lilac, lemon. emotion chọn trong: happy, excited, surprised, thinking, sad. who: tom hoặc vani.
+count_up=true khi đang đếm (emoji hiện dần, có số). pause_seconds chỉ đặt >0 ở cảnh interact (cho bé nghĩ).
+CHỈ TRẢ VỀ JSON đúng mẫu:
+{"title":"≤45 ký tự, gợi tò mò","topic":"","age_group":"","goal":"","parent_tip":"1-2 câu gợi ý cha mẹ làm cùng bé","description":"1-2 câu mô tả đăng bài","hashtags":["#TômVàVani","..."],"cover_text":"≤25 ký tự",
+"scenes":[{"phase":"hook","bg":"peach","props":["🧁"],"count_up":false,"pause_seconds":0,"lines":[{"who":"vani","text":"...","emotion":"excited"}]}],
+"self_check":{"kien_thuc_chinh_xac":true,"an_toan":true,"mot_muc_tieu":true}}"""
+
+
+def words(script):
+    return sum(len(l["text"].split()) for s in script["scenes"] for l in s["lines"])
+
+
+def validate(sc):
+    errs = []
+    try:
+        w = words(sc)
+        if not 100 <= w <= 150: errs.append(f"lời thoại {w} từ, cần 110-140")
+        for s in sc["scenes"]:
+            for l in s["lines"]:
+                if l["who"] not in ("tom", "vani"): errs.append("who sai")
+        if not any(float(s.get("pause_seconds", 0) or 0) > 0 for s in sc["scenes"]): errs.append("thiếu pause_seconds ở cảnh interact")
+        if not (3 <= len(sc["scenes"]) <= 7): errs.append("số cảnh cần 4-6")
+    except Exception as e:
+        errs.append(f"cấu trúc JSON lỗi: {e}")
+    return errs
+
+
+def generate(topic, age, recent_titles, feedback=""):
+    key = os.environ["GEMINI_API_KEY"]
+    prompt = (f"{RULES}\n\nCHỦ ĐỀ: {topic}\nNHÓM TUỔI: {age}\n"
+              f"Không trùng tình huống với các tập gần đây: {recent_titles[-25:]}\n{feedback}")
+    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
+                      params={"key": key}, timeout=120,
+                      json={"contents": [{"parts": [{"text": prompt}]}],
+                            "generationConfig": {"temperature": 0.9, "responseMimeType": "application/json"}})
+    r.raise_for_status()
+    txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+    txt = re.sub(r"^```(?:json)?|```$", "", txt.strip()).strip()
+    sc = json.loads(txt)
+    sc["age_group"] = age
+    return sc
