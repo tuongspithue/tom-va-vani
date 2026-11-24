@@ -53,7 +53,7 @@ def _fake(text, out):
 
 async def _edge(text, v, mp3):
     import edge_tts
-    await edge_tts.Communicate(text, v["voice"], rate=v["rate"], pitch=v["pitch"]).save(mp3)
+    await asyncio.wait_for(edge_tts.Communicate(text, v["voice"], rate=v["rate"], pitch=v["pitch"]).save(mp3), 30)
 
 
 def tts(who, text, mode):
@@ -72,7 +72,7 @@ def tts(who, text, mode):
             run(["ffmpeg", "-y", "-i", mp3, "-ar", "24000", "-ac", "1", wav])
             return wav
     except Exception as e:
-        print(f"  edge-tts lỗi ({e.__class__.__name__}), chuyển sang gTTS")
+        print(f"  edge-tts lỗi ({e.__class__.__name__}: {e}), chuyển sang gTTS", flush=True)
     from gtts import gTTS
     gTTS(text, lang="vi").save(mp3)
     t = v["tempo"]  # đổi cao độ: asetrate tăng + atempo bù lại tốc độ

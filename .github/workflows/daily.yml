@@ -4,9 +4,11 @@ on:
   workflow_dispatch:
   push: {paths: ['.run-now']}   # sửa file .run-now để chạy ngay
 permissions: {contents: write}
+concurrency: {group: tomvani, cancel-in-progress: true}
 jobs:
   make:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -14,7 +16,7 @@ jobs:
       - run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-color-emoji
           pip install -r requirements.txt
-      - run: python run.py
+      - run: python -u run.py
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
       - name: Đăng Facebook Reels (bỏ qua nếu chưa có token)
         if: env.FB_PAGE_TOKEN != ''
