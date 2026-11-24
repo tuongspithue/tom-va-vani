@@ -9,6 +9,9 @@ jobs:
   make:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,9 +24,6 @@ jobs:
       - name: Đăng Facebook Reels (bỏ qua nếu chưa có token)
         if: env.FB_PAGE_TOKEN != ''
         run: python publish_fb.py
-        env:
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
       - uses: actions/upload-artifact@v4
         with: {name: tom-va-vani, path: out/}
       - run: |
