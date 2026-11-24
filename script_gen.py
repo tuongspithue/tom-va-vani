@@ -2,6 +2,7 @@
 import json, os, re, time, requests
 
 API = "https://generativelanguage.googleapis.com/v1beta"
+MODEL_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state", "model.txt")
 
 
 def pick_models(key):
@@ -20,7 +21,13 @@ def pick_models(key):
     if not ok:
         raise SystemExit("Không tìm thấy model Gemini Flash dùng được cho khoá này")
     ok.sort(reverse=True)
-    return [m[2] for m in ok[:4]]
+    names = [m[2] for m in ok[:4]]
+    try:  # model chạy được lần trước đứng đầu, đỡ mất thời gian thử model đang quá tải
+        last = open(MODEL_FILE).read().strip()
+        if last in names: names.remove(last); names.insert(0, last)
+    except OSError:
+        pass
+    return names
 
 RULES = """Bạn là biên kịch hoạt hình thiếu nhi + chuyên gia giáo dục mầm non Việt Nam. Viết kịch bản video ~60 giây cho series TÔM VÀ VANI.
 NHÂN VẬT: Tôm (anh trai 6 tuổi: hiếu động, tinh nghịch, hay hấp tấp/hiểu nhầm, biết nhận lỗi, không ra lệnh cho em) và Vani (em gái 3,5 tuổi: ngây thơ, tò mò, hay hỏi "tại sao", nhưng cũng tự nghĩ và đóng góp, đôi khi phát hiện điều anh bỏ sót). Hai anh em luôn yêu thương nhau.
@@ -49,7 +56,7 @@ def validate(sc):
             for l in s["lines"]:
                 if l["who"] not in ("tom", "vani"): errs.append("who sai")
         if not any(float(s.get("pause_seconds", 0) or 0) > 0 for s in sc["scenes"]): errs.append("thiếu pause_seconds ở cảnh interact")
-        if not (3 <= len(sc["scenes"]) <= 7): errs.append("số cảnh cần 4-6")
+        if not (3 <= len(sc["scenes"]) <= 8): errs.append("số cảnh cần 4-7")
     except Exception as e:
         errs.append(f"cấu trúc JSON lỗi: {e}")
     return errs
@@ -75,7 +82,8 @@ def generate(topic, age, recent_titles, feedback=""):
                 break
             print(f"  {model}: lỗi {r.status_code}, thử lại", flush=True)
         if r is not None and r.ok:
-            print("  model:", model, flush=True); break
+            print("  model:", model, flush=True)
+            open(MODEL_FILE, "w").write(model); break
         print(f"  {model} không dùng được, thử model kế", flush=True)
     if r is None:
         raise SystemExit("Gemini không phản hồi")

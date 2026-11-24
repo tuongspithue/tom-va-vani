@@ -28,4 +28,4 @@ jobs:
         with: {name: tom-va-vani, path: out/}
       - run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          git add state/used.json && git commit -m "state: tap moi" && git push || true
+          git add state/ && git commit -m "state: tap moi" && git push || true
