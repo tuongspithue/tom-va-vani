@@ -1,5 +1,5 @@
 {
- "n": 2,
+ "n": 3,
  "episodes": [
   {
    "code": "TV001",
@@ -12,6 +12,13 @@
    "code": "TV002",
    "title": "Bí Mật Tay Sạch Ăn Bánh Ngon",
    "topic": "Kỹ năng sống: Rửa tay bằng xà phòng trước khi ăn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-24"
+  },
+  {
+   "code": "TV003",
+   "title": "Ai Kêu Meo Meo Thế Nhỉ?",
+   "topic": "Bé khám phá thế giới: Tiếng kêu của con vật: mèo, chó, gà",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-24"
   }
