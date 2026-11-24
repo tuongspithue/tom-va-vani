@@ -2,6 +2,7 @@ name: Tom va Vani daily
 on:
   schedule: [{cron: "0 12 * * *"}]   # 19:00 giờ Việt Nam
   workflow_dispatch:
+  push: {paths: ['.run-now']}   # sửa file .run-now để chạy ngay
 permissions: {contents: write}
 jobs:
   make:
