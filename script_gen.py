@@ -60,18 +60,25 @@ def generate(topic, age, recent_titles, feedback=""):
     prompt = (f"{RULES}\n\nCHỦ ĐỀ: {topic}\nNHÓM TUỔI: {age}\n"
               f"Không trùng tình huống với các tập gần đây: {recent_titles[-25:]}\n{feedback}")
     r = None
-    for model in pick_models(key):
-        for wait in (0, 8, 20):
+    models = pick_models(key)
+    print("  models:", models, flush=True)
+    for model in models:
+        for wait in (0, 6):
             time.sleep(wait)
-            r = requests.post(f"{API}/models/{model}:generateContent", params={"key": key}, timeout=180,
-                              json={"contents": [{"parts": [{"text": prompt}]}],
-                                    "generationConfig": {"temperature": 0.9, "responseMimeType": "application/json"}})
+            try:
+                r = requests.post(f"{API}/models/{model}:generateContent", params={"key": key}, timeout=75,
+                                  json={"contents": [{"parts": [{"text": prompt}]}],
+                                        "generationConfig": {"temperature": 0.9, "responseMimeType": "application/json"}})
+            except requests.RequestException as e:
+                print(f"  {model}: {e.__class__.__name__}, thử lại", flush=True); r = None; continue
             if r.ok or r.status_code not in (429, 500, 503):
                 break
-            print(f"  {model}: lỗi {r.status_code}, thử lại")
-        if r.ok:
-            print("  model:", model); break
-        print(f"  {model} không dùng được ({r.status_code}), thử model kế")
+            print(f"  {model}: lỗi {r.status_code}, thử lại", flush=True)
+        if r is not None and r.ok:
+            print("  model:", model, flush=True); break
+        print(f"  {model} không dùng được, thử model kế", flush=True)
+    if r is None:
+        raise SystemExit("Gemini không phản hồi")
     if not r.ok:
         raise SystemExit(f"Gemini lỗi {r.status_code}: {r.text[:300]}")
     txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
