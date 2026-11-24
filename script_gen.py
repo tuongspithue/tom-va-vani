@@ -1,7 +1,27 @@
 """Sinh kịch bản 60 giây bằng Gemini (gói miễn phí) — đã nén từ Master Prompt."""
 import json, os, re, requests
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+API = "https://generativelanguage.googleapis.com/v1beta"
+
+
+def pick_model(key):
+    """Tự chọn model Flash mới nhất đang có (tên model đổi theo thời gian). GEMINI_MODEL ghi đè."""
+    if os.environ.get("GEMINI_MODEL"):
+        return os.environ["GEMINI_MODEL"]
+    r = requests.get(f"{API}/models", params={"key": key, "pageSize": 200}, timeout=60)
+    r.raise_for_status()
+    ok = []
+    for m in r.json().get("models", []):
+        n = m["name"].split("/")[-1]
+        if "generateContent" in m.get("supportedGenerationMethods", []) and n.startswith("gemini-") and "flash" in n \
+                and not any(x in n for x in ("lite", "image", "tts", "live", "audio", "thinking", "exp", "robotics", "computer")):
+            v = re.findall(r"\d+(?:\.\d+)?", n)
+            ok.append((float(v[0]) if v else 0, "preview" not in n, n))
+    if not ok:
+        raise SystemExit("Không tìm thấy model Gemini Flash dùng được cho khoá này")
+    ok.sort(reverse=True)
+    print("  model:", ok[0][2])
+    return ok[0][2]
 
 RULES = """Bạn là biên kịch hoạt hình thiếu nhi + chuyên gia giáo dục mầm non Việt Nam. Viết kịch bản video ~60 giây cho series TÔM VÀ VANI.
 NHÂN VẬT: Tôm (anh trai 6 tuổi: hiếu động, tinh nghịch, hay hấp tấp/hiểu nhầm, biết nhận lỗi, không ra lệnh cho em) và Vani (em gái 3,5 tuổi: ngây thơ, tò mò, hay hỏi "tại sao", nhưng cũng tự nghĩ và đóng góp, đôi khi phát hiện điều anh bỏ sót). Hai anh em luôn yêu thương nhau.
@@ -40,11 +60,12 @@ def generate(topic, age, recent_titles, feedback=""):
     key = os.environ["GEMINI_API_KEY"]
     prompt = (f"{RULES}\n\nCHỦ ĐỀ: {topic}\nNHÓM TUỔI: {age}\n"
               f"Không trùng tình huống với các tập gần đây: {recent_titles[-25:]}\n{feedback}")
-    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
+    r = requests.post(f"{API}/models/{pick_model(key)}:generateContent",
                       params={"key": key}, timeout=120,
                       json={"contents": [{"parts": [{"text": prompt}]}],
                             "generationConfig": {"temperature": 0.9, "responseMimeType": "application/json"}})
-    r.raise_for_status()
+    if not r.ok:
+        raise SystemExit(f"Gemini lỗi {r.status_code}: {r.text[:300]}")
     txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
     txt = re.sub(r"^```(?:json)?|```$", "", txt.strip()).strip()
     sc = json.loads(txt)
