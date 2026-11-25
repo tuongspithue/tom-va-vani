@@ -1,5 +1,5 @@
 {
- "n": 6,
+ "n": 7,
  "episodes": [
   {
    "code": "TV001",
@@ -40,6 +40,13 @@
    "code": "TV006",
    "title": "Quả Bóng Nào To Hơn?",
    "topic": "Toán học và logic: To – nhỏ: so sánh hai quả bóng",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-25"
+  },
+  {
+   "code": "TV007",
+   "title": "Gấu Bông Trốn Đâu Mất Rồi?",
+   "topic": "Kỹ năng sống: Cất đồ chơi vào hộp",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-25"
   }
