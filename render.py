@@ -2,6 +2,7 @@
 import asyncio, hashlib, math, os, random, subprocess, wave, struct
 from PIL import Image, ImageDraw, ImageFont
 from characters import draw_char
+import scenes
 
 W, H, FPS = 720, 1280, 15
 GAP = 0.28
@@ -119,6 +120,9 @@ _bg_cache, _emo_cache = {}, {}
 
 def bg_image(name, seed):
     if (name, seed) in _bg_cache:
+        return _bg_cache[(name, seed)]
+    if name in scenes.SCENES:
+        _bg_cache[(name, seed)] = scenes.draw_scene(name, seed)
         return _bg_cache[(name, seed)]
     top, bot = BG.get(name, BG["sky"])
     img = Image.new("RGB", (W, H))

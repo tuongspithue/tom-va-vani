@@ -4,6 +4,7 @@ python run.py --demo --fake-tts → chạy thử không cần mạng/khoá"""
 import argparse, datetime, json, os, shutil
 import render, script_gen
 from characters import OUTFITS, ITEMS
+from scenes import SCENES
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state", "used.json")
@@ -21,6 +22,9 @@ def fix_looks(sc, n):
             sc[f"{who}_outfit"] = outs[(n + i) % len(outs)]
         if sc.get(f"{who}_item") not in ITEMS:
             sc[f"{who}_item"] = ITEMS[(n * 3 + i * 4 + n // 8) % len(ITEMS)]
+    for s_ in sc.get("scenes", []):  # nền lạ -> nền theo trang phục
+        if s_.get("bg") not in SCENES and s_.get("bg") not in ("sky", "peach", "mint", "lilac", "lemon"):
+            s_["bg"] = "vuon"
     if sc["tom_item"] == sc["vani_item"]:
         sc["vani_item"] = ITEMS[(ITEMS.index(sc["tom_item"]) + 3) % len(ITEMS)]
     return sc
