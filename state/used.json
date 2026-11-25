@@ -1,5 +1,5 @@
 {
- "n": 5,
+ "n": 6,
  "episodes": [
   {
    "code": "TV001",
@@ -33,6 +33,13 @@
    "code": "TV005",
    "title": "Lời Chào Và Cảm Ơn Kỳ Diệu",
    "topic": "Bé học nói và giao tiếp: Nói xin chào và cảm ơn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-25"
+  },
+  {
+   "code": "TV006",
+   "title": "Quả Bóng Nào To Hơn?",
+   "topic": "Toán học và logic: To – nhỏ: so sánh hai quả bóng",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-25"
   }
