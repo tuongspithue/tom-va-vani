@@ -1,5 +1,5 @@
 {
- "n": 4,
+ "n": 5,
  "episodes": [
   {
    "code": "TV001",
@@ -26,6 +26,13 @@
    "code": "TV004",
    "title": "Cùng Tôm Và Vani Đếm Đồ Chơi 1 2 3",
    "topic": "Bé học đếm: Đếm từ 1 đến 3 bằng đồ chơi",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-25"
+  },
+  {
+   "code": "TV005",
+   "title": "Lời Chào Và Cảm Ơn Kỳ Diệu",
+   "topic": "Bé học nói và giao tiếp: Nói xin chào và cảm ơn",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-25"
   }
