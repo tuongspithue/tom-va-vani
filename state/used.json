@@ -1,5 +1,5 @@
 {
- "n": 7,
+ "n": 8,
  "episodes": [
   {
    "code": "TV001",
@@ -47,6 +47,13 @@
    "code": "TV007",
    "title": "Gấu Bông Trốn Đâu Mất Rồi?",
    "topic": "Kỹ năng sống: Cất đồ chơi vào hộp",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-25"
+  },
+  {
+   "code": "TV008",
+   "title": "Khuôn Mặt Vui Hay Buồn?",
+   "topic": "Cảm xúc và tình cảm: Nhận biết vui và buồn",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-25"
   }
