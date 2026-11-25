@@ -27,7 +27,7 @@ jobs:
           pip install -r requirements.txt
       - run: python -u run.py
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
-      - name: Đăng Facebook Reels (bỏ qua nếu chưa có token)
+      - name: Đăng Facebook Reels Reels + Story (bỏ qua nếu chưa có token)
         if: env.FB_PAGE_TOKEN != ''
         continue-on-error: true
         run: python publish_fb.py
