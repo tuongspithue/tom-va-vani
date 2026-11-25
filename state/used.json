@@ -1,5 +1,5 @@
 {
- "n": 3,
+ "n": 4,
  "episodes": [
   {
    "code": "TV001",
@@ -21,6 +21,13 @@
    "topic": "Bé khám phá thế giới: Tiếng kêu của con vật: mèo, chó, gà",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-24"
+  },
+  {
+   "code": "TV004",
+   "title": "Cùng Tôm Và Vani Đếm Đồ Chơi 1 2 3",
+   "topic": "Bé học đếm: Đếm từ 1 đến 3 bằng đồ chơi",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-25"
   }
  ]
 }
