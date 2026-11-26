@@ -2,7 +2,7 @@
 python run.py --topic "..."     → chủ đề tự chọn
 python run.py --demo --fake-tts → chạy thử không cần mạng/khoá"""
 import argparse, datetime, json, os, shutil
-import render, script_gen
+import render, script_gen, series as SR
 from characters import OUTFITS, ITEMS
 from scenes import SCENES
 
@@ -33,6 +33,7 @@ def fix_looks(sc, n):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--topic"); ap.add_argument("--age", default="B (4–5 tuổi)")
+    ap.add_argument("--series", choices=list(SR.SERIES), help="dem|chu|kham (mặc định theo giờ Việt Nam)")
     ap.add_argument("--demo", action="store_true"); ap.add_argument("--fake-tts", action="store_true")
     ap.add_argument("--gtts", action="store_true", help="bỏ qua edge-tts, dùng gTTS")
     ap.add_argument("--out", default=os.path.join(HERE, "out"))
@@ -41,13 +42,22 @@ def main():
     st = load_state()
     mode = "fake" if a.fake_tts else "gtts" if a.gtts else "edge"
 
+    now = datetime.datetime.utcnow() + datetime.timedelta(hours=7)
+    ser = a.series or SR.pick_series(now.hour + now.minute / 60)
+    ns = st.setdefault("series", {}).get(ser, 0)
+    SI = SR.SERIES[ser]
+
     if a.demo:
         script = fix_looks(json.load(open(os.path.join(HERE, "demo_script.json"))), st["n"])
     else:
         topics = json.load(open(os.path.join(HERE, "topics.json")))
         if a.topic: topic, age = a.topic, a.age
+        elif ser == "kham":
+            kt = SR.kham_topics(); t = kt[ns % len(kt)]
+            topic, age = f"{SI['label']} — {t['cat']}: {t['topic']}", t["age"]
         else:
-            t = topics[st["n"] % len(topics)]; topic, age = f"{t['cat']}: {t['topic']}", t["age"]
+            topic, age, fmt = SR.lesson(ser, ns)
+            topic += f"\nHÌNH THỨC TRÌNH BÀY (bắt buộc theo): {fmt}"
         recent = [e["title"] for e in st["episodes"]]
         fb, script = "", None
         for attempt in range(3):
@@ -60,20 +70,23 @@ def main():
             print("  retry:", fb)
         if script is None: raise SystemExit("Không đạt chuẩn sau 3 lần, bỏ qua tập này.")
 
+    script["series"] = ser
     code = f"TV{st['n'] + 1:03d}"
     mp4 = os.path.join(a.out, f"{code}.mp4")
     total = render.render(script, mp4, mode)
     shutil.copy(mp4.replace(".mp4", "_cover.jpg"), os.path.join(a.out, "cover.jpg"))
     shutil.copy(mp4, os.path.join(a.out, "latest.mp4"))
-    meta = dict(code=code, duration=round(total, 1), **{k: script.get(k) for k in
+    meta = dict(code=code, series=ser, series_label=SI["label"], duration=round(total, 1), **{k: script.get(k) for k in
                 ("title", "topic", "age_group", "goal", "parent_tip", "description", "hashtags", "tom_outfit", "vani_outfit")})
-    meta["caption"] = f"{script['title']}\n\n{script.get('description', '')}\n\nGợi ý cho ba mẹ: {script.get('parent_tip', '')}\n\n" + " ".join(script.get("hashtags", []))
+    script["hashtags"] = list(dict.fromkeys(script.get("hashtags", []) + SI["tags"]))
+    meta["hashtags"] = script["hashtags"]
+    meta["caption"] = f"[{SI['label']}] {script['title']}\n\n{script.get('description', '')}\n\nGợi ý cho ba mẹ: {script.get('parent_tip', '')}\n\n" + " ".join(script.get("hashtags", []))
     json.dump(meta, open(os.path.join(a.out, "meta.json"), "w"), ensure_ascii=False, indent=2)
     json.dump(script, open(os.path.join(a.out, f"{code}.json"), "w"), ensure_ascii=False, indent=2)
     if not a.demo:
-        st["episodes"].append(dict(code=code, title=script["title"], topic=script.get("topic"), age=script.get("age_group"),
+        st["episodes"].append(dict(code=code, series=ser, title=script["title"], topic=script.get("topic"), age=script.get("age_group"),
                                    date=datetime.date.today().isoformat()))
-        st["n"] += 1
+        st["n"] += 1; st["series"][ser] = ns + 1
         json.dump(st, open(STATE, "w"), ensure_ascii=False, indent=1)
     print(f"{code}: {script['title']} — {total:.1f}s")
 

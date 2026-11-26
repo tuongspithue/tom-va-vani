@@ -37,16 +37,19 @@ def pick_models(key):
 
 RULES = """Bạn là biên kịch hoạt hình thiếu nhi + chuyên gia giáo dục mầm non Việt Nam. Viết kịch bản video ~60 giây cho series TÔM VÀ VANI.
 NHÂN VẬT: Tôm (anh trai 6 tuổi: hiếu động, tinh nghịch, hay hấp tấp/hiểu nhầm, biết nhận lỗi, không ra lệnh cho em) và Vani (em gái 3,5 tuổi: ngây thơ, tò mò, hay hỏi "tại sao", nhưng cũng tự nghĩ và đóng góp, đôi khi phát hiện điều anh bỏ sót). Hai anh em luôn yêu thương nhau.
-CẤU TRÚC: hook(0-5s: tình huống bất ngờ/hài) → problem(5-15s) → explore(15-35s: học bằng hành động, đồ vật trực quan) → answer(35-48s: giải thích cực ngắn, chính xác) → interact(48-60s: hỏi bé 1 câu đơn giản, có pause_seconds 3-4) → kết vui, có thể thêm 1 cảnh end.
+MỞ ĐẦU (quan trọng nhất): cảnh đầu BẮT BUỘC là một TÌNH HUỐNG CÓ VẤN ĐỀ cụ thể bé nhìn là hiểu ngay (thứ gì đó mất/sai/thiếu/xung đột/sắp hỏng), câu thoại đầu tiên ≤8 từ, là tiếng kêu hoặc câu hỏi về vấn đề đó ("Ơ! Bánh đâu mất rồi?"). TUYỆT ĐỐI không chào hỏi, không giới thiệu, không "hôm nay chúng ta học". Phần còn lại là hành trình giải quyết vấn đề đó. Khi viết hãy nhập vai bé 4 tuổi: 3 giây đầu bé có tò mò muốn xem tiếp không, có hiểu vấn đề không? Nếu không, viết lại.
+HÌNH THỨC TRÌNH BÀY: nếu đề bài có "HÌNH THỨC TRÌNH BÀY" thì kịch bản phải đi đúng hình thức đó (không biến thành bài giảng), để mỗi video một cảm giác khác nhau. Chuyên gia giáo dục: đúng thứ tự dạy, một mục tiêu, bé được làm (đếm theo, đọc theo) chứ không chỉ nghe.
+CẤU TRÚC: hook(0-5s: tình huống có vấn đề) → problem(5-15s) → explore(15-35s: học bằng hành động, đồ vật trực quan) → answer(35-48s: giải thích cực ngắn, chính xác) → interact(48-60s: hỏi bé 1 câu đơn giản, có pause_seconds 3-4) → kết vui, có thể thêm 1 cảnh end.
 QUY TẮC: một mục tiêu giáo dục duy nhất; lời thoại tự nhiên như anh em nói chuyện, câu ngắn, không giọng sách giáo khoa, không thuật ngữ khó; không bài giảng; không bắt like/đăng ký; không hù doạ; không tình huống nguy hiểm trẻ có thể bắt chước; không chê trẻ trả lời sai; không hỏi thông tin cá nhân; không bạo lực/chế giễu; kiến thức phải chính xác.
 HÌNH ẢNH TỐI GIẢN: mỗi cảnh chỉ có 2 nhân vật cố định + 1-6 emoji làm đồ vật (props) ở giữa. Emoji phải rõ nghĩa và đúng nội dung (đếm 3 thì đúng 3 emoji).
 ĐỘ DÀI: tổng lời thoại 110-140 từ, 12-18 câu, mỗi câu tối đa 14 từ.
 TRANG PHỤC & PHỤ KIỆN (bắt buộc chọn, hợp chủ đề): tom_outfit, vani_outfit ∈ default|chef (nấu ăn, đồ ăn)|doctor (sức khoẻ, rửa tay, răng miệng)|explorer (thiên nhiên, con vật, khám phá)|rain (thời tiết, nước, mưa)|pajama (ngủ, buổi tối)|sport (vận động, thi đấu)|party (sinh nhật, lễ hội, chia sẻ); hai bé nên cùng chủ đề hoặc khác nhau cho vui. tom_item, vani_item ∈ magnifier (khám phá)|balloon (vui, sinh nhật)|wand (điều ước, phép màu)|flower (thiên nhiên)|book (chữ, học)|flag (đếm, thi đua)|brush (màu sắc, vẽ)|umbrella (mưa); mỗi bé một món khác nhau, có thể bỏ trống "" . Có thể đổi đồ cầm riêng từng cảnh bằng "tom_item"/"vani_item" trong scene.
 BỐI CẢNH (bg) quen thuộc tuổi thơ, chọn đúng nơi diễn ra câu chuyện, dùng 1 bối cảnh cho cả video (chuyển tối đa 1 lần khi câu chuyện đổi chỗ): vuon (vườn hoa, hàng rào) | phong_khach (nhà, ghế sofa) | bep (bếp, nấu ăn) | lop_hoc (lớp học, bảng xanh) | san_choi (cầu trượt, xích đu) | dong_que (đồng lúa, nhà mái ngói, thả diều) | bien (biển, cát) | phong_ngu (buổi tối, đi ngủ) | cho_que (chợ, quầy trái cây) | troi_mua (trời mưa, vũng nước). Chỉ khi thật cần mới dùng nền màu: sky, peach, mint, lilac, lemon. emotion chọn trong: happy, excited, surprised, thinking, sad. who: tom hoặc vani.
+big (tuỳ chọn, mỗi cảnh): chữ/số lớn hiện thành thẻ bên trái, ≤2 ký tự (vd "3", "ă", "Đ", "ô"); đặt ở cảnh explore/answer/interact của bài học số/chữ, KHÔNG đặt ở cảnh mở đầu nếu muốn bé tự tìm ra. Khi có big, props tối đa 5 emoji.
 count_up=true khi đang đếm (emoji hiện dần, có số). pause_seconds chỉ đặt >0 ở cảnh interact (cho bé nghĩ).
 CHỈ TRẢ VỀ JSON đúng mẫu:
-{"title":"≤45 ký tự, gợi tò mò","topic":"","age_group":"","goal":"","parent_tip":"1-2 câu gợi ý cha mẹ làm cùng bé","description":"1-2 câu mô tả đăng bài","hashtags":["#TômVàVani","..."],"cover_text":"≤25 ký tự","tom_outfit":"explorer","vani_outfit":"explorer","tom_item":"magnifier","vani_item":"flower",
-"scenes":[{"phase":"hook","bg":"bep","props":["🧁"],"count_up":false,"pause_seconds":0,"lines":[{"who":"vani","text":"...","emotion":"excited"}]}],
+{"title":"≤45 ký tự, gợi tò mò","topic":"","age_group":"","goal":"","parent_tip":"1-2 câu gợi ý cha mẹ làm cùng bé","description":"1-2 câu mô tả đăng bài","hashtags":["#TômVàVani","..."],"cover_text":"≤25 ký tự, nêu vấn đề của tập","tom_outfit":"explorer","vani_outfit":"explorer","tom_item":"magnifier","vani_item":"flower",
+"scenes":[{"phase":"hook","bg":"bep","props":["🧁"],"big":"","count_up":false,"pause_seconds":0,"lines":[{"who":"vani","text":"...","emotion":"excited"}]}],
 "self_check":{"kien_thuc_chinh_xac":true,"an_toan":true,"mot_muc_tieu":true}}"""
 
 
@@ -62,6 +65,9 @@ def validate(sc):
         for s in sc["scenes"]:
             for l in s["lines"]:
                 if l["who"] not in ("tom", "vani"): errs.append("who sai")
+        first = sc["scenes"][0]["lines"][0]["text"].lower()
+        if re.search(r"xin chào|chào |hôm nay|giới thiệu|cùng học", first): errs.append("câu mở đầu không được chào hỏi/giới thiệu, phải là vấn đề")
+        if len(first.split()) > 10: errs.append("câu mở đầu quá dài, ≤8 từ")
         if not any(float(s.get("pause_seconds", 0) or 0) > 0 for s in sc["scenes"]): errs.append("thiếu pause_seconds ở cảnh interact")
         if not (3 <= len(sc["scenes"]) <= 8): errs.append("số cảnh cần 4-7")
     except Exception as e:

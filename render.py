@@ -2,7 +2,7 @@
 import asyncio, hashlib, math, os, random, subprocess, wave, struct
 from PIL import Image, ImageDraw, ImageFont
 from characters import draw_char
-import scenes
+import scenes, series as SR
 
 W, H, FPS = 720, 1280, 15
 GAP = 0.28
@@ -175,8 +175,36 @@ def frame(script, segs, t, total, nosub=False):
         f = font(f.size - 2)
     d.text((W // 2, 64), title, font=f, fill=(90, 50, 30), anchor="mm")
 
-    # đồ vật (emoji) — count_up: hiện dần từng cái trong cảnh
+    # nhãn chuyên mục
+    si = SR.SERIES.get(script.get("series"))
+    if si:
+        f2 = font(27); tw = int(f2.getlength(si["label"])) + 56
+        d.rounded_rectangle([W // 2 - tw // 2, 108, W // 2 + tw // 2, 154], 23, fill=si["color"] + (255,))
+        d.text((W // 2, 131), si["label"], font=f2, fill="white", anchor="mm")
+
+    # thẻ chữ/số lớn
+    big = (sc.get("big") or "").strip()[:2]
     props = sc.get("props", [])
+    rx0, rw = 0, W
+    if big:
+        col = si["color"] if si else (255, 130, 30)
+        cw = 250 if not props else 215
+        cx0 = (W - cw) // 2 if not props else 28
+        cy0 = 178 if not props else 190
+        d.rounded_rectangle([cx0 + 6, cy0 + 8, cx0 + cw + 6, cy0 + cw + 8], 40, fill=(0, 0, 0, 50))
+        d.rounded_rectangle([cx0, cy0, cx0 + cw, cy0 + cw], 40, fill=(255, 255, 255, 250), outline=col + (255,), width=10)
+        fb = font(int(cw * 0.78))
+        pulse = 1 + 0.04 * math.sin(t * 6) if seg["kind"] == "line" else 1
+        fb = font(int(cw * 0.78 * pulse))
+        txt = big if big.isdigit() else (big[0].upper() + big[1:].lower() if len(big) == 1 else big)
+        if len(big) == 1 and not big.isdigit():  # chữ hoa + chữ thường
+            txt = big[0].upper() + big[0].lower()
+        fb = font(int(cw * (0.55 if len(txt) > 1 else 0.78) * pulse))
+        d.text((cx0 + cw // 2, cy0 + cw // 2 + 6), txt, font=fb, fill=col + (255,), anchor="mm")
+        if props:
+            rx0, rw = cx0 + cw + 10, W - (cx0 + cw + 10) - 12
+
+    # đồ vật (emoji) — count_up: hiện dần từng cái trong cảnh
     if props:
         n = len(props)
         shown = n
@@ -186,21 +214,23 @@ def frame(script, segs, t, total, nosub=False):
             shown = min(n, max(1, int((t - a) / max(0.1, (b - a)) * (n + 1)) + 1)) if t >= a else 1
         size = 200 if n <= 3 else 150 if n <= 6 else 105
         per_row = 3 if n <= 6 else 5
+        if rw < W:
+            per_row = 3
+            size = min(size, rw // per_row - 14)
         rows = [props[i:i + per_row] for i in range(0, n, per_row)]
         y0 = 300 - (len(rows) * (size + 10)) // 2 + 20
         k = 0
-        for r, row in enumerate(rows):
-            x0 = W // 2 - (len(row) * (size + 16)) // 2
+        for r_, row in enumerate(rows):
+            x0 = rx0 + rw // 2 - (len(row) * (size + 16)) // 2
             for c, ch in enumerate(row):
                 k += 1
                 if k > shown:
                     continue
-                age = (t - 0.0) if not sc.get("count_up") else 1
                 bounce = int(10 * abs(math.sin(t * 4 + k))) if seg["kind"] == "line" else 0
                 e = emoji_img(ch, size)
-                img.paste(e, (x0 + c * (size + 16), y0 + r * (size + 10) - bounce), e)
+                img.paste(e, (x0 + c * (size + 16), y0 + r_ * (size + 10) - bounce), e)
                 if sc.get("count_up") and n > 1:  # số đếm nhỏ dưới mỗi vật
-                    d.text((x0 + c * (size + 16) + size // 2, y0 + r * (size + 10) + size + 2 - bounce),
+                    d.text((x0 + c * (size + 16) + size // 2, y0 + r_ * (size + 10) + size + 2 - bounce),
                            str(k), font=font(34), fill=(90, 50, 30), anchor="mm")
 
     # đếm ngược suy nghĩ
