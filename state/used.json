@@ -1,5 +1,5 @@
 {
- "n": 8,
+ "n": 9,
  "episodes": [
   {
    "code": "TV001",
@@ -56,6 +56,17 @@
    "topic": "Cảm xúc và tình cảm: Nhận biết vui và buồn",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-25"
+  },
+  {
+   "code": "TV009",
+   "series": "dem",
+   "title": "Bí Mật Quả Táo Biến Mất",
+   "topic": "BÉ TẬP ĐẾM — Bài 1: Số 1 và số 2: một và hai",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-26"
   }
- ]
+ ],
+ "series": {
+  "dem": 1
+ }
 }
