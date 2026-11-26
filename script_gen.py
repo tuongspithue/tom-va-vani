@@ -6,22 +6,28 @@ MODEL_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state", "
 
 
 def pick_models(key):
-    """Tự chọn model Flash mới nhất đang có (tên model đổi theo thời gian). GEMINI_MODEL ghi đè."""
+    """Tự chọn model Gemini đang có: Flash mới nhất trước, rồi Flash-Lite, rồi Pro làm dự phòng khi quá tải.
+    GEMINI_MODEL ghi đè."""
     if os.environ.get("GEMINI_MODEL"):
         return [os.environ["GEMINI_MODEL"]]
     r = requests.get(f"{API}/models", params={"key": key, "pageSize": 200}, timeout=60)
     r.raise_for_status()
-    ok = []
+    bad = ("image", "tts", "live", "audio", "thinking", "exp", "robotics", "computer", "embedding", "aqa", "vision", "gemma")
+    tiers = {0: [], 1: [], 2: []}
     for m in r.json().get("models", []):
         n = m["name"].split("/")[-1]
-        if "generateContent" in m.get("supportedGenerationMethods", []) and n.startswith("gemini-") and "flash" in n \
-                and not any(x in n for x in ("lite", "image", "tts", "live", "audio", "thinking", "exp", "robotics", "computer")):
-            v = re.findall(r"\d+(?:\.\d+)?", n)
-            ok.append((float(v[0]) if v else 0, "preview" not in n, n))
-    if not ok:
+        if "generateContent" not in m.get("supportedGenerationMethods", []) or not n.startswith("gemini-") or any(x in n for x in bad):
+            continue
+        v = re.findall(r"\d+(?:\.\d+)?", n)
+        key_ = (float(v[0]) if v else 0, "preview" not in n)
+        if "flash" in n and "lite" not in n: tiers[0].append((key_, n))
+        elif "flash" in n and "lite" in n: tiers[1].append((key_, n))
+        elif "pro" in n: tiers[2].append((key_, n))
+    if not tiers[0]:
         raise SystemExit("Không tìm thấy model Gemini Flash dùng được cho khoá này")
-    ok.sort(reverse=True)
-    names = [m[2] for m in ok[:4]]
+    names = []
+    for t, cap in ((0, 3), (1, 2), (2, 1)):
+        names += [n for _, n in sorted(tiers[t], reverse=True)[:cap]]
     try:  # model chạy được lần trước đứng đầu, đỡ mất thời gian thử model đang quá tải
         last = open(MODEL_FILE).read().strip()
         if last in names: names.remove(last); names.insert(0, last)
@@ -70,22 +76,25 @@ def generate(topic, age, recent_titles, feedback=""):
     r = None
     models = pick_models(key)
     print("  models:", models, flush=True)
-    for model in models:
-        for wait in (0, 6):
-            time.sleep(wait)
+    for rnd in range(3):  # Gemini hay quá tải (503) theo từng đợt: thử hết các model, nghỉ, thử lại
+        if rnd:
+            wait = 30 * rnd
+            print(f"  vòng {rnd + 1}: nghỉ {wait}s rồi thử lại", flush=True); time.sleep(wait)
+        for model in models:
             try:
-                r = requests.post(f"{API}/models/{model}:generateContent", params={"key": key}, timeout=75,
+                r = requests.post(f"{API}/models/{model}:generateContent", params={"key": key}, timeout=50,
                                   json={"contents": [{"parts": [{"text": prompt}]}],
                                         "generationConfig": {"temperature": 0.9, "responseMimeType": "application/json"}})
             except requests.RequestException as e:
-                print(f"  {model}: {e.__class__.__name__}, thử lại", flush=True); r = None; continue
-            if r.ok or r.status_code not in (429, 500, 503):
+                print(f"  {model}: {e.__class__.__name__}", flush=True); r = None; continue
+            if r.ok:
+                print("  model:", model, flush=True)
+                open(MODEL_FILE, "w").write(model); break
+            print(f"  {model}: lỗi {r.status_code}", flush=True)
+            if r.status_code not in (429, 500, 503):
                 break
-            print(f"  {model}: lỗi {r.status_code}, thử lại", flush=True)
         if r is not None and r.ok:
-            print("  model:", model, flush=True)
-            open(MODEL_FILE, "w").write(model); break
-        print(f"  {model} không dùng được, thử model kế", flush=True)
+            break
     if r is None:
         raise SystemExit("Gemini không phản hồi")
     if not r.ok:
