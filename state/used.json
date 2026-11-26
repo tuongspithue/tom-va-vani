@@ -1,5 +1,5 @@
 {
- "n": 9,
+ "n": 10,
  "episodes": [
   {
    "code": "TV001",
@@ -64,9 +64,18 @@
    "topic": "BÉ TẬP ĐẾM — Bài 1: Số 1 và số 2: một và hai",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-26"
+  },
+  {
+   "code": "TV010",
+   "series": "kham",
+   "title": "Hộp Đồ Màu Đỏ Của Vani Đâu Rồi?",
+   "topic": "BÉ KHÁM PHÁ — Thế giới màu sắc: Nhận biết màu đỏ qua quả táo, quả dâu, xe cứu hỏa",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-26"
   }
  ],
  "series": {
-  "dem": 1
+  "dem": 1,
+  "kham": 1
  }
 }
