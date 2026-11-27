@@ -1,5 +1,5 @@
 {
- "n": 10,
+ "n": 11,
  "episodes": [
   {
    "code": "TV001",
@@ -72,10 +72,18 @@
    "topic": "BÉ KHÁM PHÁ — Thế giới màu sắc: Nhận biết màu đỏ qua quả táo, quả dâu, xe cứu hỏa",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-26"
+  },
+  {
+   "code": "TV011",
+   "series": "dem",
+   "title": "Cửa Hàng Anh Tôm Và 3 Quả Táo",
+   "topic": "Bé Tập Đếm — Bài 2: Số 3",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-27"
   }
  ],
  "series": {
-  "dem": 1,
+  "dem": 2,
   "kham": 1
  }
 }
