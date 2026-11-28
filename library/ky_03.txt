@@ -1,0 +1,261 @@
+// BÉ HỌC KỸ NĂNG — bài 21-30 (xã hội, tư duy, an toàn)
+=== ky 21
+title: Giận Nhau Rồi Làm Lành Sao?
+cover: Làm lành nhé!
+goal: Biết nói xin lỗi và tha thứ để làm lành với bạn
+tip: Khi bé cãi nhau, giúp bé nói điều bé cảm thấy, rồi hai bên cùng chọn cách làm lành.
+desc: Hai anh em giận nhau vì tranh nhau món đồ chơi. Cả hai học cách xin lỗi và tha thứ.
+age: B
+look: default,default|book,flower
+tags: #LàmLành
+# hook|phong_khach|😠 😠||||
+V? Em giận anh rồi! Không chơi nữa!
+T? Anh cũng giận em luôn!
+# problem|phong_khach|💔||||
+T~ Giận nhau thì ai cũng buồn.
+V. Hai anh em không chơi cùng nhau nữa.
+# explore|phong_khach|🙏 🤝 💖||r|
+T! Anh xin lỗi vì đã giành đồ của em.
+V! Em tha lỗi cho anh nhé.
+T. Mình làm lành, cùng chơi vui.
+# answer|phong_khach|🤝 😊 😊||||
+V. Làm lành xong, lòng nhẹ nhõm hẳn.
+T. Xin lỗi và tha thứ giúp tình anh em bền.
+# interact|phong_khach|🤝 💖||r|4
+T? Hai bạn giận nhau, làm sao làm lành nhỉ?
+# end|phong_khach|🤝 💖|||
+V! Xin lỗi và tha thứ! Bé giỏi quá!
+=== ky 22
+title: Lời Khen Làm Bạn Vui
+cover: Khen bạn thật lòng
+goal: Biết khen ngợi bạn một cách chân thành
+tip: Cùng bé tìm một điều đáng khen ở mỗi người trong gia đình mỗi tối.
+desc: Bạn nhỏ vẽ tranh nhưng buồn vì nghĩ mình vẽ xấu. Anh em tìm lời khen chân thành.
+age: B
+look: party,party|brush,flower
+tags: #LờiKhen
+# hook|lop_hoc|🖼️ 😞||||
+V? Bạn Mai buồn vì tranh bị chê xấu!
+T? Ai nói thế? Tranh đâu có xấu!
+# problem|lop_hoc|🖼️||||
+T~ Mình nên nói gì với bạn?
+V. Nói thật lòng, nhưng nhẹ nhàng.
+# explore|lop_hoc|🖼️ 🎨 ⭐||r|
+V! Màu bạn tô thật tươi đẹp.
+T! Bạn vẽ nhiều chi tiết dễ thương.
+V. Khen đúng điều mình thấy ấn tượng.
+# answer|lop_hoc|😊 💖 🖼️||||
+T. Bạn Mai cười rồi, lại vẽ tiếp.
+V. Lời khen làm bạn vui và tự tin.
+# interact|lop_hoc|🖼️ ⭐||r|4
+V? Bé tìm một điều đáng khen ở bạn nhé!
+# end|lop_hoc|😊 ⭐|||
+T! Bạn tô màu đẹp quá! Bé khen thật hay!
+=== ky 23
+title: Chung Tay Xây Tòa Lâu Đài
+cover: Hai bạn cùng làm!
+goal: Làm việc nhóm: phân chia việc và hỗ trợ nhau
+tip: Cho bé cùng người thân làm một sản phẩm chung, mỗi người một phần.
+desc: Một mình xây lâu đài cát rất khó. Anh em chia việc và cùng xây xong tòa lâu đài.
+age: B
+look: explorer,explorer|magnifier,flag
+tags: #LàmViệcNhóm
+# hook|bien|🏰||||
+T? Lâu đài cát sập mất rồi!
+V? Anh xây một mình mệt lắm!
+# problem|bien|🏖️ 😓||||
+T~ Anh vừa múc cát vừa đắp, chậm quá.
+V. Mình chia việc nhé anh!
+# explore|bien|🪣 🏰 🌊 🚩||r|
+V! Em lấy cát, anh đắp tháp.
+T! Rồi em mang nước ướt cát cho chắc.
+V. Cuối cùng cắm cờ lên đỉnh.
+# answer|bien|🏰 🚩 🎉||||
+T. Lâu đài hoàn thành nhanh và đẹp.
+V. Cùng làm việc thì nhanh hơn nhiều.
+# interact|bien|🪣 🏰||r|4
+T? Muốn làm xong việc lớn, bé nên làm gì?
+# end|bien|🏰 🎉|||
+V! Cùng nhau chia việc! Chúng mình giỏi quá!
+=== ky 24
+title: Thám Tử Tìm Chú Gấu Bông
+cover: Gấu bông biến mất!
+goal: Giải quyết vấn đề từng bước: nhớ lại, tìm, kiểm tra
+tip: Khi bé mất đồ, dẫn bé hỏi: lần cuối con thấy ở đâu? rồi cùng tìm từng nơi.
+desc: Gấu bông của Vani mất tích. Hai thám tử nhí cùng suy nghĩ từng bước để tìm ra.
+age: B
+look: explorer,explorer|magnifier,magnifier
+tags: #GiảiQuyếtVấnĐề
+# hook|phong_ngu|🧸||||
+V? Gấu bông của em đâu rồi?
+T? Mới nãy còn ôm trên tay mà!
+# problem|phong_ngu|❓||||
+V~ Em không nhớ để ở đâu.
+T. Mình làm thám tử nhé!
+# explore|phong_ngu|🔍 🛏️ 🧺 📦||r|
+T! Bước một: nhớ lần cuối em thấy gấu ở đâu.
+V! Em ôm gấu ở giường. Mình tìm ở giường!
+T! Bước hai: tìm từng chỗ một, giường, giỏ đồ.
+# answer|phong_ngu|🧸 😊||||
+V. Gấu nằm dưới gối, em thấy rồi!
+T. Bình tĩnh, nghĩ từng bước sẽ ra.
+# interact|phong_ngu|🔍 🧸||r|4
+T? Mất đồ chơi, bước đầu tiên bé làm gì?
+# end|phong_ngu|🧸 🔍|||
+V! Nhớ lại lần cuối thấy ở đâu!
+=== ky 25
+title: Chọn Kẹo Hay Chọn Táo?
+cover: Bé chọn gì đây?
+goal: Biết cân nhắc và đưa ra lựa chọn có suy nghĩ
+tip: Cho bé chọn giữa hai món đều chấp nhận được, hỏi vì sao bé chọn.
+desc: Mẹ cho Vani chọn một món ăn vặt. Em phải suy nghĩ về điều gì tốt cho bản thân.
+age: B
+look: chef,chef|book,flower
+tags: #RaQuyếtĐịnh
+# hook|bep|🍬 🍎||||
+V? Mẹ bảo em chỉ chọn được một món!
+T? Em chọn kẹo hay táo đây?
+# problem|bep|🍬 🍎||||
+V~ Em thích kẹo, nhưng táo bổ hơn.
+T. Em hãy nghĩ xem điều gì tốt cho mình.
+# explore|bep|🍬 🍎 🦷 💪||r|
+T! Kẹo ngọt, ăn nhiều sâu răng.
+V! Táo giòn, giúp em khỏe mạnh.
+T. Em chọn táo hôm nay, kẹo để dịp khác.
+# answer|bep|🍎 😋||||
+V. Em chọn táo, em thấy hài lòng.
+T. Chọn có suy nghĩ làm mình vui lâu.
+# interact|bep|🍬 🍎||r|4
+V? Bé sẽ chọn gì? Nói lý do nhé!
+# end|bep|🍎 😋|||
+T! Bé chọn rất khôn ngoan!
+=== ky 26
+title: Việc Gì Trước, Việc Gì Sau?
+cover: Buổi sáng của bé
+goal: Biết sắp xếp thứ tự việc buổi sáng, hiểu trước – sau
+tip: Làm bảng hình các việc buổi sáng, cho bé tự sắp xếp thứ tự.
+desc: Buổi sáng Tôm làm lộn xộn nên trễ giờ. Hai anh em sắp xếp các việc theo thứ tự.
+age: B
+look: sport,sport|flag,balloon
+tags: #QuảnLýThờiGian
+# hook|phong_ngu|⏰ 😱||||
+T? Á! Trễ giờ học rồi!
+V? Anh Tôm làm lộn xộn quá!
+# problem|phong_ngu|⏰||||
+T~ Anh mặc áo trước rồi mới rửa mặt.
+V. Việc nào trước, việc nào sau nhỉ?
+# explore|phong_ngu|🛏️ 🪥 🍳 🎒||r|
+V! Thức dậy, gấp chăn. Rồi đánh răng rửa mặt.
+T! Ăn sáng, thay đồ, đeo cặp.
+V. Làm đúng thứ tự thì không bị trễ.
+# answer|phong_ngu|🎒 ✅ 😊||||
+T. Ngày mai anh sẽ làm đúng thứ tự.
+V. Sắp xếp việc làm mình nhanh hơn.
+# interact|phong_ngu|🪥 🍳||r|4
+V? Bé đánh răng trước hay ăn sáng trước?
+# end|phong_ngu|✅ 😊|||
+T! Làm theo thứ tự! Bé giỏi lắm!
+=== ky 27
+title: Cầu Trượt Không Phải Chỗ Chạy
+cover: Chơi cầu trượt an toàn
+goal: Chơi cầu trượt an toàn: ngồi trượt, chờ bạn xong mới lên
+tip: Dạy bé ngồi xuống khi trượt, chân hướng về phía trước, chờ bạn trượt xong.
+desc: Tôm leo ngược lên cầu trượt khi bạn đang trượt xuống. Vani nhắc anh cách chơi an toàn.
+age: B
+look: sport,sport|flag,balloon
+tags: #AnToànKhiChơi
+# hook|san_choi|🛝||||
+V? Anh Tôm! Dừng lại đi, nguy hiểm!
+T? Anh chỉ leo ngược lên một chút!
+# problem|san_choi|🛝 😟||||
+V~ Bạn đang trượt xuống kìa, va nhau đó!
+T. Ơ, anh không nghĩ tới điều đó.
+# explore|san_choi|🧒 🪜 🛝||r|
+V! Chờ bạn trượt xong rồi mới leo lên.
+T! Trượt thì ngồi xuống, chân hướng về trước.
+V. Không đẩy bạn, không đứng khi trượt.
+# answer|san_choi|🛝 😄||||
+T. Chơi an toàn thì ai cũng vui.
+V. Không bị đau, không ai khóc.
+# interact|san_choi|🛝 🧒||r|4
+T? Trượt cầu trượt, bé nên ngồi hay đứng?
+# end|san_choi|🛝 😄|||
+V! Ngồi xuống! Bé chơi an toàn quá!
+=== ky 28
+title: Nước Không Phải Chỗ Chơi Một Mình
+cover: Gần nước phải có người lớn
+goal: Không chơi gần nước khi không có người lớn
+tip: Dặn bé: ao, hồ, bể bơi, xô nước lớn luôn cần người lớn đi cùng.
+desc: Quả bóng lăn xuống ao. Anh em biết dừng lại và gọi người lớn thay vì tự đi nhặt.
+age: B
+look: rain,rain|umbrella,wand
+tags: #AnToànNước
+# hook|dong_que|⚽ 🌊||||
+V? Ôi! Bóng lăn xuống ao rồi!
+T? Đừng chạy ra! Dừng lại!
+# problem|dong_que|🌊 ⚠️||||
+T~ Ao sâu, mình có thể trượt chân.
+V. Nhưng em muốn lấy bóng cơ.
+# explore|dong_que|🛑 👨 📣||r|
+T! Đứng xa mép ao, không đi một mình.
+V! Gọi to: ông ơi, bóng rơi xuống ao!
+T. Ông sẽ giúp, bóng được cứu an toàn.
+# answer|dong_que|👴 ⚽ 😊||||
+V. Ông nhặt bóng giúp mình rồi.
+T. Gần nước thì phải có người lớn.
+# interact|dong_que|🌊 👴||r|4
+T? Bóng rơi xuống ao, bé gọi ai nhỉ?
+# end|dong_que|👴 ⚽|||
+V! Gọi người lớn! Bé an toàn quá!
+=== ky 29
+title: Viên Thuốc Không Phải Kẹo
+cover: Chỉ uống thuốc khi có mẹ
+goal: Không tự ý uống thuốc, chỉ uống khi người lớn đưa
+tip: Cất thuốc cao, xa tầm tay trẻ; nói với bé thuốc chỉ uống khi bố mẹ đưa.
+desc: Chiếc lọ thuốc màu sắc trông giống kẹo. Anh em hiểu thuốc cần người lớn đưa.
+age: B
+look: doctor,doctor|magnifier,book
+tags: #AnToànChoBé
+# hook|phong_khach|💊||||
+V? Ơ! Có viên kẹo màu xanh kìa!
+T? Dừng lại! Đó không phải kẹo!
+# problem|phong_khach|💊 ⚠️||||
+T~ Đó là thuốc, rất nguy hiểm.
+V. Thuốc nhìn giống kẹo thật!
+# explore|phong_khach|💊 🚫 👩||r|
+T! Chỉ uống thuốc khi mẹ đưa.
+V! Nếu thấy thuốc, em không chạm vào.
+T. Em gọi mẹ ngay để cất đi.
+# answer|phong_khach|👩 💖 🔒||||
+V. Mẹ cất thuốc lên cao rồi.
+T. Chỉ mẹ hay bố được đưa thuốc.
+# interact|phong_khach|💊 🚫||r|4
+T? Thấy viên thuốc, bé nên làm gì?
+# end|phong_khach|👩 💖|||
+V! Không chạm vào, gọi mẹ ngay!
+=== ky 30
+title: Em Thấy Mệt Rồi, Mẹ Ơi
+cover: Bé ốm thì nói với mẹ
+goal: Biết nói với người lớn khi thấy không khỏe và nghỉ ngơi
+tip: Dạy bé mô tả: con đau ở đâu, con thấy thế nào; khuyến khích bé nói sớm.
+desc: Vani thấy nóng và mệt mà không muốn nói. Anh em hiểu nói sớm với mẹ sẽ khỏe nhanh hơn.
+age: B
+look: doctor,doctor|magnifier,book
+tags: #SứcKhỏe
+# hook|phong_ngu|🤒||||
+V? Em thấy nóng và mệt quá...
+T? Em ốm rồi à? Sao không nói?
+# problem|phong_ngu|🌡️||||
+V~ Em sợ mẹ lo.
+T. Mẹ sẽ lo hơn nếu em giấu.
+# explore|phong_ngu|🌡️ 🛏️ 💧 👩||r|
+T! Mình nói với mẹ: con thấy mệt, con nóng.
+V! Mẹ đo nhiệt độ cho em.
+T. Rồi nghỉ ngơi, uống nước, nghe lời mẹ.
+# answer|phong_ngu|👩 💖 😌||||
+V. Em nói với mẹ rồi, em thấy yên tâm.
+T. Nói sớm thì khỏi bệnh nhanh hơn.
+# interact|phong_ngu|🤒 👩||r|4
+V? Khi thấy mệt, bé nên nói với ai?
+# end|phong_ngu|👩 🤗|||
+T! Nói với mẹ! Chúc em mau khỏe!

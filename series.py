@@ -1,4 +1,4 @@
-"""3 chuyên mục/ngày: BÉ TẬP ĐẾM (sáng) · BÉ HỌC CHỮ CÁI (trưa) · KHÁM PHÁ (tối). Mỗi bài có giáo trình + hình thức riêng."""
+"""4 chuyên mục/ngày: ĐẾM (08h) · CHỮ CÁI (12h) · KHÁM PHÁ (16h) · KỸ NĂNG (20h). Mỗi bài có giáo trình + hình thức riêng."""
 import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -6,13 +6,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SERIES = {
     "dem": dict(label="BÉ TẬP ĐẾM", color=(255, 130, 30), tags=["#BéTậpĐếm", "#DạyBéĐếm", "#ToánMầmNon"]),
     "chu": dict(label="BÉ HỌC CHỮ CÁI", color=(70, 120, 235), tags=["#BéHọcChữCái", "#DạyBéĐọcChữ", "#TiềnTiểuHọc"]),
+    "ky": dict(label="BÉ HỌC KỸ NĂNG", color=(150, 90, 220), tags=["#BéHọcKỹNăng", "#KỹNăngSống", "#DạyConTựLập"]),
     "kham": dict(label="BÉ KHÁM PHÁ", color=(45, 170, 110), tags=["#BéKhámPhá", "#KỹNăngSống"]),
 }
 
 
 def pick_series(hour):
     """Khung giờ Việt Nam (chừa chỗ GitHub chạy trễ): sáng=đếm, trưa/chiều=chữ cái, tối=khám phá."""
-    return "dem" if hour < 11.5 else "chu" if hour < 16.5 else "kham"
+    return "dem" if hour < 10 else "chu" if hour < 14 else "kham" if hour < 18 else "ky"
 
 
 # ---------------------------------------------------------------- BÉ TẬP ĐẾM (age, bài, ghi chú sư phạm)
@@ -123,6 +124,12 @@ def lesson(series, n):
             age = A if k in "aoôơcăâeê" else B
         return (f"{s['label']} — Bài {n % len(CHU_ORDER) + 1}: {txt}", age, fmt)
     return None
+
+
+def ky_topics():
+    from library import loader
+    return [dict(cat="Kỹ năng sống", age=x.get("age_group", B), topic=f"{x['goal']} (viết tình huống MỚI, khác các tập trước)")
+            for x in loader.load("ky")]
 
 
 def kham_topics():

@@ -1,0 +1,261 @@
+// BÉ HỌC KỸ NĂNG — bài 11-20 (giao tiếp, tự bảo vệ, kiên trì)
+=== ky 11
+title: Hai Cái Tai Và Một Cái Miệng
+cover: Nghe bạn nói xong nhé!
+goal: Biết lắng nghe, không ngắt lời người khác
+tip: Dùng một món đồ làm gậy nói: ai cầm gậy thì người đó nói, người kia lắng nghe.
+desc: Hai anh em cùng nói một lúc nên chẳng ai nghe ai. Cả hai tìm cách thay phiên nói.
+age: B
+look: default,default|book,flower
+tags: #LắngNghe
+# hook|phong_khach|🗣️ 🗣️||||
+T? Anh kể chuyện trước nè!
+V? Không, em kể trước cơ!
+# problem|phong_khach|🔊||||
+T~ Cả hai cùng nói, ồn quá!
+V. Em không nghe được gì cả.
+# explore|phong_khach|👂 👄 🧸||r|
+T! Mình có hai tai và một miệng.
+V! Nghĩa là nghe nhiều hơn nói.
+T. Ai cầm gấu bông thì người đó nói.
+# answer|phong_khach|🧸 👂 😊||||
+V. Anh nói xong, em lắng nghe.
+T. Rồi đến lượt em kể chuyện.
+# interact|phong_khach|👂 👄||r|4
+V? Bạn đang nói, bé nên dùng gì để nghe?
+# end|phong_khach|👂 😊|||
+T! Đôi tai! Lắng nghe làm bạn vui!
+=== ky 12
+title: Cơ Thể Của Con Là Của Con
+cover: Bé có quyền nói không
+goal: Hiểu cơ thể là của mình, được nói không và kể với người lớn tin cậy
+tip: Dạy bé gọi đúng tên các bộ phận cơ thể, và rằng bé luôn có thể kể với bố mẹ mà không bị trách.
+desc: Có người ôm Vani khi em không muốn. Anh em học cách nói không và kể cho mẹ nghe.
+age: B
+look: default,default|book,flower
+tags: #AnToànChoBé
+# hook|phong_khach|🤗||||
+V? Em không muốn bạn ôm mạnh đâu!
+T? Em có quyền nói không!
+# problem|phong_khach|😟||||
+V~ Nhưng em sợ bạn buồn.
+T. Cơ thể em là của em mà.
+# explore|phong_khach|🙅 🗣️ 👩||r|
+T! Em nói to: Mình không thích, dừng lại!
+V! Nếu họ không dừng, em đi tìm mẹ.
+T. Rồi kể mẹ nghe, mẹ luôn tin em.
+# answer|phong_khach|👩 🤗 💖||||
+V. Em kể mẹ nghe rồi, em thấy an toàn.
+T. Không ai được làm em khó chịu.
+# interact|phong_khach|🙅 👩||r|4
+T? Bé không thích, bé có quyền nói gì nhỉ?
+# end|phong_khach|🙅 💖|||
+V! Dừng lại! Rồi kể mẹ nghe!
+=== ky 13
+title: Kẹo Ngon Mà Phải Chờ
+cover: Chờ một chút nhé!
+goal: Biết kiên nhẫn chờ đợi, hoãn thỏa mãn ngắn
+tip: Dùng đồng hồ cát hoặc bài hát ngắn để bé thấy thời gian chờ có kết thúc.
+desc: Kẹo thơm lừng mà mẹ bảo chờ ăn sau cơm. Anh em chơi trò chờ đợi thật vui.
+age: B
+look: chef,chef|book,flower
+tags: #KiênNhẫn
+# hook|bep|🍬||||
+V? Kẹo ơi! Em muốn ăn ngay bây giờ!
+T? Mẹ dặn ăn cơm xong mới được!
+# problem|bep|🍬 ⏳||||
+V~ Chờ lâu quá, em sốt ruột.
+T. Mình tìm trò chơi để chờ nhé.
+# explore|bep|⏳ 🎵 🧩||r|
+T! Mình hát một bài hát ngắn.
+V! Rồi xếp hình trong lúc chờ.
+T. Thấy chưa, thời gian trôi nhanh lắm!
+# answer|bep|🍬 😋 🍚||||
+V. Ăn cơm xong, em được ăn kẹo rồi.
+T. Chờ đợi làm kẹo ngon hơn nữa.
+# interact|bep|⏳ 🍬||r|4
+V? Khi phải chờ, bé làm gì cho vui?
+# end|bep|🍬 😋|||
+T! Hát hoặc chơi! Bé kiên nhẫn quá!
+=== ky 14
+title: Tháp Đổ Rồi, Xây Lại Nào!
+cover: Thất bại thì thử lại
+goal: Kiên trì thử lại khi thất bại, không bỏ cuộc
+tip: Khen bé vì đã cố gắng, không chỉ khen kết quả.
+desc: Tòa tháp khối gỗ đổ lần thứ ba. Anh em tìm cách xây khác để tháp đứng vững.
+age: B
+look: sport,sport|flag,balloon
+tags: #KiênTrì
+# hook|phong_khach|🧱 💥||||
+T? Ôi không! Tháp đổ lần ba rồi!
+V? Anh Tôm đừng bỏ cuộc!
+# problem|phong_khach|🧱||||
+T~ Anh chán quá, anh không xây nữa.
+V. Mình tìm cách khác xem sao.
+# explore|phong_khach|🧱 🔍 💡||r|
+V! Xếp khối to ở dưới, khối nhỏ ở trên.
+T! Đặt chắc chắn từng khối một.
+V. Mỗi lần đổ là một lần học thêm.
+# answer|phong_khach|🏗️ 🧱 🎉||||
+T. Tháp cao lên và đứng vững rồi!
+V. Cố gắng thêm một lần là được.
+# interact|phong_khach|🧱 💥||r|4
+T? Tháp đổ rồi, bé sẽ làm gì nhỉ?
+# end|phong_khach|🏗️ 🎉|||
+V! Xây lại! Bé kiên trì lắm!
+=== ky 15
+title: Cây Nhỏ Cần Bé Chăm Sóc
+cover: Bé chăm cây mỗi ngày
+goal: Biết chăm sóc cây và thú cưng: nhớ làm đều đặn
+tip: Giao bé việc chăm sóc nhỏ mỗi ngày: tưới cây, cho cá ăn, nhắc nhở nhẹ nhàng.
+desc: Chậu cây héo vì không ai tưới. Anh em lập lịch chăm sóc để cây xanh tươi.
+age: B
+look: explorer,explorer|magnifier,flower
+tags: #ChămSóc
+# hook|vuon|🥀||||
+V? Chậu cây héo hết rồi anh ơi!
+T? Chắc mình quên tưới mấy ngày!
+# problem|vuon|🪴 💧||||
+T~ Cây không tự tưới nước được.
+V. Mình phải nhớ chăm cây mỗi ngày.
+# explore|vuon|📅 💧 ☀️ 🌱||r|
+V! Mỗi sáng mình tưới một ít nước.
+T! Đặt chậu chỗ có nắng nhẹ.
+V. Làm đều đặn, cây sẽ khỏe lại.
+# answer|vuon|🌱 🌿 🌸||||
+T. Vài ngày sau, cây ra lá xanh mới.
+V. Chăm sóc làm cây và mình đều vui.
+# interact|vuon|🪴 💧||r|4
+T? Cây cần được làm gì mỗi ngày nhỉ?
+# end|vuon|🪴 💧|||
+V! Tưới nước và chăm sóc nhé!
+=== ky 16
+title: Một Chiếc Khăn, Một Chiếc Bàn Sạch
+cover: Bé giúp mẹ lau bàn
+goal: Biết giúp việc nhà nhỏ: lau bàn, gấp khăn
+tip: Cho bé một chiếc khăn lau nhỏ riêng và công việc nhỏ cố định mỗi ngày.
+desc: Bàn ăn bẩn sau bữa cơm. Hai anh em giúp mẹ lau bàn thật sạch.
+age: B
+look: chef,chef|book,flower
+tags: #GiúpViệcNhà
+# hook|bep|🍽️||||
+V? Ôi! Bàn ăn bẩn quá!
+T? Mẹ đang bận, mình giúp mẹ nhé!
+# problem|bep|🧽||||
+T~ Anh chưa biết lau bàn thế nào.
+V. Em xem mẹ làm rồi đó.
+# explore|bep|🧽 💧 🧻||r|
+V! Vắt khăn cho ráo nước.
+T! Lau từ trong ra ngoài, chậm rãi.
+V. Gom vụn rơi vào tay, bỏ thùng rác.
+# answer|bep|✨ 🍽️ 😊||||
+T. Bàn sạch bóng, mẹ vui lắm!
+V. Giúp mẹ là thể hiện tình yêu thương.
+# interact|bep|🧽 🍽️||r|4
+V? Bé có thể giúp mẹ việc gì ở nhà nhỉ?
+# end|bep|✨ 💖|||
+T! Lau bàn, gấp khăn, cất đồ chơi!
+=== ky 17
+title: Ai Dọn Bàn Ăn Sau Bữa Cơm?
+cover: Ăn xong tự dọn nhé!
+goal: Biết tự dọn chén, thìa sau khi ăn
+tip: Cho bé chén nhựa nhẹ để bé tự mang ra bồn rửa sau bữa ăn.
+desc: Chén thìa nằm lung tung sau bữa ăn. Anh em tự dọn gọn để mẹ đỡ vất vả.
+age: B
+look: chef,chef|book,flower
+tags: #TựDọn
+# hook|bep|🍽️ 🥄||||
+V? Ôi! Chén thìa nằm lung tung kìa!
+T? Ăn xong mà quên dọn rồi!
+# problem|bep|🍽️||||
+T~ Mẹ dọn một mình thì mệt lắm.
+V. Mình giúp mẹ nhé!
+# explore|bep|🍽️ 🥄 🥛 🚰||r|
+T! Anh bê chén ra bồn rửa nè.
+V! Em xếp thìa vào ly nhựa.
+T. Lau miệng, rồi cảm ơn mẹ nấu cơm.
+# answer|bep|🍽️ ✨||||
+V. Bàn gọn rồi, mẹ cười thật tươi.
+T. Tự dọn là bé lớn rồi.
+# interact|bep|🍽️ 🥄||r|4
+T? Ăn xong, bé cần làm gì với chén?
+# end|bep|🍽️ 😊|||
+V! Mang chén ra bồn rửa!
+=== ky 18
+title: Tay Trái Tay Phải
+cover: Đâu là tay trái?
+goal: Phân biệt trái – phải
+tip: Đeo vòng nhẹ vào tay phải của bé để bé nhớ: tay này là tay phải.
+desc: Hai anh em đi tìm kho báu theo chỉ dẫn rẽ trái, rẽ phải. Cả hai phải nhớ tay nào là trái, tay nào là phải.
+age: C
+look: explorer,explorer|magnifier,flag
+tags: #TráiPhải
+# hook|dong_que|🗺️||||
+T? Bản đồ nói rẽ trái, mà anh nhầm!
+V? Anh rẽ phải rồi anh Tôm!
+# problem|dong_que|↩️ ↪️||||
+T~ Anh phân biệt trái phải khó quá.
+V. Mình tìm mẹo để nhớ nhé!
+# explore|dong_que|✋ 🤚 ✏️||r|
+V! Tay đeo vòng này là tay phải.
+T! Tay còn lại là tay trái.
+V. Nhớ nhé: vòng đeo ở tay phải!
+# answer|dong_que|🗺️ 💎||||
+T. Rẽ trái bằng tay trái, tìm thấy kho báu!
+V. Tay trái và tay phải khác nhau.
+# interact|dong_que|✋ 🤚||r|4
+V? Bé giơ tay phải lên nào, giỏi lắm!
+# end|dong_que|💎 ✨|||
+T! Giỏi quá! Bé biết trái phải rồi!
+=== ky 19
+title: Tên Đầy Đủ Của Con Là Gì?
+cover: Bé biết tên mình và mẹ
+goal: Biết họ tên đầy đủ của bé và tên bố mẹ
+tip: Tập cho bé tự giới thiệu: tên con là..., bố tên là..., mẹ tên là...
+desc: Cô giáo hỏi tên đầy đủ, Tôm chỉ nhớ tên gọi ở nhà. Anh em học nói tên mình đầy đủ.
+age: B
+look: default,default|book,flower
+tags: #TênCủaBé
+# hook|lop_hoc|👩||||
+T? Cô hỏi tên anh là gì, anh lúng túng!
+V? Anh chỉ nói được tên Tôm thôi!
+# problem|lop_hoc|❓ 📛||||
+V~ Tên đầy đủ của anh dài hơn nhiều.
+T. Anh nhớ rồi, có họ, tên đệm, tên.
+# explore|lop_hoc|📛 👨 👩||r|
+T! Anh nói đầy đủ họ và tên của anh.
+V! Em nói tên bố, tên mẹ nữa.
+T. Biết tên mình, ai hỏi mình trả lời được.
+# answer|lop_hoc|📛 😊||||
+V. Cô giáo khen mình thật giỏi.
+T. Tên là của riêng mình, mình nhớ kỹ.
+# interact|lop_hoc|📛||r|4
+V? Bé nói tên đầy đủ của mình nghe nào!
+# end|lop_hoc|📛 💖|||
+T! Hay quá! Bé nhớ tên mình rồi!
+=== ky 20
+title: Muốn Mượn Phải Hỏi Trước
+cover: Hỏi trước khi lấy nhé
+goal: Biết xin phép trước khi lấy đồ của người khác
+tip: Dạy bé câu: cho con mượn được không ạ? và khen bé khi bé xin phép.
+desc: Tôm lấy xe của Vani mà không hỏi. Vani buồn, anh em tìm ra cách mượn đồ lịch sự.
+age: B
+look: default,default|book,flower
+tags: #XinPhép
+# hook|phong_khach|🚙||||
+V? Xe của em! Sao anh lấy mà không hỏi?
+T? Anh chỉ muốn chơi một chút!
+# problem|phong_khach|🚙 😢||||
+V~ Em buồn vì anh tự ý lấy.
+T. Anh xin lỗi. Anh nên làm sao?
+# explore|phong_khach|🚙 🙏 💬||r|
+V! Anh hỏi: cho anh mượn chiếc xe được không?
+T! Cho anh mượn xe được không em?
+V. Em đồng ý, anh nhớ trả lại nhé!
+# answer|phong_khach|🚙 😊 🤝||||
+T. Cảm ơn em, anh sẽ giữ gìn cẩn thận.
+V. Hỏi trước thì ai cũng vui.
+# interact|phong_khach|🚙 🙏||r|4
+V? Muốn mượn đồ của bạn, bé hỏi thế nào?
+# end|phong_khach|🚙 🤝|||
+T! Cho mình mượn được không? Cảm ơn nhé!

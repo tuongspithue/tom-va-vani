@@ -34,7 +34,7 @@ def fix_looks(sc, n):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--topic"); ap.add_argument("--age", default="B (4–5 tuổi)")
-    ap.add_argument("--series", choices=list(SR.SERIES), help="dem|chu|kham (mặc định theo giờ Việt Nam)")
+    ap.add_argument("--series", choices=list(SR.SERIES), help="dem|chu|kham|ky (mặc định theo giờ Việt Nam)")
     ap.add_argument("--demo", action="store_true"); ap.add_argument("--fake-tts", action="store_true")
     ap.add_argument("--gtts", action="store_true", help="bỏ qua edge-tts, dùng gTTS")
     ap.add_argument("--out", default=os.path.join(HERE, "out"))
@@ -59,8 +59,8 @@ def main():
         else:
             gi = ns - len(lib)  # chỉ số khi dùng Gemini
             if a.topic: topic, age = a.topic, a.age
-            elif ser == "kham":
-                kt = SR.kham_topics(); t = kt[gi % len(kt)]
+            elif ser in ("kham", "ky"):
+                kt = SR.kham_topics() if ser == "kham" else SR.ky_topics(); t = kt[gi % len(kt)]
                 topic, age = f"{SI['label']} — {t['cat']}: {t['topic']}", t["age"]
             else:
                 topic, age, fmt = SR.lesson(ser, gi)

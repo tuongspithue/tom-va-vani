@@ -1,9 +1,10 @@
 name: Tom va Vani daily
 on:
-  schedule:   # 3 video/ngày: 08:00, 13:00, 19:00 giờ Việt Nam
+  schedule:   # 4 video/ngày (đếm, chữ cái, khám phá, kỹ năng): 08:00, 12:00, 16:00, 20:00 giờ Việt Nam
     - cron: "0 1 * * *"
-    - cron: "0 6 * * *"
-    - cron: "0 12 * * *"
+    - cron: "0 5 * * *"
+    - cron: "0 9 * * *"
+    - cron: "0 13 * * *"
   workflow_dispatch:
   push: {paths: ['.run-now']}   # sửa file .run-now để chạy ngay
 permissions: {contents: write}
