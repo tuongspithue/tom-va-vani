@@ -1,0 +1,549 @@
+// BÉ HỌC CHỮ CÁI bài 33-52: phân biệt chữ dễ nhầm, chữ hoa chữ thường, âm đầu, ghép tiếng, sáu dấu thanh
+=== chu 33
+title: Nhãn Cái Bát Bị Dán Sai Chữ
+cover: Bờ hay dờ?
+goal: Phân biệt chữ b và chữ d (gậy và bụng quay về hai phía)
+tip: Cho bé giơ tay: chữ b gậy bên trái, bụng bên phải; chữ d ngược lại.
+desc: Tôm dán nhãn nhầm chữ dờ lên cái bát. Vani chỉ cách phân biệt chữ bờ và chữ dờ.
+age: B
+look: chef,chef|book,flower
+tags: #ChữB #ChữD
+# hook|bep|🥣||||
+V? Anh Tôm ơi! Nhãn cái bát sai rồi!
+T? Anh viết chữ dờ, mà bát là chữ bờ!
+# problem|bep|🥣||||
+T~ Hai chữ giống nhau quá, anh nhầm mất.
+V. Em chỉ cách phân biệt cho anh nhé.
+# explore|bep|🥣 ⚽ 🩴 🍉|b|r|
+T! Chữ bờ: gậy bên trái, bụng bên phải. Bát, bóng.
+V! Chữ dờ: bụng bên trái, gậy bên phải. Dép, dưa hấu.
+# answer|bep|🥣|b||
+T. Bát bắt đầu bằng bờ. Anh dán lại nhãn rồi!
+V. Chữ bờ, gậy đứng trước, bụng theo sau.
+# interact|bep|🩴||r|5
+V? Bé nghe nhé: dép. Bắt đầu bằng bờ hay dờ?
+# end|bep|🥣 🩴|d||
+T! Dép bắt đầu bằng dờ! Nhãn đúng hết rồi!
+
+=== chu 34
+title: Hai Tem Bí Mật Trên Hộp Quà
+cover: Pờ hay cu?
+goal: Phân biệt chữ p và chữ q (bụng ở bên phải hay bên trái)
+tip: Chữ p bụng quay sang phải, chữ q bụng quay sang trái và đi cùng chữ u.
+desc: Hộp quà có hai chiếc tem lạ. Thám tử nhỏ tìm ra đâu là chữ pờ, đâu là chữ cu.
+age: B
+look: explorer,default|magnifier,book
+tags: #ChữP #ChữQ
+# hook|phong_khach|📦||||
+V? Hộp quà này có hai chiếc tem lạ!
+T? Tem nào cũng là một vòng tròn với cái gậy!
+# problem|phong_khach|📦 🔍||||
+T~ Thám tử phải nhìn thật kỹ mới biết.
+V. Gậy chui xuống dưới, bụng quay đi đâu?
+# explore|phong_khach|🔋 🎹 👖 🎁|p|r|
+T! Chữ pờ: bụng quay sang phải. Pin, pi-a-nô.
+V! Chữ cu: bụng quay sang trái. Quần, quà.
+T. Chữ q luôn đi với chữ u nhé.
+# answer|phong_khach|🔋 👖|q||
+V. Tem bên phải là pờ, tem bên trái là cu.
+T. Mở hộp ra nào, có quần mới nè!
+# interact|phong_khach|🔋 👖||r|5
+T? Bé nhìn nhé: pin. Là chữ pờ hay chữ cu?
+# end|phong_khach|🔋 🎹|p||
+V! Pin là chữ pờ! Thám tử giỏi quá!
+
+=== chu 35
+title: Bảng Giá Ở Chợ Quê Bị Nhòe
+cover: Mờ hay nờ?
+goal: Phân biệt chữ m (hai vòm) và chữ n (một vòm)
+tip: Dùng ngón tay vẽ lên bàn: chữ m có hai cái cầu, chữ n có một cái cầu.
+desc: Bảng giá ở chợ bị nhòe nên Vani đọc nhầm. Anh em phân biệt chữ mờ và chữ nờ.
+age: B
+look: default,default|flag,flower
+tags: #ChữM #ChữN
+# hook|cho_que|🧢||||
+V? Bác bán hàng bảo chữ trên bảng bị nhòe!
+T? Em đọc là nón, mà bác nói là mũ!
+# problem|cho_que|🧢 👒||||
+T~ Một cái là mũ, một cái là nón.
+V. Mình nhìn chữ đầu của từng cái.
+# explore|cho_que|🧢 👒 🐱 🎀|m|r|
+T! Chữ mờ có hai cái cầu. Mũ, mèo.
+V! Chữ nờ chỉ có một cái cầu. Nón, nơ.
+T. Hai cầu là mờ, một cầu là nờ.
+# answer|cho_que|🧢 👒|m||
+V. Mũ bắt đầu bằng mờ, nón bắt đầu bằng nờ.
+T. Mình mua đủ cả hai nhé!
+# interact|cho_que|🎀||r|5
+V? Bé nghe nhé: nơ. Có hai cầu hay một cầu?
+# end|cho_que|🎀 👒|n||
+T! Một cầu, là nờ! Nơ xinh quá!
+
+=== chu 36
+title: Con Cưa Bò Ngang Ở Bãi Biển
+cover: Cua hay cưa?
+goal: Phân biệt chữ u và chữ ư (ư có râu)
+tip: Cho bé vẽ chữ ư và thêm cái râu nhỏ ở bên phải.
+desc: Tôm khoe thấy con cưa bò ngang bãi biển. Vani sửa lại: chữ u không râu, chữ ư có râu.
+age: B
+look: explorer,explorer|magnifier,flag
+tags: #ChữU #ChữƯ
+# hook|bien|🦀||||
+T? Anh thấy con cưa bò ngang bờ biển!
+V? Cưa đâu biết bò? Là con cua chứ!
+# problem|bien|🦀 🪚||||
+T~ Cua và cưa khác nhau chỗ nào nhỉ?
+V. Khác ở chữ u và chữ ư đó anh.
+# explore|bien|🦀 🪚 🦆|u|r|
+V! Chữ u không có râu. Cua, vịt, đu đủ.
+T! Chữ ư có thêm cái râu. Cưa, sư tử.
+V. Cua bò ngang, cưa dùng để cắt gỗ.
+# answer|bien|🦀 🪚|ư||
+T. Cua không râu, cưa có râu. Anh nhớ rồi!
+V. Cái cưa này của chú thợ mộc đó.
+# interact|bien|🦀||r|5
+V? Bé nhìn nhé: con cua. Có râu hay không râu?
+# end|bien|🦀 🪚|u||
+T! Không râu, là chữ u! Con cua ngộ nghĩnh!
+
+=== chu 37
+title: Ếch Bắt Đầu Bằng Chữ E? Sai Rồi!
+cover: E hay ê?
+goal: Phân biệt chữ e và chữ ê (ê có mũ)
+tip: Chữ ê có chiếc mũ nhỏ đội trên đầu. Cho bé tìm chữ có mũ trong sách.
+desc: Tôm cố tình nói sai để bé bắt lỗi: ếch bắt đầu bằng chữ e hay chữ ê?
+age: B
+look: pajama,pajama|book,balloon
+tags: #ChữE #ChữÊ
+# hook|phong_ngu|🐸||||
+T. Anh biết rồi! Ếch bắt đầu bằng chữ e!
+V? Ơ? Anh nói đúng chưa nhỉ?
+# problem|phong_ngu|🐸 🚗||||
+V~ Em thấy con ếch đội mũ nhỏ.
+T. Thế thì mình xem lại từng chữ nhé.
+# explore|phong_ngu|🐸 🚗 🛏️|e|r|
+V! Chữ e trơn, không mũ. Xe, e dè.
+T! Chữ ê có mũ trên đầu. Ếch, bê, ghế.
+V. Con ếch đội mũ, nên là chữ ê.
+# answer|phong_ngu|🐸|ê||
+T. Anh nói sai rồi. Ếch bắt đầu bằng ê!
+V. Chữ ê có mũ, đọc là ê.
+# interact|phong_ngu|🚗||r|5
+T? Bé nghe nhé: xe. Có mũ hay không có mũ?
+# end|phong_ngu|🚗 🐸|e||
+V! Xe không mũ, là chữ e! Bé giỏi lắm!
+
+=== chu 38
+title: Thư Gửi Bạn Bông, Sao Chữ Đầu To Thế?
+cover: Chữ hoa, chữ thường
+goal: Nhận biết chữ hoa và chữ thường (chữ đầu tên người viết hoa)
+tip: Cùng bé viết tên mình, chữ đầu tiên viết hoa, các chữ sau viết thường.
+desc: Lá thư gửi bạn Bông có chữ đầu thật to. Anh em tìm hiểu chữ hoa và chữ thường.
+age: B
+look: default,rain|book,umbrella
+tags: #ChữHoa #ChữThường
+# hook|phong_khach|✉️||||
+V? Thư gửi bạn Bông nè! Sao chữ đầu to thế?
+T? Các chữ khác lại nhỏ xíu!
+# problem|phong_khach|✉️ 📮||||
+T~ Chữ to là chữ hoa, chữ nhỏ là chữ thường.
+V. Chữ hoa dùng khi nào hả anh?
+# explore|phong_khach|✉️ 📮 🌸|B|r|
+T! Chữ hoa đứng đầu tên người, như Bông.
+V! Chữ thường ở giữa: ô, ng. Bờ hoa, bờ thường.
+T. Tên bạn nào cũng bắt đầu bằng chữ hoa.
+# answer|phong_khach|✉️|B||
+V. Thư đã viết đúng. Mình bỏ vào hòm thư nhé!
+T. Bạn Bông nhận thư sẽ vui lắm.
+# interact|phong_khach|✉️||r|5
+T? Bé nghĩ xem, chữ đầu tên người to hay nhỏ?
+# end|phong_khach|✉️ 📮 🌸|B||
+V! Chữ to, chữ hoa! Thư bay đến nhà bạn Bông!
+
+=== chu 39
+title: Cô Giáo Vani Điểm Danh, Tôm Quên Tên
+cover: Tên con bắt đầu bằng chữ gì?
+goal: Biết tên mình bắt đầu bằng chữ cái nào
+tip: Hỏi bé: tên con bắt đầu bằng âm gì? Cùng tìm chữ đó trên bảng chữ cái.
+desc: Vani làm cô giáo điểm danh, Tôm quên tên mình bắt đầu bằng chữ gì. Bé cũng tìm chữ của mình.
+age: B
+look: default,doctor|book,book
+tags: #TênCủaBé
+# hook|lop_hoc|📋||||
+V? Cô điểm danh nào! Bạn Tôm đâu rồi?
+T? Anh có đây, nhưng quên mất tên mình!
+# problem|lop_hoc|📋 👩||||
+V~ Tên anh bắt đầu bằng âm gì nhỉ?
+T. Anh nghe: tờ, tờ, Tôm. Là chữ tờ!
+# explore|lop_hoc|📋 🔤 👩|T|r|
+V! Tôm bắt đầu bằng chữ tờ, hoa là T.
+T! Vani bắt đầu bằng chữ vờ, hoa là V.
+V. Tên mình luôn bắt đầu bằng chữ hoa.
+# answer|lop_hoc|📋 👩|T||
+T. Cô điểm danh được rồi. Có Tôm, có Vani!
+V. Mỗi bạn có một chữ cái đầu tên riêng.
+# interact|lop_hoc|📋||r|5
+V? Bé ơi, tên bé bắt đầu bằng chữ gì? Nói to nhé!
+# end|lop_hoc|📋 🔤 🎉|||
+T! Bé nói đúng rồi! Cô khen cả lớp!
+
+=== chu 40
+title: Vani Đi Chợ Mua Đồ Bắt Đầu Bằng Sờ
+cover: Món nào bắt đầu bằng sờ?
+goal: Nghe âm đầu của từ (chữ s) và chọn đúng đồ vật
+tip: Chơi trò đi chợ: bé tìm món đồ trong nhà bắt đầu bằng một âm cho trước.
+desc: Mẹ dặn mua những món bắt đầu bằng chữ sờ. Bé giúp Vani chọn đúng ở chợ.
+age: B
+look: default,party|flower,book
+tags: #ChữS #ÂmĐầu
+# hook|cho_que|🛒||||
+V? Mẹ dặn mua đồ bắt đầu bằng sờ!
+T? Chợ nhiều đồ quá, chọn sao đây?
+# problem|cho_que|🛒 🥛 🍎||||
+T~ Mình nghe âm đầu của từng món nhé.
+V. Táo, tờ. Sữa, sờ. Sữa bắt đầu bằng sờ!
+# explore|cho_que|🥛 📚 🍫 🍎|s|r|
+T! Sữa, sách, sô-cô-la. Cùng bắt đầu bằng sờ!
+V! Còn táo thì bắt đầu bằng tờ. Không mua nhé.
+T. Mình bỏ vào giỏ đủ ba món rồi.
+# answer|cho_que|🛒 🥛 📚 🍫|s||
+V. Giỏ có sữa, sách, sô-cô-la. Đủ rồi!
+T. Chúng mình về nhà thôi.
+# interact|cho_que|🥛 🍎 🍫||r|5
+V? Bé chọn món nào bắt đầu bằng sờ nhé!
+# end|cho_que|🥛 🍫|s||
+T! Sữa và sô-cô-la bắt đầu bằng sờ! Giỏi quá!
+
+=== chu 41
+title: Ba Ơi, Con Gọi Mà Ba Không Nghe
+cover: Bờ a ba
+goal: Ghép phụ âm b với nguyên âm a thành tiếng ba (bờ a ba)
+tip: Cho bé đọc chậm: bờ, a, rồi ghép lại thành ba. Chỉ từng chữ khi đọc.
+desc: Vani gọi ba mà ba không nghe thấy. Anh em ghép chữ bờ với chữ a thành tiếng ba.
+age: B
+look: default,default|book,wand
+tags: #GhépChữ #Ba
+# hook|phong_khach|👨||||
+V? Em gọi ba hoài mà ba không nghe!
+T? Em gọi bằng tiếng gì thế?
+# problem|phong_khach|👨||||
+V. Em gọi: bờ... a... Mà ba không đến.
+T~ Phải ghép hai chữ lại thành một tiếng.
+# explore|phong_khach|👨|ba|r|
+T! Bờ, a, ba. Hai chữ bắt tay nhau!
+V! Bờ a ba. Ba, ba, ba!
+T. Đọc bờ trước, a sau, rồi ghép lại thật nhanh.
+V. Chữ a đi sau chữ bờ, nghe êm tai lắm.
+# answer|phong_khach|👨 ❤️|ba||
+V. Ba ơi! Ba đã nghe thấy rồi!
+T. Ba chạy đến ôm hai anh em kìa.
+# interact|phong_khach|👨||r|5
+V? Bé đọc theo nhé: bờ a ba. Ba!
+# end|phong_khach|👨 ❤️|ba||
+T! Bé đọc giỏi lắm! Ba rất vui!
+
+=== chu 42
+title: Máy Ghép Tiếng Kêu Cờ A Mà Không Ra Tiếng
+cover: Cờ a ca
+goal: Ghép phụ âm c với nguyên âm a thành tiếng ca (cờ a ca)
+tip: Cho bé chỉ vào cái ca nước và đọc: cờ a ca.
+desc: Chiếc máy ghép tiếng bị trục trặc. Anh em sửa máy bằng cách ghép chữ cờ với chữ a.
+age: B
+look: explorer,explorer|magnifier,flag
+tags: #GhépChữ #Ca
+# hook|lop_hoc|🤖||||
+V? Máy ghép tiếng cứ kêu cờ, cờ!
+T? Nó không ra tiếng nào cả!
+# problem|lop_hoc|🤖 🔧||||
+T~ Máy cần chữ cờ và chữ a bắt tay nhau.
+V. Mình sửa máy thôi!
+# explore|lop_hoc|🤖 🥤|ca|r|
+T! Cờ, a, ca. Cái ca nước đây rồi!
+V! Cờ a ca. Ca, ca, ca!
+T. Ghép cờ với a thì ra tiếng ca.
+V. Bé nào đọc to, máy chạy nhanh hơn!
+# answer|lop_hoc|🤖 🥤 ✨|ca||
+V. Máy kêu ca rồi! Máy chạy được rồi!
+T. Cái ca nước cũng sáng lấp lánh.
+# interact|lop_hoc|🥤||r|5
+T? Bé đọc theo máy nhé: cờ a ca!
+# end|lop_hoc|🤖 🥤 🎉|ca||
+V! Máy cảm ơn bé! Ca nước sẵn sàng rồi!
+
+=== chu 43
+title: Lạc Đường Giữa Đồng, Cần Cái Gì Đây?
+cover: Lờ a la
+goal: Ghép phụ âm l với nguyên âm a thành tiếng la (lờ a la), từ la bàn
+tip: Cho bé xem la bàn thật hoặc ảnh la bàn, cùng đọc: lờ a la, la bàn.
+desc: Hai nhà thám hiểm nhỏ đi lạc giữa đồng. Cần một món đồ có tiếng la đầu tiên.
+age: B
+look: explorer,explorer|magnifier,flag
+tags: #GhépChữ #La
+# hook|dong_que|🌾||||
+V? Ôi, mình lạc đường giữa đồng rồi!
+T? Không biết hướng nào để về nhà!
+# problem|dong_que|🌾 🎒||||
+T~ Nhà thám hiểm cần món đồ chỉ hướng.
+V. Tên nó bắt đầu bằng tiếng la.
+# explore|dong_que|🧭|la|r|
+T! Lờ, a, la. La bàn đây rồi!
+V! Lờ a la. La, la, la!
+T. Kim la bàn luôn chỉ về phía bắc.
+V. Nhờ kim chỉ hướng, mình không sợ lạc nữa.
+# answer|dong_que|🧭 🏠|la||
+V. Có la bàn, mình tìm được hướng về nhà.
+T. Nhà thám hiểm nào cũng cần la bàn.
+# interact|dong_que|🧭||r|5
+V? Bé đọc theo nhé: lờ a la. La bàn!
+# end|dong_que|🧭 🏠 🎉|la||
+T! Mình về đến nhà rồi! Cảm ơn bé!
+
+=== chu 44
+title: Nấp Dưới Gốc Cây Đa Chờ Mưa Tạnh
+cover: Đờ a đa
+goal: Ghép phụ âm đ với nguyên âm a thành tiếng đa (đờ a đa), cây đa
+tip: Nhắc bé phân biệt chữ đờ (có gạch ngang) với chữ dờ.
+desc: Trời đổ mưa, hai bé trú dưới cây đa. Vani hỏi tên cây, Tôm dạy ghép chữ đờ với chữ a.
+age: B
+look: rain,rain|umbrella,umbrella
+tags: #GhépChữ #Đa
+# hook|troi_mua|🌧️||||
+V? Mưa to quá! Mình trú ở đâu đây?
+T? Có cái cây rất lớn kia kìa!
+# problem|troi_mua|🌧️ 🌳||||
+V~ Tên cây này là gì hả anh?
+T. Anh đoán: đờ... a... Là cây đa!
+# explore|troi_mua|🌳 ☔|đa|r|
+T! Đờ, a, đa. Cây đa đây rồi!
+V! Đờ a đa. Đa, đa, đa!
+T. Chữ đờ có gạch ngang, nhớ nhé.
+V. Đa là cây lớn, có nhiều tán lá xanh.
+# answer|troi_mua|🌳 ☀️|đa||
+V. Mưa tạnh rồi, nắng lên rồi!
+T. Cây đa che mưa cho hai anh em.
+# interact|troi_mua|🌳||r|5
+T? Bé đọc theo nhé: đờ a đa. Cây đa!
+# end|troi_mua|🌳 ☀️ 🌈|đa||
+V! Cầu vồng hiện lên rồi! Đẹp quá!
+
+=== chu 45
+title: Cô Giáo Gọi Tên Mà Tôm Đọc Sai
+cover: Cờ ô cô
+goal: Ghép phụ âm c với nguyên âm ô thành tiếng cô (cờ ô cô)
+tip: So sánh với bài ca: chữ cờ ghép chữ a ra ca, ghép chữ ô ra cô.
+desc: Tôm đọc sai tiếng cô. Vani sửa lại cách ghép chữ cờ với chữ ô cho đúng.
+age: B
+look: default,doctor|book,flower
+tags: #GhépChữ #Cô
+# hook|lop_hoc|👩||||
+T? Anh gọi cô giáo là ca, sao cô cười mãi?
+V? Anh ơi, nghe buồn cười lắm đó!
+# problem|lop_hoc|👩 😅||||
+V~ Anh ghép chữ cờ với chữ a mất rồi.
+T. Em ghép với chữ ô mới đúng hả?
+# explore|lop_hoc|👩 📖|cô|r|
+V! Cờ, ô, cô. Cờ ô cô!
+T! Cờ a ca. Cờ ô cô. Khác nhau ở chữ sau.
+V. Cô, cô, cô. Em chào cô ạ!
+# answer|lop_hoc|👩 🌸|cô||
+T. Em chào cô ạ! Anh nói đúng rồi!
+V. Cô giáo mỉm cười khen hai anh em.
+# interact|lop_hoc|👩||r|5
+V? Bé đọc theo nhé: cờ ô cô. Chào cô!
+# end|lop_hoc|👩 🌸 🎉|cô||
+T! Bé chào cô thật lễ phép!
+
+=== chu 46
+title: Quả Bơ Béo Ngậy Trong Hộp Bí Mật
+cover: Bờ ơ bơ
+goal: Ghép phụ âm b với nguyên âm ơ thành tiếng bơ (bờ ơ bơ)
+tip: Cho bé sờ và đoán đồ vật trong hộp bí mật, rồi đọc tên bằng cách ghép chữ.
+desc: Trong hộp bí mật có một món đồ. Muốn biết là gì, bé phải ghép chữ bờ với chữ ơ.
+age: B
+look: party,party|wand,balloon
+tags: #GhépChữ #Bơ
+# hook|bep|📦||||
+V? Hộp bí mật có món gì kêu ục ục?
+T? Hộp này khóa bằng mật mã!
+# problem|bep|📦 🔒||||
+T~ Mật mã là hai chữ: bờ và ơ.
+V. Mình ghép lại, mở hộp ra nào!
+# explore|bep|📦 🔑|bơ|r|
+V! Bờ, ơ, bơ. Bờ ơ bơ!
+T! Bơ, bơ, bơ. Mở khóa được rồi!
+V. Hộp mở ra, có quả bơ béo ngậy.
+T. Quả bơ xanh xanh, nhìn ngon ghê!
+# answer|bep|🥑 ✨|bơ||
+T. Quả bơ! Mình làm sinh tố bơ thôi!
+V. Bờ ơ bơ, ghép chữ đúng rồi.
+# interact|bep|🥑||r|5
+V? Bé đọc theo nhé: bờ ơ bơ. Quả bơ!
+# end|bep|🥑 🎉|bơ||
+T! Bé mở được hộp bí mật rồi!
+
+=== chu 47
+title: Ba Vòng Thi Ghép Chữ Thành Tiếng
+cover: Thi ghép chữ ba vòng
+goal: Ôn ghép tiếng ba, ca, la, cô, bơ
+tip: Viết các chữ trên giấy nhỏ, cho bé tự ghép phụ âm với nguyên âm.
+desc: Cuộc thi ghép chữ có ba vòng, càng lên cao càng khó. Bé cùng Tôm và Vani vượt qua.
+age: B
+look: sport,sport|flag,flag
+tags: #ÔnGhépChữ
+# hook|san_choi|🏆||||
+V? Cuộc thi ghép chữ sắp bắt đầu rồi!
+T? Có ba vòng, em sẵn sàng chưa?
+# problem|san_choi|🏆 🚩||||
+T~ Vòng một: ghép bờ với a.
+V. Bờ a ba! Qua vòng một!
+# explore|san_choi|👨 🥤 🧭|la|r|
+T! Vòng hai: cờ ô cô. Cờ a ca.
+V! Vòng ba: lờ a la. La bàn!
+T. Chúng ta qua cả ba vòng rồi!
+V. Tay em cầm cờ, em vui quá!
+# answer|san_choi|🏆 🥇|||
+V. Mình ghép được ba, ca, la, cô!
+T. Cuối cùng là bờ ơ bơ. Giỏi quá!
+# interact|san_choi|🥑||r|5
+V? Bé ghép nốt nhé: bờ ơ... bơ. Đọc to lên!
+# end|san_choi|🏆 🥇 🎉|||
+T! Bé giành giải nhất cuộc thi ghép chữ!
+
+=== chu 48
+title: Em Gọi Bà, Sao Ba Chạy Ra?
+cover: Ba hay bà?
+goal: Nhận biết dấu huyền: ba và bà
+tip: Dấu huyền là nét xiên từ trái xuống phải, viết trên chữ a.
+desc: Vani gọi bà mà ba lại chạy ra. Anh em tìm ra dấu huyền làm tiếng ba thành tiếng bà.
+age: B
+look: default,default|book,flower
+tags: #DấuHuyền
+# hook|phong_khach|👵 👨||||
+V? Em gọi bà, sao ba chạy ra?
+T? Ơ, hai tiếng nghe giống nhau quá!
+# problem|phong_khach|👵 👨||||
+T~ Tiếng ba không có dấu gì cả.
+V. Còn tiếng bà thì có dấu huyền.
+# explore|phong_khach|👨 👵|bà|r|
+T! Dấu huyền như cái dốc đi xuống. Bà, bà.
+V! Ba, giọng đều. Bà, giọng đi xuống.
+T. Em đọc đi xuống như trượt cầu trượt.
+V. Bà, bà, bà. Giọng trầm xuống thật êm!
+# answer|phong_khach|👵 ❤️|bà||
+V. Bà ơi! Bà nghe thấy rồi!
+T. Có dấu huyền, ba thành bà.
+# interact|phong_khach|👵||r|5
+V? Bé nghe nhé: bà. Có dấu huyền không?
+# end|phong_khach|👵 ❤️|bà||
+T! Có dấu huyền! Bà ôm hai anh em nè!
+
+=== chu 49
+title: Mẹ Bảo Mua Ca, Sao Anh Mua Cá?
+cover: Ca hay cá?
+goal: Nhận biết dấu sắc: ca và cá
+tip: Dấu sắc là nét xiên từ dưới lên, như mũi tên đi lên.
+desc: Mẹ dặn mua cái ca, Tôm lại mua con cá. Dấu sắc làm tiếng ca thành tiếng cá.
+age: B
+look: chef,chef|flower,book
+tags: #DấuSắc
+# hook|cho_que|🐟 🥤||||
+V? Mẹ bảo mua ca, sao anh mua cá?
+T? Anh nghe mẹ nói, nghe giống nhau mà!
+# problem|cho_que|🐟 🥤||||
+V~ Ca là cái ca nước, không dấu.
+T. Cá là con cá, có dấu sắc!
+# explore|cho_que|🥤 🐟|cá|r|
+V! Dấu sắc nét xiên lên, như mũi tên đi lên.
+T! Ca, giọng đều. Cá, giọng đi lên.
+V. Cá có dấu sắc, ca không có dấu.
+# answer|cho_que|🥤 🐟|ca||
+T. Anh đổi cá lấy cái ca nước cho mẹ.
+V. Còn con cá, mình mua thêm nấu canh.
+# interact|cho_que|🐟||r|5
+T? Bé nghe nhé: cá. Có dấu sắc không?
+# end|cho_que|🐟 🥤|cá||
+V! Có dấu sắc! Hôm nay có cả ca lẫn cá!
+
+=== chu 50
+title: Bể Cá Hay Bé Cá? Tôm Viết Sai Rồi
+cover: Bé hay bể?
+goal: Nhận biết dấu hỏi: bé và bể
+tip: Dấu hỏi giống cái móc câu nhỏ, đặt trên chữ e hoặc ê.
+desc: Tôm viết bảng bể cá thành bé cá. Vani sửa lại bằng dấu hỏi.
+age: B
+look: explorer,explorer|magnifier,flag
+tags: #DấuHỏi
+# hook|phong_khach|🐠||||
+V? Anh Tôm viết bảng sai rồi!
+T? Anh viết bé cá, mà phải là bể cá!
+# problem|phong_khach|🐠 🪧||||
+T~ Bé là em bé, không dấu hỏi.
+V. Bể là chỗ nuôi cá, có dấu hỏi.
+# explore|phong_khach|🐠 👶|bể|r|
+V! Dấu hỏi như cái móc câu nhỏ.
+T! Bé, giọng đều. Bể, giọng cong xuống rồi lên.
+V. Bể cá có dấu hỏi, nhớ nhé!
+T. Dấu hỏi nằm trên đầu chữ ê.
+# answer|phong_khach|🐠 🪧|bể||
+T. Anh sửa bảng rồi: bể cá!
+V. Cá vàng bơi vui trong bể.
+# interact|phong_khach|🐠||r|5
+V? Bé nghe nhé: bể. Có dấu hỏi không?
+# end|phong_khach|🐠 🪧 🎉|bể||
+T! Có dấu hỏi! Bé viết bảng đúng rồi!
+
+=== chu 51
+title: Vẽ Tranh Hay Ve Sầu? Hai Tiếng Khác Nhau
+cover: Ve hay vẽ?
+goal: Nhận biết dấu ngã: ve và vẽ
+tip: Dấu ngã là nét lượn sóng nhỏ, như con sóng trên chữ e.
+desc: Tôm bảo đang ve tranh, Vani sửa lại: có dấu ngã mới là vẽ tranh.
+age: B
+look: default,default|brush,brush
+tags: #DấuNgã
+# hook|vuon|🎨||||
+V? Anh Tôm nói đang ve tranh kìa!
+T? Anh đang cầm cọ, ve tranh chứ gì!
+# problem|vuon|🎨 🌳||||
+V~ Ve là con ve sầu kêu trên cây.
+T. Còn vẽ tranh thì có dấu ngã!
+# explore|vuon|🎨 🖌️|vẽ|r|
+V! Dấu ngã như con sóng nhỏ lượn lên lượn xuống.
+T! Ve, giọng đều. Vẽ, giọng gãy rồi lên.
+V. Vẽ tranh có dấu ngã nhé!
+T. Cầm cọ vẽ cho đẹp thôi!
+# answer|vuon|🎨 🖌️ 🌸|vẽ||
+T. Anh vẽ một bông hoa thật đẹp.
+V. Vẽ xong rồi, em khen anh nhé!
+# interact|vuon|🎨||r|5
+T? Bé nghe nhé: vẽ. Có dấu ngã không?
+# end|vuon|🎨 🌸 🎉|vẽ||
+V! Có dấu ngã! Bức tranh thật đẹp!
+
+=== chu 52
+title: Mẹ Đâu Rồi? Dấu Nặng Và Sáu Dấu Thanh
+cover: Mẹ hay me? Sáu dấu thanh
+goal: Nhận biết dấu nặng (mẹ) và ôn sáu dấu thanh với ba, bà, bá, bả, bã, bạ
+tip: Chỉ từng dấu và đọc ba bà bá bả bã bạ cùng bé, thử nói bằng giọng khác nhau.
+desc: Vani gọi mẹ mà thiếu dấu nặng nên chẳng ai đáp. Anh em tìm dấu nặng và ôn sáu dấu thanh.
+age: B
+look: party,party|book,wand
+tags: #DấuNặng #SáuDấuThanh
+# hook|phong_khach|👩||||
+V? Em gọi me, sao mẹ không đáp?
+T? Em quên dấu chấm bên dưới rồi!
+# problem|phong_khach|👩 ❓||||
+T~ Me không dấu nghe không giống mẹ.
+V. Mẹ có dấu nặng, như chấm tròn nhỏ.
+# explore|phong_khach|👩 🔤|mẹ|r|
+T! Dấu nặng là chấm tròn nhỏ dưới chữ.
+V! Ba, bà, bá, bả, bã, bạ. Sáu giọng khác nhau!
+T. Ngang, huyền, sắc, hỏi, ngã, nặng.
+V. Sáu dấu thanh làm tiếng đổi nghĩa luôn!
+# answer|phong_khach|👩 ❤️|mẹ||
+V. Mẹ ơi! Mẹ nghe thấy rồi!
+T. Mẹ ôm hai anh em thật chặt.
+# interact|phong_khach|🔤||r|5
+V? Bé đọc theo nhé: ba, bà, bá, bả, bã, bạ!
+# end|phong_khach|👩 🔤 🎉|mẹ||
+T! Bé đọc đủ sáu dấu thanh! Giỏi quá!

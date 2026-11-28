@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 150 bài, đã đăng 4, còn 146.**
+**Tổng: 170 bài, đã đăng 4, còn 166.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 50 bài, đã đăng 0, còn 50
@@ -59,7 +59,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 49 | ⏳ | Hồ Cá Nhà Bác Hải | Bài toán lời văn đơn giản: thêm vào | B |
 | 50 | ⏳ | Sau Mưa, Ốc Sên Bò Đi Bớt | Bài toán lời văn đơn giản: bớt đi | B |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 32 bài, đã đăng 0, còn 32
+## BÉ HỌC CHỮ CÁI (`chu`): 52 bài, đã đăng 0, còn 52
 
 | # | Trạng thái | Tiêu đề | Chủ đề / mục tiêu | Tuổi |
 |---|---|---|---|---|
@@ -95,6 +95,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 30 | ⏳ | Quà Quần Quả Cam: Chữ Q Có Đuôi | Nhận biết chữ q, âm cu (đọc cu, ghép với u thành qu) | B |
 | 31 | ⏳ | Y Tá Chữ Y Và Chim Yến | Nhận biết chữ y, âm i dài, so với chữ i | B |
 | 32 | ⏳ | Đọc Cả Bảng Chữ Cái Cùng Tôm Và Vani | Ôn tập bảng chữ cái tiếng Việt, đọc theo nhóm | B |
+| 33 | ⏳ | Nhãn Cái Bát Bị Dán Sai Chữ | Phân biệt chữ b và chữ d (gậy và bụng quay về hai phía) | B |
+| 34 | ⏳ | Hai Tem Bí Mật Trên Hộp Quà | Phân biệt chữ p và chữ q (bụng ở bên phải hay bên trái) | B |
+| 35 | ⏳ | Bảng Giá Ở Chợ Quê Bị Nhòe | Phân biệt chữ m (hai vòm) và chữ n (một vòm) | B |
+| 36 | ⏳ | Con Cưa Bò Ngang Ở Bãi Biển | Phân biệt chữ u và chữ ư (ư có râu) | B |
+| 37 | ⏳ | Ếch Bắt Đầu Bằng Chữ E? Sai Rồi! | Phân biệt chữ e và chữ ê (ê có mũ) | B |
+| 38 | ⏳ | Thư Gửi Bạn Bông, Sao Chữ Đầu To Thế? | Nhận biết chữ hoa và chữ thường (chữ đầu tên người viết hoa) | B |
+| 39 | ⏳ | Cô Giáo Vani Điểm Danh, Tôm Quên Tên | Biết tên mình bắt đầu bằng chữ cái nào | B |
+| 40 | ⏳ | Vani Đi Chợ Mua Đồ Bắt Đầu Bằng Sờ | Nghe âm đầu của từ (chữ s) và chọn đúng đồ vật | B |
+| 41 | ⏳ | Ba Ơi, Con Gọi Mà Ba Không Nghe | Ghép phụ âm b với nguyên âm a thành tiếng ba (bờ a ba) | B |
+| 42 | ⏳ | Máy Ghép Tiếng Kêu Cờ A Mà Không Ra Tiếng | Ghép phụ âm c với nguyên âm a thành tiếng ca (cờ a ca) | B |
+| 43 | ⏳ | Lạc Đường Giữa Đồng, Cần Cái Gì Đây? | Ghép phụ âm l với nguyên âm a thành tiếng la (lờ a la), từ la bàn | B |
+| 44 | ⏳ | Nấp Dưới Gốc Cây Đa Chờ Mưa Tạnh | Ghép phụ âm đ với nguyên âm a thành tiếng đa (đờ a đa), cây đa | B |
+| 45 | ⏳ | Cô Giáo Gọi Tên Mà Tôm Đọc Sai | Ghép phụ âm c với nguyên âm ô thành tiếng cô (cờ ô cô) | B |
+| 46 | ⏳ | Quả Bơ Béo Ngậy Trong Hộp Bí Mật | Ghép phụ âm b với nguyên âm ơ thành tiếng bơ (bờ ơ bơ) | B |
+| 47 | ⏳ | Ba Vòng Thi Ghép Chữ Thành Tiếng | Ôn ghép tiếng ba, ca, la, cô, bơ | B |
+| 48 | ⏳ | Em Gọi Bà, Sao Ba Chạy Ra? | Nhận biết dấu huyền: ba và bà | B |
+| 49 | ⏳ | Mẹ Bảo Mua Ca, Sao Anh Mua Cá? | Nhận biết dấu sắc: ca và cá | B |
+| 50 | ⏳ | Bể Cá Hay Bé Cá? Tôm Viết Sai Rồi | Nhận biết dấu hỏi: bé và bể | B |
+| 51 | ⏳ | Vẽ Tranh Hay Ve Sầu? Hai Tiếng Khác Nhau | Nhận biết dấu ngã: ve và vẽ | B |
+| 52 | ⏳ | Mẹ Đâu Rồi? Dấu Nặng Và Sáu Dấu Thanh | Nhận biết dấu nặng (mẹ) và ôn sáu dấu thanh với ba, bà, bá, bả, bã, bạ | B |
 
 ## BÉ KHÁM PHÁ (`kham`): 38 bài, đã đăng 1, còn 37
 
