@@ -1,5 +1,5 @@
 {
- "n": 14,
+ "n": 15,
  "episodes": [
   {
    "code": "TV001",
@@ -119,7 +119,26 @@
    "topic": "Nói xin chào và cảm ơn",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-28"
+  },
+  {
+   "code": "TV015",
+   "series": "kham",
+   "opening": "Ôi! Quả chuối bị tô đỏ rồi!",
+   "bg": "bep",
+   "emoji": [
+    "🍌",
+    "🍎",
+    "🍓",
+    "🚒",
+    "❤️"
+   ],
+   "title": "Ai Tô Đỏ Quả Chuối Vàng?",
+   "topic": "BÉ KHÁM PHÁ — Ai Tô Đỏ Quả Chuối Vàng?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
   }
  ],
- "series": {}
+ "series": {
+  "kham": 1
+ }
 }
