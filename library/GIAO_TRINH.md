@@ -34,3 +34,6 @@ bốn mùa; thời tiết gió nắng bão; vật nổi vật chìm; nam châm h
 
 ## Quy tắc nâng độ tuổi
 Cấp 1 chủ yếu tuổi A (2–3) và B (4–5). Cấp 2 chủ yếu B (4–5), có bài C. Cấp 3 chủ yếu C (6–7) và B. Từ vựng và độ dài câu tăng nhẹ theo cấp, lời thoại tối đa 14 từ/câu ở cấp 3.
+
+## Thứ tự 130 bài đầu (đã sắp lại 28/11)
+Mỗi chuyên mục nay nằm gọn trong một file `<mã>_01.txt`, xếp từ dễ đến khó: bài tuổi A trước, rồi B, bài an toàn và trừu tượng (ổ điện, người lạ, hiện tượng mưa, văn hoá) về cuối; kỹ năng đi từ tự phục vụ → việc nhà → cảm xúc → xã hội → an toàn bản thân; đếm đi từ từng số → so sánh, thêm bớt → số lớn hơn; chữ cái theo từng họ hình chữ. Xem `DANH_SACH_KICH_BAN.md` để biết thứ tự thực tế. Khi thêm bài mới luôn ghi vào file mới ở cuối, không chèn vào giữa.
