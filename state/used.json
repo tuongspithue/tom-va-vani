@@ -1,5 +1,5 @@
 {
- "n": 17,
+ "n": 18,
  "episodes": [
   {
    "code": "TV001",
@@ -168,10 +168,26 @@
    "topic": "BÉ HỌC KỸ NĂNG — Đôi Giày Đi Nhầm Chân",
    "age": "B (4–5 tuổi)",
    "date": "2026-11-28"
+  },
+  {
+   "code": "TV018",
+   "series": "ky",
+   "opening": "Ôi! Cơm rơi khắp bàn rồi!",
+   "bg": "bep",
+   "emoji": [
+    "🍚",
+    "🥄",
+    "😋",
+    "✨"
+   ],
+   "title": "Hạt Cơm Rơi Khắp Bàn",
+   "topic": "BÉ HỌC KỸ NĂNG — Hạt Cơm Rơi Khắp Bàn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
   }
  ],
  "series": {
   "kham": 1,
-  "ky": 2
+  "ky": 3
  }
 }
