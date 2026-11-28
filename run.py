@@ -59,10 +59,15 @@ def main():
             topic, age, fmt = SR.lesson(ser, ns)
             topic += f"\nHÌNH THỨC TRÌNH BÀY (bắt buộc theo): {fmt}"
         recent = [e["title"] for e in st["episodes"]]
+        eps = st["episodes"][-10:]
+        avoid = ("ĐÃ DÙNG GẦN ĐÂY (tránh lặp): mở đầu: " + " | ".join(e.get("opening", "") for e in eps if e.get("opening")) +
+                 "; emoji: " + " ".join(dict.fromkeys(x for e in eps for x in e.get("emoji", []))) +
+                 "; bối cảnh: " + ", ".join(e.get("bg", "") for e in eps[-5:] if e.get("bg")))
         fb, script = "", None
         for attempt in range(5):
-            sc = fix_looks(script_gen.generate(topic, age, recent, fb), st["n"])
+            sc = fix_looks(script_gen.generate(topic, age, recent, fb, avoid), st["n"])
             errs = script_gen.validate(sc)
+            if not errs and not a.fake_tts: errs = script_gen.review(sc)
             if errs: fb = "LẦN TRƯỚC LỖI, hãy sửa: " + "; ".join(errs); print("  retry:", fb); continue
             total = render.render(sc, os.path.join(a.out, "tmp.mp4"), mode)
             if 40 <= total <= 75: script = sc; break
@@ -84,7 +89,9 @@ def main():
     json.dump(meta, open(os.path.join(a.out, "meta.json"), "w"), ensure_ascii=False, indent=2)
     json.dump(script, open(os.path.join(a.out, f"{code}.json"), "w"), ensure_ascii=False, indent=2)
     if not a.demo:
-        st["episodes"].append(dict(code=code, series=ser, title=script["title"], topic=script.get("topic"), age=script.get("age_group"),
+        st["episodes"].append(dict(code=code, series=ser,
+                                   opening=script["scenes"][0]["lines"][0]["text"], bg=script["scenes"][0].get("bg"),
+                                   emoji=list(dict.fromkeys(e for s_ in script["scenes"] for e in s_.get("props", [])))[:8], title=script["title"], topic=script.get("topic"), age=script.get("age_group"),
                                    date=datetime.date.today().isoformat()))
         st["n"] += 1; st["series"][ser] = ns + 1
         json.dump(st, open(STATE, "w"), ensure_ascii=False, indent=1)

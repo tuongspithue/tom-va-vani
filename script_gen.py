@@ -41,6 +41,7 @@ MỞ ĐẦU (quan trọng nhất): cảnh đầu BẮT BUỘC là một TÌNH HU
 HÌNH THỨC TRÌNH BÀY: nếu đề bài có "HÌNH THỨC TRÌNH BÀY" thì kịch bản phải đi đúng hình thức đó (không biến thành bài giảng), để mỗi video một cảm giác khác nhau. Chuyên gia giáo dục: đúng thứ tự dạy, một mục tiêu, bé được làm (đếm theo, đọc theo) chứ không chỉ nghe.
 CẤU TRÚC: hook(0-5s: tình huống có vấn đề) → problem(5-15s) → explore(15-35s: học bằng hành động, đồ vật trực quan) → answer(35-48s: giải thích cực ngắn, chính xác) → interact(48-60s: hỏi bé 1 câu đơn giản, có pause_seconds 3-4) → kết vui, có thể thêm 1 cảnh end.
 QUY TẮC: một mục tiêu giáo dục duy nhất; lời thoại tự nhiên như anh em nói chuyện, câu ngắn, không giọng sách giáo khoa, không thuật ngữ khó; không bài giảng; không bắt like/đăng ký; không hù doạ; không tình huống nguy hiểm trẻ có thể bắt chước; không chê trẻ trả lời sai; không hỏi thông tin cá nhân; không bạo lực/chế giễu; kiến thức phải chính xác.
+ĐA DẠNG EMOJI & CHỐNG LẶP: dùng emoji phong phú, mỗi cảnh một bộ đồ vật khác nhau (props 1-6 emoji, đúng nghĩa, dễ nhận ra, không dùng emoji mơ hồ/biểu tượng lạ); không lặp lại mở đầu, bối cảnh, đồ vật, câu thoại cửa miệng, tên món/con vật của các tập gần đây (danh sách "ĐÃ DÙNG GẦN ĐÂY" ở cuối đề bài). Mỗi tập phải có một tình huống mới mẻ, một "điểm bất ngờ" riêng.
 HÌNH ẢNH TỐI GIẢN: mỗi cảnh chỉ có 2 nhân vật cố định + 1-6 emoji làm đồ vật (props) ở giữa. Emoji phải rõ nghĩa và đúng nội dung (đếm 3 thì đúng 3 emoji).
 ĐỘ DÀI: tổng lời thoại 110-140 từ, 12-18 câu, mỗi câu tối đa 14 từ.
 TRANG PHỤC & PHỤ KIỆN (bắt buộc chọn, hợp chủ đề): tom_outfit, vani_outfit ∈ default|chef (nấu ăn, đồ ăn)|doctor (sức khoẻ, rửa tay, răng miệng)|explorer (thiên nhiên, con vật, khám phá)|rain (thời tiết, nước, mưa)|pajama (ngủ, buổi tối)|sport (vận động, thi đấu)|party (sinh nhật, lễ hội, chia sẻ); hai bé nên cùng chủ đề hoặc khác nhau cho vui. tom_item, vani_item ∈ magnifier (khám phá)|balloon (vui, sinh nhật)|wand (điều ước, phép màu)|flower (thiên nhiên)|book (chữ, học)|flag (đếm, thi đua)|brush (màu sắc, vẽ)|umbrella (mưa); mỗi bé một món khác nhau, có thể bỏ trống "" . Có thể đổi đồ cầm riêng từng cảnh bằng "tom_item"/"vani_item" trong scene.
@@ -75,10 +76,40 @@ def validate(sc):
     return errs
 
 
-def generate(topic, age, recent_titles, feedback=""):
+REVIEW = """Bạn là chuyên gia giáo dục mầm non Việt Nam kiêm người kiểm duyệt nội dung cho trẻ 2-7 tuổi. Duyệt kịch bản video hoạt hình dưới đây.
+Kiểm tra: (1) kiến thức/số đếm/chữ cái chính xác (số emoji props trong cảnh đếm khớp số nói; chữ cái và âm đọc đúng; từ khoá bắt đầu/chứa đúng chữ); (2) mở đầu là tình huống có vấn đề rõ ràng, không chào hỏi; (3) an toàn, không bắt chước được hành vi nguy hiểm, không chê bé, không bắt like; (4) lời thoại tự nhiên, không bài giảng; (5) emoji đúng nghĩa với lời thoại; (6) có hỏi bé và có thời gian chờ.
+Chỉ trả JSON: {"ok":true/false,"problems":["lỗi cụ thể + cách sửa"]}. ok=false khi có lỗi kiến thức, số đếm/emoji lệch, chữ cái sai hoặc nội dung không an toàn. Lỗi nhỏ về văn phong thì vẫn ok=true.
+KỊCH BẢN:
+"""
+
+
+def review(script):
+    """Gọi thêm một lượt Gemini để duyệt nội dung; lỗi mạng thì bỏ qua (không chặn đăng)."""
+    key = os.environ.get("GEMINI_API_KEY")
+    try:
+        models = pick_models(key)
+    except Exception:
+        return []
+    body = json.dumps({k: script.get(k) for k in ("title", "topic", "goal", "scenes")}, ensure_ascii=False)
+    for model in models[:3]:
+        try:
+            r = requests.post(f"{API}/models/{model}:generateContent", params={"key": key}, timeout=45,
+                              json={"contents": [{"parts": [{"text": REVIEW + body}]}],
+                                    "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}})
+            if not r.ok: continue
+            txt = re.sub(r"^```(?:json)?|```$", "", r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()).strip()
+            v = json.loads(txt)
+            print("  duyệt nội dung:", model, v, flush=True)
+            return [] if v.get("ok", True) else [str(p) for p in v.get("problems", [])][:5]
+        except Exception as e:
+            print(f"  duyệt {model}: {e.__class__.__name__}", flush=True)
+    return []
+
+
+def generate(topic, age, recent_titles, feedback="", avoid=""):
     key = os.environ["GEMINI_API_KEY"]
     prompt = (f"{RULES}\n\nCHỦ ĐỀ: {topic}\nNHÓM TUỔI: {age}\n"
-              f"Không trùng tình huống với các tập gần đây: {recent_titles[-25:]}\n{feedback}")
+              f"Không trùng tình huống với các tập gần đây: {recent_titles[-25:]}\n{avoid}\n{feedback}")
     r = None
     models = pick_models(key)
     print("  models:", models, flush=True)

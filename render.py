@@ -13,6 +13,8 @@ VOICES = {  # edge-tts, giọng trẻ hoá bằng pitch
     "tom": dict(voice="vi-VN-NamMinhNeural", rate="+8%", pitch="+22Hz", tempo=1.18),
     "vani": dict(voice="vi-VN-HoaiMyNeural", rate="+0%", pitch="+45Hz", tempo=1.32),
 }
+REACT = {"happy": ["😊", "✨", "💖", "🌟", "🎵"], "excited": ["🎉", "🤩", "⭐", "💥", "🙌"], "surprised": ["😮", "❗", "✨", "🤯"],
+         "thinking": ["🤔", "💭", "❓", "🔍"], "sad": ["🥺", "💧", "🫶"]}
 NAME = {"tom": "Tôm", "vani": "Vani"}
 TAG = {"tom": (255, 140, 40), "vani": (240, 90, 150)}
 BG = {
@@ -108,7 +110,7 @@ def build_audio(script, mode):
     mixed = os.path.join(WORK, "mixed.wav")
     if music:  # nhạc nền nhỏ, lặp vòng, không lấn lời
         run(["ffmpeg", "-y", "-i", voice, "-stream_loop", "-1", "-i", music, "-filter_complex",
-             f"[1:a]volume=0.10,atrim=0:{total}[m];[0:a][m]amix=inputs=2:duration=first:normalize=0", "-ar", "24000", mixed])
+             f"[0:a]apad=pad_dur=0.8[v];[1:a]volume=0.10,atrim=0:{total}[m];[v][m]amix=inputs=2:duration=first:normalize=0", "-ar", "24000", mixed])
     else:
         run(["ffmpeg", "-y", "-i", voice, "-af", "apad=pad_dur=0.6", "-ar", "24000", mixed])
     return segs, mixed, total
@@ -257,6 +259,17 @@ def frame(script, segs, t, total, nosub=False):
         d.ellipse([cx - sw // 3, 1140 - 12, cx + sw // 3, 1140 + 14], fill=(0, 0, 0, 45))  # bóng
         img.paste(sp, (cx - sp.width // 2, 1148 - sp.height - bob), sp)
 
+    # emoji cảm xúc bay lên cạnh người đang nói
+    if seg["kind"] == "line" and seg["start"] <= t < seg["end"] and not nosub:
+        pool = REACT.get(seg.get("emotion", "happy"), REACT["happy"])
+        h = int(hashlib.md5(seg["text"].encode()).hexdigest()[:6], 16)
+        cx = 70 if seg["who"] == "tom" else 650
+        k_ = (t - seg["start"]) / max(0.4, seg["end"] - seg["start"])
+        for j in range(2):
+            e = emoji_img(pool[(h + j * 3) % len(pool)], 70)
+            yy = int(900 - 160 * ((k_ + j * 0.5) % 1.0)); xx = cx + int(18 * math.sin(t * 5 + j * 2)) - j * 12
+            img.paste(e, (xx - 35, yy), e)
+
     # phụ đề
     if seg["kind"] == "line" and not nosub:
         f = font(38)
@@ -277,7 +290,7 @@ def render(script, out_mp4, mode="edge"):
     n = int(total * FPS)
     cmd = ["ffmpeg", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-i", audio, "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", out_mp4]
+           "-c:a", "aac", "-b:a", "128k", "-t", f"{total:.2f}", "-movflags", "+faststart", out_mp4]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     for i in range(n):
         p.stdin.write(frame(script, segs, i / FPS, total).tobytes())

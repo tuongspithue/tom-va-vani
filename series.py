@@ -88,13 +88,23 @@ CHU_FORMATS = [
 ]
 
 
+COUNTABLE = ["🍓", "🐞", "⭐", "🍎", "🐟", "🎈", "🧁", "🐥", "🌻", "🚗", "🦋", "🍪", "🐢", "🍊", "🎁", "🐝", "🍇", "🐸", "🧸", "🍌",
+             "🥕", "🐰", "🍦", "🪁", "🐙", "🍉", "🐌", "🌈", "🚀", "🐘", "🍩", "🐧", "🎨", "⚽", "🍒", "🦆", "🌸", "🍭", "🐶", "🥚"]
+LETTER_EXTRA = ["🔤", "✏️", "📖", "🖍️", "🎒", "🔍", "🎶", "💌", "🧩", "🪄"]
+
+
+def pick_emoji(n, k=6, pool=None):
+    pool = pool or COUNTABLE
+    return [pool[(n * 5 + i * 7 + n // len(pool)) % len(pool)] for i in range(k)]
+
+
 def lesson(series, n):
     """Trả về (topic_text, age, fmt, big) cho bài thứ n (từ 0) của chuyên mục."""
     s = SERIES[series]
     if series == "dem":
         age, name, note = DEM[n % len(DEM)]
         fmt = DEM_FORMATS[(n * 3 + n // len(DEM)) % len(DEM_FORMATS)]
-        return (f"{s['label']} — Bài {n % len(DEM) + 1}: {name}\nGhi chú sư phạm: {note}. Đếm đúng số lượng emoji ở props.",
+        return (f"{s['label']} — Bài {n % len(DEM) + 1}: {name}\nGhi chú sư phạm: {note}. Đếm đúng số lượng emoji ở props. EMOJI ĐỒ VẬT tập này ưu tiên dùng: {' '.join(pick_emoji(n, 5))} (mỗi cảnh dùng 1-2 loại khác nhau, cảnh sau khác cảnh trước).",
                 age, fmt)
     if series == "chu":
         k = CHU_ORDER[n % len(CHU_ORDER)]
@@ -108,7 +118,7 @@ def lesson(series, n):
             age = B
         else:
             txt = (f"Chữ '{k}' (chữ thường '{k}', chữ hoa '{k.upper()}'), đọc là '{SOUND[k]}'. "
-                   f"Từ khoá gợi ý (chọn 2-3, đúng và dễ vẽ bằng emoji): {LETTER_WORDS[k]}. "
+                   f"Từ khoá gợi ý (chọn 2-3, đúng và dễ vẽ bằng emoji): {LETTER_WORDS[k]}. Emoji trang trí/đồ vật khác tuỳ chọn: {' '.join(pick_emoji(n, 3, LETTER_EXTRA))}. "
                    f"Trong lời thoại đọc chữ bằng âm '{SOUND[k]}', không viết chữ trơ trọi (giọng đọc sẽ đọc sai).")
             age = A if k in "aoôơcăâeê" else B
         return (f"{s['label']} — Bài {n % len(CHU_ORDER) + 1}: {txt}", age, fmt)
