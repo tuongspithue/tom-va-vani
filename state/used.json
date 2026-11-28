@@ -1,5 +1,5 @@
 {
- "n": 16,
+ "n": 17,
  "episodes": [
   {
    "code": "TV001",
@@ -153,10 +153,25 @@
    "topic": "BÉ HỌC KỸ NĂNG — Cái Khóa Kéo Bướng Bỉnh",
    "age": "B (4–5 tuổi)",
    "date": "2026-11-28"
+  },
+  {
+   "code": "TV017",
+   "series": "ky",
+   "opening": "Ái ái! Chân anh đau quá!",
+   "bg": "phong_khach",
+   "emoji": [
+    "👟",
+    "❤️",
+    "😊"
+   ],
+   "title": "Đôi Giày Đi Nhầm Chân",
+   "topic": "BÉ HỌC KỸ NĂNG — Đôi Giày Đi Nhầm Chân",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-11-28"
   }
  ],
  "series": {
   "kham": 1,
-  "ky": 1
+  "ky": 2
  }
 }
