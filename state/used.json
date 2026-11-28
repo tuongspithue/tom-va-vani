@@ -1,5 +1,5 @@
 {
- "n": 11,
+ "n": 12,
  "episodes": [
   {
    "code": "TV001",
@@ -80,10 +80,18 @@
    "topic": "Bé Tập Đếm — Bài 2: Số 3",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-27"
+  },
+  {
+   "code": "TV012",
+   "series": "kham",
+   "title": "Bàn Tay Tôm Lem Nhem Bẩn",
+   "topic": "Bé khám phá — Kỹ năng sống: Rửa tay bằng xà phòng trước khi ăn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
   }
  ],
  "series": {
   "dem": 2,
-  "kham": 1
+  "kham": 2
  }
 }
