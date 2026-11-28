@@ -48,3 +48,13 @@ V? Ơ! Bánh đâu rồi?
 - Chính xác về kiến thức. Chữ cái: lời thoại viết **âm đọc** (bờ, cờ, dờ, đờ, gờ, hờ, ca, lờ, mờ, nờ, pờ, cu, rờ, sờ, tờ, vờ, xờ, i dài), không viết chữ trơ trọi dễ bị đọc sai. Với vần/tiếng ghép: viết cách đánh vần bằng chữ ("bờ a ba").
 - An toàn: không tình huống nguy hiểm bắt chước được, không chê bé, không bắt like/đăng ký, không hỏi thông tin cá nhân, không bạo lực. Giọng ấm áp, tôn trọng, đúng văn hóa Việt Nam.
 - Số trong lời thoại viết bằng chữ ("một, hai, ba"), không dùng chữ số, để giọng đọc không vấp.
+
+## Bổ sung bắt buộc: rà soát emoji từng kịch bản
+Sau khi viết xong MỖI kịch bản, đọc lại từng cảnh và đối chiếu lời thoại với props:
+- Mọi đồ vật, con vật, nhân vật, địa điểm, hành động được nhắc trong lời thoại của cảnh đều phải có emoji tương ứng trong props của cảnh đó (thiếu thì thêm, kể cả cảnh hook, problem, end). Cảnh nói về cảm xúc, thời gian, tiền, an toàn cũng cần emoji minh hoạ (😢 ⏰ 💰 🚦...).
+- Emoji phải đúng nghĩa (không dùng 🍎 thay cho quả cam), đa dạng giữa các bài, không lặp bộ emoji của 5 bài liền trước.
+- Cảnh đếm/cộng/trừ: số emoji bằng số được đọc; phép cộng trừ nên có hai nhóm emoji khác loại để bé thấy phép tính.
+- Chạy `python3 library/audit.py <mã>` và sửa đến khi sạch; sau đó tự đọc lại một lượt lần cuối.
+
+## Bổ sung bắt buộc: đa dạng phong cách, tránh rập khuôn
+Trong 20 bài mỗi đợt, không dùng quá 2 bài cùng một khuôn. Luân phiên các phong cách, ví dụ: thám tử tìm manh mối; nhà hàng/đi chợ gọi món; bản tin phóng viên; thi đấu đố vui; kể chuyện cổ tích ngắn; bài hát/vần điệu/đồng dao; trò chơi nhập vai (bác sĩ, đầu bếp, phi hành gia); hộp quà bí mật; thư từ, điện thoại; máy móc trục trặc cần sửa; "Tôm làm sai, Vani sửa"; Vani hỏi "tại sao", Tôm trả lời; hai bé tranh luận rồi cùng thử; leo thang thử thách 3 vòng; ngược đời (cố tình sai để bé bắt lỗi). Mỗi bài đổi bối cảnh (bg), đồ vật, kiểu mở đầu và nhịp thoại (có bài nhiều câu ngắn dồn dập, có bài chậm rãi). Kiểm tra danh sách tiêu đề 20 bài để chắc không trùng ý.
