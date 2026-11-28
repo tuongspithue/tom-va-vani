@@ -1,5 +1,5 @@
 {
- "n": 15,
+ "n": 16,
  "episodes": [
   {
    "code": "TV001",
@@ -136,9 +136,27 @@
    "topic": "BÉ KHÁM PHÁ — Ai Tô Đỏ Quả Chuối Vàng?",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-28"
+  },
+  {
+   "code": "TV016",
+   "series": "ky",
+   "opening": "Ôi! Cái khóa kẹt cứng rồi!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🧥",
+    "⬆️",
+    "👆",
+    "✨",
+    "😊"
+   ],
+   "title": "Cái Khóa Kéo Bướng Bỉnh",
+   "topic": "BÉ HỌC KỸ NĂNG — Cái Khóa Kéo Bướng Bỉnh",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-11-28"
   }
  ],
  "series": {
-  "kham": 1
+  "kham": 1,
+  "ky": 1
  }
 }
