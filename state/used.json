@@ -1,5 +1,5 @@
 {
- "n": 13,
+ "n": 14,
  "episodes": [
   {
    "code": "TV001",
@@ -103,10 +103,26 @@
    "topic": "Bé khám phá thế giới: Tiếng kêu của con vật: mèo, chó, gà",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-28"
+  },
+  {
+   "code": "TV014",
+   "series": "kham",
+   "opening": "Ô! Hộp quà ai tặng thế anh?",
+   "bg": "phong_khach",
+   "emoji": [
+    "🎁",
+    "🧸",
+    "🎀",
+    "🎈"
+   ],
+   "title": "Búp Bê Tặng Quà Ai Nhanh Thế?",
+   "topic": "Nói xin chào và cảm ơn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
   }
  ],
  "series": {
   "dem": 2,
-  "kham": 3
+  "kham": 4
  }
 }
