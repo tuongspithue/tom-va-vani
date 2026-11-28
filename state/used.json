@@ -1,5 +1,5 @@
 {
- "n": 12,
+ "n": 13,
  "episodes": [
   {
    "code": "TV001",
@@ -88,10 +88,25 @@
    "topic": "Bé khám phá — Kỹ năng sống: Rửa tay bằng xà phòng trước khi ăn",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-28"
+  },
+  {
+   "code": "TV013",
+   "series": "kham",
+   "opening": "Ơ! Ai gáy Ò ó o thế anh Tôm?",
+   "bg": "vuon",
+   "emoji": [
+    "🐓",
+    "🐱",
+    "🐶"
+   ],
+   "title": "Tiếng Kêu Của Ai Thế Nhỉ?",
+   "topic": "Bé khám phá thế giới: Tiếng kêu của con vật: mèo, chó, gà",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
   }
  ],
  "series": {
   "dem": 2,
-  "kham": 2
+  "kham": 3
  }
 }
