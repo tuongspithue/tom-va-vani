@@ -17,7 +17,7 @@ desc = (f"{meta.get('description', '')}\n\nGợi ý cho ba mẹ: {meta.get('pare
         + " ".join(meta.get("hashtags") or []) + " #Shorts")
 body = {"snippet": {"title": (f'{meta.get("series_label", "")} | {meta["title"]}'.strip(" |") + " #Shorts")[:100], "description": desc[:4900], "tags": tags,
                     "categoryId": "27", "defaultLanguage": "vi", "defaultAudioLanguage": "vi"},
-        "status": {"privacyStatus": env.get("YT_PRIVACY") or "private", "selfDeclaredMadeForKids": True,
+        "status": {"privacyStatus": env.get("YT_PRIVACY") or "private", "selfDeclaredMadeForKids": False,
                    "embeddable": True, "publicStatsViewable": True}}
 size = os.path.getsize(path)
 init = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
