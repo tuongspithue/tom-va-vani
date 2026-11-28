@@ -1,0 +1,50 @@
+# Hướng dẫn viết thêm kịch bản cho thư viện Tôm và Vani
+
+Bot đăng 4 video/ngày, mỗi chuyên mục một video, lấy kịch bản theo thứ tự trong `library/<mã>_*.txt`
+(dem = BÉ TẬP ĐẾM, chu = BÉ HỌC CHỮ CÁI, kham = BÉ KHÁM PHÁ, ky = BÉ HỌC KỸ NĂNG). Hết thư viện mới gọi Gemini.
+Công việc định kỳ: mỗi đêm thêm 20 kịch bản cho một chuyên mục, **nâng độ khó dần** theo `library/GIAO_TRINH.md`.
+
+## Quy trình mỗi lần bổ sung (một chuyên mục)
+1. `git pull`. Đếm số kịch bản hiện có: `python3 library/check.py <mã> | wc -l` (đó là số bài đã có).
+2. Xem 5-8 kịch bản cuối của chuyên mục (file `<mã>_*.txt` mới nhất) để nắm mức khó đang ở đâu và **không lặp** tình huống, mở đầu, đồ vật.
+3. Mở `library/GIAO_TRINH.md`, tìm bài tiếp theo theo số bài đã có, viết 20 bài kế tiếp theo đúng thứ tự giáo trình (khó dần). Hết giáo trình ghi sẵn thì tự đặt tiếp, vẫn khó dần và hợp lứa tuổi.
+4. Ghi vào **file mới** `library/<mã>_<YYYYMMDD>.txt` (ngày hôm nay, vd `dem_20261129.txt`). KHÔNG sửa file cũ, KHÔNG đổi thứ tự (bot đếm theo vị trí). Tên file ngày sau luôn đứng sau tên cũ nên thứ tự được giữ.
+5. Chạy `python3 library/check.py <mã>` (không dòng nào có `<<<` ngoài ghi chú ít từ chấp nhận được, không lỗi), `python3 library/audit.py <mã>` (sửa các cảnh lời thoại nói đồ vật mà thiếu emoji) và kiểm tra emoji hiển thị: không dùng emoji ghép bằng ký tự nối (ZWJ) như 👩‍⚕️ 👨‍👩‍👧 😮‍💨; dùng emoji đơn.
+6. Render thử một bản nhanh: `cp state/used.json /tmp/u.bak; python3 run.py --series <mã> --fake-tts --out /tmp/o; cp /tmp/u.bak state/used.json` để chắc không lỗi (nhớ khôi phục state).
+7. Commit + push: email `tuongspithue@users.noreply.github.com`, thêm dòng cuối `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>` và `Claude-Session: <đường dẫn phiên>`. Dùng `git pull --rebase -X theirs` trước khi push (có thể có chuyên mục khác đẩy cùng lúc).
+Không chạm vào `state/`, workflow, mã nguồn `.py` (trừ khi thật sự lỗi thư viện).
+
+## Cú pháp file (xem `dem_01.txt` làm mẫu)
+```
+// dòng chú thích
+=== dem 31
+title: Tiêu đề ≤45 ký tự, gợi tò mò, nêu vấn đề của tập
+cover: Chữ trên ảnh bìa ≤25 ký tự
+goal: Mục tiêu giáo dục duy nhất
+tip: 1-2 câu gợi ý cha mẹ làm cùng bé
+desc: 1-2 câu mô tả bài đăng
+age: A            (A = 2–3 tuổi, B = 4–5 tuổi, C = 6–7 tuổi)
+look: chef,party|magnifier,flower     (áo Tôm,áo Vani | đồ cầm Tôm,đồ cầm Vani)
+tags: #ThẺ1 #ThẺ2
+# hook|bep|🍎x3|||0
+V? Ơ! Bánh đâu rồi?
+```
+- Tiêu đề cảnh: `# phase | bg | props | big | flags | pause`. phase: hook, problem, explore, answer, interact, end.
+- Dòng thoại: `T` (Tôm) hoặc `V` (Vani) + ký hiệu cảm xúc + dấu cách + lời. Cảm xúc: `.` vui, `!` hào hứng, `?` ngạc nhiên, `~` suy nghĩ, `-` buồn.
+- props: emoji cách nhau bằng dấu cách, hoặc `🍎x3` (3 quả). Tối đa 20.
+- big: chữ/số lớn hiện thẻ bên trái (≤2 ký tự: `3`, `ă`, `Đ`).
+- flags: `c` = emoji hiện đúng lúc đọc số + có số nhỏ dưới mỗi vật (chỉ dùng khi đang đếm); `r` = emoji hiện dần, không số (dùng cho chữ cái, khám phá, kỹ năng).
+- pause: số giây chờ bé trả lời, chỉ đặt ở cảnh `interact` (4-5 giây). Mỗi kịch bản phải có.
+- Các chỉ số `outfit` hợp lệ: default, chef, doctor, explorer, rain, pajama, sport, party. Đồ cầm: magnifier, balloon, wand, flower, book, flag, brush, umbrella (mỗi bé khác nhau).
+- bg hợp lệ: vuon, phong_khach, bep, lop_hoc, san_choi, dong_que, bien, phong_ngu, cho_que, troi_mua. Chọn đúng nơi diễn ra câu chuyện, đổi chỗ khác nhau giữa các tập liền kề.
+- Dòng bắt đầu bằng `//` là chú thích. Mỗi khối bắt đầu bằng `=== <mã> <số>`.
+
+## Chuẩn nội dung (bắt buộc)
+- **Mở đầu là một TÌNH HUỐNG CÓ VẤN ĐỀ** bé nhìn là hiểu (đồ biến mất, làm sai, thiếu, xung đột, sắp hỏng). Câu đầu ≤8 từ, kêu lên hoặc hỏi về vấn đề. Không chào hỏi, không "hôm nay chúng ta học".
+- Khung cảnh: hook → problem → explore → answer → interact (có pause) → end. 5-7 cảnh, tổng lời thoại 85-120 từ (video 45-60 giây), mỗi câu ≤12 từ, câu tự nhiên như anh em nói chuyện.
+- Một mục tiêu giáo dục; bé được làm (đếm theo, đọc theo, chỉ, chọn) chứ không chỉ nghe. Cảnh `interact` hỏi bé đúng một câu đơn giản, cảnh `end` nêu đáp án.
+- Đa dạng hình thức: mỗi chuyên mục xoay vòng nhiều kiểu (đồ vật biến mất, Tôm làm sai Vani sửa, nhiệm vụ khẩn, đi chợ, thám tử, vần điệu, thách đố, chia phần, hộp bí mật, thư từ…). Không để hai kịch bản liền nhau cùng hình thức, cùng nơi chốn, cùng đồ vật.
+- **Hình bám sát lời**: emoji trong props phải đúng đồ vật được nhắc trong cảnh; cảnh đếm thì số emoji đủ số đọc (cảnh `c`); cảnh hỏi bé hiện đủ đồ vật nhưng không có `c`.
+- Chính xác về kiến thức. Chữ cái: lời thoại viết **âm đọc** (bờ, cờ, dờ, đờ, gờ, hờ, ca, lờ, mờ, nờ, pờ, cu, rờ, sờ, tờ, vờ, xờ, i dài), không viết chữ trơ trọi dễ bị đọc sai. Với vần/tiếng ghép: viết cách đánh vần bằng chữ ("bờ a ba").
+- An toàn: không tình huống nguy hiểm bắt chước được, không chê bé, không bắt like/đăng ký, không hỏi thông tin cá nhân, không bạo lực. Giọng ấm áp, tôn trọng, đúng văn hóa Việt Nam.
+- Số trong lời thoại viết bằng chữ ("một, hai, ba"), không dùng chữ số, để giọng đọc không vấp.

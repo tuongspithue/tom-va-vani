@@ -39,11 +39,37 @@ def parse(block):
     return sc
 
 
-def load(series):
+def problems(sc):
+    """Lỗi cấu trúc nặng: kịch bản như vậy sẽ bị bỏ qua để không làm hỏng lượt đăng hằng ngày."""
+    from scenes import SCENES
+    e = []
+    try:
+        for k in ("title", "cover_text", "goal", "parent_tip", "description", "tom_outfit", "vani_outfit"):
+            if not sc.get(k): e.append(f"thiếu {k}")
+        if not 4 <= len(sc["scenes"]) <= 8: e.append("số cảnh cần 4-8")
+        if not any(s["pause_seconds"] > 0 for s in sc["scenes"]): e.append("thiếu cảnh có pause")
+        for s in sc["scenes"]:
+            if not s["lines"]: e.append("cảnh không có lời thoại")
+            if s["bg"] not in SCENES and s["bg"] not in ("sky", "peach", "mint", "lilac", "lemon"): e.append(f"bg lạ: {s['bg']}")
+            if len(s["props"]) > 20: e.append("quá 20 emoji")
+    except Exception as ex:
+        e.append(f"cấu trúc: {ex}")
+    return e
+
+
+def load(series, strict=True):
     out = []
     for fn in sorted(glob.glob(os.path.join(HERE, f"{series}_*.txt"))):
         for b in re.split(r"^===.*$", open(fn, encoding="utf-8").read(), flags=re.M):
-            sc = parse(b) if b.strip() else None
+            try:
+                sc = parse(b) if b.strip() else None
+            except Exception as ex:
+                print(f"  [thư viện] bỏ qua khối lỗi trong {os.path.basename(fn)}: {ex}")
+                continue
             if sc and sc["scenes"]:
+                pr = problems(sc)
+                if pr and strict:
+                    print(f"  [thư viện] bỏ qua '{sc.get('title', '?')}' ({os.path.basename(fn)}): {pr}")
+                    continue
                 out.append(sc)
     return out
