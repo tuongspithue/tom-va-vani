@@ -211,7 +211,7 @@ def frame(script, segs, t, total, nosub=False):
         d.text((W // 2, 131), si["label"], font=f2, fill="white", anchor="mm")
 
     # thẻ chữ/số lớn
-    big = (sc.get("big") or "").strip()[:2]
+    big = (sc.get("big") or "").strip()[:5]
     props = sc.get("props", [])
     rx0, rw = 0, W
     if big:
@@ -227,7 +227,10 @@ def frame(script, segs, t, total, nosub=False):
         txt = big if big.isdigit() else (big[0].upper() + big[1:].lower() if len(big) == 1 else big)
         if len(big) == 1 and not big.isdigit():  # chữ hoa + chữ thường
             txt = big[0].upper() + big[0].lower()
-        fb = font(int(cw * (0.55 if len(txt) > 1 else 0.78) * pulse))
+        fsz = int(cw * (0.55 if len(txt) > 1 else 0.78) * pulse)
+        while fsz > 24 and font(fsz).getlength(txt) > cw - 34:  # chữ dài (vần, phép tính) thì thu nhỏ cho vừa thẻ
+            fsz -= 4
+        fb = font(fsz)
         d.text((cx0 + cw // 2, cy0 + cw // 2 + 6), txt, font=fb, fill=col + (255,), anchor="mm")
         if props:
             rx0, rw = cx0 + cw + 10, W - (cx0 + cw + 10) - 12

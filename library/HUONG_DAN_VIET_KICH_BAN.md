@@ -32,7 +32,7 @@ V? Ơ! Bánh đâu rồi?
 - Tiêu đề cảnh: `# phase | bg | props | big | flags | pause`. phase: hook, problem, explore, answer, interact, end.
 - Dòng thoại: `T` (Tôm) hoặc `V` (Vani) + ký hiệu cảm xúc + dấu cách + lời. Cảm xúc: `.` vui, `!` hào hứng, `?` ngạc nhiên, `~` suy nghĩ, `-` buồn.
 - props: emoji cách nhau bằng dấu cách, hoặc `🍎x3` (3 quả). Tối đa 20.
-- big: chữ/số lớn hiện thẻ bên trái (≤2 ký tự: `3`, `ă`, `Đ`).
+- big: chữ/số/vần/phép tính hiện thẻ lớn bên trái, tối đa 5 ký tự (`3`, `ă`, `Đ`, `ngh`, `ang`, `2+3`). 1 chữ cái đơn sẽ hiện cả hoa và thường.
 - flags: `c` = emoji hiện đúng lúc đọc số + có số nhỏ dưới mỗi vật (chỉ dùng khi đang đếm); `r` = emoji hiện dần, không số (dùng cho chữ cái, khám phá, kỹ năng).
 - pause: số giây chờ bé trả lời, chỉ đặt ở cảnh `interact` (4-5 giây). Mỗi kịch bản phải có.
 - Các chỉ số `outfit` hợp lệ: default, chef, doctor, explorer, rain, pajama, sport, party. Đồ cầm: magnifier, balloon, wand, flower, book, flag, brush, umbrella (mỗi bé khác nhau).
@@ -61,3 +61,6 @@ Trong 20 bài mỗi đợt, không dùng quá 2 bài cùng một khuôn. Luân p
 
 ## Bước cuối bắt buộc: cập nhật danh sách tổng
 Trước khi commit, chạy `python3 library/catalog.py` để làm mới `library/DANH_SACH_KICH_BAN.md` (liệt kê mọi kịch bản theo chuyên mục: tiêu đề, chủ đề, tuổi, đã đăng hay chưa). Commit kèm file này. Không sửa tay.
+
+## Giới hạn của chương trình (phong cách phải nằm trong giới hạn này)
+Chỉ có hai nhân vật Tôm và Vani, 8 bộ áo, 8 đồ cầm, 10 phông nền; mọi thứ khác (phóng viên, điện thoại, nhà hàng, thám tử, bản tin...) thể hiện bằng LỜI THOẠI + emoji trong props (📺 🎤 📞 ✉️ 🔍...) + đổi áo/phông cho hợp. Không có nhân vật phụ, không có chữ chạy ngoài thẻ big, giọng đọc không hát được (đồng dao chỉ đọc có vần). Đã kiểm tra render với thẻ `2+3`, `ngh`, hai loại emoji trong một cảnh, phong cách bản tin/điện thoại: chạy đúng. `audit.py` chỉ nhận ra khoảng 40 từ khoá đồ vật, nên vẫn phải tự đọc lại từng cảnh để thêm emoji.

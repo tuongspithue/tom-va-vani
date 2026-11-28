@@ -20,5 +20,7 @@ for ser in sys.argv[1:] or ("dem", "chu", "kham", "ky"):
                 if re.search(rf"(?<!\w){w}(?!\w)", text) and e not in props and sc["phase"] in ("explore", "answer", "end", "interact") and props:
                     if any(e in x["props"] for x in s["scenes"]):
                         flags.append(f"nói '{w}' nhưng props thiếu {e}")
+            if not props:
+                flags.append("cảnh không có emoji (thêm emoji minh hoạ cho lời thoại)")
             if flags:
                 print(ser, i + 1, s["title"][:28], f"[{sc['phase']}]", flags)
