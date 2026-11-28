@@ -1,10 +1,10 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 130 bài, đã đăng 3, còn 127.**
+**Tổng: 150 bài, đã đăng 4, còn 146.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 30 bài, đã đăng 0, còn 30
+## BÉ TẬP ĐẾM (`dem`): 50 bài, đã đăng 0, còn 50
 
 | # | Trạng thái | Tiêu đề | Chủ đề / mục tiêu | Tuổi |
 |---|---|---|---|---|
@@ -38,6 +38,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 28 | ⏳ | Chia Kẹo Cho Hai Bạn Gấu | Chia đều một nhóm đồ vật cho hai bạn | B |
 | 29 | ⏳ | Thử Thách Đếm Giỏi Nhất | Ôn tập số 1-10, đếm, so sánh, thêm bớt | B |
 | 30 | ⏳ | Kho Báu Mười Viên Ngọc | Ôn tập đếm đến mười, đếm đúng, thêm vào, còn thiếu | B |
+| 31 | ⏳ | Đoàn Tàu Hai Mươi Toa | Đếm xuôi từ một đến hai mươi | B |
+| 32 | ⏳ | Trốn Tìm Đếm Ngược Từ Hai Mươi | Đếm ngược từ hai mươi về mười | B |
+| 33 | ⏳ | Cá Sấu Chỉ Ăn Bên Nhiều Hơn | So sánh hai số bằng ký hiệu lớn hơn, bé hơn | B |
+| 34 | ⏳ | Bức Thư Gửi Nhầm Nhà | Tìm số liền trước và liền sau của một số | B |
+| 35 | ⏳ | Ếch Nhảy Cách Hai Lá Sen | Đếm cách hai: hai, bốn, sáu, tám, mười | B |
+| 36 | ⏳ | Kẹo Nhiều Quá, Đếm Sao Đây? | Đếm cách năm: năm, mười, mười lăm, hai mươi | B |
+| 37 | ⏳ | Một Cộng Ba, Tôm Tính Sai | Phép cộng trong phạm vi năm: một cộng ba | B |
+| 38 | ⏳ | Quán Kem Gọi Hai Cộng Ba | Phép cộng trong phạm vi năm: hai cộng ba | B |
+| 39 | ⏳ | Năm Bóng Bay, Bay Mất Hai | Phép trừ trong phạm vi năm: năm trừ hai | B |
+| 40 | ⏳ | Hộp Quà Cần Ba Chìa Khoá | Ôn phép cộng và phép trừ trong phạm vi năm | B |
+| 41 | ⏳ | Bản Tin Vườn Hoa Nở Thêm | Phép cộng trong phạm vi mười: bốn cộng ba | B |
+| 42 | ⏳ | Sáu Bánh Cộng Ba Bánh | Phép cộng trong phạm vi mười: sáu cộng ba | B |
+| 43 | ⏳ | Tôm Ăn Ba Quả Táo, Còn Mấy? | Phép trừ trong phạm vi mười: tám trừ ba | B |
+| 44 | ⏳ | Năm Viên Kẹo Vào Hai Túi | Tách số năm thành hai phần: hai và ba, một và bốn | B |
+| 45 | ⏳ | Mười Quả Dâu, Hai Cái Rổ | Tách số mười thành hai phần: bốn và sáu | B |
+| 46 | ⏳ | Ghép Đôi Bạn Thân Của Mười | Các cặp số cộng lại bằng mười: một và chín, hai và tám, ba và bảy | B |
+| 47 | ⏳ | Hộp Rỗng Và Số Không | Số không trong cộng trừ: ba cộng không, ba trừ không, ba trừ ba | B |
+| 48 | ⏳ | Cuộc Đua Ba Vòng Cộng Trừ | Ôn cộng, trừ, tách số trong phạm vi mười | B |
+| 49 | ⏳ | Hồ Cá Nhà Bác Hải | Bài toán lời văn đơn giản: thêm vào | B |
+| 50 | ⏳ | Sau Mưa, Ốc Sên Bò Đi Bớt | Bài toán lời văn đơn giản: bớt đi | B |
 
 ## BÉ HỌC CHỮ CÁI (`chu`): 32 bài, đã đăng 0, còn 32
 
@@ -119,13 +139,13 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 37 | ⏳ | Bánh Chưng Xanh Ngày Tết | Hiểu một nét văn hóa Tết Việt: bánh chưng, hoa, lì xì | B |
 | 38 | ⏳ | Đèn Lồng Rước Trung Thu | Hiểu nét văn hóa Trung thu: đèn lồng, bánh, mặt trăng | B |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 30 bài, đã đăng 2, còn 28
+## BÉ HỌC KỸ NĂNG (`ky`): 30 bài, đã đăng 3, còn 27
 
 | # | Trạng thái | Tiêu đề | Chủ đề / mục tiêu | Tuổi |
 |---|---|---|---|---|
 | 1 | ✅ | Cái Khóa Kéo Bướng Bỉnh | Tự mặc áo, kéo khóa và cài cúc | B |
 | 2 | ✅ | Đôi Giày Đi Nhầm Chân | Tự đi giày đúng chân trái, chân phải | B |
-| 3 | ⏳ | Hạt Cơm Rơi Khắp Bàn | Tự xúc ăn bằng thìa, ăn gọn gàng | A |
+| 3 | ✅ | Hạt Cơm Rơi Khắp Bàn | Tự xúc ăn bằng thìa, ăn gọn gàng | A |
 | 4 | ⏳ | Nhà Vệ Sinh Không Đáng Sợ | Biết báo khi buồn đi vệ sinh, tự giữ vệ sinh | A |
 | 5 | ⏳ | Con Cần Giúp, Mẹ Ơi! | Biết nói con cần giúp khi gặp khó khăn | B |
 | 6 | ⏳ | Một Chiếc Khăn, Một Chiếc Bàn Sạch | Biết giúp việc nhà nhỏ: lau bàn, gấp khăn | B |
