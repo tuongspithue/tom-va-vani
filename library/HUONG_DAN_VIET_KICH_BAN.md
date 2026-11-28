@@ -58,3 +58,6 @@ Sau khi viết xong MỖI kịch bản, đọc lại từng cảnh và đối ch
 
 ## Bổ sung bắt buộc: đa dạng phong cách, tránh rập khuôn
 Trong 20 bài mỗi đợt, không dùng quá 2 bài cùng một khuôn. Luân phiên các phong cách, ví dụ: thám tử tìm manh mối; nhà hàng/đi chợ gọi món; bản tin phóng viên; thi đấu đố vui; kể chuyện cổ tích ngắn; bài hát/vần điệu/đồng dao; trò chơi nhập vai (bác sĩ, đầu bếp, phi hành gia); hộp quà bí mật; thư từ, điện thoại; máy móc trục trặc cần sửa; "Tôm làm sai, Vani sửa"; Vani hỏi "tại sao", Tôm trả lời; hai bé tranh luận rồi cùng thử; leo thang thử thách 3 vòng; ngược đời (cố tình sai để bé bắt lỗi). Mỗi bài đổi bối cảnh (bg), đồ vật, kiểu mở đầu và nhịp thoại (có bài nhiều câu ngắn dồn dập, có bài chậm rãi). Kiểm tra danh sách tiêu đề 20 bài để chắc không trùng ý.
+
+## Bước cuối bắt buộc: cập nhật danh sách tổng
+Trước khi commit, chạy `python3 library/catalog.py` để làm mới `library/DANH_SACH_KICH_BAN.md` (liệt kê mọi kịch bản theo chuyên mục: tiêu đề, chủ đề, tuổi, đã đăng hay chưa). Commit kèm file này. Không sửa tay.
