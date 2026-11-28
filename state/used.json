@@ -1,5 +1,5 @@
 {
- "n": 18,
+ "n": 19,
  "episodes": [
   {
    "code": "TV001",
@@ -184,10 +184,24 @@
    "topic": "BÉ HỌC KỸ NĂNG — Hạt Cơm Rơi Khắp Bàn",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-28"
+  },
+  {
+   "code": "TV019",
+   "series": "dem",
+   "opening": "Ơ! Vịt con đâu rồi?",
+   "bg": "dong_que",
+   "emoji": [
+    "🦆"
+   ],
+   "title": "Vịt Con Đi Đâu Rồi?",
+   "topic": "BÉ TẬP ĐẾM — Vịt Con Đi Đâu Rồi?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
   }
  ],
  "series": {
   "kham": 1,
-  "ky": 3
+  "ky": 3,
+  "dem": 1
  }
 }
