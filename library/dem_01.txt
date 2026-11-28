@@ -1,0 +1,212 @@
+// BÉ TẬP ĐẾM — bài 1-8. Cú pháp: xem loader.py. T=Tôm V=Vani; sau chữ cái: . vui ! hào hứng ? ngạc nhiên ~ nghĩ - buồn
+=== dem 01
+title: Vịt Con Đi Đâu Rồi?
+cover: Vịt con mất tích!
+goal: Nhận biết số 1 và số 2, đếm một và hai
+tip: Dùng hai món đồ chơi, cho bé giơ một ngón rồi hai ngón khi đếm.
+desc: Vịt mẹ có hai con mà chỉ thấy một. Tôm và Vani cùng đếm để tìm vịt con.
+age: A
+look: explorer,explorer|magnifier,flower
+tags: #SốMột #SốHai
+# hook|dong_que|🦆||||
+V? Ơ! Vịt con đâu rồi?
+T? Mới nãy có hai chú mà!
+# problem|dong_que|🦆||||
+V. Em chỉ thấy một chú thôi.
+T~ Một chú. Vậy là thiếu một chú.
+V! Anh ơi, chú kia kìa!
+# explore|dong_que|🦆 🦆|1|c|
+T! Chú nấp sau bụi cỏ. Mình đếm nhé!
+V! Một chú vịt. Hai chú vịt!
+T. Một chú, thêm một chú nữa là hai.
+# answer|dong_que|🦆 🦆|2||
+V. Hai chú vịt, em giơ hai ngón tay.
+T. Số một có một chú. Số hai có hai chú.
+# interact|dong_que|🦆 🦆 🦆||c|4
+T? Vịt mẹ vừa có thêm một chú. Bây giờ có mấy chú?
+# end|dong_que|🦆 🦆 🦆|3||
+V! Ba chú! Vịt mẹ vui quá!
+=== dem 02
+title: Ba Chú Gà Con Chạy Đua
+cover: Ai về nhất đây?
+goal: Nhận biết số 3, đếm 1-2-3
+tip: Cho bé vỗ tay ba cái cùng nhịp đếm một, hai, ba.
+desc: Gà con chạy đua mà không biết có bao nhiêu bạn. Cả nhà cùng đếm đến ba.
+age: A
+look: sport,sport|flag,balloon
+tags: #SốBa
+# hook|san_choi|🐥 🐥||||
+V? Ơ! Gà con đâu hết rồi?
+T? Cuộc đua sắp bắt đầu mà!
+# problem|san_choi|🐥 🐥||||
+T~ Anh thấy hai chú thôi.
+V. Còn một chú ngủ gật kìa!
+# explore|san_choi|🐥 🐥 🐥|3|c|
+T! Dậy đi nào! Mình đếm nhé.
+V! Một, hai, ba chú gà con!
+T. Chú nào cũng chỉ đếm một lần thôi.
+V. Em vỗ tay ba cái nè!
+# answer|san_choi|🐥 🐥 🐥|3||
+T. Có ba chú. Số ba là một, hai, ba.
+V! Ba chú gà con xuất phát!
+# interact|san_choi|🐥 🐥 🐥||c|4
+T? Nào, các bạn nhỏ, vỗ tay cùng Tôm. Mình vỗ mấy cái?
+# end|san_choi|🐥 🐥 🐥|3||
+V! Ba cái! Một, hai, ba!
+=== dem 03
+title: Bánh Quy Của Ai Nhiều Hơn?
+cover: Bé đếm tất cả bánh
+goal: Đếm 1-3 và hiểu số cuối cùng là tổng số
+tip: Sau khi bé đếm, hỏi lại: có tất cả mấy cái? để bé nói số cuối.
+desc: Hai anh em đếm bánh quy và nhận ra số cuối chính là có tất cả.
+age: A
+look: chef,chef|book,wand
+tags: #ĐếmĐến3
+# hook|bep|🍪 🍪 🍪||||
+V? Ôi! Bánh quy sắp rơi xuống đất!
+T? Ai đỡ lấy, nhanh lên!
+# problem|bep|🍪 🍪 🍪||||
+T. Phù, kịp rồi. Mình đếm xem còn đủ không.
+V~ Mẹ dặn có tất cả mấy cái nhỉ?
+# explore|bep|🍪 🍪 🍪|3|c|
+T! Một. Hai. Ba!
+V! Em chỉ vào từng cái nè. Một, hai, ba!
+T. Số cuối cùng là ba. Vậy có tất cả ba cái.
+# answer|bep|🍪 🍪 🍪|3||
+V. Đếm xong nói số cuối là biết có tất cả.
+T. Đúng rồi, có tất cả ba cái bánh.
+# interact|bep|🍪 🍪||c|4
+T? Vani ăn một cái rồi. Hỏi bé nhé, còn lại mấy cái bánh?
+# end|bep|🍪 🍪|2||
+V! Còn hai cái. Mình chia nhau nhé!
+=== dem 04
+title: Bốn Cái Chân Của Chú Chó
+cover: Chú chó có mấy chân?
+goal: Nhận biết số 4, đếm đến bốn
+tip: Cho bé đếm chân ghế, chân bàn, chân con vật trong nhà.
+desc: Chiếc ghế bị lung lay, hai anh em đếm chân chó và chân ghế để tìm ra bốn.
+age: A
+look: explorer,explorer|magnifier,flower
+tags: #SốBốn
+# hook|phong_khach|🪑||||
+V? Ôi! Cái ghế bị lắc lư!
+T? Sắp ngã đến nơi rồi!
+# problem|phong_khach|🪑||||
+T~ Ghế này thiếu chân hay sao nhỉ?
+V. Mình đi hỏi chú chó nhé.
+# explore|phong_khach|🐶 🐶 🐶 🐶|4|c|
+V! Chân chú chó nè. Một, hai, ba, bốn!
+T! Chú có bốn chân nên đứng rất vững.
+V. Ghế cũng cần bốn chân.
+# answer|phong_khach|🐶 🐶 🐶 🐶|4||
+T. Ghế mới đếm được một, hai, ba chân.
+V! Thêm một chân nữa là bốn. Ghế đứng vững rồi!
+# interact|phong_khach|🐱 🐱 🐱 🐱||c|4
+T? Chú mèo cũng có bốn chân. Bé đếm thử xem nhé!
+# end|phong_khach|🐱 🐱 🐱 🐱|4||
+V! Một, hai, ba, bốn chân!
+=== dem 05
+title: Bàn Tay Có Năm Ngón
+cover: Năm ngón tay xinh!
+goal: Nhận biết số 5, đếm bằng ngón tay
+tip: Cho bé xòe bàn tay, chạm từng ngón và đếm một đến năm.
+desc: Vani tìm năm viên kẹo giấu trong tay. Hai anh em đếm bằng chính bàn tay mình.
+age: A
+look: party,party|balloon,flag
+tags: #SốNăm
+# hook|phong_khach|🍬||||
+V? Kẹo của em đâu mất rồi?
+T? Em nắm chặt trong tay mà!
+# problem|phong_khach|🍬||||
+V~ Em quên mất có mấy cái.
+T. Mình dùng ngón tay đếm nhé!
+# explore|phong_khach|🍬 🍬 🍬 🍬 🍬|5|c|
+T! Ngón cái là một. Ngón trỏ là hai.
+V! Ngón giữa ba. Ngón nhẫn bốn!
+T. Ngón út là năm. Cả bàn tay có năm ngón.
+V! Năm viên kẹo. Vừa đủ năm ngón!
+# answer|phong_khach|🍬 🍬 🍬 🍬 🍬|5||
+T. Một bàn tay có năm ngón. Số năm đó.
+# interact|phong_khach|🍬 🍬 🍬 🍬 🍬||c|4
+V? Bé xòe tay ra. Mình đếm năm ngón cùng nhau nhé!
+# end|phong_khach|🍬 🍬 🍬 🍬 🍬|5||
+T! Một, hai, ba, bốn, năm. Giỏi quá!
+=== dem 06
+title: Đồ Chơi Chạy Mất Rồi
+cover: Đếm đồ chơi giúp Vani
+goal: Đếm đến năm bằng đồ chơi, mỗi món đếm một lần
+tip: Để bé chỉ tay vào từng món đồ chơi khi đếm, không đếm hai lần.
+desc: Đồ chơi vương vãi khắp phòng. Anh em đếm để biết cất đủ vào hộp chưa.
+age: A
+look: default,default|book,balloon
+tags: #ĐếmĐồChơi
+# hook|phong_ngu|🧸 🚗 🪁||||
+T? Ôi chao! Phòng bừa bộn quá!
+V? Đồ chơi chạy khắp nơi!
+# problem|phong_ngu|🧸 🚗 🪁||||
+T~ Phải cất hết vào hộp thôi.
+V. Mình đếm xem có bao nhiêu món nhé.
+# explore|phong_ngu|🧸 🚗 🪁 🎈 🧩|5|c|
+V! Gấu bông là một. Xe hơi là hai.
+T! Diều là ba. Bóng bay là bốn.
+V! Xếp hình là năm!
+T. Mỗi món đếm một lần thôi nhé.
+# answer|phong_ngu|🧸 🚗 🪁 🎈 🧩|5||
+V. Có tất cả năm món đồ chơi!
+T. Cất vào hộp, mỗi lần một món.
+# interact|phong_ngu|🧸 🚗 🪁 🎈 🧩||c|4
+T? Bé giúp Tôm đếm lại nhé. Có mấy món đồ chơi?
+# end|phong_ngu|🧸 🚗 🪁 🎈 🧩|5||
+V! Năm món! Phòng gọn gàng rồi!
+=== dem 07
+title: Hồ Cá Trống Không
+cover: Số không là gì?
+goal: Nhận biết số 0 là không còn gì
+tip: Chơi trò giấu đồ: lấy dần từng món cho đến khi hết và nói không còn món nào.
+desc: Cá trong hồ biến mất dần. Anh em tìm hiểu số không nghĩa là không còn gì.
+age: A
+look: rain,rain|magnifier,umbrella
+tags: #SốKhông
+# hook|vuon|🐟 🐟 🐟||||
+V? Ơ! Cá đang biến mất kìa!
+T? Mới ba chú, bây giờ đâu rồi?
+# problem|vuon|🐟 🐟||||
+T~ Anh thấy hai chú thôi.
+V. Mèo đang ngồi rình kìa!
+# explore|vuon|🐟||c|
+T. Hai chú, rồi một chú.
+V? Một chú cũng bơi đi mất rồi!
+T. Bây giờ không còn chú cá nào nữa.
+# answer|vuon||0||
+V. Không còn chú nào là số không.
+T! Số không giống một cái vòng tròn trống rỗng.
+# interact|vuon||0||4
+T? Có chú cá nào trong hồ không? Bé trả lời bằng một con số nhé!
+# end|vuon|🐟 🐟 🐟|3||
+V! Số không! Ồ, cá về lại rồi, ba chú!
+=== dem 08
+title: Sáu Quả Trứng Của Gà Mẹ
+cover: Gà mẹ đếm trứng
+goal: Nhận biết số 6, đếm sáu
+tip: Cho bé xếp sáu hạt đậu thành hai hàng ba để thấy sáu là ba cộng ba.
+desc: Gà mẹ lo lắng vì không biết có đủ sáu quả trứng. Hai anh em đếm giúp.
+age: B
+look: explorer,explorer|magnifier,flower
+tags: #SốSáu
+# hook|dong_que|🥚 🥚 🥚||||
+V? Ôi! Gà mẹ kêu cục tác khẩn cấp!
+T? Chắc trứng bị mất rồi!
+# problem|dong_que|🥚 🥚 🥚||||
+T~ Gà mẹ nói đẻ sáu quả trứng.
+V. Em thấy ba quả thôi!
+# explore|dong_que|🥚 🥚 🥚 🥚 🥚 🥚|6|c|
+T! Anh tìm thấy thêm ba quả trong ổ rơm!
+V! Một, hai, ba, bốn, năm, sáu!
+T. Ba quả với ba quả là sáu quả.
+# answer|dong_que|🥚 🥚 🥚 🥚 🥚 🥚|6||
+V. Số sáu là năm thêm một nữa.
+T. Gà mẹ đủ sáu quả trứng rồi!
+# interact|dong_que|🥚 🥚 🥚 🥚 🥚||c|4
+V? Một quả nở thành gà con rồi. Còn mấy quả trứng?
+# end|dong_que|🥚 🥚 🥚 🥚 🥚|5||
+T! Còn năm quả! Còn một chú gà con!

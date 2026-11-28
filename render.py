@@ -231,7 +231,7 @@ def frame(script, segs, t, total, nosub=False):
                 bounce = int(10 * abs(math.sin(t * 4 + k))) if seg["kind"] == "line" else 0
                 e = emoji_img(ch, size)
                 img.paste(e, (x0 + c * (size + 16), y0 + r_ * (size + 10) - bounce), e)
-                if sc.get("count_up") and n > 1:  # số đếm nhỏ dưới mỗi vật
+                if sc.get("count_up") and n > 1 and sc.get("numbers", True):  # số đếm nhỏ dưới mỗi vật
                     d.text((x0 + c * (size + 16) + size // 2, y0 + r_ * (size + 10) + size + 2 - bounce),
                            str(k), font=font(34), fill=(90, 50, 30), anchor="mm")
 

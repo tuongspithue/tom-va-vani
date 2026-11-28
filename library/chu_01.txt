@@ -1,0 +1,261 @@
+// BÉ HỌC CHỮ CÁI — bài 1-10 (a o ô ơ c, ôn, ă â e ê)
+=== chu 01
+title: Chữ Gì Trốn Mất Trong Chiếc Áo?
+cover: Chữ a trốn đâu rồi?
+goal: Nhận biết chữ a, âm a, từ có chữ a
+tip: Cho bé tìm chữ a trong tên đồ vật quanh nhà: áo, ba, cá.
+desc: Chữ a trốn mất khỏi bảng tên. Hai anh em tìm lại chữ a cùng áo, ao cá.
+age: A
+look: default,default|book,wand
+tags: #ChữA
+# hook|lop_hoc|👕||||
+V? Ơ! Tên cái áo bị mất một chữ!
+T? Chỉ còn lại chữ ó thôi!
+# problem|lop_hoc|👕||||
+T~ Chữ nào bị mất nhỉ? Mình tìm nhé.
+V. Em nghe thấy tiếng a trong chữ áo.
+# explore|lop_hoc|👕 🐟|a|r|
+T! Á, áo, a. Chữ a đây rồi!
+V! Ao cá, ao có chữ a nữa!
+T. Chữ a tròn tròn, có một cái đuôi nhỏ.
+# answer|lop_hoc|👕|a||
+V. Chữ a, đọc là a. Em đọc to nè: a!
+T. Có chữ a, áo mới đủ tên.
+# interact|lop_hoc|🐟 🍎||r|4
+T? Bé nào nghe ra, ao cá có tiếng a không?
+# end|lop_hoc|👕 🐟|a||
+V! Có tiếng a! Chữ a về nhà rồi!
+=== chu 02
+title: Tôm Nhầm Chữ A Với Chữ O
+cover: A hay o?
+goal: Phân biệt chữ a và chữ o, nhận biết chữ o
+tip: Cho bé viết a và o lên giấy, tô màu cái đuôi nhỏ của chữ a.
+desc: Tôm đọc nhầm chữ a thành chữ o. Vani chỉ ra điểm khác nhau của hai chữ.
+age: A
+look: default,default|book,wand
+tags: #ChữO
+# hook|lop_hoc|🐝||o||
+T? Em ơi, ong có chữ a đúng không?
+V? Không phải đâu anh Tôm ơi!
+# problem|lop_hoc|🐝||||
+V~ Chữ này tròn tròn, nhưng không có đuôi.
+T. Ơ, vậy đây là chữ gì nhỉ?
+# explore|lop_hoc|🐝 🐄|o|r|
+V! Đây là chữ o, tròn như quả bóng.
+T! Ong có chữ o! Bò cũng có chữ o!
+V. Chữ a có thêm cái đuôi nhỏ.
+# answer|lop_hoc|🐝|o||
+T. Chữ o tròn, không có đuôi.
+V. Chữ a tròn và có đuôi. Em nhớ rồi!
+# interact|lop_hoc|🐄||r|4
+V? Bé xem, bò có chữ o hay chữ a?
+# end|lop_hoc|🐝 🐄|o||
+T! Chữ o! Hai chữ nhìn khác nhau rồi!
+=== chu 03
+title: Chữ Ô Đội Mũ Đi Chơi Ô Tô
+cover: Chữ ô có mũ!
+goal: Nhận biết chữ ô (o đội mũ), âm ô
+tip: Vẽ chữ o rồi cho bé đội mũ thành ô, nói âm ô cùng nhau.
+desc: Chữ o muốn đi ô tô nhưng quên đội mũ. Hai anh em giúp chữ o thành chữ ô.
+age: A
+look: explorer,explorer|magnifier,flower
+tags: #ChữÔ
+# hook|dong_que|🚗||||
+V? Xe ô tô không cho chữ o lên!
+T? Vì chữ o chưa đội mũ!
+# problem|dong_que|🚗||ô||
+T~ Phải thêm cái mũ nhọn nhỏ.
+V. Mũ gì ạ? Em chưa thấy.
+# explore|dong_que|🚗 🐌|ô|r|
+T! Chữ o đội mũ là chữ ô.
+V! Ô tô, ô tô! Ốc nữa!
+T. Cả ô tô và ốc đều có chữ ô.
+# answer|dong_que|🚗|ô||
+V. Chữ ô, đọc là ô. Có mũ nhọn ở trên.
+T. Chữ o thì không có mũ.
+# interact|dong_que|🐌||r|4
+T? Bé thử đọc nào: ô tô, ốc. Có tiếng gì giống nhau?
+# end|dong_que|🚗 🐌|ô||
+V! Tiếng ô! Chữ ô lên xe rồi!
+=== chu 04
+title: Chữ Ơ Và Quả Ớt Cay Xè
+cover: Ơ! Chữ ơ có râu!
+goal: Nhận biết chữ ơ (o có râu), âm ơ
+tip: Cho bé vẽ chữ o rồi thêm cái râu nhỏ bên phải để thành ơ.
+desc: Quả ớt cay làm Vani kêu lên ơ ơ! Hai anh em tìm chữ ơ trong từ ớt, bơ, cơm.
+age: A
+look: chef,chef|book,flower
+tags: #ChữƠ
+# hook|bep|🌶️||||
+V? Ơ ơ! Cay quá, cay quá!
+T? Em ăn ớt hả? Uống nước đi!
+# problem|bep|🌶️||||
+T~ Em vừa kêu ơ ơ đó. Nghe nè.
+V. Chữ nào có tiếng ơ nhỉ?
+# explore|bep|🌶️ 🥑 🍚|ơ|r|
+T! Ớt, bơ, cơm. Cả ba đều có tiếng ơ!
+V! Chữ ơ là chữ o có thêm cái râu.
+T. Râu nhỏ nằm ở bên phải chữ o.
+# answer|bep|🌶️|ơ||
+V. Chữ ơ, đọc là ơ. Ơ, ơ, ơ!
+T. Chữ ô có mũ, chữ ơ có râu.
+# interact|bep|🍚||r|4
+V? Bé nghe nhé: cơm. Có tiếng ơ không?
+# end|bep|🌶️ 🥑 🍚|ơ||
+T! Có tiếng ơ! Bé giỏi quá!
+=== chu 05
+title: Cá, Cam Và Chữ C Tròn Tròn
+cover: Chữ c ở đâu?
+goal: Nhận biết chữ c, âm cờ
+tip: Cho bé dùng ngón tay vẽ chữ c lên cát, bột, hoặc lên lưng bố mẹ.
+desc: Giỏ trái cây có nhiều thứ bắt đầu bằng chữ c. Anh em đi tìm giúp bé.
+age: A
+look: chef,chef|book,flower
+tags: #ChữC
+# hook|cho_que|🐟 🍊 🥕||||
+V? Chữ c trốn trong giỏ này rồi!
+T? Mình đi tìm xem nào!
+# problem|cho_que|🐟 🍊 🥕||||
+T~ Chữ c hình tròn thiếu một miếng.
+V. Giống cái bánh bị cắn một góc!
+# explore|cho_que|🐟 🍊 🥕|r|c|
+T! Cá. Cờ, cá. Chữ c đọc là cờ.
+V! Cam. Cờ, cam. Cà rốt. Cờ, cà rốt!
+T. Ba thứ đều bắt đầu bằng chữ c.
+# answer|cho_que|🐟 🍊 🥕|r||
+V. Chữ c, đọc là cờ.
+T. Cờ, cá. Cờ, cam. Cờ, cà rốt.
+# interact|cho_que|🍎 🍊 🥕||r|4
+V? Bé tìm giúp em: cam bắt đầu bằng chữ nào?
+# end|cho_que|🍊|r||
+T! Chữ c! Cờ, cam!
+=== chu 06
+title: Ôn Tập: Bảng Chữ Cái Bị Xáo Trộn
+cover: Xếp lại các chữ!
+goal: Ôn các chữ a, o, ô, ơ, c với âm đọc và từ quen
+tip: Viết năm chữ lên giấy rời, cho bé ghép chữ với hình đồ vật tương ứng.
+desc: Gió thổi bay năm chữ cái khỏi bảng. Anh em ghép lại từng chữ với đồ vật.
+age: B
+look: sport,sport|book,flag
+tags: #ÔnChữCái
+# hook|lop_hoc|💨||||
+V? Gió thổi bay hết chữ rồi!
+T? Bảng trống trơn luôn!
+# problem|lop_hoc|🔤||||
+T~ Có năm chữ: a, o, ô, ơ và cờ.
+V. Mình ghép với đồ vật nhé!
+# explore|lop_hoc|👕 🐝 🚗 🌶️ 🐟|a|r|
+T! Áo, là chữ a. Ong, là chữ o.
+V! Ô tô, là chữ ô. Ớt, là chữ ơ.
+T. Cá, là chữ cờ. Đủ năm chữ rồi!
+# answer|lop_hoc|🔤||||
+V. Chữ ô có mũ. Chữ ơ có râu.
+T. Chữ a có đuôi. Chữ o tròn xoe.
+# interact|lop_hoc|🐝||r|5
+V? Bé nào nhớ, ong bắt đầu bằng chữ gì?
+# end|lop_hoc|🐝|o||
+T! Chữ o! Bảng chữ về đủ rồi!
+=== chu 07
+title: Chữ Ă Đội Mũ Úp Ăn Trăng
+cover: Chữ ă có mũ cong!
+goal: Nhận biết chữ ă (a đội mũ cong), âm á
+tip: Vẽ chữ a rồi thêm cái mũ cong úp lên để thành ă; so với â có mũ nhọn.
+desc: Chữ a đội mũ cong thành chữ ă. Anh em tìm chữ ă trong ăn, trăng, răng.
+age: A
+look: explorer,explorer|magnifier,flower
+tags: #ChữĂ
+# hook|vuon|🌙||||
+V? Mặt trăng mất mũ rồi!
+T? Mũ cong cong như cái bát úp!
+# problem|vuon|🌙||ă||
+T~ Chữ a này có đội mũ không?
+V. Có mũ cong, như cái bát úp!
+# explore|vuon|🌙 🦷 🍚|ă|r|
+T! Trăng, răng, ăn. Cả ba có tiếng á!
+V! Chữ ă là chữ a có mũ cong.
+T. Mũ cong khác mũ nhọn của chữ â.
+# answer|vuon|🌙|ă||
+V. Chữ ă, đọc là á. Á, á, á!
+T. Ăn cơm, đánh răng, ngắm trăng.
+# interact|vuon|🦷||r|4
+V? Bé nghe nhé: răng. Có tiếng á không?
+# end|vuon|🌙 🦷 🍚|ă||
+T! Có tiếng á! Chữ ă vui quá!
+=== chu 08
+title: Ấm Trà, Mây Và Chữ Â Mũ Nhọn
+cover: Mũ nhọn là chữ â
+goal: Nhận biết chữ â (a đội mũ nhọn), âm ớ, phân biệt với ă
+tip: Cho bé giơ tay làm mũ nhọn khi nghe âm ớ, mũ cong khi nghe âm á.
+desc: Ấm trà bốc khói thành mây trên trời. Hai anh em tìm chữ â có mũ nhọn.
+age: B
+look: chef,chef|book,flower
+tags: #ChữÂ
+# hook|bep|🫖||||
+V? Khói bay lên từ ấm trà kìa!
+T? Giống như đám mây trắng!
+# problem|bep|🫖 ☁️||||
+T~ Ấm và mây có chung một chữ.
+V. Chữ gì hả anh?
+# explore|bep|🫖 ☁️ 🌳|â|r|
+T! Ấm, mây, cây. Nghe tiếng ớ nè.
+V! Chữ â là chữ a có mũ nhọn!
+T. Mũ nhọn như mái nhà, khác mũ cong.
+# answer|bep|🫖|â||
+V. Chữ â, đọc là ớ. Ớ, ớ, ớ!
+T. Nhọn là chữ â, cong là chữ ă.
+# interact|bep|☁️||r|4
+T? Bé giơ tay làm mũ nhọn, khi nghe: mây!
+# end|bep|🫖 ☁️ 🌳|â||
+V! Mũ nhọn! Chữ â giỏi quá!
+=== chu 09
+title: Chữ E Và Chiếc Xe Của Em Bé
+cover: Em bé đi xe!
+goal: Nhận biết chữ e, âm e
+tip: Cho bé tìm chữ e trong tên mình, tên người thân hay đồ vật có chữ e.
+desc: Em bé muốn đi xe nhưng quên tên chữ đầu. Hai anh em tìm chữ e trong xe, em, đèn.
+age: A
+look: default,default|book,wand
+tags: #ChữE
+# hook|phong_khach|🚗||||
+V? Em bé khóc oe oe, đòi đi xe!
+T? Em ơi, em bé nói chữ gì thế?
+# problem|phong_khach|👶||||
+V~ Em bé nói e e e.
+T. A, đó là tiếng của chữ e!
+# explore|phong_khach|🚗 👶 💡|e|r|
+T! Xe. Em bé. Đèn. Đều có chữ e.
+V! Chữ e giống cái vòng có một vạch ngang.
+T. Chữ e, đọc là e.
+# answer|phong_khach|🚗|e||
+V. E, e, e! Em đọc cho em bé nghe!
+T. Em bé cười rồi, đi xe thôi.
+# interact|phong_khach|🚗||r|4
+V? Bé nghe: xe. Có tiếng e không?
+# end|phong_khach|🚗 👶|e||
+T! Có tiếng e! Chữ e vui quá!
+=== chu 10
+title: Ếch Con Đội Mũ Là Chữ Ê
+cover: Ếch ộp ộp, chữ ê!
+goal: Nhận biết chữ ê (e đội mũ), âm ê
+tip: Cho bé so sánh e và ê: có mũ nhọn hay không có mũ.
+desc: Ếch con nhảy ra từ bờ ao, đội một chiếc mũ nhọn. Anh em nhận ra chữ ê.
+age: B
+look: rain,rain|umbrella,wand
+tags: #ChữÊ
+# hook|troi_mua|🐸||||
+V? Ộp ộp! Ếch con nhảy ra kìa!
+T? Nó đội mũ nhọn trên đầu!
+# problem|troi_mua|🐸||ê||
+T~ Chữ e mà đội mũ nhọn thì sao?
+V. Em đoán là chữ ê!
+# explore|troi_mua|🐸 🐮 🍐|ê|r|
+T! Ếch. Bê. Lê. Có tiếng ê nè!
+V! Chữ ê là chữ e có mũ nhọn.
+T. Mũ nhọn giống mũ của chữ â và chữ ô.
+# answer|troi_mua|🐸|ê||
+V. Chữ ê, đọc là ê. Ê, ê, ê!
+T. Chữ e không mũ, chữ ê có mũ.
+# interact|troi_mua|🍐||r|4
+V? Bé nghe nhé: lê. Có tiếng ê không?
+# end|troi_mua|🐸 🐮 🍐|ê||
+T! Có tiếng ê! Ếch con nhảy múa rồi!

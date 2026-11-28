@@ -3,6 +3,7 @@ python run.py --topic "..."     → chủ đề tự chọn
 python run.py --demo --fake-tts → chạy thử không cần mạng/khoá"""
 import argparse, datetime, json, os, shutil
 import render, script_gen, series as SR
+from library import loader as LIB
 from characters import OUTFITS, ITEMS
 from scenes import SCENES
 
@@ -50,30 +51,36 @@ def main():
     if a.demo:
         script = fix_looks(json.load(open(os.path.join(HERE, "demo_script.json"))), st["n"])
     else:
-        topics = json.load(open(os.path.join(HERE, "topics.json")))
-        if a.topic: topic, age = a.topic, a.age
-        elif ser == "kham":
-            kt = SR.kham_topics(); t = kt[ns % len(kt)]
-            topic, age = f"{SI['label']} — {t['cat']}: {t['topic']}", t["age"]
+        lib = [] if a.topic else LIB.load(ser)
+        if ns < len(lib):  # kịch bản viết sẵn: dùng trước, hết mới gọi Gemini
+            script = fix_looks(lib[ns], st["n"])
+            script["topic"] = f"{SI['label']} — {script['title']}"
+            print(f"  thư viện: {ser} #{ns + 1}/{len(lib)} — {script['title']}", flush=True)
         else:
-            topic, age, fmt = SR.lesson(ser, ns)
-            topic += f"\nHÌNH THỨC TRÌNH BÀY (bắt buộc theo): {fmt}"
-        recent = [e["title"] for e in st["episodes"]]
-        eps = st["episodes"][-10:]
-        avoid = ("ĐÃ DÙNG GẦN ĐÂY (tránh lặp): mở đầu: " + " | ".join(e.get("opening", "") for e in eps if e.get("opening")) +
-                 "; emoji: " + " ".join(dict.fromkeys(x for e in eps for x in e.get("emoji", []))) +
-                 "; bối cảnh: " + ", ".join(e.get("bg", "") for e in eps[-5:] if e.get("bg")))
-        fb, script = "", None
-        for attempt in range(5):
-            sc = fix_looks(script_gen.generate(topic, age, recent, fb, avoid), st["n"])
-            errs = script_gen.validate(sc)
-            if not errs and not a.fake_tts: errs = script_gen.review(sc)
-            if errs: fb = "LẦN TRƯỚC LỖI, hãy sửa: " + "; ".join(errs); print("  retry:", fb); continue
-            total = render.render(sc, os.path.join(a.out, "tmp.mp4"), mode)
-            if 40 <= total <= 75: script = sc; break
-            fb = f"LẦN TRƯỚC video dài {total:.0f}s, cần 52-65s: " + ("rút gọn" if total > 70 else "thêm lời thoại")
-            print("  retry:", fb)
-        if script is None: raise SystemExit("Không đạt chuẩn sau 5 lần, bỏ qua tập này.")
+            gi = ns - len(lib)  # chỉ số khi dùng Gemini
+            if a.topic: topic, age = a.topic, a.age
+            elif ser == "kham":
+                kt = SR.kham_topics(); t = kt[gi % len(kt)]
+                topic, age = f"{SI['label']} — {t['cat']}: {t['topic']}", t["age"]
+            else:
+                topic, age, fmt = SR.lesson(ser, gi)
+                topic += f"\nHÌNH THỨC TRÌNH BÀY (bắt buộc theo): {fmt}"
+            recent = [e["title"] for e in st["episodes"]]
+            eps = st["episodes"][-10:]
+            avoid = ("ĐÃ DÙNG GẦN ĐÂY (tránh lặp): mở đầu: " + " | ".join(e.get("opening", "") for e in eps if e.get("opening")) +
+                     "; emoji: " + " ".join(dict.fromkeys(x for e in eps for x in e.get("emoji", []))) +
+                     "; bối cảnh: " + ", ".join(e.get("bg", "") for e in eps[-5:] if e.get("bg")))
+            fb, script = "", None
+            for attempt in range(5):
+                sc = fix_looks(script_gen.generate(topic, age, recent, fb, avoid), st["n"])
+                errs = script_gen.validate(sc)
+                if not errs and not a.fake_tts: errs = script_gen.review(sc)
+                if errs: fb = "LẦN TRƯỚC LỖI, hãy sửa: " + "; ".join(errs); print("  retry:", fb); continue
+                total = render.render(sc, os.path.join(a.out, "tmp.mp4"), mode)
+                if 40 <= total <= 75: script = sc; break
+                fb = f"LẦN TRƯỚC video dài {total:.0f}s, cần 52-65s: " + ("rút gọn" if total > 70 else "thêm lời thoại")
+                print("  retry:", fb)
+            if script is None: raise SystemExit("Không đạt chuẩn sau 5 lần, bỏ qua tập này.")
 
     script["series"] = ser
     code = f"TV{st['n'] + 1:03d}"
