@@ -73,7 +73,7 @@ T. Em ngửi thử xem hộp có mùi gì.
 # answer|vuon|🍊 😋||||
 V. Thơm thơm! Em sờ thấy tròn tròn, là quả cam!
 T. Năm giác quan giúp mình biết thế giới.
-# interact|vuon|👁️ 👂 👃 👅 ✋||r|4
+# interact|vuon|👁️ 👂 👃 👅 ✋ 🐦||r|4
 V? Bé dùng gì để nghe tiếng chim hót?
 # end|vuon|👂 🐦|||
 T! Tai! Bé nghe giỏi lắm!

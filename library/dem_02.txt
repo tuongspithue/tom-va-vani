@@ -43,11 +43,11 @@ V~ Thế nhện có mấy chân mới đủ?
 # explore|vuon|🦶 🦶 🦶 🦶 🦶 🦶 🦶 🦶|8|c|
 T! Bên trái bốn chân. Bên phải bốn chân.
 V! Một, hai, ba, bốn. Năm, sáu, bảy, tám!
-T. Bốn cộng bốn là tám. Nhện có tám chân.
+T. Bốn cộng bốn là tám. Vậy là tám chân.
 # answer|vuon|🕷️|8||
 V. Số tám giống hai vòng tròn xếp chồng.
 T. Chọn tám chân, nhện vẽ xong rồi.
-# interact|vuon|🦶 🦶 🦶 🦶 🦶 🦶 🦶 🦶|||4
+# interact|vuon|🕷️|||4
 V? Bé nào đếm thử, nhện có mấy chân?
 # end|vuon|🕷️|8||
 T! Tám chân. Bé đếm giỏi lắm!

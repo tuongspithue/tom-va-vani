@@ -203,7 +203,7 @@ T. Ông sẽ giúp, bóng được cứu an toàn.
 # answer|dong_que|👴 ⚽ 😊||||
 V. Ông nhặt bóng giúp mình rồi.
 T. Gần nước thì phải có người lớn.
-# interact|dong_que|🌊 👴||r|4
+# interact|dong_que|⚽ 🌊 👴||r|4
 T? Bóng rơi xuống ao, bé gọi ai nhỉ?
 # end|dong_que|👴 ⚽|||
 V! Gọi người lớn! Bé an toàn quá!

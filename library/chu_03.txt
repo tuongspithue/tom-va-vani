@@ -125,7 +125,7 @@ V. Móc nhỏ nằm ở trên cao.
 # answer|dong_que|🐢|r||
 T. Chữ r, đọc là rờ. Rờ, rờ, rờ!
 V. Rùa chạy chậm mà đến đích!
-# interact|dong_que|🥬 🍎 🐉||r|4
+# interact|dong_que|🐢 🥬 🍎 🐉||r|4
 T? Bé tìm giúp rùa: cái nào bắt đầu bằng rờ?
 # end|dong_que|🥬 🐉|r||
 V! Rau và rồng! Rờ, rờ!
