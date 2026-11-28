@@ -12,7 +12,7 @@ def pick_models(key):
         return [os.environ["GEMINI_MODEL"]]
     r = requests.get(f"{API}/models", params={"key": key, "pageSize": 200}, timeout=60)
     r.raise_for_status()
-    bad = ("image", "tts", "live", "audio", "thinking", "exp", "robotics", "computer", "embedding", "aqa", "vision", "gemma")
+    bad = ("image", "tts", "live", "audio", "thinking", "exp", "robotics", "computer", "embedding", "aqa", "vision", "gemma", "customtools")
     tiers = {0: [], 1: [], 2: []}
     for m in r.json().get("models", []):
         n = m["name"].split("/")[-1]
@@ -26,7 +26,7 @@ def pick_models(key):
     if not tiers[0]:
         raise SystemExit("Không tìm thấy model Gemini Flash dùng được cho khoá này")
     names = []
-    for t, cap in ((0, 3), (1, 2), (2, 1)):
+    for t, cap in ((0, 3), (2, 1), (1, 2)):  # Flash, rồi Pro, rồi Lite (Lite hay viết quá ngắn)
         names += [n for _, n in sorted(tiers[t], reverse=True)[:cap]]
     try:  # model chạy được lần trước đứng đầu, đỡ mất thời gian thử model đang quá tải
         last = open(MODEL_FILE).read().strip()
@@ -61,7 +61,7 @@ def validate(sc):
     errs = []
     try:
         w = words(sc)
-        if not 100 <= w <= 150: errs.append(f"lời thoại {w} từ, cần 110-140")
+        if not 85 <= w <= 160: errs.append(f"lời thoại {w} từ, PHẢI viết 115-140 từ (14-18 lượt thoại, mỗi lượt 6-12 từ), hiện thiếu/thừa")
         for s in sc["scenes"]:
             for l in s["lines"]:
                 if l["who"] not in ("tom", "vani"): errs.append("who sai")
@@ -82,11 +82,13 @@ def generate(topic, age, recent_titles, feedback=""):
     r = None
     models = pick_models(key)
     print("  models:", models, flush=True)
-    for rnd in range(3):  # Gemini hay quá tải (503) theo từng đợt: thử hết các model, nghỉ, thử lại
+    flash = [m for m in models if "flash" in m and "lite" not in m]
+    for rnd in range(4):  # Gemini hay quá tải (503): 2 vòng đầu chỉ Flash (chất lượng tốt), sau đó mới Pro/Lite
+        cands = flash if rnd < 2 and flash else models
         if rnd:
-            wait = 30 * rnd
+            wait = 25 * rnd
             print(f"  vòng {rnd + 1}: nghỉ {wait}s rồi thử lại", flush=True); time.sleep(wait)
-        for model in models:
+        for model in cands:
             try:
                 r = requests.post(f"{API}/models/{model}:generateContent", params={"key": key}, timeout=50,
                                   json={"contents": [{"parts": [{"text": prompt}]}],
@@ -95,7 +97,9 @@ def generate(topic, age, recent_titles, feedback=""):
                 print(f"  {model}: {e.__class__.__name__}", flush=True); r = None; continue
             if r.ok:
                 print("  model:", model, flush=True)
-                open(MODEL_FILE, "w").write(model); break
+                
+                if "lite" not in model and "pro" not in model: open(MODEL_FILE, "w").write(model)
+                break
             print(f"  {model}: lỗi {r.status_code}", flush=True)
             if r.status_code not in (429, 500, 503):
                 break

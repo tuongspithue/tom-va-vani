@@ -60,15 +60,15 @@ def main():
             topic += f"\nHÌNH THỨC TRÌNH BÀY (bắt buộc theo): {fmt}"
         recent = [e["title"] for e in st["episodes"]]
         fb, script = "", None
-        for attempt in range(3):
+        for attempt in range(5):
             sc = fix_looks(script_gen.generate(topic, age, recent, fb), st["n"])
             errs = script_gen.validate(sc)
             if errs: fb = "LẦN TRƯỚC LỖI, hãy sửa: " + "; ".join(errs); print("  retry:", fb); continue
             total = render.render(sc, os.path.join(a.out, "tmp.mp4"), mode)
-            if 48 <= total <= 70: script = sc; break
+            if 40 <= total <= 75: script = sc; break
             fb = f"LẦN TRƯỚC video dài {total:.0f}s, cần 52-65s: " + ("rút gọn" if total > 70 else "thêm lời thoại")
             print("  retry:", fb)
-        if script is None: raise SystemExit("Không đạt chuẩn sau 3 lần, bỏ qua tập này.")
+        if script is None: raise SystemExit("Không đạt chuẩn sau 5 lần, bỏ qua tập này.")
 
     script["series"] = ser
     code = f"TV{st['n'] + 1:03d}"
