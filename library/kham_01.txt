@@ -18,12 +18,12 @@ V. Mình tìm những thứ màu đỏ nhé!
 V! Quả táo màu đỏ! Quả dâu cũng đỏ!
 T! Xe cứu hỏa nữa. Đều là màu đỏ.
 V. Đỏ giống như trái tim đang yêu.
-# answer|bep|🍎 🍓 🚒 ❤️||||
+# answer|bep|🍎 🍓 🚒 🍌||||
 T. Màu đỏ là màu của táo, dâu và xe cứu hỏa.
 V. Chuối vàng thì màu vàng, không phải đỏ.
 # interact|bep|🍎 🍌 🍓||r|4
 T? Bé chỉ giúp Tôm: quả nào màu đỏ?
-# end|bep|🍎 🍓|||
+# end|bep|🍌 ✨|||
 V! Táo và dâu! Em lau sạch chuối rồi.
 === kham 02
 title: Bàn Tay Tôm Lem Nhem

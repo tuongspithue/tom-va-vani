@@ -22,7 +22,7 @@ T. Một chú, thêm một chú nữa là hai.
 # answer|dong_que|🦆 🦆|2||
 V. Hai chú vịt, em giơ hai ngón tay.
 T. Số một có một chú. Số hai có hai chú.
-# interact|dong_que|🦆 🦆 🦆||c|4
+# interact|dong_que|🦆 🦆 🦆|||4
 T? Vịt mẹ vừa có thêm một chú. Bây giờ có mấy chú?
 # end|dong_que|🦆 🦆 🦆|3||
 V! Ba chú! Vịt mẹ vui quá!
@@ -49,7 +49,7 @@ V. Em vỗ tay ba cái nè!
 # answer|san_choi|🐥 🐥 🐥|3||
 T. Có ba chú. Số ba là một, hai, ba.
 V! Ba chú gà con xuất phát!
-# interact|san_choi|🐥 🐥 🐥||c|4
+# interact|san_choi|🐥 🐥 🐥|||4
 T? Nào, các bạn nhỏ, vỗ tay cùng Tôm. Mình vỗ mấy cái?
 # end|san_choi|🐥 🐥 🐥|3||
 V! Ba cái! Một, hai, ba!
@@ -75,7 +75,7 @@ T. Số cuối cùng là ba. Vậy có tất cả ba cái.
 # answer|bep|🍪 🍪 🍪|3||
 V. Đếm xong nói số cuối là biết có tất cả.
 T. Đúng rồi, có tất cả ba cái bánh.
-# interact|bep|🍪 🍪||c|4
+# interact|bep|🍪 🍪|||4
 T? Vani ăn một cái rồi. Hỏi bé nhé, còn lại mấy cái bánh?
 # end|bep|🍪 🍪|2||
 V! Còn hai cái. Mình chia nhau nhé!
@@ -101,7 +101,7 @@ V. Ghế cũng cần bốn chân.
 # answer|phong_khach|🐶 🐶 🐶 🐶|4||
 T. Ghế mới đếm được một, hai, ba chân.
 V! Thêm một chân nữa là bốn. Ghế đứng vững rồi!
-# interact|phong_khach|🐱 🐱 🐱 🐱||c|4
+# interact|phong_khach|🐱 🐱 🐱 🐱|||4
 T? Chú mèo cũng có bốn chân. Bé đếm thử xem nhé!
 # end|phong_khach|🐱 🐱 🐱 🐱|4||
 V! Một, hai, ba, bốn chân!
@@ -127,7 +127,7 @@ T. Ngón út là năm. Cả bàn tay có năm ngón.
 V! Năm viên kẹo. Vừa đủ năm ngón!
 # answer|phong_khach|🍬 🍬 🍬 🍬 🍬|5||
 T. Một bàn tay có năm ngón. Số năm đó.
-# interact|phong_khach|🍬 🍬 🍬 🍬 🍬||c|4
+# interact|phong_khach|🍬 🍬 🍬 🍬 🍬|||4
 V? Bé xòe tay ra. Mình đếm năm ngón cùng nhau nhé!
 # end|phong_khach|🍬 🍬 🍬 🍬 🍬|5||
 T! Một, hai, ba, bốn, năm. Giỏi quá!
@@ -154,7 +154,7 @@ T. Mỗi món đếm một lần thôi nhé.
 # answer|phong_ngu|🧸 🚗 🪁 🎈 🧩|5||
 V. Có tất cả năm món đồ chơi!
 T. Cất vào hộp, mỗi lần một món.
-# interact|phong_ngu|🧸 🚗 🪁 🎈 🧩||c|4
+# interact|phong_ngu|🧸 🚗 🪁 🎈 🧩|||4
 T? Bé giúp Tôm đếm lại nhé. Có mấy món đồ chơi?
 # end|phong_ngu|🧸 🚗 🪁 🎈 🧩|5||
 V! Năm món! Phòng gọn gàng rồi!
@@ -206,7 +206,7 @@ T. Ba quả với ba quả là sáu quả.
 # answer|dong_que|🥚 🥚 🥚 🥚 🥚 🥚|6||
 V. Số sáu là năm thêm một nữa.
 T. Gà mẹ đủ sáu quả trứng rồi!
-# interact|dong_que|🥚 🥚 🥚 🥚 🥚||c|4
+# interact|dong_que|🥚 🥚 🥚 🥚 🥚|||4
 V? Một quả nở thành gà con rồi. Còn mấy quả trứng?
 # end|dong_que|🥚 🥚 🥚 🥚 🥚|5||
 T! Còn năm quả! Còn một chú gà con!

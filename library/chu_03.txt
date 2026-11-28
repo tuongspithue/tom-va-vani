@@ -252,7 +252,7 @@ V. Chữ q hình gì hả anh?
 T! Quà, quần, quả cam. Có chữ q đi với u!
 V! Chữ q có vòng tròn và cái đuôi ở dưới.
 T. Q và u luôn đi cùng nhau. Q đọc là cu.
-# answer|phong_khach|🎁|q||
+# answer|phong_khach|🎁 🍊|q||
 V. Chữ q, đọc là cu. Cu, cu, cu!
 T. Quà mở ra rồi, có quả cam nữa.
 # interact|phong_khach|🍊 🍎 👖||r|4
@@ -278,7 +278,7 @@ V. Có phải chữ i không anh?
 T! Y tá, yến, yêu. Đều có chữ y!
 V! Chữ y như chữ v có thêm cái đuôi.
 T. Chữ y đọc là i dài, khác chữ i ngắn.
-# answer|phong_khach|💉|y||
+# answer|phong_khach|💉 🐦|y||
 V. Chữ y, đọc là i dài. I, i, i dài!
 T. Chim yến khỏi bệnh rồi, yêu quá.
 # interact|phong_khach|🐦||r|4

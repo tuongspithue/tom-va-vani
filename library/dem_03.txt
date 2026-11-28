@@ -21,7 +21,7 @@ T. Rùa chậm nhất nhưng vẫn về, là thứ ba.
 # answer|san_choi|🥇 🥈 🥉||||
 V. Thứ nhất, thứ hai, thứ ba.
 T. Thứ nhất là đứng đầu hàng nhé.
-# interact|san_choi|🐶 🐰 🐢||c|4
+# interact|san_choi|🐶 🐰 🐢|||4
 V? Bé nào nhớ, chú thỏ về thứ mấy?
 # end|san_choi|🥇 🥈 🥉||||
 T! Thứ hai! Cả ba bạn đều giỏi!
@@ -47,7 +47,7 @@ T. Hai thêm một là ba.
 # answer|vuon|🐝 🐝 🐝|3||
 V. Thêm vào thì được nhiều hơn.
 T. Hai thêm một bằng ba.
-# interact|vuon|🌸 🌸 🌸 🌸||c|4
+# interact|vuon|🌸 🌸 🌸 🌸|||4
 T? Có ba bông hoa, thêm một bông nữa. Có mấy bông?
 # end|vuon|🌸 🌸 🌸 🌸|4||
 V! Bốn bông! Ba thêm một là bốn!
@@ -73,7 +73,7 @@ T. Ba bớt một còn hai.
 # answer|vuon|🐦 🐦|2||
 V. Bớt đi thì còn ít hơn.
 T. Ba bớt một bằng hai.
-# interact|vuon|🐦||c|4
+# interact|vuon|🐦|||4
 V? Hai chú nữa bay đi. Bé đoán xem còn mấy chú?
 # end|vuon|🐦|1||
 T! Còn một chú. Bé đoán đúng rồi!
@@ -99,7 +99,7 @@ T. Đếm theo đôi: hai, bốn, sáu.
 # answer|phong_khach|👟 👟 👟 👟 👟 👟|6||
 V. Đếm theo đôi nhanh hơn đếm từng chiếc.
 T. Ba đôi giày, sáu chiếc.
-# interact|phong_khach|🧦 🧦 🧦 🧦||c|4
+# interact|phong_khach|🧦 🧦 🧦 🧦|||4
 T? Hai đôi tất. Bé đếm theo đôi xem, có mấy chiếc?
 # end|phong_khach|🧦 🧦 🧦 🧦|4||
 V! Hai, bốn. Bốn chiếc tất!
@@ -125,7 +125,7 @@ V. Mười và một, mười và hai.
 # answer|phong_ngu|🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵|13||
 T. Thêm ba là mười ba.
 V. Mười lăm là mười và năm nữa.
-# interact|phong_ngu|🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵||c|4
+# interact|phong_ngu|🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵|||4
 T? Một hộp mười, thêm hai viên. Là số mấy?
 # end|phong_ngu|🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵|12||
 V! Mười hai! Bé đếm giỏi quá!
@@ -146,12 +146,12 @@ T~ Một nhóm mười ngôi sao đây.
 V. Còn nhóm sao kia nữa.
 # explore|phong_ngu|⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐||c|
 T! Mười một, mười hai, mười ba.
-V! Mười bốn, mười lăm, mười sáu!
-T. Mười bảy, mười tám, mười chín.
-# answer|phong_ngu|⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐||||
-V! Hai nhóm mười, là hai mươi!
-T. Hai mươi ngôi sao sáng lấp lánh.
-# interact|phong_ngu|⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐||c|4
+V! Mười bốn, mười lăm!
+T. Mười lăm ngôi sao, còn nhiều nữa kìa.
+# answer|phong_ngu|⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐||c|
+V! Mười sáu, mười bảy, mười tám, mười chín, hai mươi!
+T. Hai nhóm mười là hai mươi ngôi sao.
+# interact|phong_ngu|⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐|||4
 V? Sau số mười chín là số mấy nhỉ?
 # end|phong_ngu|⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐|20||
 T! Hai mươi! Chúc bé ngủ ngon!
@@ -170,14 +170,14 @@ T? Đếm từng viên chắc lâu lắm!
 # problem|phong_khach|🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬||||
 T~ Mình tìm cách đếm nhanh hơn.
 V. Em biết, chia thành nhóm năm!
-# explore|phong_khach|🍬 🍬 🍬 🍬 🍬|5|c|
+# explore|phong_khach|🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬||c|
 T! Một nhóm năm viên.
 V! Nhóm hai là mười viên. Nhóm ba là mười lăm.
 T. Năm, mười, mười lăm. Nhanh quá!
 # answer|phong_khach|🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬||||
 V. Ba nhóm năm là mười lăm viên.
 T. Chia nhóm giúp đếm nhanh và không sót.
-# interact|phong_khach|🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬||c|4
+# interact|phong_khach|🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬|||4
 V? Hai nhóm năm. Là mấy viên kẹo?
 # end|phong_khach|🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬|10||
 T! Mười viên! Chia nhóm là mẹo hay!
@@ -203,7 +203,7 @@ T. Đếm lại một, hai, ba, bốn, năm. Đủ rồi!
 # answer|san_choi|🔢||||
 V. Đếm đúng thứ tự thì biết số nào thiếu.
 T. Số ba nằm giữa số hai và số bốn.
-# interact|san_choi|🔢||c|4
+# interact|san_choi|🔢|||4
 V? Dãy này: một, hai, ba, bốn, sáu. Thiếu số mấy?
 # end|san_choi|🔢||||
 T! Số năm! Con đường thông rồi!
@@ -222,11 +222,11 @@ T? Nhìn thì khó biết lắm!
 # problem|cho_que|🍓 🍓 🍇 🍇 🍇 🍌 🍌 🍌 🍌||||
 T~ Mình phải đếm từng rổ.
 V. Rồi so sánh mấy trái với nhau.
-# explore|cho_que|🍓 🍓|2|c|
+# explore|cho_que|🍓 🍓 🍇 🍇 🍇 🍌 🍌 🍌 🍌||c|
 T! Rổ dâu có hai quả.
 V! Rổ nho có ba chùm. Rổ chuối có bốn quả!
 T. Hai, ba, bốn. Bốn là lớn nhất.
-# answer|cho_que|🍌 🍌 🍌 🍌|4||
+# answer|cho_que|🍓 🍓 🍇 🍇 🍇 🍌 🍌 🍌 🍌|4||
 V. Rổ chuối có nhiều nhất.
 T. Rổ dâu có ít nhất.
 # interact|cho_que|🍓 🍓 🍇 🍇 🍇 🍌 🍌 🍌 🍌|||4
@@ -248,14 +248,14 @@ T? Nghe kỹ xem có mấy tiếng!
 # problem|phong_khach|🚪||||
 V~ Em nhắm mắt lại rồi.
 T. Anh gõ thật chậm, em đếm nhé.
-# explore|phong_khach|🔔||c|
+# explore|phong_khach|🔔 🔔 🔔||c|
 T! Cốc, cốc, cốc.
 V! Một, hai, ba tiếng!
 T. Đúng rồi! Em đếm giỏi lắm.
 # answer|phong_khach|🔔 🔔 🔔|3||
 V. Không nhìn cũng đếm được, bằng tai.
 T. Có thể đếm cả tiếng trống, tiếng chuông.
-# interact|phong_khach|🥁||c|5
+# interact|phong_khach|🥁|||5
 T? Bé nhắm mắt nhé. Cốc, cốc, cốc, cốc. Mấy tiếng?
 # end|phong_khach|🥁 🥁 🥁 🥁|4||
 V! Bốn tiếng! Bé có đôi tai giỏi quá!
@@ -281,7 +281,7 @@ T. Hết kẹo, mỗi bạn được ba viên.
 # answer|phong_khach|🍬 🍬 🍬|3||
 V. Chia đều là hai bạn bằng nhau.
 T. Sáu viên chia hai bạn, mỗi bạn ba viên.
-# interact|phong_khach|🍬 🍬 🍬 🍬||c|4
+# interact|phong_khach|🍬 🍬 🍬 🍬|||4
 V? Bốn viên chia hai bạn, mỗi bạn mấy viên?
 # end|phong_khach|🍬 🍬|2||
 T! Mỗi bạn hai viên! Các bạn vui rồi!
@@ -326,14 +326,14 @@ T? Mình đếm bước chân cho vui nhé!
 # problem|dong_que|👣||||
 T~ Mỗi bước là một số.
 V. Nếu em quên số thì sao?
-# explore|dong_que|👣 👣 👣 👣 👣||c|
+# explore|dong_que|👣 👣 👣 👣 👣 👣 👣 👣 👣 👣||c|
 T! Một, hai, ba, bốn, năm!
 V! Sáu, bảy, tám, chín, mười!
 T. Mười bước! Nhà bà gần rồi!
 # answer|dong_que|👣||||
 V. Vừa đi vừa đếm, em hết mệt.
 T. Bước chân cũng đếm được đó.
-# interact|dong_que|👣 👣 👣||c|4
+# interact|dong_que|👣 👣 👣|||4
 V? Bé nhảy ba cái, đếm cùng em nhé!
 # end|dong_que|🏠 💖||||
 T! Tới nhà bà rồi! Bà ơi, tụi con đây!
@@ -359,7 +359,7 @@ V. Em thấy một viên trên cát!
 # answer|bien|💎 💎 💎 💎 💎 💎 💎 💎 💎 💎|10||
 T. Thêm ba viên, đủ mười viên!
 V! Đếm lại một lần: một đến mười!
-# interact|bien|💎 💎 💎 💎 💎||c|4
+# interact|bien|💎 💎 💎 💎 💎|||4
 T? Nếu còn năm viên, thì thiếu mấy viên mới đủ mười?
 # end|bien|💎 💎 💎 💎 💎 💎 💎 💎 💎 💎|10||
 V! Thiếu năm viên! Bé giỏi như nhà toán học!

@@ -18,7 +18,7 @@ V. Bờ, bóng! Bờ, bờ!
 T! Bóng, bò, bánh. Cùng bắt đầu bằng bờ!
 V! Chữ b có một cái bụng tròn và một cây gậy.
 T. Cây gậy đứng bên trái, bụng nằm bên phải.
-# answer|san_choi|⚽|b||
+# answer|san_choi|⚽ 🐄 🍰|b||
 V. Chữ b, đọc là bờ. Bờ, bờ, bờ!
 T. Bờ, bóng. Bờ, bò. Bờ, bánh.
 # interact|san_choi|🍰 🍎 ⚽||r|4
@@ -44,7 +44,7 @@ V. Âm dờ nghe giống bờ nhưng khác.
 T! Dê, dép, dưa hấu. Cùng bắt đầu bằng dờ!
 V! Chữ d có bụng tròn bên trái, gậy bên phải.
 T. Bụng bên trái là d, bụng bên phải là b.
-# answer|dong_que|🐐|d||
+# answer|dong_que|🐐 🩴 🍉|d||
 V. Chữ d, đọc là dờ. Dờ, dờ, dờ!
 T. Dờ, dê. Dờ, dép. Dờ, dưa hấu.
 # interact|dong_que|🍉 🍎 🐐||r|4
@@ -252,7 +252,7 @@ V. Hờ! Em nói đúng chưa?
 T! Hộp, hoa, hổ. Cùng bắt đầu bằng hờ!
 V! Chữ h có gậy dài và một cái vòm.
 T. Giống một cái ghế có lưng cao.
-# answer|phong_khach|🎁|h||
+# answer|phong_khach|🎁 🌸|h||
 V. Chữ h, đọc là hờ. Hờ, hờ, hờ!
 T. Quà mở ra rồi, có hoa nữa.
 # interact|phong_khach|🌸 🍎 🎁||r|4

@@ -164,6 +164,32 @@ def wrap(text, f, maxw):
     return lines + [cur] if cur else lines
 
 
+_NUM = {"không": 0, "một": 1, "mốt": 1, "hai": 2, "ba": 3, "bốn": 4, "tư": 4, "năm": 5, "lăm": 5, "sáu": 6, "bảy": 7, "tám": 8, "chín": 9, "mười": 10}
+
+
+def reveal_times(segs, si):
+    """Thời điểm mỗi số đếm được đọc trong cảnh si: [(giây, số)] — để emoji hiện đúng lúc nhân vật đếm."""
+    out = []
+    for s in segs:
+        if s["scene"] != si or s["kind"] != "line":
+            continue
+        toks = [w.strip(".,!?:;").lower() for w in s["text"].split()]
+        L = max(1, len(toks))
+        i = 0
+        while i < len(toks):
+            w, val, used = toks[i], None, 1
+            if w == "mười" and i + 1 < len(toks) and toks[i + 1] in ("một", "mốt", "hai", "ba", "bốn", "lăm", "năm", "sáu", "bảy", "tám", "chín"):
+                val, used = 10 + _NUM[toks[i + 1]], 2
+            elif w == "hai" and i + 1 < len(toks) and toks[i + 1] == "mươi":
+                val, used = 20, 2
+            elif w in _NUM and w not in ("tư", "lăm", "mốt"):
+                val = _NUM[w]
+            if val:
+                out.append((s["start"] + (i + used) / L * (s["end"] - s["start"]) * 0.92, val))
+            i += used
+    return out
+
+
 def frame(script, segs, t, total, nosub=False):
     seg = next((s for s in segs if s["start"] <= t < s["end"] + GAP), segs[-1])
     sc = script["scenes"][seg["scene"]]
@@ -213,12 +239,15 @@ def frame(script, segs, t, total, nosub=False):
         if sc.get("count_up"):
             sc_segs = [s for s in segs if s["scene"] == seg["scene"]]
             a, b = sc_segs[0]["start"], sc_segs[-1]["end"]
-            shown = min(n, max(1, int((t - a) / max(0.1, (b - a)) * (n + 1)) + 1)) if t >= a else 1
+            rt = reveal_times(segs, seg["scene"]) if sc.get("numbers", True) else []
+            if rt:  # hiện đúng theo số đang được đọc
+                shown = min(n, max([1] + [k for tt, k in rt if t >= tt]))
+            else:
+                shown = min(n, max(1, int((t - a) / max(0.1, (b - a)) * (n + 1)) + 1)) if t >= a else 1
         size = 200 if n <= 3 else 150 if n <= 6 else 105
-        per_row = 3 if n <= 6 else 5
-        if rw < W:
-            per_row = 3
-            size = min(size, rw // per_row - 14)
+        per_row = 3 if n <= 6 else 5 if n <= 10 else 6 if n <= 12 else 7 if n <= 15 else 8
+        avail = rw if rw < W else 680
+        size = min(size, avail // per_row - 14)
         rows = [props[i:i + per_row] for i in range(0, n, per_row)]
         y0 = 300 - (len(rows) * (size + 10)) // 2 + 20
         k = 0

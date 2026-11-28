@@ -196,7 +196,7 @@ T? Đừng chạy ra! Dừng lại!
 # problem|dong_que|🌊 ⚠️||||
 T~ Ao sâu, mình có thể trượt chân.
 V. Nhưng em muốn lấy bóng cơ.
-# explore|dong_que|🛑 👨 📣||r|
+# explore|dong_que|⚽ 🛑 👴 📣||r|
 T! Đứng xa mép ao, không đi một mình.
 V! Gọi to: ông ơi, bóng rơi xuống ao!
 T. Ông sẽ giúp, bóng được cứu an toàn.

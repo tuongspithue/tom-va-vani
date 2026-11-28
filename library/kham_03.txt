@@ -44,7 +44,7 @@ V. Điện tốn thì tốn tiền của mẹ.
 T! Mình bấm công tắc để tắt đèn.
 V! Ra khỏi phòng nhớ tắt đèn nhé.
 T. Tiết kiệm điện cũng bảo vệ môi trường.
-# answer|phong_khach|🌙 💤 🌳||||
+# answer|phong_khach|💡 🌙 💤 🌳||||
 V. Phòng tối, đèn nghỉ, mình đi chơi thôi.
 T. Ban ngày dùng ánh sáng mặt trời.
 # interact|phong_khach|💡 🔘||r|4

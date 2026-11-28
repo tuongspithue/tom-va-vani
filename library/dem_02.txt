@@ -21,7 +21,7 @@ T? Mới sáu màu. Thiếu mất một màu!
 # answer|troi_mua|🔴 🟠 🟡 🟢 🔵 🟦 🟣|7||
 V! Màu chàm nằm giữa lam và tím nè!
 T. Đủ bảy màu rồi. Cũng như bảy ngày trong tuần.
-# interact|troi_mua|🌈||c|4
+# interact|troi_mua|🌈|||4
 V? Bé nào đếm được bảy ngón tay, giơ lên nào?
 # end|troi_mua|🌈|7||
 T! Một tuần có bảy ngày. Tuyệt quá!
@@ -47,7 +47,7 @@ T. Bốn cộng bốn là tám. Nhện có tám chân.
 # answer|vuon|🕷️|8||
 V. Số tám giống hai vòng tròn xếp chồng.
 T. Chọn tám chân, nhện vẽ xong rồi.
-# interact|vuon|🦶 🦶 🦶 🦶 🦶 🦶 🦶 🦶||c|4
+# interact|vuon|🦶 🦶 🦶 🦶 🦶 🦶 🦶 🦶|||4
 V? Bé nào đếm thử, nhện có mấy chân?
 # end|vuon|🕷️|8||
 T! Tám chân. Bé đếm giỏi lắm!
@@ -73,7 +73,7 @@ V. Số sáu thì bụng ở dưới đó!
 # answer|lop_hoc|🍒 🍒 🍒 🍒 🍒 🍒|6|c|
 T. Xoay ngược số sáu thành số chín.
 V! Hay quá, em nhớ rồi!
-# interact|lop_hoc|🍒 🍒 🍒 🍒 🍒 🍒 🍒 🍒 🍒||c|4
+# interact|lop_hoc|🍒 🍒 🍒 🍒 🍒 🍒 🍒 🍒 🍒|||4
 T? Bé đếm xem có mấy quả anh đào? Chín hay sáu?
 # end|lop_hoc|🍒 🍒 🍒 🍒 🍒 🍒 🍒 🍒 🍒|9||
 V! Chín quả. Bụng ở trên, đuôi xuống!
@@ -92,14 +92,14 @@ V? Em đang giữ bí mật cơ mà!
 # problem|san_choi|🖐️||||
 V. Anh đoán xem em có mấy ngón tay?
 T~ Một bàn có năm ngón... cả hai bàn thì sao?
-# explore|san_choi|🖐️ 🖐️|10|c|
+# explore|san_choi|🖐️ 🖐️|10|r|
 V! Em xòe tay trái. Một, hai, ba, bốn, năm.
 T! Em xòe tay phải. Sáu, bảy, tám, chín, mười!
 V. Năm ngón thêm năm ngón là mười ngón.
 # answer|san_choi|🖐️ 🖐️|10||
 T. Số mười có số một và số không.
 V! Hai bàn tay là mười ngón. Hoan hô!
-# interact|san_choi|🖐️ 🖐️||c|4
+# interact|san_choi|🖐️ 🖐️|||4
 T? Bé xòe hai bàn tay ra. Đếm xem có mấy ngón?
 # end|san_choi|🖐️ 🖐️|10||
 V! Mười ngón! Mình vỗ tay mười cái nhé!
@@ -125,7 +125,7 @@ T. Mười bước. Mình bắt được diều rồi!
 # answer|dong_que|🪁||10||
 V. Đếm thứ tự: không bỏ, không nhảy số.
 T. Từ một đến mười, trôi chảy lắm.
-# interact|dong_que|🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁||c|5
+# interact|dong_que|🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁|||5
 V? Bé đếm cùng em nhé, từ một đến mười!
 # end|dong_que|🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁|10||
 T! Giỏi quá! Diều bay cao mười mét!
@@ -151,7 +151,7 @@ V. Quả nào đếm rồi thì dời đi.
 # answer|cho_que|🍎 🍎 🍎 🍎 🍎|5||
 T. Đúng rồi, có năm quả táo.
 V. Đếm chậm, chỉ từng quả, là đúng.
-# interact|cho_que|🍊 🍊 🍊 🍊||c|4
+# interact|cho_que|🍊 🍊 🍊 🍊|||4
 T? Bé thử đếm mấy quả cam này. Nhớ đếm từng quả nhé!
 # end|cho_que|🍊 🍊 🍊 🍊|4||
 V! Bốn quả cam. Bé đếm đúng rồi!
@@ -171,13 +171,13 @@ T? Chưa chắc đâu, hai đĩa bằng nhau mà!
 T~ Làm sao biết đĩa nào nhiều hơn?
 V. Mình ghép đôi từng cái bánh nhé!
 # explore|bep|🍩 🍩 🍩 🍩 🍩 🍩 🍩||c|
-T! Một bánh anh, một bánh em.
-V! Hết rồi, đĩa anh còn dư ba cái!
-T. Vậy đĩa anh nhiều hơn, đĩa em ít hơn.
+T! Đĩa anh có bảy bánh, đĩa em có bốn bánh.
+V! Ghép đôi từng cặp, hết bốn cặp thì anh còn dư.
+T. Anh dư ba cái, nên đĩa anh nhiều hơn.
 # answer|bep|🍩 🍩 🍩 🍩|4||
 V. Nếu không dư, hai đĩa bằng nhau.
 T. Anh chia bớt ba cái cho em nhé.
-# interact|bep|🍩 🍩 🍩 🍩 🍩 🍩||c|4
+# interact|bep|🍩 🍩 🍩 🍩 🍩 🍩|||4
 V? Bé nhìn xem, đĩa nào nhiều bánh hơn?
 # end|bep|🍩 🍩 🍩 🍩 🍩|5||
 T! Chia xong, hai đĩa bằng nhau rồi!
@@ -203,7 +203,7 @@ T! Mỗi lần giảm một số, tên lửa chuẩn bị bay.
 # answer|phong_khach|🚀|1||
 V. Đếm ngược là năm, bốn, ba, hai, một.
 T. Hết số một thì phóng!
-# interact|phong_khach|🚀||c|5
+# interact|phong_khach|🚀|||5
 T? Bé đếm ngược cùng Tôm nào: năm, bốn...
 # end|phong_khach|🚀 ⭐ ✨||||
 V! Phóng! Tên lửa bay lên trời rồi!
