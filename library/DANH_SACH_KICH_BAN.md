@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 170 bài, đã đăng 4, còn 166.**
+**Tổng: 190 bài, đã đăng 4, còn 186.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 50 bài, đã đăng 0, còn 50
@@ -159,7 +159,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 37 | ⏳ | Bánh Chưng Xanh Ngày Tết | Hiểu một nét văn hóa Tết Việt: bánh chưng, hoa, lì xì | B |
 | 38 | ⏳ | Đèn Lồng Rước Trung Thu | Hiểu nét văn hóa Trung thu: đèn lồng, bánh, mặt trăng | B |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 30 bài, đã đăng 3, còn 27
+## BÉ HỌC KỸ NĂNG (`ky`): 50 bài, đã đăng 3, còn 47
 
 | # | Trạng thái | Tiêu đề | Chủ đề / mục tiêu | Tuổi |
 |---|---|---|---|---|
@@ -193,3 +193,23 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 28 | ⏳ | Nước Không Phải Chỗ Chơi Một Mình | Không chơi gần nước khi không có người lớn | B |
 | 29 | ⏳ | Viên Thuốc Không Phải Kẹo | Không tự ý uống thuốc, chỉ uống khi người lớn đưa | B |
 | 30 | ⏳ | Em Thấy Mệt Rồi, Mẹ Ơi | Biết nói với người lớn khi thấy không khỏe và nghỉ ngơi | B |
+| 31 | ⏳ | Áo Nhăn Nhúm Trong Ngăn Kéo | Biết tự gấp áo: trải phẳng, gập hai tay vào, gập đôi | B |
+| 32 | ⏳ | Sáng Mai Đi Học Mà Cặp Trống Không | Biết tự chuẩn bị cặp sách từ buổi tối, đối chiếu với danh sách | B |
+| 33 | ⏳ | Bọt Xà Phòng Biến Mất Đâu Rồi? | Biết tự tắm gội theo thứ tự: làm ướt, xà phòng, kỳ cọ, xả sạch, lau khô | B |
+| 34 | ⏳ | Tủ Đồ Chơi Mở Ra Là Đổ Ập | Biết giữ tủ đồ gọn: phân loại và cất đúng chỗ, nhìn thấy dễ lấy | B |
+| 35 | ⏳ | Hôm Nay Bà Đón Con, Mẹ Đâu Rồi? | Thích ứng khi đổi người chăm: hiểu mẹ vẫn yêu bé và sẽ quay lại | B |
+| 36 | ⏳ | Bản Tin Cảm Xúc Của Hôm Nay | Nhận biết và gọi tên bốn cảm xúc cơ bản: vui, buồn, giận, sợ | A |
+| 37 | ⏳ | Ghen Tị Đỏ Mặt Vì Cái Diều Mới | Nhận biết cảm xúc ghen tị, nói ra và tìm cách làm bản thân vui | B |
+| 38 | ⏳ | Ngã Ở Sân Trường, Mặt Nóng Bừng | Nhận biết cảm xúc xấu hổ, biết ai cũng có lúc vấp ngã và có thể cười cùng bạn | B |
+| 39 | ⏳ | Bạn Khóc Rồi, Mình Giúp Gì Đây? | Biết đồng cảm khi bạn buồn: hỏi han, ngồi cạnh, ôm hoặc chia sẻ | B |
+| 40 | ⏳ | Hai Người Nói Cùng Một Lúc | Biết chờ lượt khi nói chuyện, không ngắt lời người khác | B |
+| 41 | ⏳ | Em Không Cho Mượn Được, Xin Lỗi Bạn | Biết từ chối lịch sự: nói nhẹ nhàng, nói rõ lý do, đề nghị cách khác | B |
+| 42 | ⏳ | Bạn Rủ Chạy Ra Đường, Em Nói Không | Biết nói không khi bạn rủ làm việc nguy hiểm, rồi rủ bạn việc khác và nói với người lớn | C |
+| 43 | ⏳ | Bạn Trêu Em Là Đồ Chậm Chạp | Biết khi bị trêu chọc làm mình buồn, nói dừng lại và kể với người lớn tin cậy | B |
+| 44 | ⏳ | Biệt Danh Làm Bạn Cười Hay Buồn? | Hiểu lời trêu chọc có thể làm bạn buồn, biết dừng lại và xin lỗi | B |
+| 45 | ⏳ | Hứa Rồi Mà Quên, Phải Làm Sao? | Biết giữ lời hứa, nếu quên thì nói thật và làm ngay hoặc hẹn lại | B |
+| 46 | ⏳ | Thua Rồi Còn Muốn Xóa Ván Cờ | Biết trung thực khi chơi, chấp nhận thua và chúc mừng bạn | C |
+| 47 | ⏳ | Thắng Rồi Có Nên Khoe Mãi? | Biết thắng không kiêu, thua không buồn quá, vui vì được chơi cùng nhau | C |
+| 48 | ⏳ | Trong Bụng Có Quả Bóng Nặng Trĩu | Biết chia sẻ cảm xúc với mẹ bằng lời, không giữ trong lòng | B |
+| 49 | ⏳ | Trằn Trọc Mãi Mà Chưa Ngủ Được | Biết cách thư giãn trước khi ngủ: tắt đèn, hít thở chậm, nghĩ điều vui | B |
+| 50 | ⏳ | Bạn Mới Đứng Một Mình Ở Góc Sân | Biết làm quen bạn mới, chào hỏi, rủ bạn vào nhóm chơi | B |
