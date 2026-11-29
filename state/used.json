@@ -1,5 +1,5 @@
 {
- "n": 20,
+ "n": 21,
  "episodes": [
   {
    "code": "TV001",
@@ -214,11 +214,30 @@
    "topic": "BÉ KHÁM PHÁ — Tiếng Kêu Của Ai Thế Nhỉ?",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-29"
+  },
+  {
+   "code": "TV021",
+   "series": "ky",
+   "opening": "Em buồn đi vệ sinh rồi anh!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🚽",
+    "😖",
+    "🧻",
+    "🚿",
+    "🧼",
+    "✨",
+    "🫧"
+   ],
+   "title": "Nhà Vệ Sinh Không Đáng Sợ",
+   "topic": "BÉ HỌC KỸ NĂNG — Nhà Vệ Sinh Không Đáng Sợ",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-29"
   }
  ],
  "series": {
   "kham": 2,
-  "ky": 3,
+  "ky": 4,
   "dem": 1
  }
 }
