@@ -1,5 +1,5 @@
 """Dựng video 9:16 từ kịch bản JSON: giọng đọc (edge-tts / gTTS / giả lập), nhân vật động, phụ đề, đếm ngược."""
-import asyncio, hashlib, math, os, random, subprocess, wave, struct
+import asyncio, hashlib, math, os, random, re, subprocess, time, wave, struct
 from PIL import Image, ImageDraw, ImageFont
 from characters import draw_char
 import scenes, series as SR
@@ -54,9 +54,16 @@ def _fake(text, out):
                               * (0.5 + 0.5 * math.sin(i / 2200)))) for i in range(int(24000 * n))))
 
 
-async def _edge(text, v, mp3):
+async def _edge(text, v, mp3, plain=False):
     import edge_tts
-    await asyncio.wait_for(edge_tts.Communicate(text, v["voice"], rate=v["rate"], pitch=v["pitch"]).save(mp3), 30)
+    kw = {} if plain else dict(rate=v["rate"], pitch=v["pitch"])
+    await asyncio.wait_for(edge_tts.Communicate(text, v["voice"], **kw).save(mp3), 30)
+
+
+def _clean(text):
+    """Bỏ emoji/ký tự lạ làm edge-tts báo NoAudioReceived; giữ chữ, số và dấu câu thường."""
+    t = re.sub(r"[^\w\s,.!?:;'\-()%]", " ", text)
+    return re.sub(r"\s+", " ", t).strip() or text
 
 
 def tts(who, text, mode):
@@ -69,13 +76,18 @@ def tts(who, text, mode):
     if mode == "fake":
         _fake(text, wav); return wav
     v = VOICES[who]
-    try:
-        if mode != "gtts":
-            asyncio.run(_edge(text, v, mp3))
-            run(["ffmpeg", "-y", "-i", mp3, "-ar", "24000", "-ac", "1", wav])
-            return wav
-    except Exception as e:
-        print(f"  edge-tts lỗi ({e.__class__.__name__}: {e}), chuyển sang gTTS", flush=True)
+    if mode != "gtts":
+        clean = _clean(text)
+        for k, (plain, wait) in enumerate(((False, 0), (False, 2), (True, 3), (True, 6))):  # thử lại, rồi bỏ cao độ/tốc độ, rồi mới gTTS
+            try:
+                time.sleep(wait)
+                asyncio.run(_edge(clean, v, mp3, plain))
+                if os.path.exists(mp3) and os.path.getsize(mp3) > 500:
+                    run(["ffmpeg", "-y", "-i", mp3, "-ar", "24000", "-ac", "1", wav])
+                    return wav
+            except Exception as e:
+                print(f"  edge-tts lần {k + 1} lỗi ({e.__class__.__name__}) với: {clean[:50]!r}", flush=True)
+        print("  edge-tts hỏng cả 4 lần, chuyển sang gTTS", flush=True)
     from gtts import gTTS
     gTTS(text, lang="vi").save(mp3)
     t = v["tempo"]  # đổi cao độ: asetrate tăng + atempo bù lại tốc độ
