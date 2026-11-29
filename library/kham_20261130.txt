@@ -1,0 +1,565 @@
+// Đợt 20 bài kham, bài 42-61: khoa học đời sống và thế giới quanh bé (Cấp 2), bổ sung chỗ còn mỏng.
+=== kham 42
+title: Gió Thổi Mạnh, Cây Sao Không Ngã?
+cover: Bí mật dưới đất
+goal: Biết rễ giữ cho cây đứng vững và hút nước từ đất nuôi cây
+tip: Cùng bé nhổ nhẹ một cây cỏ nhỏ để thấy rễ, rồi trồng lại và tưới nước
+desc: Gió thổi mạnh mà cây vẫn đứng vững. Bí mật nằm ở dưới đất đấy!
+age: B
+field: Thực vật
+look: sport,default|magnifier,flower
+tags: #RễCây #ThựcVật #KhámPháThiênNhiên
+mau: Tranh luận Tôm sai Vani sửa
+# hook|vuon|🌳 💨|||0
+T? Ơ, gió to thế mà cây không ngã!
+V? Sao cây đứng vững được nhỉ?
+# problem|vuon|🌳 🧦|||0
+T~ Chắc dưới đất cây đi tất dày!
+V. Anh Tôm lại nói đùa rồi.
+# explore|dong_que|🌱 🟫|||0
+V. Dưới đất có rễ cây đó anh.
+T! Rễ bám chặt vào đất như bàn tay nắm chặt!
+# explore|dong_que|🌱 💧 🟫|||0
+V. Rễ còn hút nước trong đất nuôi cây.
+T. Thì ra cây uống nước bằng rễ!
+# interact|vuon|🌳 🌱 💧|||4
+T? Bé chỉ xem, cây uống nước bằng bộ phận nào?
+# end|vuon|🌳 🌱 💧|||0
+V. Rễ giữ cho cây đứng vững.
+T! Rễ cũng hút nước cho cây uống.
+
+=== kham 43
+title: Nòng Nọc Biến Thành Ai Đây?
+cover: Chú nòng nọc nhỏ
+goal: Biết nòng nọc có đuôi sống dưới nước, lớn lên mọc chân, rụng đuôi thành ếch
+tip: Cùng bé xem tranh hoặc video nòng nọc lớn lên thành ếch, nói tên từng giai đoạn
+desc: Dưới ao có chú cá nhỏ có đuôi. Nhưng đó không phải là cá đâu!
+age: B
+field: Động vật
+look: rain,pajama|umbrella,flower
+tags: #NòngNọc #VòngĐờiẾch #KhámPháĐộngVật
+mau: Câu chuyện có vần
+# hook|dong_que|🐟 🌊|||0
+V? Ơ, cá con này có đuôi to lạ!
+T? Sao nó không giống cá nào cả?
+# explore|dong_que|🥚 🐸 🌊|||0
+T. Anh biết rồi, đây là nòng nọc.
+V. Nòng nọc sinh ra từ trứng ếch dưới nước.
+# explore|dong_que|🐟 🦵 🐸|||0
+T! Nòng nọc lớn dần thì mọc chân ra.
+V. Rồi cái đuôi rụng đi, thành ếch con!
+# interact|dong_que|🥚 🐟 🐸|||4
+V? Bé chỉ xem, ếch con nhảy trên cạn là con nào?
+# end|dong_que|🥚 🐟 🐸|||0
+T. Trứng nở thành nòng nọc, nòng nọc mọc chân.
+V! Đuôi rụng đi, ếch con nhảy ra!
+
+=== kham 44
+title: Kiến Nhỏ Xíu Thấy Rõ Bằng Gì?
+cover: Chiếc kính lúp
+goal: Biết kính lúp làm vật nhỏ trông to hơn, giúp nhìn rõ chi tiết
+tip: Cho bé dùng kính lúp quan sát lá cây, hạt gạo, vân tay trong nhà
+desc: Con kiến bé xíu, mắt thường khó thấy. Có bảo bối nào giúp nhìn rõ?
+age: B
+field: Khoa học vui
+look: explorer,explorer|magnifier,magnifier
+tags: #KínhLúp #KhoaHọcVui #ThámTửNhí
+mau: Thám tử tìm manh mối
+# hook|lop_hoc|🐜 🔍|||0
+T? Có gì bé tí nằm trên lá thế?
+V? Em nhìn không rõ gì hết!
+# problem|lop_hoc|🍃 🐜|||0
+T~ Là hạt bụi, hay là con vật nhỉ?
+V. Thám tử phải tìm bảo bối thôi!
+# explore|lop_hoc|🔍 🍃|||0
+V! Em có kính lúp đây. Em soi thử nhé!
+T. Ồ, lá cây nhìn to hơn nhiều!
+# answer|lop_hoc|🔍 🐜|||0
+T! Là con kiến, có sáu cái chân nhỏ xíu!
+V. Kính lúp làm vật bé trông to ra.
+# interact|lop_hoc|🔍 🍃 🐜|||4
+V? Bé chỉ xem, đồ nào giúp nhìn rõ vật nhỏ?
+# end|lop_hoc|🔍 🐜|||0
+T. Kính lúp giúp ta nhìn vật nhỏ thật rõ.
+V! Thám tử nhí giải được bí ẩn rồi!
+
+=== kham 45
+title: Hít Vào, Thở Ra Có Gì Lạ?
+cover: Hai lá phổi nhỏ
+goal: Biết phổi giúp ta thở, hít vào ngực phồng lên, thở ra ngực xẹp xuống
+tip: Cho bé đặt tay lên bụng và ngực, hít sâu thở ra từ từ để cảm nhận
+desc: Hít vào thì ngực phồng lên, thở ra thì xẹp xuống. Vì sao nhỉ?
+age: B
+field: Cơ thể
+look: party,sport|balloon,flower
+tags: #HaiLáPhổi #CơThể #KhámPháCơThể
+mau: Leo thang thử thách ba vòng
+# hook|san_choi|🎈 💨|||0
+V? Bóng bay phồng to lên rồi!
+T? Vani làm thế nào vậy?
+# explore|san_choi|🎈 🧍|||0
+V. Em hít một hơi thật sâu rồi thổi vào bóng.
+T. Không khí đi vào hai lá phổi của em đó.
+# explore|san_choi|🧍 ⬆️|||0
+T! Vòng một: hít vào, ngực phồng lên!
+V. Vòng hai: thở ra, ngực xẹp xuống.
+# explore|san_choi|🧍 🎈 💨|||0
+T. Vòng ba: mình thở đều, nhẹ nhàng nhé.
+V. Phổi giúp ta thở cả ngày lẫn đêm.
+# interact|san_choi|🧍 ⬆️ 💨|||5
+T? Bé hít vào, ngực phồng lên hay xẹp xuống?
+# end|san_choi|🧍 💨|||0
+V. Hít vào thì ngực phồng lên.
+T! Thở ra thì ngực xẹp xuống!
+
+=== kham 46
+title: Vì Sao Người Không Mềm Như Bông?
+cover: Bộ xương trong người
+goal: Biết trong cơ thể có xương cứng giữ dáng người và bảo vệ các bộ phận bên trong
+tip: Cho bé sờ xương đầu gối, xương cổ tay, xương sườn của mình và nói tên
+desc: Sờ vào đầu gối thấy cứng cứng. Bên trong người có gì vậy nhỉ?
+age: B
+field: Cơ thể
+look: doctor,default|flag,magnifier
+tags: #BộXương #CơThể #KhámPháCơThể
+mau: Tranh luận Tôm sai Vani sửa
+# hook|phong_ngu|🧸 🧍|||0
+T? Người mình chắc mềm như gấu bông!
+V? Anh sờ đầu gối mình xem!
+# explore|phong_ngu|🦵 🤚|||0
+T~ Ơ, cứng cứng này!
+V. Đó là xương đó anh. Trong người có rất nhiều xương.
+# explore|phong_ngu|💀 🧍|||0
+V. Xương giữ cho người đứng thẳng được.
+T! Xương còn che chở cho tim và não nữa!
+# interact|phong_ngu|🦴 🧸 🦵|||4
+V? Bé sờ đầu gối đi, thấy cứng hay mềm?
+# end|phong_ngu|🦴 💀 🧍|||0
+T. Trong người ta có bộ xương cứng.
+V! Xương giúp người đứng vững và che chở bên trong.
+
+=== kham 47
+title: Đường Biến Đi Đâu Mất Rồi?
+cover: Đường hay cát tan?
+goal: Biết đường tan trong nước còn cát thì không tan
+tip: Cùng bé khuấy đường và cát vào hai cốc nước, đoán trước rồi quan sát kết quả
+desc: Thả đường vào nước thì đường biến mất. Thả cát vào thì sao nhỉ?
+age: B
+field: Khoa học vui
+look: chef,party|wand,balloon
+tags: #HòaTan #ThíNghiệmVui #KhoaHọcVui
+mau: Thí nghiệm dự đoán
+# hook|bep|🥛 🍬|||0
+V? Ơ, đường biến đi đâu rồi?
+T? Em vừa thả vào nước mà!
+# problem|bep|🥛 🍬 🥄|||0
+T~ Anh đoán đường bay mất rồi!
+V. Mình khuấy rồi nếm nước thử xem.
+# explore|bep|🥛 🍬 🥄|||0
+V! Nước ngọt rồi! Đường tan trong nước đó.
+T. Đường không mất, nó hòa vào nước.
+# explore|bep|🥛 🏖️ 🥄|||0
+T? Thử với cát nhé. Anh khuấy mãi!
+V. Cát vẫn nằm dưới đáy cốc, không tan.
+# interact|bep|🥛 🍬 🏖️|||4
+V? Bé đoán xem, đường hay cát tan trong nước?
+# end|bep|🍬 🥛 🏖️|||0
+T. Đường tan trong nước, nước thành ngọt.
+V! Còn cát thì không tan đâu!
+
+=== kham 48
+title: Hạt Mưa Trên Núi Đi Về Đâu?
+cover: Từ núi ra biển
+goal: Biết nước mưa trên núi chảy thành suối, suối thành sông, sông chảy ra biển
+tip: Cùng bé đổ nước lên một tấm ván nghiêng để thấy nước luôn chảy xuống chỗ thấp
+desc: Hạt mưa rơi trên đỉnh núi. Hành trình của nó dài lắm, đi theo nhé!
+age: B
+field: Trái Đất & thời tiết
+look: explorer,rain|flag,umbrella
+tags: #SôngSuốiBiển #TráiĐất #KhámPháThiênNhiên
+mau: Hành trình bốn bước
+# hook|troi_mua|⛰️ 🌧️|||0
+V? Mưa rơi trên núi cao kìa!
+T? Nước mưa ấy rồi sẽ đi đâu nhỉ?
+# explore|dong_que|⛰️ 💧|||0
+T. Bước một: nước chảy từ núi xuống thành suối nhỏ.
+V! Suối róc rách chảy xuống thấp!
+# explore|dong_que|🏞️ 💧|||0
+V. Bước hai: nhiều suối gặp nhau thành dòng sông.
+T. Bước ba: sông uốn lượn chảy qua làng.
+# explore|bien|🌊 🏖️|||0
+T! Bước bốn: sông chảy ra biển rộng.
+V. Nước biển bốc hơi, lại thành mây rồi mưa.
+# interact|bien|⛰️ 🏞️ 🌊|||4
+V? Bé nghĩ xem, nước sông chảy ra đâu?
+# end|bien|⛰️ 🏞️ 🌊|||0
+T. Nước chảy từ núi xuống suối, xuống sông.
+V! Cuối cùng sông chảy ra biển!
+
+=== kham 49
+title: Rừng Xanh Là Nhà Của Ai?
+cover: Chuyến đi vào rừng
+goal: Biết rừng có nhiều cây to, là nhà của nhiều con vật và giúp không khí trong lành
+tip: Cùng bé đi công viên nhiều cây, ngồi yên một phút lắng nghe tiếng chim và gió
+desc: Đi vào rừng xanh, ta gặp những ai? Rừng giúp ích gì cho chúng ta?
+age: B
+field: Trái Đất & thời tiết
+look: explorer,sport|flag,flower
+tags: #RừngXanh #TráiĐất #KhámPháThiênNhiên
+mau: Chuyến đi nhập vai
+# hook|vuon|🌲 🌳 🌲|||0
+T! Chúng mình vào rừng khám phá nhé!
+V? Ở đây có gì thế anh?
+# explore|vuon|🌲 🌳 🐿️|||0
+V. Có rất nhiều cây to cao này!
+T. Nhìn kìa, một chú sóc chạy trên cành!
+# explore|vuon|🐦 🐿️ 🦌|||0
+T! Chim làm tổ trên cây, hươu ăn lá dưới gốc.
+V. Rừng là nhà của nhiều con vật!
+# explore|vuon|🌲 🍃 💨|||0
+V. Cây cho bóng mát, giữ không khí trong lành.
+T. Hít một hơi, thấy mát quá!
+# interact|vuon|🌲 🐦 🐿️|||4
+T? Bé chỉ xem, con vật nào sống trong rừng?
+# end|vuon|🌲 🐿️ 🦌|||0
+V. Rừng xanh là nhà của nhiều con vật.
+T! Rừng còn giúp không khí trong lành!
+
+=== kham 50
+title: Cá Bơi Bằng Gì Mà Nhanh Thế?
+cover: Cá bơi lội
+goal: Biết cá bơi bằng vây và đuôi, thở bằng mang dưới nước
+tip: Cùng bé ngắm cá trong bể, chỉ vây, đuôi và quan sát miệng cá khép mở
+desc: Cá bơi vèo vèo dưới nước, không cần chân. Cá làm thế nào nhỉ?
+age: B
+field: Động vật
+look: party,rain|balloon,umbrella
+tags: #Cá #ĐộngVật #KhámPháĐộngVật
+mau: Bản tin phóng viên
+# hook|bien|🐠 🌊|||0
+V? Cá bơi nhanh thế, không có chân!
+T? Bản tin hôm nay: cá làm sao bơi được?
+# explore|bien|🐠 🐟 🌊|||0
+T. Phóng viên Tôm quan sát thấy cá có vây.
+V. Cá vẫy đuôi và vây để bơi tới trước!
+# explore|bien|🐟 💧|||0
+V! Cá còn có mang ở hai bên đầu.
+T. Mang giúp cá thở được dưới nước đó.
+# interact|bien|🐠 🐟 🐙|||4
+V? Bé chỉ xem, cái đuôi của cá nằm ở đâu?
+# end|bien|🐠 🐟 💧|||0
+T. Cá bơi nhờ vây và đuôi.
+V! Cá thở bằng mang dưới nước!
+
+=== kham 51
+title: Nồi Nước Sôi Bay Đi Đâu?
+cover: Hơi nước bay lên
+goal: Biết nước nóng bốc hơi bay lên, hơi gặp nắp lạnh thành giọt nước, và cần đứng xa nồi nóng
+tip: Cho bé quan sát hơi nước từ ấm hoặc nồi từ xa khi người lớn nấu, bé đứng xa cho an toàn
+desc: Nước trong nồi cứ ít dần, hơi trắng bay lên. Nước biến đi đâu thế?
+age: C
+field: Khoa học vui
+look: chef,default|wand,magnifier
+tags: #HơiNước #KhoaHọcVui #KhámPháKhoaHọc
+mau: Chuyến đi nhập vai
+# hook|bep|🍲 💨|||0
+V? Nước trong nồi sao ít đi rồi?
+T? Nước biến mất đâu rồi nhỉ?
+# explore|bep|🍲 🔥|||0
+T. Đầu bếp Tôm giải thích nhé. Nước nóng lên thì bốc hơi.
+V. Hơi nước bay lên, mình thấy khói trắng.
+# explore|bep|🍲 💧|||0
+V! Hơi gặp nắp vung mát thì thành giọt nước.
+T. Giọt nước lại rơi xuống nồi đó.
+# interact|bep|🍲 🔥 🧑|||5
+V? Bé đứng xa hay lại gần nồi đang nóng?
+# end|bep|🍲 💨 💧|||0
+T. Nước nóng bốc hơi bay lên.
+V! Nồi đang nóng thì bé đứng xa nhé!
+
+=== kham 52
+title: Ai Kêu Ọc Ọc Trong Bụng Thế?
+cover: Bụng đói kêu ọc ọc
+goal: Biết bụng đói kêu ọc ọc vì dạ dày trống và đó là tín hiệu cơ thể cần ăn
+tip: Cùng bé gọi tên các bữa ăn trong ngày và nhắc bé nghe tiếng bụng báo đói
+desc: Có tiếng ọc ọc vang lên. Là ai đang kêu vậy nhỉ?
+age: B
+field: Cơ thể
+look: default,doctor|flower,magnifier
+tags: #BụngĐói #CơThể #KhámPháCơThể
+mau: Hai bé tranh luận rồi cùng thử
+# hook|phong_khach|🐸 🔊|||0
+V? Có tiếng ọc ọc! Ai kêu thế?
+T? Chắc có con ếch trốn trong nhà!
+# problem|phong_khach|🐸 🔍|||0
+V. Em tìm khắp nhà mà chẳng thấy ếch.
+T~ Tiếng kêu phát ra từ bụng anh này!
+# explore|phong_khach|🍚 😋|||0
+V! Anh chưa ăn trưa, bụng anh đói rồi.
+T. Dạ dày trống nên kêu ọc ọc đó.
+# explore|bep|🍚 🍲 🥛|||0
+V. Đó là cách bụng nhắc anh đi ăn.
+T! Ăn xong thì dạ dày no, hết kêu liền.
+# interact|bep|🍚 🍲 🥛|||4
+V? Bé nghe bụng kêu ọc ọc, bé cần làm gì?
+# end|bep|🍚 🍲 😋|||0
+T. Bụng đói thì kêu ọc ọc.
+V! Đó là lúc cơ thể cần ăn.
+
+=== kham 53
+title: Hoa Rụng Rồi, Quả Từ Đâu Ra?
+cover: Từ hoa thành quả
+goal: Biết hoa tàn đi thì kết thành quả nhỏ, quả lớn dần, chín và bên trong có hạt
+tip: Cùng bé theo dõi một cây có hoa, vài tuần sau xem quả nhỏ đã lớn thế nào
+desc: Hoa ổi trắng xinh rụng cánh. Rồi quả ổi từ đâu mà có nhỉ?
+age: B
+field: Thực vật
+look: explorer,party|flower,balloon
+tags: #HoaQuả #ThựcVật #KhámPháThiênNhiên
+mau: Kể chuyện từng bước
+# hook|vuon|🌸 🍃|||0
+V? Hoa ổi rụng hết cánh rồi!
+T? Hoa mất, sao cây còn có quả?
+# explore|vuon|🌸 🌳|||0
+T. Chuyện kể rằng: ong bướm ghé thăm hoa.
+V. Hoa tàn đi, chỗ ấy kết thành quả nhỏ xíu.
+# explore|vuon|🍏 🌳|||0
+V! Quả nhỏ lớn dần, xanh xanh trên cành.
+T. Nắng mưa nuôi quả lớn lên.
+# explore|vuon|🍎 🌰|||0
+T. Quả chín thơm ngọt, bên trong có hạt.
+V! Hạt rơi xuống đất sẽ mọc cây mới!
+# interact|vuon|🌸 🍏 🍎|||4
+V? Bé chỉ xem, cái gì có trước, hoa hay quả?
+# end|vuon|🌸 🍏 🍎|||0
+T. Hoa tàn rồi kết thành quả.
+V! Quả chín có hạt để mọc cây mới!
+
+=== kham 54
+title: Anh Vẽ Kiến Có Mấy Cái Chân?
+cover: Kiến có sáu chân
+goal: Biết kiến là côn trùng có sáu chân, hai râu, sống thành đàn và chăm chỉ tha mồi
+tip: Cùng bé quan sát đàn kiến từ xa, đếm chân bằng tranh vẽ, không chạm vào tổ kiến
+desc: Anh Tôm vẽ con kiến nhưng vẽ sai số chân. Bé giúp Vani sửa nhé!
+age: B
+field: Động vật
+look: sport,explorer|magnifier,flag
+tags: #ConKiến #CônTrùng #KhámPháĐộngVật
+mau: Tôm làm sai Vani sửa
+# hook|lop_hoc|🐜 🖍️|||0
+T! Anh vẽ con kiến có hai chân thôi!
+V? Ơ, thế có đúng không anh?
+# problem|lop_hoc|🐜 🔍|||0
+V. Mình nhìn kỹ kiến thật thử xem.
+T~ Ồ, kiến có nhiều chân hơn anh vẽ!
+# explore|vuon|🐜 🦵|||0
+V! Em đếm nhé: một, hai, ba, bốn, năm, sáu!
+T. Kiến có sáu chân và hai cái râu.
+# explore|vuon|🐜 🍚 🍪|||0
+V. Kiến đi thành hàng, cùng tha mồi về tổ.
+T! Kiến chăm chỉ ghê, mình học theo nhé!
+# interact|vuon|🐜 🦵 🖍️|||4
+V? Bé giúp anh Tôm: kiến có mấy cái chân?
+# end|vuon|🐜 🦵 🍚|||0
+T. Kiến có sáu cái chân.
+V! Kiến sống thành đàn, chăm chỉ tha mồi!
+
+=== kham 55
+title: Khối Nào Lăn Được, Khối Nào Không?
+cover: Thi lăn đồ vật
+goal: Nhận biết hình cầu và hình trụ lăn được, hình hộp vuông thì không lăn
+tip: Cho bé thử lăn quả bóng, lon sữa, hộp bánh trên sàn rồi nói vật nào lăn
+desc: Hôm nay thi lăn vòng vòng. Quả bóng, hộp và lon, ai sẽ lăn xa nhất?
+age: B
+field: Màu sắc & hình
+look: party,sport|balloon,flag
+tags: #HìnhKhối #LănVàTrượt #KhámPháKhoaHọc
+mau: Đố vui ba vòng
+# hook|phong_khach|⚽ 📦 🥫|||0
+T! Thi lăn nào! Ai lăn xa nhất đây?
+V? Em chọn quả bóng, anh chọn gì?
+# explore|phong_khach|⚽ ➡️|||0
+V. Vòng một: quả bóng tròn lăn vù vù!
+T! Quả bóng lăn đi thật xa luôn!
+# explore|phong_khach|📦 ✋|||0
+T. Vòng hai: cái hộp vuông. Anh đẩy mãi mà nó không lăn.
+V. Hộp có góc nhọn nên chỉ trượt thôi.
+# explore|phong_khach|🥫 ➡️|||0
+V! Vòng ba: lon sữa. Em đẩy nhẹ, lon lăn tròn!
+T. Vậy vật tròn thì lăn, vật vuông thì không.
+# interact|phong_khach|⚽ 📦 🥫|||4
+V? Bé đoán xem, quả bóng hay cái hộp lăn được?
+# end|phong_khach|⚽ 🥫 📦|||0
+T. Bóng và lon tròn thì lăn được.
+V! Hộp vuông thì không lăn nhé!
+
+=== kham 56
+title: Đi Chợ Quê Có Gì Vui?
+cover: Sáng nay đi chợ
+goal: Biết chợ là nơi bán nhiều thứ như rau, cá, thịt, trái cây và người mua trả tiền để lấy hàng
+tip: Dẫn bé đi chợ gần nhà, để bé gọi tên một món và đưa tiền cho người bán
+desc: Sáng sớm ở chợ quê đông vui lắm. Cùng Tôm và Vani đi chợ nhé!
+age: B
+field: Thế giới quanh bé
+look: default,default|flower,flag
+tags: #ChợQuê #ThếGiớiQuanhBé #KhámPháCuộcSống
+mau: Đi chợ gọi món
+# hook|cho_que|🛒 🥬 🐟|||0
+V! Mẹ nhờ mình đi chợ mua đồ nè!
+T? Ở chợ có bán những gì nhỉ?
+# explore|cho_que|🥬 🍅 🥕|||0
+T. Quầy rau này, có rau xanh, cà chua, cà rốt.
+V! Cô bán rau cười thật tươi!
+# explore|cho_que|🐟 🥩 🥚|||0
+V. Quầy bên kia bán cá, thịt và trứng.
+T. Mình mua một con cá cho bữa trưa.
+# explore|cho_que|🍎 🍊 💰|||0
+T! Rồi mua thêm táo, cam cho cả nhà.
+V. Mình đưa tiền cho cô bán hàng nhé.
+# interact|cho_que|🥬 🐟 🍎|||4
+V? Bé chỉ xem, mình mua rau ở đâu?
+# end|cho_que|🛒 🥬 🐟 🍎|||0
+T. Chợ bán rau, cá, thịt, trái cây.
+V! Mua đồ thì mình trả tiền cho người bán!
+
+=== kham 57
+title: Căn Nhà Mới Được Xây Thế Nào?
+cover: Xây nhà bốn bước
+goal: Biết các bước xây nhà: đổ móng, xây tường gạch, lợp mái, sơn tường
+tip: Cùng bé xếp nhà bằng khối gỗ hoặc hộp giấy, nói từng bước như chú thợ xây
+desc: Bên kia đường có ngôi nhà đang xây. Nhà được làm thế nào nhỉ?
+age: B
+field: Thế giới quanh bé
+look: sport,sport|flag,brush
+tags: #XâyNhà #ThợXây #KhámPháCuộcSống
+mau: Kể chuyện từng bước
+# hook|san_choi|🏗️ 🏠|||0
+T? Bên kia đường có nhà đang xây kìa!
+V? Làm sao có nhà to thế nhỉ?
+# explore|san_choi|👷 🏗️|||0
+V. Bước một: chú thợ xây đào đất, đổ móng cho chắc.
+T. Có móng chắc thì nhà mới đứng vững.
+# explore|san_choi|🧱 👷|||0
+T! Bước hai: chú xếp từng viên gạch thành tường.
+V. Từng viên một, tường cao dần lên!
+# explore|san_choi|🏠 🎨|||0
+V. Bước ba: lợp mái. Bước bốn: sơn tường thật đẹp.
+T! Thế là có ngôi nhà mới xinh xắn!
+# interact|san_choi|🧱 🏠 🎨|||4
+V? Bé chỉ xem, tường nhà được xây bằng gì?
+# end|san_choi|🧱 🏠 👷|||0
+T. Nhà được xây bằng gạch.
+V! Chú thợ xây làm ra những ngôi nhà!
+
+=== kham 58
+title: Tờ Giấy Này Từ Đâu Mà Ra?
+cover: Bí mật tờ giấy
+goal: Biết giấy được làm từ gỗ cây, nên cần quý giấy
+tip: Cùng bé tìm vật dụng bằng giấy trong nhà, rồi cùng vẽ cả hai mặt tờ giấy
+desc: Tờ giấy trắng mỏng manh. Thám tử nhí sẽ tìm ra giấy từ đâu mà có!
+age: C
+field: Thế giới quanh bé
+look: explorer,explorer|book,magnifier
+tags: #GiấyTừGỗ #ThámTửNhí #KhámPháCuộcSống
+mau: Thám tử tìm manh mối
+# hook|lop_hoc|📄 ✏️|||0
+T? Vani vẽ hết tờ giấy cuối cùng rồi!
+V? Ơ, giấy còn nữa không anh?
+# problem|lop_hoc|📄 🔍|||0
+V. Em tự hỏi giấy ở đâu mà ra.
+T~ Thám tử Tôm đi tìm manh mối nhé!
+# explore|lop_hoc|📄 🔍|||0
+T. Manh mối một: soi kỹ, giấy có những sợi nhỏ xíu.
+V! Sợi ấy lấy từ gỗ cây đó anh.
+# explore|vuon|🌲 🏭 📄|||0
+V. Người ta cắt cây, nghiền gỗ ở nhà máy.
+T. Rồi ép thành những tờ giấy mỏng.
+# interact|lop_hoc|📄 🌲 🏭|||4
+V? Bé đoán xem, giấy làm từ cái gì?
+# end|lop_hoc|📄 🌲 ✏️|||0
+T. Giấy được làm từ gỗ cây.
+V! Mình vẽ cả hai mặt để quý giấy nhé!
+
+=== kham 59
+title: Phở Thơm Nóng Có Những Gì?
+cover: Tô phở quê hương
+goal: Biết phở là món ăn quen thuộc của người Việt, gồm nước dùng, bánh phở, thịt và rau thơm
+tip: Cùng bé gọi tên các nguyên liệu khi cả nhà ăn phở và nhắc bé chờ nguội bớt mới ăn
+desc: Phở là món ngon của người Việt. Trong tô phở có những gì nhỉ?
+age: B
+field: Văn hóa & quê hương
+look: chef,chef|wand,flower
+tags: #Phở #MónViệt #VănHóaViệtNam
+mau: Nhà hàng gọi món
+# hook|bep|🍜 💨|||0
+V! Thơm quá, tô phở nóng hổi này!
+T? Trong tô có gì mà thơm thế?
+# explore|bep|🍜 🍲|||0
+T. Quán phở xin chào! Đầu tiên là nước dùng thơm.
+V. Nước dùng nấu từ xương, hầm thật lâu.
+# explore|bep|🍜 🥩|||0
+V! Rồi đến bánh phở trắng mềm và thịt bò.
+T. Thêm hành lá và rau thơm cho xanh tô.
+# interact|bep|🍜 🥩 🧅|||4
+T? Bé chọn xem, thịt có trong tô phở không?
+# end|bep|🍜 🥩 🧅|||0
+V. Phở là món ngon của người Việt.
+T! Tô phở nóng nên mình chờ nguội bớt nhé!
+
+=== kham 60
+title: Áo Dài Việt Nam Đẹp Thế Nào?
+cover: Hộp quà áo dài
+goal: Biết áo dài là trang phục truyền thống của người Việt, dài tới gần chân, mặc vào dịp lễ Tết
+tip: Cho bé xem ảnh người thân mặc áo dài ngày Tết và cùng nói về màu sắc của áo
+desc: Trong hộp quà bí mật có trang phục của người Việt. Là gì thế nhỉ?
+age: B
+field: Văn hóa & quê hương
+look: party,party|flower,balloon
+tags: #ÁoDài #TrangPhụcViệt #VănHóaViệtNam
+mau: Hộp quà bí mật
+# hook|phong_khach|🎁 ❓|||0
+V? Có hộp quà bí mật này!
+T? Trong hộp có gì nhỉ, mở xem sao!
+# explore|phong_khach|🎁 🌸|||0
+T! Ôi, một chiếc áo dài thướt tha!
+V. Áo dài là trang phục truyền thống của người Việt.
+# explore|phong_khach|🌸 🎀 🧵|||0
+V. Áo dài rất dài, có hai tà bay bay.
+T. Màu áo tươi sáng, thêu hoa thật xinh.
+# explore|phong_khach|🎉 🌸|||0
+T. Mọi người mặc áo dài dịp Tết và lễ hội.
+V! Ai mặc áo dài cũng thật duyên dáng!
+# interact|phong_khach|🎁 🌸 🎀|||4
+V? Bé nhớ xem, áo dài mặc vào dịp nào?
+# end|phong_khach|🎁 🌸 🎉|||0
+T. Áo dài là trang phục của người Việt.
+V! Mình mặc vào ngày Tết và lễ hội!
+
+=== kham 61
+title: Giọt Nước Đi Vòng Quanh Thế Nào?
+cover: Hạt nhỏ đi đâu?
+goal: Thử thách ôn tập: nước đi từ mưa xuống sông ra biển, rồi bốc hơi lên mây
+tip: Cho bé vẽ vòng tuần hoàn của nước: mưa, sông, biển, mây, rồi bé kể lại bằng lời của mình
+desc: Ôn lại hành trình của giọt nước từ mưa đến biển rồi lên mây. Bé nhớ không?
+age: C
+field: Trái Đất & thời tiết
+look: rain,explorer|umbrella,magnifier
+tags: #VòngTuầnHoàn #ÔnTập #KhámPháThiênNhiên
+mau: Đố vui ba vòng
+# hook|troi_mua|🌧️ 💧|||0
+V? Giọt mưa nhỏ rơi mất tiêu rồi!
+T? Nó đã đi đâu, anh em mình tìm nhé!
+# explore|dong_que|🌧️ 🏞️|||0
+T. Vòng một: giọt mưa rơi xuống, chảy thành suối, thành sông.
+V! Sông cuốn giọt nước đi xa.
+# explore|bien|🏞️ 🌊|||0
+V. Vòng hai: sông chảy ra biển rộng.
+T. Giọt nước nằm cùng nước biển.
+# explore|bien|☀️ 💨 ☁️|||0
+T! Vòng ba: nắng làm nước bốc hơi bay lên.
+V. Hơi nước gặp nhau thành mây trên trời.
+# interact|bien|☁️ 🌧️ 🌊|||5
+V? Bé nhớ không, mây sẽ làm gì nữa?
+# end|troi_mua|☁️ 🌧️ 🌊|||0
+T. Mây nặng thì lại rơi thành mưa.
+V! Giọt nước cứ đi vòng quanh như thế!

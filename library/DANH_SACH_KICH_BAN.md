@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 262 bài, đã đăng 10, còn 252.**
+**Tổng: 282 bài, đã đăng 10, còn 272.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 70 bài, đã đăng 2, còn 68
@@ -156,7 +156,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 71 | ⏳ | Nhà Hàng Của Tôm: Một Bát Phở Nóng |  | Nhà hàng gọi món | Nhận biết phụ âm ghép ph (phờ) qua tiếng phở (phờ ơ phơ, hỏi phở) | B |
 | 72 | ⏳ | Mua Bắp Ngô Ở Chợ Quê, Tôm Đọc Sai |  | Tôm làm sai Vani sửa | Nhận biết phụ âm ghép ng (ngờ) qua tiếng ngô (ngờ ô ngô) | C |
 
-## BÉ KHÁM PHÁ (`kham`): 41 bài, đã đăng 3, còn 38
+## BÉ KHÁM PHÁ (`kham`): 61 bài, đã đăng 3, còn 58
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -201,6 +201,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 39 | ⏳ | Cây Để Trong Tối Sao Vàng Lá? | Thực vật | Thí nghiệm dự đoán | Hiểu cây xanh cần ánh sáng mặt trời để lớn khỏe | B |
 | 40 | ⏳ | Quả Táo Rơi Xuống Đâu? | Khoa học vui | Tranh luận Tôm sai Vani sửa | Hiểu rằng mọi vật thả ra đều rơi xuống đất | B |
 | 41 | ⏳ | Sau Cơn Mưa Có Gì Đẹp? | Trái Đất & thời tiết | Bản tin phóng viên | Biết cầu vồng xuất hiện khi vừa mưa vừa có nắng, nhận biết các màu của cầu vồng | B |
+| 42 | ⏳ | Gió Thổi Mạnh, Cây Sao Không Ngã? | Thực vật | Tranh luận Tôm sai Vani sửa | Biết rễ giữ cho cây đứng vững và hút nước từ đất nuôi cây | B |
+| 43 | ⏳ | Nòng Nọc Biến Thành Ai Đây? | Động vật | Câu chuyện có vần | Biết nòng nọc có đuôi sống dưới nước, lớn lên mọc chân, rụng đuôi thành ếch | B |
+| 44 | ⏳ | Kiến Nhỏ Xíu Thấy Rõ Bằng Gì? | Khoa học vui | Thám tử tìm manh mối | Biết kính lúp làm vật nhỏ trông to hơn, giúp nhìn rõ chi tiết | B |
+| 45 | ⏳ | Hít Vào, Thở Ra Có Gì Lạ? | Cơ thể | Leo thang thử thách ba vòng | Biết phổi giúp ta thở, hít vào ngực phồng lên, thở ra ngực xẹp xuống | B |
+| 46 | ⏳ | Vì Sao Người Không Mềm Như Bông? | Cơ thể | Tranh luận Tôm sai Vani sửa | Biết trong cơ thể có xương cứng giữ dáng người và bảo vệ các bộ phận bên trong | B |
+| 47 | ⏳ | Đường Biến Đi Đâu Mất Rồi? | Khoa học vui | Thí nghiệm dự đoán | Biết đường tan trong nước còn cát thì không tan | B |
+| 48 | ⏳ | Hạt Mưa Trên Núi Đi Về Đâu? | Trái Đất & thời tiết | Hành trình bốn bước | Biết nước mưa trên núi chảy thành suối, suối thành sông, sông chảy ra biển | B |
+| 49 | ⏳ | Rừng Xanh Là Nhà Của Ai? | Trái Đất & thời tiết | Chuyến đi nhập vai | Biết rừng có nhiều cây to, là nhà của nhiều con vật và giúp không khí trong lành | B |
+| 50 | ⏳ | Cá Bơi Bằng Gì Mà Nhanh Thế? | Động vật | Bản tin phóng viên | Biết cá bơi bằng vây và đuôi, thở bằng mang dưới nước | B |
+| 51 | ⏳ | Nồi Nước Sôi Bay Đi Đâu? | Khoa học vui | Chuyến đi nhập vai | Biết nước nóng bốc hơi bay lên, hơi gặp nắp lạnh thành giọt nước, và cần đứng xa nồi nóng | C |
+| 52 | ⏳ | Ai Kêu Ọc Ọc Trong Bụng Thế? | Cơ thể | Hai bé tranh luận rồi cùng thử | Biết bụng đói kêu ọc ọc vì dạ dày trống và đó là tín hiệu cơ thể cần ăn | B |
+| 53 | ⏳ | Hoa Rụng Rồi, Quả Từ Đâu Ra? | Thực vật | Kể chuyện từng bước | Biết hoa tàn đi thì kết thành quả nhỏ, quả lớn dần, chín và bên trong có hạt | B |
+| 54 | ⏳ | Anh Vẽ Kiến Có Mấy Cái Chân? | Động vật | Tôm làm sai Vani sửa | Biết kiến là côn trùng có sáu chân, hai râu, sống thành đàn và chăm chỉ tha mồi | B |
+| 55 | ⏳ | Khối Nào Lăn Được, Khối Nào Không? | Màu sắc & hình | Đố vui ba vòng | Nhận biết hình cầu và hình trụ lăn được, hình hộp vuông thì không lăn | B |
+| 56 | ⏳ | Đi Chợ Quê Có Gì Vui? | Thế giới quanh bé | Đi chợ gọi món | Biết chợ là nơi bán nhiều thứ như rau, cá, thịt, trái cây và người mua trả tiền để lấy hàng | B |
+| 57 | ⏳ | Căn Nhà Mới Được Xây Thế Nào? | Thế giới quanh bé | Kể chuyện từng bước | Biết các bước xây nhà: đổ móng, xây tường gạch, lợp mái, sơn tường | B |
+| 58 | ⏳ | Tờ Giấy Này Từ Đâu Mà Ra? | Thế giới quanh bé | Thám tử tìm manh mối | Biết giấy được làm từ gỗ cây, nên cần quý giấy | C |
+| 59 | ⏳ | Phở Thơm Nóng Có Những Gì? | Văn hóa & quê hương | Nhà hàng gọi món | Biết phở là món ăn quen thuộc của người Việt, gồm nước dùng, bánh phở, thịt và rau thơm | B |
+| 60 | ⏳ | Áo Dài Việt Nam Đẹp Thế Nào? | Văn hóa & quê hương | Hộp quà bí mật | Biết áo dài là trang phục truyền thống của người Việt, dài tới gần chân, mặc vào dịp lễ Tết | B |
+| 61 | ⏳ | Giọt Nước Đi Vòng Quanh Thế Nào? | Trái Đất & thời tiết | Đố vui ba vòng | Thử thách ôn tập: nước đi từ mưa xuống sông ra biển, rồi bốc hơi lên mây | C |
 
 ## BÉ HỌC KỸ NĂNG (`ky`): 79 bài, đã đăng 5, còn 74
 
