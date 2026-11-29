@@ -15,7 +15,7 @@ H = {"Authorization": f"Bearer {tok.json()['access_token']}"}
 tags = [h.lstrip("#") for h in (meta.get("hashtags") or [])][:12] + ["Shorts", "thiếu nhi", "Tôm và Vani"]
 desc = (f"{meta.get('description', '')}\n\nGợi ý cho ba mẹ: {meta.get('parent_tip', '')}\n\n"
         + " ".join(meta.get("hashtags") or []) + " #Shorts")
-body = {"snippet": {"title": (f'{meta.get("series_label", "")} | {meta["title"]}'.strip(" |") + " #Shorts")[:100], "description": desc[:4900], "tags": tags,
+body = {"snippet": {"title": (f'{meta.get("series_label", "")}{" · Tập " + str(meta["ep_no"]) if meta.get("ep_no") else ""} | {meta["title"]}'.strip(" |") + " #Shorts")[:100], "description": desc[:4900], "tags": tags,
                     "categoryId": "27", "defaultLanguage": "vi", "defaultAudioLanguage": "vi"},
         "status": {"privacyStatus": env.get("YT_PRIVACY") or "private", "selfDeclaredMadeForKids": False,
                    "embeddable": True, "publicStatsViewable": True}}

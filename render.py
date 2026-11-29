@@ -206,9 +206,10 @@ def frame(script, segs, t, total, nosub=False):
     # nhãn chuyên mục
     si = SR.SERIES.get(script.get("series"))
     if si:
-        f2 = font(27); tw = int(f2.getlength(si["label"])) + 56
+        lab = si["label"] + (f' · Tập {script["ep_no"]}' if script.get("ep_no") else "")
+        f2 = font(27); tw = int(f2.getlength(lab)) + 56
         d.rounded_rectangle([W // 2 - tw // 2, 108, W // 2 + tw // 2, 154], 23, fill=si["color"] + (255,))
-        d.text((W // 2, 131), si["label"], font=f2, fill="white", anchor="mm")
+        d.text((W // 2, 131), lab, font=f2, fill="white", anchor="mm")
 
     # thẻ chữ/số lớn
     big = (sc.get("big") or "").strip()[:5]

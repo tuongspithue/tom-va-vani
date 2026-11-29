@@ -5,6 +5,7 @@ goal: Nhận biết màu đỏ qua đồ vật quen thuộc
 tip: Cùng bé đi quanh nhà tìm ba đồ vật màu đỏ.
 desc: Chuối vàng bỗng hóa màu đỏ! Anh em tìm ra thủ phạm và học nhận biết màu đỏ.
 age: A
+field: Màu sắc & hình
 look: default,default|brush,flower
 tags: #MàuĐỏ
 # hook|bep|🍌||||
@@ -32,6 +33,7 @@ goal: Nhận biết tiếng kêu của mèo, chó, gà
 tip: Giả tiếng kêu con vật cùng bé và cho bé đoán là con gì.
 desc: Có tiếng kêu lạ trong vườn. Hai anh em lắng nghe để đoán đó là con gì.
 age: A
+field: Động vật
 look: explorer,explorer|magnifier,flower
 tags: #TiếngConVật
 # hook|vuon|❓||||
@@ -53,58 +55,58 @@ T? Gâu gâu, gâu gâu! Là con gì nào?
 V! Là chú chó! Gâu gâu!
 
 === kham 03
-title: Mặt Vani Vui Hay Buồn?
-cover: Vani đang cảm thấy gì?
-goal: Nhận biết cảm xúc vui và buồn qua nét mặt
-tip: Cho bé vẽ mặt cười và mặt buồn, nói khi nào thấy vui, khi nào thấy buồn.
-desc: Vani im lặng và cúi mặt. Tôm học cách nhận ra bạn đang buồn và hỏi thăm.
+title: Cây Héo Vì Khát Nước
+cover: Cây khát nước rồi!
+goal: Biết cây cần nước, cơ thể cũng cần uống đủ nước
+tip: Cho bé tự tưới cây và nhắc bé uống nước đều trong ngày.
+desc: Chậu hoa héo rũ vì thiếu nước. Hai anh em tưới nước và nhớ uống nước cho mình.
 age: A
-look: default,default|book,flower
-tags: #CảmXúc
-# hook|phong_khach|🥺||||
-T? Vani, sao em ngồi im thế?
-V- Hu hu, bóng bay của em bay mất rồi.
-# problem|phong_khach|🎈||||
-T~ Em đang buồn. Anh nhìn mặt em biết liền.
-V. Mắt em ướt, miệng em cong xuống.
-# explore|phong_khach|😢 😊||r|
-T! Mặt buồn, miệng cong xuống.
-V! Mặt vui, miệng cười lên.
-T. Bạn buồn thì mình hỏi thăm và ôm bạn.
-# answer|phong_khach|🤗 🎈||||
-V. Anh ôm em, em đỡ buồn rồi.
-T. Anh tặng em bóng bay của anh.
-# interact|phong_khach|😢 😊||r|4
-T? Bé nhìn: mặt nào đang buồn?
-# end|phong_khach|😊 🎈|||
-V! Giờ em vui lại rồi, cảm ơn anh!
+field: Thực vật
+look: explorer,explorer|magnifier,flower
+tags: #UốngNước
+# hook|vuon|🥀||||
+V? Ơ! Bông hoa cúi đầu xuống rồi!
+T? Chắc hoa đang khát nước!
+# problem|vuon|🥀 ☀️||||
+T~ Trời nắng, hoa không có nước.
+V. Cho hoa uống nước đi!
+# explore|vuon|💧 🪴 🌸||r|
+T! Tưới nước nhẹ nhàng nào.
+V! Hoa ngẩng đầu lên rồi, đẹp quá!
+T. Mình cũng cần uống nước đó.
+# answer|vuon|🥤 💧 😋||||
+V. Em khát rồi, em uống nước nè.
+T. Uống nước để cơ thể khỏe và mát.
+# interact|vuon|🌸 💧||r|4
+V? Hoa khát nước thì cần gì nào?
+# end|vuon|🌸 💧|||
+T! Nước! Hoa và bé đều cần nước!
 
 === kham 04
-title: Bóng Nào To, Bóng Nào Nhỏ?
-cover: To hay nhỏ?
-goal: So sánh to – nhỏ bằng hai quả bóng
-tip: Cho bé sắp xếp đồ vật trong nhà từ nhỏ đến to.
-desc: Hai quả bóng nằm cạnh nhau. Anh em so sánh để biết quả nào to, quả nào nhỏ.
+title: Bữa Trưa Của Các Bạn Thú
+cover: Con vật ăn gì?
+goal: Biết mỗi con vật có thức ăn riêng: thỏ ăn cà rốt, mèo ăn cá, bò ăn cỏ
+tip: Khi gặp con vật, hỏi bé đoán xem nó thường ăn gì
+desc: Ai cũng đói bụng. Thế bữa trưa của các bạn thú là món gì nhỉ?
 age: A
-look: sport,sport|flag,balloon
-tags: #ToNhỏ
-# hook|san_choi|⚽ 🏀||||
-V? Quả bóng này chui lọt vào lỗ!
-T? Còn quả này thì không lọt!
-# problem|san_choi|⚽ 🏀||||
-T~ Vì sao thế nhỉ?
-V. Chắc một quả to, một quả nhỏ.
-# explore|san_choi|🏀 ⚽||r|
-T! Đặt cạnh nhau nhé.
-V! Bóng rổ to hơn. Bóng nhỏ là bóng tennis!
-T. Cái to không lọt, cái nhỏ lọt lỗ.
-# answer|san_choi|🐘 🐭||||
-V. Voi thì to, chuột thì nhỏ.
-T. To và nhỏ, so sánh để biết.
-# interact|san_choi|🐘 🐭||r|4
-T? Bé xem, con nào to hơn?
-# end|san_choi|🐘|||
-V! Con voi! Voi to hơn chuột nhiều!
+field: Động vật
+look: chef,default|brush,flower
+tags: #ConVật #ThứcĂn #KhámPháThiênNhiên
+mau: Nhà hàng gọi món
+# hook|bep|🐰 🐱 🐄 🐦|||0
+V! Ôi, ba bạn thú đói bụng quá!
+T. Đầu bếp Tôm sẽ nấu bữa trưa!
+# explore|dong_que|🐰 🥕 🐱 🐟|||0
+T. Thỏ thích ăn cà rốt giòn giòn.
+V. Mèo thích ăn cá thơm ngon! 🐱🐟
+# explore|dong_que|🐱 🐟 🐄 🌿 🐦|||0
+T. Còn bò ăn cỏ xanh mát.
+V! Chim nhỏ thì mổ hạt và sâu!
+# interact|dong_que|🐰 🥕 🐟 🌿|||4
+T? Bé giúp Tôm: thỏ muốn ăn món nào?
+# end|dong_que|🐰 🥕 🐱 🐟|||0
+V! Thỏ ăn cà rốt, mèo ăn cá!
+T. Mỗi bạn thú một món riêng.
 
 === kham 05
 title: Đầu, Vai, Gối, Chân Đi Đâu?
@@ -113,6 +115,7 @@ goal: Gọi tên bộ phận cơ thể: đầu, vai, tay, gối, chân
 tip: Bé chỉ bộ phận cơ thể khi bố mẹ gọi tên, rồi đổi vai.
 desc: Tôm thi gọi tên các bộ phận cơ thể. Vani vừa gọi vừa chỉ cho bé xem.
 age: A
+field: Cơ thể
 look: sport,sport|flag,balloon
 tags: #CơThể
 # hook|san_choi|🕺||||
@@ -134,282 +137,13 @@ V? Bé chỉ vào chân nào! Chân ở đâu?
 T! Bé chỉ đúng rồi! Cùng nhảy nào!
 
 === kham 06
-title: Đồ Chơi Ơi, Về Nhà Thôi!
-cover: Ai cất đồ chơi giúp?
-goal: Cất đồ chơi vào hộp sau khi chơi
-tip: Cùng bé hát bài dọn dẹp và để mỗi món đồ có một chỗ riêng.
-desc: Phòng ngập đồ chơi, ai cũng đi lạc. Anh em đưa từng món về đúng hộp.
-age: A
-look: default,default|book,balloon
-tags: #CấtĐồChơi
-# hook|phong_ngu|🧸 🚗 🧩||||
-V? Ôi! Đồ chơi đi lạc khắp nơi!
-T? Em dẫm vào xe hơi đau quá!
-# problem|phong_ngu|📦||||
-T~ Chơi xong phải cất vào hộp.
-V. Em muốn chơi thêm cơ.
-# explore|phong_ngu|🧸 🚗 🧩 📦||r|
-T! Gấu bông về nhà trước.
-V! Xe hơi về gara. Xếp hình vào hộp.
-T. Mỗi món một chỗ, gọn gàng quá!
-# answer|phong_ngu|📦 ✨||||
-V. Cất đồ chơi gọn thì lần sau tìm thấy ngay.
-T. Phòng sạch, em đi lại không đau chân.
-# interact|phong_ngu|🧸 🚗 📦||r|4
-T? Bé nào nhớ, chơi xong đồ chơi cần làm gì?
-# end|phong_ngu|📦 ✨|||
-V! Cất vào hộp! Em cất xong rồi!
-
-=== kham 07
-title: Bàn Tay Tôm Lem Nhem
-cover: Rửa tay trước khi ăn!
-goal: Rửa tay bằng xà phòng trước khi ăn
-tip: Hát bài rửa tay cùng bé, xoa đủ bàn tay, kẽ ngón và mu bàn tay.
-desc: Tôm chạm vào bánh bằng đôi tay bẩn. Vani chỉ cách rửa tay bằng xà phòng.
-age: A
-look: doctor,doctor|magnifier,flower
-tags: #RửaTay
-# hook|bep|🍪||||
-V? Anh Tôm! Tay anh bẩn quá kìa!
-T? Anh vừa chơi đất mà!
-# problem|bep|🍪 🦠||||
-V~ Tay bẩn thì bánh cũng bẩn theo.
-T. Vậy làm sao cho tay sạch?
-# explore|bep|🧼 🚿 💧||r|
-V! Làm ướt tay, xoa xà phòng nhé.
-T! Xoa lòng bàn tay, kẽ ngón, mu bàn tay.
-V. Xoa đếm đến hai mươi, rồi xả nước.
-# answer|bep|🧼 🫧 🙌||||
-T. Tay sạch bong, thơm nữa.
-V. Rửa tay trước khi ăn để khỏi đau bụng.
-# interact|bep|🧼 🍪||r|4
-T? Bé nào nhớ, rửa tay bằng gì cho sạch?
-# end|bep|🧼 🫧|||
-V! Bằng xà phòng! Giờ ăn bánh thôi!
-
-=== kham 08
-title: Từ Thần Kỳ Của Cô Bán Hàng
-cover: Hai từ thần kỳ!
-goal: Biết nói xin chào, xin lỗi và cảm ơn khi cần
-tip: Khen bé ngay khi bé nói cảm ơn hoặc xin chào, kể cả với người thân.
-desc: Tôm đòi quà mà quên lịch sự. Vani nhắc anh hai từ thần kỳ.
-age: A
-look: chef,chef|book,flower
-tags: #LễPhép
-# hook|cho_que|🍎||||
-T? Cho anh quả táo kia!
-V? Anh Tôm, cô bán hàng buồn rồi!
-# problem|cho_que|🍎 😕||||
-V~ Anh quên nói hai từ thần kỳ.
-T. Hai từ gì hả em?
-# explore|cho_que|🍎 🙏 💖||r|
-V! Xin chào cô ạ. Cô cho cháu quả táo!
-T! Cảm ơn cô ạ!
-V. Cô bán hàng cười tươi rồi.
-# answer|cho_que|🍎 😊||||
-T. Xin chào và cảm ơn làm mọi người vui.
-V. Nói lịch sự thì ai cũng thương.
-# interact|cho_que|🍎||r|4
-T? Khi được cho quà, bé nói gì nào?
-# end|cho_que|🙏 💖|||
-V! Cảm ơn ạ! Bé nói đúng rồi!
-
-=== kham 09
-title: Mặt Trời Đi Ngủ Rồi
-cover: Ngày và đêm
-goal: Hiểu ngày có mặt trời, đêm có mặt trăng và sao
-tip: Cho bé quan sát bầu trời lúc chiều tối và gọi tên mặt trăng, ngôi sao.
-desc: Trời tối dần, Vani sợ. Anh em hiểu ban đêm có trăng sao và mặt trời chỉ đi ngủ.
-age: A
-look: pajama,pajama|wand,book
-tags: #NgàyVàĐêm
-# hook|phong_ngu|🌆||||
-V? Anh ơi! Mặt trời đâu mất rồi?
-T? Trời tối dần, sao thế nhỉ?
-# problem|phong_ngu|🌙||||
-V~ Em hơi sợ trời tối.
-T. Đừng sợ, anh giải thích cho nghe.
-# explore|phong_ngu|☀️ 🌙 ⭐||r|
-T! Ban ngày có mặt trời chiếu sáng.
-V! Ban đêm có mặt trăng và sao.
-T. Mặt trời đi ngủ, chiều mai lại dậy.
-# answer|phong_ngu|🌙 ⭐ 😴||||
-V. Đêm đến, mình cũng đi ngủ nhé.
-T. Ngủ ngon để mai chơi vui.
-# interact|phong_ngu|☀️ 🌙||r|4
-V? Bé nhớ không, ban đêm có gì trên trời?
-# end|phong_ngu|🌙 ⭐ 😴|||
-T! Có trăng và sao! Chúc bé ngủ ngon!
-
-=== kham 10
-title: Đồng Hồ Báo Giờ Đi Ngủ
-cover: Đã đến giờ ngủ rồi!
-goal: Ngủ đúng giờ để cơ thể khỏe, buổi tối thư giãn
-tip: Giữ giờ đi ngủ đều đặn và có nghi thức ngắn: tắm, đọc sách, tắt đèn.
-desc: Đồng hồ kêu reng reng báo giờ ngủ. Anh em cùng làm việc nhẹ nhàng trước khi ngủ.
-age: A
-look: pajama,pajama|wand,book
-tags: #GiờĐiNgủ
-# hook|phong_ngu|⏰||||
-V? Reng reng! Đồng hồ kêu to quá!
-T? Đến giờ đi ngủ rồi!
-# problem|phong_ngu|⏰||||
-V~ Em chưa buồn ngủ đâu.
-T. Mình làm vài việc nhẹ nhàng nhé.
-# explore|phong_ngu|🛁 🪥 📖 💡||r|
-T! Tắm rửa sạch sẽ. Đánh răng thơm.
-V! Đọc một cuốn sách ngắn. Rồi tắt đèn.
-T. Từ từ, mình sẽ buồn ngủ ngay.
-# answer|phong_ngu|🌙 😴 ⭐||||
-V. Ngủ đủ giấc, mai em khỏe để chơi.
-T. Chúc em ngủ ngon!
-# interact|phong_ngu|⏰ 🌙||r|4
-V? Bé nhớ làm gì trước khi đi ngủ?
-# end|phong_ngu|🌙 😴|||
-T! Tắm, đánh răng, đọc sách! Ngủ ngon nhé!
-
-=== kham 11
-title: Cây Héo Vì Khát Nước
-cover: Cây khát nước rồi!
-goal: Biết cây cần nước, cơ thể cũng cần uống đủ nước
-tip: Cho bé tự tưới cây và nhắc bé uống nước đều trong ngày.
-desc: Chậu hoa héo rũ vì thiếu nước. Hai anh em tưới nước và nhớ uống nước cho mình.
-age: A
-look: explorer,explorer|magnifier,flower
-tags: #UốngNước
-# hook|vuon|🥀||||
-V? Ơ! Bông hoa cúi đầu xuống rồi!
-T? Chắc hoa đang khát nước!
-# problem|vuon|🥀 ☀️||||
-T~ Trời nắng, hoa không có nước.
-V. Cho hoa uống nước đi!
-# explore|vuon|💧 🪴 🌸||r|
-T! Tưới nước nhẹ nhàng nào.
-V! Hoa ngẩng đầu lên rồi, đẹp quá!
-T. Mình cũng cần uống nước đó.
-# answer|vuon|🥤 💧 😋||||
-V. Em khát rồi, em uống nước nè.
-T. Uống nước để cơ thể khỏe và mát.
-# interact|vuon|🌸 💧||r|4
-V? Hoa khát nước thì cần gì nào?
-# end|vuon|🌸 💧|||
-T! Nước! Hoa và bé đều cần nước!
-
-=== kham 12
-title: Thể Dục Buổi Sáng Cùng Tôm Và Vani
-cover: Vươn vai, nhảy lên!
-goal: Tập thể dục buổi sáng để cơ thể khỏe, tinh thần vui
-tip: Cả nhà tập vài động tác nhẹ buổi sáng: vươn vai, nhảy, xoay người.
-desc: Buổi sáng Vani còn ngái ngủ. Tôm rủ em tập thể dục để tỉnh táo cả ngày.
-age: A
-look: sport,sport|flag,balloon
-tags: #ThểDục
-# hook|vuon|😴||||
-T? Vani ơi! Dậy tập thể dục thôi!
-V? Em còn buồn ngủ lắm!
-# problem|vuon|☀️||||
-T~ Nắng lên rồi, trời đẹp quá.
-V. Tập có mệt không anh?
-# explore|vuon|🙆 🤸 🏃||r|
-T! Vươn vai thật cao, một, hai!
-V! Nhảy lên, một, hai, ba!
-T. Xoay người, chạy tại chỗ nữa nhé.
-# answer|vuon|💪 😄 ☀️||||
-V. Em hết buồn ngủ rồi, thấy khỏe ghê!
-T. Tập mỗi sáng thì cơ thể dẻo dai.
-# interact|vuon|🙆 🤸||r|4
-T? Bé nào tập cùng Tôm? Nhảy ba cái nào!
-# end|vuon|💪 😄|||
-V! Một, hai, ba! Bé khỏe quá!
-
-=== kham 13
-title: Hình Tròn, Hình Vuông Và Tam Giác
-cover: Hình nào lăn được?
-goal: Nhận biết hình tròn, hình vuông, hình tam giác
-tip: Cho bé tìm đồ vật hình tròn (đĩa), vuông (khăn), tam giác (mái nhà).
-desc: Xe đẩy hình vuông không lăn được. Anh em khám phá ba hình cơ bản.
-age: B
-look: default,default|brush,book
-tags: #HìnhHọc
-# hook|san_choi|🟦||||
-V? Anh ơi! Bánh xe hình vuông không lăn!
-T? Đẩy mãi mà xe vẫn đứng yên!
-# problem|san_choi|🟦 ⚪||||
-T~ Chắc bánh xe phải có hình khác.
-V. Hình gì lăn được nhỉ?
-# explore|san_choi|⚪ 🟦 🔺||r|
-T! Hình tròn lăn được, như quả bóng.
-V! Hình vuông có bốn cạnh bằng nhau.
-T. Hình tam giác có ba cạnh, như mái nhà.
-# answer|san_choi|⚪ 🟦 🔺||||
-V. Bánh xe nên là hình tròn.
-T. Đổi bánh tròn, xe chạy vù vù!
-# interact|san_choi|⚪ 🟦 🔺||r|4
-V? Bé chỉ giúp: hình nào có ba cạnh?
-# end|san_choi|🔺 🏠|||
-T! Hình tam giác! Như mái nhà này!
-
-=== kham 14
-title: Phép Màu Trộn Màu Nước
-cover: Vàng và xanh thành gì?
-goal: Trộn màu vàng với xanh dương thành xanh lá
-tip: Cho bé trộn hai màu nước trong hai cốc nước, nhìn màu thay đổi.
-desc: Cây cỏ trong tranh cần màu xanh lá mà hết sơn. Anh em trộn màu để có màu mới.
-age: B
-look: default,default|brush,brush
-tags: #TrộnMàu
-# hook|phong_khach|🎨||||
-V? Ôi! Hết màu xanh lá rồi!
-T? Cây cỏ trong tranh chưa tô xong!
-# problem|phong_khach|🟡 🔵||||
-T~ Còn màu vàng và màu xanh dương.
-V. Hai màu đó làm sao thành xanh lá?
-# explore|phong_khach|🟡 🔵 🟢||r|
-T! Trộn một chút vàng với một chút xanh dương.
-V! Ôi, màu xanh lá hiện ra rồi!
-T. Phép màu của hai màu trộn lại.
-# answer|phong_khach|🟡 🔵 🟢||||
-V. Vàng với xanh dương thành xanh lá.
-T. Giờ tô cỏ và lá cây thôi.
-# interact|phong_khach|🟡 🔵||r|4
-V? Bé đoán xem, vàng trộn xanh dương ra màu gì?
-# end|phong_khach|🟢 🌳 🌿|||
-T! Màu xanh lá! Cây cỏ xanh tươi rồi!
-
-=== kham 15
-title: Năm Cánh Cửa Bí Mật Của Cơ Thể
-cover: Mắt, tai, mũi, lưỡi, tay
-goal: Biết năm giác quan: nhìn, nghe, ngửi, nếm, sờ
-tip: Chơi trò bịt mắt đoán đồ vật bằng sờ, ngửi hoặc nghe.
-desc: Anh em chơi trò đoán đồ vật khi nhắm mắt, tìm ra năm giác quan.
-age: B
-look: explorer,explorer|magnifier,flower
-tags: #NămGiácQuan
-# hook|vuon|🎁||||
-V? Hộp bí mật có gì bên trong thế?
-T? Em nhắm mắt, đoán thử xem!
-# problem|vuon|🎁||||
-V~ Nhắm mắt thì làm sao biết?
-T. Mình còn bốn cánh cửa khác!
-# explore|vuon|👁️ 👂 👃 👅 ✋||r|
-T! Mắt để nhìn. Tai để nghe.
-V! Mũi để ngửi. Lưỡi để nếm. Tay để sờ!
-T. Em ngửi thử xem hộp có mùi gì.
-# answer|vuon|🍊 😋||||
-V. Thơm thơm! Em sờ thấy tròn tròn, là quả cam!
-T. Năm giác quan giúp mình biết thế giới.
-# interact|vuon|👁️ 👂 👃 👅 ✋ 🐦||r|4
-V? Bé dùng gì để nghe tiếng chim hót?
-# end|vuon|👂 🐦|||
-T! Tai! Bé nghe giỏi lắm!
-
-=== kham 16
 title: Nóng Hay Lạnh? Chạm Vào Là Biết
 cover: Cẩn thận, nóng lắm!
 goal: Phân biệt nóng – lạnh, tránh vật nóng
 tip: Cho bé chạm cốc nước ấm, cốc nước mát để cảm nhận; dặn tránh bếp và ấm nóng.
 desc: Hai anh em phân biệt nóng, lạnh và tránh xa vật nóng như bếp, nồi canh.
 age: B
+field: Khoa học vui
 look: chef,chef|book,flower
 tags: #NóngLạnh
 # hook|bep|♨️||||
@@ -430,40 +164,200 @@ T? Cái nào nóng, cái nào lạnh? Bé chỉ nhé!
 # end|bep|🧊 🍦|||
 V! Đá và kem lạnh! Canh thì nóng!
 
-=== kham 17
-title: Nhà Của Ai Ở Đâu?
-cover: Con vật sống ở đâu?
-goal: Biết nơi sống của con vật: chuồng, ao, tổ, hang
-tip: Cho bé nối tên con vật với nhà của nó trong sách tranh.
-desc: Con vật bị lạc nhà. Anh em đưa từng bạn về đúng nơi ở.
-age: B
-look: explorer,explorer|magnifier,flower
-tags: #ConVật
-# hook|dong_que|🐶 🐟 🐦||||
-V? Ôi! Các bạn thú lạc nhà rồi!
-T? Mình đưa bạn về nhà nhé!
-# problem|dong_que|🏠 🌳 🌊||||
-T~ Mỗi bạn có một nơi ở riêng.
-V. Ai ở đâu hả anh?
-# explore|dong_que|🐶 🏠 🐟 🌊 🐦 🪺||r|
-T! Chó ở trong nhà, trong sân.
-V! Cá sống dưới nước, trong ao.
-T. Chim sống trong tổ trên cây.
-# answer|dong_que|🏠 🌊 🪺||||
-V. Mỗi con vật có một nơi ở thích hợp.
-T. Về đúng nhà, bạn thú rất vui.
-# interact|dong_que|🐟 🌊||r|4
-V? Bé nhớ không, cá sống ở đâu?
-# end|dong_que|🐟 🌊|||
-T! Dưới nước! Cá về nhà rồi!
+=== kham 07
+title: Mặt Trời Đi Ngủ Rồi
+cover: Ngày và đêm
+goal: Hiểu ngày có mặt trời, đêm có mặt trăng và sao
+tip: Cho bé quan sát bầu trời lúc chiều tối và gọi tên mặt trăng, ngôi sao.
+desc: Trời tối dần, Vani sợ. Anh em hiểu ban đêm có trăng sao và mặt trời chỉ đi ngủ.
+age: A
+field: Trái Đất & thời tiết
+look: pajama,pajama|wand,book
+tags: #NgàyVàĐêm
+# hook|phong_ngu|🌆||||
+V? Anh ơi! Mặt trời đâu mất rồi?
+T? Trời tối dần, sao thế nhỉ?
+# problem|phong_ngu|🌙||||
+V~ Em hơi sợ trời tối.
+T. Đừng sợ, anh giải thích cho nghe.
+# explore|phong_ngu|☀️ 🌙 ⭐||r|
+T! Ban ngày có mặt trời chiếu sáng.
+V! Ban đêm có mặt trăng và sao.
+T. Mặt trời đi ngủ, chiều mai lại dậy.
+# answer|phong_ngu|🌙 ⭐ 😴||||
+V. Đêm đến, mình cũng đi ngủ nhé.
+T. Ngủ ngon để mai chơi vui.
+# interact|phong_ngu|☀️ 🌙||r|4
+V? Bé nhớ không, ban đêm có gì trên trời?
+# end|phong_ngu|🌙 ⭐ 😴|||
+T! Có trăng và sao! Chúc bé ngủ ngon!
 
-=== kham 18
+=== kham 08
+title: Bóng Nào To, Bóng Nào Nhỏ?
+cover: To hay nhỏ?
+goal: So sánh to – nhỏ bằng hai quả bóng
+tip: Cho bé sắp xếp đồ vật trong nhà từ nhỏ đến to.
+desc: Hai quả bóng nằm cạnh nhau. Anh em so sánh để biết quả nào to, quả nào nhỏ.
+age: A
+field: Màu sắc & hình
+look: sport,sport|flag,balloon
+tags: #ToNhỏ
+# hook|san_choi|⚽ 🏀||||
+V? Quả bóng này chui lọt vào lỗ!
+T? Còn quả này thì không lọt!
+# problem|san_choi|⚽ 🏀||||
+T~ Vì sao thế nhỉ?
+V. Chắc một quả to, một quả nhỏ.
+# explore|san_choi|🏀 ⚽||r|
+T! Đặt cạnh nhau nhé.
+V! Bóng rổ to hơn. Bóng nhỏ là bóng tennis!
+T. Cái to không lọt, cái nhỏ lọt lỗ.
+# answer|san_choi|🐘 🐭||||
+V. Voi thì to, chuột thì nhỏ.
+T. To và nhỏ, so sánh để biết.
+# interact|san_choi|🐘 🐭||r|4
+T? Bé xem, con nào to hơn?
+# end|san_choi|🐘|||
+V! Con voi! Voi to hơn chuột nhiều!
+
+=== kham 09
+title: Xe Nào Chạy Ở Đâu?
+cover: Phương tiện giao thông
+goal: Nhận biết phương tiện đi trên đường bộ, đường sắt, đường thủy và đường hàng không
+tip: Khi ra đường, cùng bé gọi tên các loại xe và nói xe đó đi ở đâu
+desc: Xe đạp, tàu thủy, máy bay… mỗi loại đi một nơi khác nhau. Cùng tìm hiểu nhé!
+age: A
+field: Thế giới quanh bé
+look: sport,explorer|flag,magnifier
+tags: #PhươngTiện #GiaoThông #KhámPháThếGiới
+mau: Đố vui ba vòng
+# hook|san_choi|🚲 🚌 🚢 ✈️|||0
+V? Có xe nào bay được trên trời không?
+T! Mình đố nhau nào!
+# explore|san_choi|🚲 🚌 🚗|||0
+T. Xe đạp, xe buýt, ô tô chạy trên đường.
+V! Tàu hỏa chạy trên đường ray!
+# explore|bien|🚢 ⛵ ✈️|||0
+V. Tàu thủy đi trên mặt nước.
+T! Máy bay bay trên bầu trời cao.
+# interact|bien|🚲 🚢 ✈️|||4
+T? Bé đoán thuyền đi ở đâu: trên đường hay dưới nước?
+# end|bien|🚢 ✈️ 🚌 🚗|||0
+V. Mỗi xe mỗi đường đi riêng.
+T! Ra đường nhớ đi đúng luật nhé.
+
+=== kham 10
+title: Đàn Và Trống Hát Gì Đây?
+cover: Nhạc cụ vui
+goal: Nhận biết tiếng và hình dáng một số nhạc cụ: trống, đàn, kèn
+tip: Cho bé nghe tiếng từng nhạc cụ và đoán tên, hoặc tự chế nhạc cụ đơn giản từ hộp và chai nhựa
+desc: Có tiếng nhạc vang lên từ xa. Đó là nhạc cụ nào nhỉ?
+age: A
+field: Văn hóa & quê hương
+look: party,party|flag,balloon
+tags: #NhạcCụ #ÂmNhạc #KhámPháÂmNhạc
+mau: Đoán tiếng đố vui
+# hook|lop_hoc|🎵 🎶|||0
+V! Có tiếng gì vui vui kìa anh!
+T? Nhạc cụ nào đang kêu vậy?
+# explore|lop_hoc|🥁|||0
+T. Tùng tùng tùng! Là cái trống.
+V. Trống gõ vang to ơi là vang!
+# explore|lop_hoc|🎸 🎺|||0
+T. Còn đây là đàn, gảy lên nghe ngân nga.
+V! Kèn thổi nghe vang xa lắm!
+# interact|lop_hoc|🥁 🎸 🎺|||4
+T? Bé chỉ nhạc cụ nào kêu tùng tùng nào?
+# end|lop_hoc|🥁 🎸 🎺 🎶|||0
+V. Trống, đàn, kèn cùng hát vui.
+T! Mình cùng chơi nhạc nhé.
+
+=== kham 11
+title: Tiếng Trống To, Tiếng Trống Nhỏ
+cover: Âm thanh to nhỏ
+goal: Phân biệt âm thanh to và nhỏ, biết dùng lực mạnh hay nhẹ tạo ra âm thanh khác nhau
+tip: Cho bé gõ nhẹ và gõ mạnh lên đồ dùng an toàn như hộp nhựa, thìa gỗ, rồi lắng nghe
+desc: Gõ nhẹ nghe thế nào, gõ mạnh nghe thế nào? Cùng chơi trống nhé!
+age: A
+field: Khoa học vui
+look: party,party|flag,balloon
+tags: #ÂmThanh #Trống #KhámPháÂmNhạc
+mau: Bản tin phóng viên
+# hook|lop_hoc|🥁 🔊|||0
+V! Ôi, tiếng gì to quá vậy anh?
+T! Là tiếng trống đó em!
+# explore|lop_hoc|🥁 🔉|||0
+T. Anh gõ thật mạnh, tùng tùng!
+V. Tiếng to quá, Vani bịt tai!
+# explore|lop_hoc|🥁 🔈|||0
+T. Giờ anh gõ nhẹ thôi, tùng tùng.
+V. Nghe êm quá, nhỏ xíu à!
+# interact|lop_hoc|🥁 🔊 🔈|||4
+T? Bé vỗ tay thật to, rồi vỗ thật nhỏ nhé!
+# end|lop_hoc|🥁 🎵|||0
+V! Gõ mạnh thì to, gõ nhẹ thì nhỏ.
+T. Cùng chơi nhạc thôi nào!
+
+=== kham 12
+title: Ông Trăng Và Các Vì Sao
+cover: Đêm có trăng sao
+goal: Nhận biết trăng và sao xuất hiện trên bầu trời đêm
+tip: Tối đến cùng bé nhìn lên trời, chỉ trăng và sao, kể chuyện chú Cuội hoặc hát bài về trăng
+desc: Ban đêm không có mặt trời, nhưng bầu trời vẫn đầy lấp lánh. Có gì ở trên cao?
+age: A
+field: Trái Đất & thời tiết
+look: pajama,pajama|wand,flower
+tags: #MặtTrăng #NgôiSao #KhámPháBầuTrời
+mau: Kể chuyện đêm
+# hook|phong_ngu|🌙 ⭐|||0
+V? Anh ơi, trời tối rồi mà sao sáng quá?
+T? Đó là gì thế nhỉ?
+# explore|phong_ngu|🌙|||0
+T. Trên trời có ông trăng tròn tròn.
+V. Trăng sáng như cái đèn lớn!
+# explore|phong_ngu|⭐ ⭐ ⭐ ⭐|||0
+T. Còn nhiều ngôi sao lấp lánh xung quanh.
+V! Sao nhấp nháy như đang chào mình!
+# interact|phong_ngu|🌙 ⭐ ⭐ ☀️|||4
+T? Bé chỉ ông trăng đâu nào?
+# end|phong_ngu|🌙 ⭐ 😴|||0
+V. Ban đêm có trăng và sao.
+T. Chúc bé ngủ ngon nhé.
+
+=== kham 13
+title: Đồ Dùng Trong Nhà Biết Làm Gì?
+cover: Đồ vật quanh nhà
+goal: Biết công dụng của một số đồ dùng quen thuộc: ca uống nước, nồi nấu, bàn chải, khăn
+tip: Hỏi bé đồ vật nào trong nhà dùng để làm gì, cho bé tự nói công dụng
+desc: Trong nhà có rất nhiều đồ vật quen thuộc. Mỗi món giúp mình làm gì nhỉ?
+age: A
+field: Thế giới quanh bé
+look: chef,default|brush,flower
+tags: #ĐồDùng #NgôiNhà #KhámPháThếGiới
+mau: Nhà hàng gọi món
+# hook|phong_khach|🥤 🍲 🪥 🧻|||0
+V? Anh ơi, mỗi đồ vật làm gì thế?
+T! Cùng khám phá nhé!
+# explore|bep|🥤 🍲|||0
+T. Ca dùng để uống nước.
+V. Nồi dùng để nấu cơm, nấu canh!
+# explore|phong_khach|🪥 🧻|||0
+T. Bàn chải dùng để đánh răng.
+V! Khăn dùng để lau tay sạch sẽ!
+# interact|bep|🥤 🍲 🪥|||4
+T? Bé chỉ cái nào dùng để uống nước?
+# end|bep|🥤 🍲 🪥 🧻|||0
+V. Mỗi đồ vật một việc riêng.
+T. Dùng xong nhớ cất đúng chỗ.
+
+=== kham 14
 title: Cầu Vồng Trong Rổ Trái Cây
 cover: Mỗi màu một vitamin
 goal: Ăn nhiều loại trái cây nhiều màu sắc
 tip: Cùng bé chọn một đĩa trái cây có ít nhất ba màu mỗi ngày.
 desc: Rổ trái cây nhiều màu như cầu vồng. Anh em tìm hiểu ăn nhiều loại trái cây để khỏe mạnh.
 age: B
+field: Thực vật
 look: chef,chef|brush,flower
 tags: #ĂnTráiCây
 # hook|cho_que|🍎 🍌 🍇||||
@@ -484,13 +378,230 @@ V? Bé thích ăn loại trái cây nào nhất?
 # end|cho_que|🍎 🍊 🍌 🥝 🍇|||
 T! Tất cả đều ngon và bổ! Ăn đa dạng nhé!
 
+=== kham 15
+title: Nhà Của Ai Ở Đâu?
+cover: Con vật sống ở đâu?
+goal: Biết nơi sống của con vật: chuồng, ao, tổ, hang
+tip: Cho bé nối tên con vật với nhà của nó trong sách tranh.
+desc: Con vật bị lạc nhà. Anh em đưa từng bạn về đúng nơi ở.
+age: B
+field: Động vật
+look: explorer,explorer|magnifier,flower
+tags: #ConVật
+# hook|dong_que|🐶 🐟 🐦||||
+V? Ôi! Các bạn thú lạc nhà rồi!
+T? Mình đưa bạn về nhà nhé!
+# problem|dong_que|🏠 🌳 🌊||||
+T~ Mỗi bạn có một nơi ở riêng.
+V. Ai ở đâu hả anh?
+# explore|dong_que|🐶 🏠 🐟 🌊 🐦 🪺||r|
+T! Chó ở trong nhà, trong sân.
+V! Cá sống dưới nước, trong ao.
+T. Chim sống trong tổ trên cây.
+# answer|dong_que|🏠 🌊 🪺||||
+V. Mỗi con vật có một nơi ở thích hợp.
+T. Về đúng nhà, bạn thú rất vui.
+# interact|dong_que|🐟 🌊||r|4
+V? Bé nhớ không, cá sống ở đâu?
+# end|dong_que|🐟 🌊|||
+T! Dưới nước! Cá về nhà rồi!
+
+=== kham 16
+title: Năm Cánh Cửa Bí Mật Của Cơ Thể
+cover: Mắt, tai, mũi, lưỡi, tay
+goal: Biết năm giác quan: nhìn, nghe, ngửi, nếm, sờ
+tip: Chơi trò bịt mắt đoán đồ vật bằng sờ, ngửi hoặc nghe.
+desc: Anh em chơi trò đoán đồ vật khi nhắm mắt, tìm ra năm giác quan.
+age: B
+field: Cơ thể
+look: explorer,explorer|magnifier,flower
+tags: #NămGiácQuan
+# hook|vuon|🎁||||
+V? Hộp bí mật có gì bên trong thế?
+T? Em nhắm mắt, đoán thử xem!
+# problem|vuon|🎁||||
+V~ Nhắm mắt thì làm sao biết?
+T. Mình còn bốn cánh cửa khác!
+# explore|vuon|👁️ 👂 👃 👅 ✋||r|
+T! Mắt để nhìn. Tai để nghe.
+V! Mũi để ngửi. Lưỡi để nếm. Tay để sờ!
+T. Em ngửi thử xem hộp có mùi gì.
+# answer|vuon|🍊 😋||||
+V. Thơm thơm! Em sờ thấy tròn tròn, là quả cam!
+T. Năm giác quan giúp mình biết thế giới.
+# interact|vuon|👁️ 👂 👃 👅 ✋ 🐦||r|4
+V? Bé dùng gì để nghe tiếng chim hót?
+# end|vuon|👂 🐦|||
+T! Tai! Bé nghe giỏi lắm!
+
+=== kham 17
+title: Nổi Hay Chìm Đây?
+cover: Vật nào nổi?
+goal: Dự đoán và thử xem vật nổi hay chìm trong nước, nhận biết nổi và chìm
+tip: Cho bé thử thả lá, nút chai, hòn sỏi vào chậu nước, luôn có người lớn bên cạnh
+desc: Thả lá xuống nước thì sao? Thả hòn đá thì sao? Cùng thí nghiệm nào!
+age: B
+field: Khoa học vui
+look: explorer,default|magnifier,flower
+tags: #NổiChìm #ThíNghiệmVui #KhámPháKhoaHọc
+mau: Thí nghiệm dự đoán
+# hook|bep|🥣 💧 🍃 🪨|||0
+V? Thả vào nước, cái nào nổi nhỉ?
+T! Dự đoán rồi thử nào!
+# explore|bep|🍃 💧|||0
+V. Vani đoán lá sẽ nổi.
+T. Anh thả thử… Lá nổi thật!
+# explore|bep|🪨 💧|||0
+T~ Giờ anh thả hòn đá xuống.
+V! Ùm! Hòn đá chìm rồi!
+# interact|bep|🍃 🪨 🥣|||4
+T? Bé đoán nút chai nổi hay chìm?
+# end|bep|🍃 🪨 💧|||0
+V. Lá nổi, đá chìm.
+T! Mỗi vật mỗi khác nhau đó.
+
+=== kham 18
+title: Bốn Mùa Đi Qua Vườn Nhà
+cover: Bốn mùa trong năm
+goal: Nhận biết bốn mùa xuân, hạ, thu, đông qua thời tiết và hoa lá
+tip: Mỗi mùa chụp một tấm ảnh cùng một góc vườn để bé so sánh
+desc: Cái cây trong vườn thay áo suốt cả năm. Mỗi mùa có gì khác nhau nhỉ?
+age: B
+field: Trái Đất & thời tiết
+look: party,rain|flag,umbrella
+tags: #BốnMùa #KhámPháThiênNhiên #BéHọc
+mau: Hành trình bốn trạm
+# hook|vuon|🌳 🍂 🌸 ❄️|||0
+V? Ơ, sao cây lại rụng lá vậy?
+T! Cây thay áo theo từng mùa đó em!
+# explore|vuon|🌸 🐝 🌼|||0
+T. Mùa xuân ấm áp, hoa nở khắp nơi.
+V. Mùa hạ nắng nóng, mình ăn kem mát lạnh!
+# explore|dong_que|🍂 🍁 🍃|||0
+T. Mùa thu mát mẻ, lá vàng rơi xuống.
+V. Mùa đông lạnh, mình mặc áo ấm thật dày!
+# interact|vuon|🌸 ☀️ 🍂 ❄️|||4
+T? Bé thử nói tên bốn mùa theo thứ tự nào?
+# end|vuon|🌸 ☀️ 🍂 ❄️|||0
+V! Xuân, hạ, thu, đông!
+T. Bốn mùa cứ thế quay vòng mãi.
+
 === kham 19
+title: Hình Tròn, Hình Vuông Và Tam Giác
+cover: Hình nào lăn được?
+goal: Nhận biết hình tròn, hình vuông, hình tam giác
+tip: Cho bé tìm đồ vật hình tròn (đĩa), vuông (khăn), tam giác (mái nhà).
+desc: Xe đẩy hình vuông không lăn được. Anh em khám phá ba hình cơ bản.
+age: B
+field: Màu sắc & hình
+look: default,default|brush,book
+tags: #HìnhHọc
+# hook|san_choi|🟦||||
+V? Anh ơi! Bánh xe hình vuông không lăn!
+T? Đẩy mãi mà xe vẫn đứng yên!
+# problem|san_choi|🟦 ⚪||||
+T~ Chắc bánh xe phải có hình khác.
+V. Hình gì lăn được nhỉ?
+# explore|san_choi|⚪ 🟦 🔺||r|
+T! Hình tròn lăn được, như quả bóng.
+V! Hình vuông có bốn cạnh bằng nhau.
+T. Hình tam giác có ba cạnh, như mái nhà.
+# answer|san_choi|⚪ 🟦 🔺||||
+V. Bánh xe nên là hình tròn.
+T. Đổi bánh tròn, xe chạy vù vù!
+# interact|san_choi|⚪ 🟦 🔺||r|4
+V? Bé chỉ giúp: hình nào có ba cạnh?
+# end|san_choi|🔺 🏠|||
+T! Hình tam giác! Như mái nhà này!
+
+=== kham 20
+title: Ai Làm Việc Gì Đây?
+cover: Nghề nghiệp quanh em
+goal: Biết một số nghề quen thuộc và việc mỗi nghề làm: bác sĩ, cô giáo, lính cứu hỏa, nông dân
+tip: Hỏi bé lớn lên muốn làm nghề gì và vì sao
+desc: Xung quanh ta có rất nhiều người làm những công việc khác nhau. Mỗi nghề giúp được gì?
+age: B
+field: Thế giới quanh bé
+look: doctor,chef|flag,brush
+tags: #NgheNghiep #KhámPháThếGiới #BéHọc
+mau: Nhập vai nghề nghiệp
+# hook|lop_hoc|🏥 🏫 🚒 🌾|||0
+V? Anh Tôm ơi, ai giúp mình khi bị ốm?
+T! Cùng tìm hiểu các nghề nhé!
+# explore|phong_khach|🩺 💊|||0
+T. Bác sĩ khám bệnh cho mọi người.
+V. Cô giáo thì dạy chữ cho em!
+# explore|dong_que|🚒 🔥 🌾|||0
+T. Chú lính cứu hỏa dập tắt đám cháy.
+V! Bác nông dân trồng lúa cho mình có cơm!
+# interact|dong_que|🩺 📚 🚒 🌾|||4
+T? Bé muốn làm nghề nào khi lớn lên?
+# end|dong_que|🩺 📚 🚒 🌾|||0
+V. Nghề nào cũng giúp ích cho mọi người.
+T! Nghề nào cũng đáng quý.
+
+=== kham 21
+title: Bánh Chưng Xanh Ngày Tết
+cover: Tết có gì vui?
+goal: Hiểu một nét văn hóa Tết Việt: bánh chưng, hoa, lì xì
+tip: Cho bé xem cảnh gói bánh chưng hoặc cùng bé trang trí cành hoa đào, hoa mai.
+desc: Cả nhà chuẩn bị Tết. Anh em tìm hiểu bánh chưng, hoa đào, hoa mai và lì xì.
+age: B
+field: Văn hóa & quê hương
+look: party,party|balloon,flag
+tags: #Tết #VănHóaViệt
+# hook|phong_khach|🧧||||
+V? Ôi! Nhà mình đầy đồ đỏ đẹp quá!
+T? Sắp Tết rồi đó em!
+# problem|phong_khach|🧧 🌸||||
+V~ Tết có gì mà mọi người vui thế?
+T. Anh kể cho em nghe nhé!
+# explore|phong_khach|🟩 🌸 🧧 🏮||r|
+T! Bánh chưng gói bằng lá dong xanh.
+V! Hoa đào hồng, hoa mai vàng đón xuân.
+T. Người lớn lì xì cho bé lấy may.
+# answer|phong_khach|🧧 👪 🌸||||
+V. Tết là lúc cả nhà quây quần.
+T. Mình chúc ông bà sống lâu, khỏe mạnh.
+# interact|phong_khach|🟩 🌸||r|4
+V? Bé nào biết, bánh chưng gói bằng lá gì?
+# end|phong_khach|🟩 🧧|||
+T! Lá dong! Chúc bé năm mới vui vẻ!
+
+=== kham 22
+title: Bông Hoa Nào Có Ong Ghé?
+cover: Ong tìm mật hoa
+goal: Biết ong bay đến hoa để lấy mật, hoa giúp ong và ong giúp hoa
+tip: Cùng bé ngắm hoa ngoài vườn từ xa, quan sát ong bướm mà không chạm vào
+desc: Vì sao ong cứ bay quanh những bông hoa? Cùng Tôm và Vani tìm câu trả lời.
+age: B
+field: Thực vật
+look: explorer,default|magnifier,flower
+tags: #Ong #Hoa #KhámPháThiênNhiên
+mau: Thám tử tìm manh mối
+# hook|vuon|🐝 🌸 🌼 🌺|||0
+V? Ong ơi! Sao ong cứ bay quanh hoa vậy?
+T! Thám tử Tôm vào cuộc đây!
+# explore|vuon|🌸 🍯 🐝|||0
+T~ Anh thấy ong chui vào giữa bông hoa.
+V. Trong hoa có mật ngọt đó anh!
+# answer|vuon|🐝 🌸 🍯|||0
+T. Ong lấy mật hoa mang về làm mật ong.
+V! Hoa cho mật, ong giúp hoa mọc thêm hoa mới!
+# interact|vuon|🌸 🌼 🌺 🐝|||4
+T? Bé thấy ong đang bay đến bông hoa nào?
+# end|vuon|🍯 🐝 🌸|||0
+V. Ong tìm mật hoa, hoa nhờ ong lan hạt.
+T! Mình cùng ngắm ong từ xa nhé.
+
+=== kham 23
 title: Rau Xanh Có Phép Thuật Gì?
 cover: Ăn rau để khỏe!
 goal: Hiểu ăn rau xanh giúp cơ thể khỏe mạnh
 tip: Cho bé tự rửa rau, ngắt rau cùng cha mẹ để bé hứng thú ăn rau.
 desc: Vani không chịu ăn rau. Tôm kể bí mật phép thuật của rau xanh.
 age: B
+field: Cơ thể
 look: chef,chef|book,flower
 tags: #ĂnRau
 # hook|bep|🥬||||
@@ -511,418 +622,226 @@ V? Bé thấy rau có giúp mình khỏe không?
 # end|bep|🥬 💪|||
 T! Có chứ! Ăn rau để khỏe mạnh!
 
-=== kham 20
-title: Vi Khuẩn Sợ Bàn Chải Đánh Răng
-cover: Đánh răng sạch bong!
-goal: Đánh răng sáng và tối, đánh đủ các mặt răng
-tip: Đánh răng cùng bé, đánh hai phút, nhả bọt, súc miệng nước sạch.
-desc: Răng của Tôm bị vi khuẩn nhảy múa. Hai anh em dùng bàn chải đuổi chúng đi.
-age: B
-look: doctor,doctor|magnifier,wand
-tags: #ĐánhRăng
-# hook|phong_ngu|🦷||||
-T? Ôi! Răng anh có lốm đốm gì này!
-V? Là vi khuẩn bé tí nhảy múa!
-# problem|phong_ngu|🦠||||
-V~ Chúng thích ăn bánh còn dính trên răng.
-T. Phải đuổi chúng đi mới được!
-# explore|phong_ngu|🪥 🦷 🫧||r|
-V! Chải mặt ngoài, mặt trong, mặt nhai.
-T! Chải nhẹ nhàng, đủ hai phút.
-V. Súc miệng sạch, vi khuẩn chạy mất!
-# answer|phong_ngu|🦷 ✨||||
-T. Đánh răng sáng và tối cho răng chắc.
-V. Răng sạch, cười xinh quá!
-# interact|phong_ngu|🪥 🦷||r|4
-T? Bé nào nhớ, mỗi ngày đánh răng mấy lần?
-# end|phong_ngu|🦷 ✨|||
-V! Hai lần, sáng và tối! Vi khuẩn bay hết!
-
-=== kham 21
-title: Rác Ơi, Về Nhà Thôi!
-cover: Bỏ rác đúng chỗ
-goal: Bỏ rác vào thùng rác, giữ môi trường sạch
-tip: Cùng bé nhặt rác trên đường đi chơi và bỏ vào thùng.
-desc: Vỏ kẹo rơi khắp sân. Hai anh em nhặt rác và bỏ đúng vào thùng.
-age: B
-look: explorer,explorer|magnifier,flower
-tags: #BảoVệMôiTrường
-# hook|san_choi|🍬||||
-V? Ôi! Sân chơi đầy vỏ kẹo!
-T? Ai ăn kẹo xong vứt bừa bãi thế?
-# problem|san_choi|🍬 🧃 🥤||||
-T~ Rác làm sân bẩn và xấu xí.
-V. Mình dọn giúp nhé!
-# explore|san_choi|🍬 🧃 🥤 🗑️||r|
-V! Nhặt vỏ kẹo bỏ vào thùng.
-T! Hộp sữa, cốc nước cũng bỏ vào thùng.
-V. Sân sạch bong, thơm ngát!
-# answer|san_choi|🗑️ 🌳 ✨||||
-T. Có rác thì bỏ vào thùng rác nhé.
-V. Môi trường sạch, mình chơi vui hơn.
-# interact|san_choi|🍬 🗑️||r|4
-T? Ăn kẹo xong, bé bỏ vỏ ở đâu?
-# end|san_choi|🗑️ 🌳|||
-V! Vào thùng rác! Bé giỏi lắm!
-
-=== kham 22
-title: Ai Quên Tắt Đèn Rồi?
-cover: Tắt đèn tiết kiệm điện
-goal: Biết tắt đèn khi không dùng, tiết kiệm điện
-tip: Giao cho bé nhiệm vụ nhỏ: kiểm tra và tắt đèn khi ra khỏi phòng.
-desc: Đèn sáng suốt ngày mà không ai ở trong phòng. Anh em tập thói quen tắt đèn.
-age: B
-look: default,default|book,wand
-tags: #TiếtKiệmĐiện
-# hook|phong_khach|💡||||
-V? Ơ! Phòng không ai mà đèn vẫn sáng!
-T? Ai quên tắt đèn rồi?
-# problem|phong_khach|💡 ⚡||||
-T~ Đèn sáng thì tốn điện.
-V. Điện tốn thì tốn tiền của mẹ.
-# explore|phong_khach|💡 🔘 🌳||r|
-T! Mình bấm công tắc để tắt đèn.
-V! Ra khỏi phòng nhớ tắt đèn nhé.
-T. Tiết kiệm điện cũng bảo vệ môi trường.
-# answer|phong_khach|💡 🌙 💤 🌳||||
-V. Phòng tối, đèn nghỉ, mình đi chơi thôi.
-T. Ban ngày dùng ánh sáng mặt trời.
-# interact|phong_khach|💡 🔘||r|4
-V? Khi ra khỏi phòng, bé nên làm gì với đèn?
-# end|phong_khach|💡 🔘|||
-T! Tắt đèn! Bé biết tiết kiệm điện rồi!
-
-=== kham 23
-title: Quyển Sách Bị Nhăn
-cover: Giữ sách thật cẩn thận
-goal: Biết giữ gìn sách: lật nhẹ, cất đúng chỗ
-tip: Cho bé có một giá sách thấp để tự cất sách sau khi đọc.
-desc: Sách truyện của Vani bị rách một trang. Anh em học cách lật sách nhẹ nhàng.
-age: B
-look: default,default|book,book
-tags: #GiữGìnSách
-# hook|phong_khach|📖||||
-V? Ôi! Trang sách bị rách rồi!
-T? Em kéo mạnh quá phải không?
-# problem|phong_khach|📖 🩹||||
-V~ Em muốn lật nhanh để xem tiếp.
-T. Sách rách thì không đọc được nữa.
-# explore|phong_khach|📖 ✋ 🤏||r|
-T! Lật sách bằng ngón tay, nhẹ nhàng thôi.
-V! Không viết vẽ lên sách của thư viện.
-T. Đọc xong thì cất lên giá sách.
-# answer|phong_khach|📚 ✨||||
-V. Em dán lại trang sách bằng băng dính.
-T. Giữ sách cẩn thận, sách đọc được lâu.
-# interact|phong_khach|📖 ✋||r|4
-V? Bé lật sách thế nào cho sách không rách?
-# end|phong_khach|📚 💖|||
-T! Nhẹ nhàng! Sách sẽ bền đẹp lâu!
-
 === kham 24
-title: Dạ, Thưa Ông Bà!
-cover: Lễ phép với người lớn
-goal: Biết chào hỏi và nói dạ, thưa với người lớn
-tip: Tập bé chào hỏi khi gặp ông bà, cô bác; khen bé khi bé nhớ chào.
-desc: Ông nội gọi mà Tôm trả lời trống không. Vani nhắc anh: dạ, thưa ông ạ.
+title: Cái Bóng Theo Tôm Khắp Nơi
+cover: Bóng đổ là gì?
+goal: Hiểu bóng xuất hiện khi vật cản ánh sáng, bóng thay đổi khi di chuyển nguồn sáng
+tip: Dùng đèn pin chiếu bàn tay lên tường, cùng bé tạo hình con vật bằng bóng
+desc: Đi đâu cũng có một cái bóng theo sau. Bóng từ đâu ra thế?
 age: B
-look: default,default|book,flower
-tags: #LễPhép #VănHóaViệt
-# hook|dong_que|👴||||
-T? Gì đấy?
-V? Anh Tôm! Ông nghe buồn đó!
-# problem|dong_que|👴 😕||||
-V~ Ông gọi, anh trả lời cộc lốc.
-T. Anh quên mất. Phải nói thế nào?
-# explore|dong_que|👴 🙏 😊||r|
-V! Dạ, ông gọi cháu ạ?
-T! Cháu chào ông ạ. Cháu thưa ông.
-V. Ông cười rồi, vui quá!
-# answer|dong_que|👴 👵 💖||||
-T. Chào hỏi, dạ thưa làm người lớn vui.
-V. Đó là nét đẹp của người Việt.
-# interact|dong_que|👴 🙏||r|4
-V? Khi ông gọi, bé trả lời thế nào nhỉ?
-# end|dong_que|🙏 💖|||
-T! Dạ, ông ạ! Bé lễ phép lắm!
+field: Khoa học vui
+look: explorer,default|magnifier,flower
+tags: #BóngĐổ #ÁnhSáng #KhámPháKhoaHọc
+mau: Thám tử tìm manh mối
+# hook|san_choi|🧒 ☀️|||0
+V? Ơ, cái bóng cứ đi theo Vani!
+T? Ai đang đi theo em thế nhỉ?
+# explore|san_choi|☀️ 🧒 🌑|||0
+T~ Nắng chiếu vào người, bị chặn lại.
+V. Phía sau mình tối lại, thành cái bóng!
+# explore|phong_ngu|🔦 🖐️ 🐰|||0
+T! Anh dùng đèn pin chiếu bàn tay.
+V! Bóng thỏ trên tường kìa!
+# interact|phong_ngu|🔦 🖐️ 🌑|||4
+T? Bé thử đưa tay trước đèn xem sao?
+# end|phong_ngu|🔦 🌑 🐰|||0
+V. Vật chắn ánh sáng thì có bóng.
+T! Bóng biến thành trò chơi vui!
 
 === kham 25
-title: Bạn Mới Tên Là Gì?
-cover: Làm quen với bạn mới
-goal: Biết giới thiệu tên và kết bạn mới
-tip: Tập bé nói: Mình tên là..., bạn tên là gì? khi gặp bạn mới.
-desc: Có một bạn mới đến sân chơi và đứng một mình. Anh em rủ bạn làm quen.
+title: Gió Ơi, Gió Ở Đâu?
+cover: Gió là gì?
+goal: Nhận biết gió qua tác động lên đồ vật, dù không nhìn thấy gió
+tip: Ra ngoài trời cùng bé quan sát lá, cờ, diều lay động khi có gió
+desc: Gió không có hình dáng, nhưng ai cũng biết gió đang thổi. Vì sao vậy?
 age: B
-look: default,default|book,flower
-tags: #KếtBạn
-# hook|san_choi|🧒||||
-V? Anh ơi, bạn kia đứng một mình!
-T? Hình như bạn mới đến!
-# problem|san_choi|🧒 😟||||
-T~ Bạn có vẻ ngại ngùng.
-V. Mình làm quen với bạn nhé?
-# explore|san_choi|👋 😊 ⚽||r|
-V! Chào bạn, mình tên là Vani.
-T! Mình là Tôm. Bạn tên là gì?
-V. Bạn cười rồi, cùng chơi bóng thôi!
-# answer|san_choi|🧒 🧒 🧒 😊||||
-T. Biết tên nhau, mình thành bạn.
-V. Có bạn mới, chơi vui hơn.
-# interact|san_choi|👋 😊||r|4
-V? Khi gặp bạn mới, bé nói gì nhỉ?
-# end|san_choi|👋 😊|||
-T! Chào bạn, mình tên là... Bé giỏi quá!
+field: Trái Đất & thời tiết
+look: explorer,party|flag,flower
+tags: #Gió #KhámPháThiênNhiên #BéHọc
+mau: Thám tử tìm manh mối
+# hook|san_choi|🍃 🪁|||0
+V? Anh ơi, gió ở đâu nhỉ?
+T! Thám tử Tôm đi tìm gió đây!
+# explore|san_choi|🍃 🌳|||0
+T~ Anh thấy lá cây đang lay lay.
+V. Là gió thổi qua đó anh!
+# explore|san_choi|🚩 🪁 💨|||0
+T. Lá cờ bay phấp phới nữa kìa.
+V! Diều bay cao cũng nhờ gió!
+# interact|san_choi|🍃 🚩 🪁|||4
+T? Bé thử thổi hơi xem tóc bay không?
+# end|san_choi|💨 🍃 🪁|||0
+V. Không nhìn thấy gió, nhưng thấy lá bay.
+T! Gió làm mọi thứ chuyển động.
 
 === kham 26
-title: Ai Chờ Đến Lượt Mình?
-cover: Xếp hàng chờ đến lượt
-goal: Biết xếp hàng và chờ đến lượt
-tip: Tập xếp hàng khi lấy đồ ăn hoặc chơi trò chơi, khen bé kiên nhẫn.
-desc: Cầu trượt có nhiều bạn đang chờ. Anh em học cách xếp hàng và chờ đến lượt.
+title: Phép Màu Trộn Màu Nước
+cover: Vàng và xanh thành gì?
+goal: Trộn màu vàng với xanh dương thành xanh lá
+tip: Cho bé trộn hai màu nước trong hai cốc nước, nhìn màu thay đổi.
+desc: Cây cỏ trong tranh cần màu xanh lá mà hết sơn. Anh em trộn màu để có màu mới.
 age: B
-look: sport,sport|flag,balloon
-tags: #XếpHàng
-# hook|san_choi|🛝||||
-V? Cầu trượt kìa! Em lên trước!
-T? Nhưng bạn khác đang chờ kìa!
-# problem|san_choi|🧒 🧒 🧒||||
-T~ Có ba bạn đứng trước mình.
-V. Em muốn lên ngay cơ.
-# explore|san_choi|🧒 🧒 🧒 🧒||r|
-T! Mình đứng sau bạn cuối cùng.
-V! Bạn thứ nhất trượt, rồi bạn thứ hai.
-T. Rồi đến lượt mình. Chờ một chút thôi!
-# answer|san_choi|🛝 😄||||
-V. Em chờ rồi, em được trượt!
-T. Xếp hàng thì ai cũng được chơi.
-# interact|san_choi|🧒 🧒 🛝||r|4
-V? Bạn nhỏ muốn chơi cầu trượt thì làm gì?
-# end|san_choi|🛝 😄|||
-T! Xếp hàng chờ đến lượt! Vui ghê!
+field: Màu sắc & hình
+look: default,default|brush,brush
+tags: #TrộnMàu
+# hook|phong_khach|🎨||||
+V? Ôi! Hết màu xanh lá rồi!
+T? Cây cỏ trong tranh chưa tô xong!
+# problem|phong_khach|🟡 🔵||||
+T~ Còn màu vàng và màu xanh dương.
+V. Hai màu đó làm sao thành xanh lá?
+# explore|phong_khach|🟡 🔵 🟢||r|
+T! Trộn một chút vàng với một chút xanh dương.
+V! Ôi, màu xanh lá hiện ra rồi!
+T. Phép màu của hai màu trộn lại.
+# answer|phong_khach|🟡 🔵 🟢||||
+V. Vàng với xanh dương thành xanh lá.
+T. Giờ tô cỏ và lá cây thôi.
+# interact|phong_khach|🟡 🔵||r|4
+V? Bé đoán xem, vàng trộn xanh dương ra màu gì?
+# end|phong_khach|🟢 🌳 🌿|||
+T! Màu xanh lá! Cây cỏ xanh tươi rồi!
 
 === kham 27
-title: Một Chiếc Xe, Hai Bạn Nhỏ
-cover: Ai chơi xe trước?
-goal: Biết chia sẻ và luân phiên khi chơi chung
-tip: Dùng đồng hồ cát hoặc bài hát ngắn để bé luân phiên đến lượt.
-desc: Cả hai anh em đều muốn chơi chiếc xe. Hai bạn tìm cách chia sẻ để cùng vui.
+title: Đèn Lồng Rước Trung Thu
+cover: Trung thu có gì?
+goal: Hiểu nét văn hóa Trung thu: đèn lồng, bánh, mặt trăng
+tip: Cùng bé làm đèn lồng giấy và kể về chị Hằng, chú Cuội.
+desc: Đêm trăng tròn, anh em rước đèn lồng. Hai bạn tìm hiểu bánh trung thu và ánh trăng.
 age: B
-look: sport,sport|flag,balloon
-tags: #ChiaSẻ
-# hook|phong_khach|🚗||||
-V? Xe của em! Đưa em đi!
-T? Không, anh cầm trước mà!
-# problem|phong_khach|🚗 😠||||
-T~ Giành nhau, xe sắp gãy mất.
-V. Hay mình không chơi nữa?
-# explore|phong_khach|🚗 ⏳ 🔄||r|
-T! Mình thay phiên nhé. Anh chơi trước ba bài hát.
-V! Rồi đến lượt em chơi.
-T. Ai chờ thì cổ vũ cho bạn.
-# answer|phong_khach|🚗 😊 😊||||
-V. Chia sẻ thì hai anh em cùng vui.
-T. Chơi một mình thì ít vui hơn.
-# interact|phong_khach|🚗||r|4
-V? Hai bạn cùng muốn chơi xe, nên làm gì?
-# end|phong_khach|🚗 😊 😊|||
-T! Thay phiên nhau! Cùng chơi thật vui!
+field: Văn hóa & quê hương
+look: party,party|balloon,wand
+tags: #TrungThu #VănHóaViệt
+# hook|dong_que|🏮||||
+V? Anh ơi! Đèn của em tắt rồi!
+T? Nến hết rồi, mình thay đèn mới!
+# problem|dong_que|🏮 🌕||||
+T~ Đêm nay trăng tròn, đẹp quá!
+V. Trung thu có gì vui hả anh?
+# explore|dong_que|🏮 🥮 🌕 🐇||r|
+T! Mình rước đèn lồng đi chơi.
+V! Có bánh trung thu thơm thơm.
+T. Ông trăng tròn như cái đĩa vàng.
+# answer|dong_que|🌕 🥮 🏮||||
+V. Trung thu là tết của các bạn nhỏ.
+T. Cả nhà quây quần ngắm trăng.
+# interact|dong_que|🏮 🥮 🌕||r|4
+V? Bé thích nhất thứ nào ở Trung thu?
+# end|dong_que|🏮 🌕|||
+T! Rước đèn dưới trăng! Vui quá!
 
 === kham 28
-title: Nhường Em Chiếc Ghế Mát
-cover: Anh nhường em nhé!
-goal: Biết nhường nhịn em nhỏ và bạn bè
-tip: Khen bé khi bé nhường đồ cho em; nhắc bé điều đó làm người khác vui.
-desc: Hai anh em cùng thích ngồi chiếc ghế gần quạt. Tôm biết nhường và cả hai đều vui.
+title: Hàm Răng Nhỏ Làm Gì Đây?
+cover: Răng giúp bé nhai
+goal: Biết răng giúp cắn, nhai thức ăn, và cần giữ gìn sạch sẽ để răng khỏe
+tip: Cho bé nhai thử thức ăn cứng mềm khác nhau, nói về việc răng giúp nhai
+desc: Không có răng thì ăn bánh thế nào nhỉ? Cùng khám phá công việc của hàm răng.
 age: B
-look: sport,sport|flag,balloon
-tags: #NhườngNhịn
-# hook|phong_khach|🪑||||
-V? Em muốn ngồi ghế này cơ!
-T? Anh ngồi trước mà!
-# problem|phong_khach|🪑 😠||||
-T~ Nóng quá, ai cũng muốn ngồi gần quạt.
-V. Em nhỏ hơn mà!
-# explore|phong_khach|🪑 🌬️ 💖||r|
-T! Anh nhường em ngồi ghế mát nhé.
-V! Cảm ơn anh. Em cũng đẩy ghế cạnh cho anh.
-T. Mình ngồi cạnh nhau, mát cả hai.
-# answer|phong_khach|🪑 🪑 😊||||
-V. Nhường nhau thì ai cũng vui.
-T. Em nhỏ cần được nhường, anh cũng thương em.
-# interact|phong_khach|🪑 🌬️||r|4
-V? Bạn nhỏ cũng muốn chỗ của bé, bé làm gì?
-# end|phong_khach|😊 💖|||
-T! Nhường bạn! Bé làm anh chị tốt rồi!
+field: Cơ thể
+look: doctor,chef|magnifier,brush
+tags: #RăngMiệng #CơThể #KhámPháCơThể
+mau: Bác sĩ nhập vai
+# hook|bep|🍎 🦷|||0
+V? Anh ơi, răng để làm gì vậy?
+T! Bác sĩ Tôm giải thích nhé!
+# explore|bep|🍎 🦷|||0
+T. Răng cắn táo, nhai nhỏ thức ăn.
+V. Thức ăn nhỏ rồi mới nuốt vào bụng!
+# explore|phong_khach|🦷 🪥 ✨|||0
+T. Răng sạch thì răng khỏe, không bị sâu.
+V! Em đánh răng sáng và tối nè.
+# interact|bep|🍎 🥕 🦷|||4
+T? Bé thử cắn miếng táo, nhai thật kỹ nhé!
+# end|bep|🦷 🪥 ✨|||0
+V. Răng giúp mình nhai thức ăn.
+T. Nhớ đánh răng sạch mỗi ngày.
 
 === kham 29
-title: Cảm Ơn Mẹ Vì Điều Gì?
-cover: Mẹ làm gì cho bé?
-goal: Biết ơn và nói lời cảm ơn mẹ, người thân
-tip: Mỗi tối cho bé nói một điều bé biết ơn mẹ trong ngày.
-desc: Hai anh em đếm những việc mẹ làm cho mình mỗi ngày rồi gửi lời cảm ơn.
+title: Cục Đá Đang Khóc
+cover: Đá tan thành nước
+goal: Biết nước lạnh thành đá, đá gặp nóng tan thành nước
+tip: Cho bé quan sát một viên đá tan trên đĩa và hỏi: nước từ đâu ra?
+desc: Viên đá để ngoài nắng cứ nhỏ dần rồi biến mất. Nó đi đâu rồi?
 age: B
-look: party,party|balloon,flower
-tags: #BiếtƠn
-# hook|phong_khach|💌||||
-V? Anh ơi, có thư trên bàn nè!
-T? Là thư mẹ viết cho chúng mình!
-# problem|phong_khach|💌||||
-T~ Mẹ hỏi, hai con biết mẹ làm gì không?
-V. Em chưa nghĩ ra nữa.
-# explore|phong_khach|🍚 👕 🛁 📖||r|
-T! Mẹ nấu cơm cho mình ăn.
-V! Mẹ giặt áo, tắm cho em.
-T. Mẹ đọc sách cho mình nghe nữa.
-# answer|phong_khach|👩 💖 🌸||||
-V. Con cảm ơn mẹ nhiều lắm!
-T. Mẹ ơi, tụi con thương mẹ!
-# interact|phong_khach|👩 💖||r|4
-T? Bé muốn nói gì với mẹ nào?
-# end|phong_khach|💖 🌸|||
-V! Cảm ơn mẹ! Con thương mẹ!
+field: Khoa học vui
+look: chef,default|brush,flower
+tags: #NướcĐá #ThíNghiệmVui #KhámPháKhoaHọc
+mau: Thí nghiệm dự đoán
+# hook|bep|🧊 🥣|||0
+V? Ơ, cục đá bé lại rồi anh ơi!
+T? Cục đá đang khóc à?
+# explore|bep|🧊 ☀️ 💧|||0
+T~ Trời nóng, đá chảy thành nước.
+V. Đá tan rồi, còn lại nước thôi!
+# explore|bep|💧 ❄️ 🧊|||0
+T! Cho nước vào ngăn lạnh thì sao nhỉ?
+V! Nước đóng lại thành đá cứng!
+# interact|bep|🧊 ☀️ 💧|||4
+T? Bé đoán đá để ngoài nắng sẽ thế nào?
+# end|bep|🧊 💧 ❄️|||0
+V. Nóng thì đá tan thành nước.
+T. Lạnh thì nước đóng thành đá.
 
 === kham 30
-title: Lỡ Làm Vỡ Bình, Phải Làm Sao?
-cover: Nhận lỗi rồi nói xin lỗi
-goal: Dũng cảm nhận lỗi và nói lời xin lỗi
-tip: Khen bé khi bé nói thật, và cùng bé sửa lỗi nhẹ nhàng thay vì la mắng.
-desc: Tôm lỡ làm rơi chiếc bình hoa. Anh em chọn nói thật và xin lỗi mẹ.
+title: Biển Có Những Gì?
+cover: Chuyến đi biển
+goal: Biết biển có nước mặn, sóng, cá, vỏ sò, cát; học cách giữ an toàn khi chơi biển
+tip: Khi đi biển, dặn bé luôn nắm tay người lớn và không xuống nước một mình
+desc: Cùng Tôm và Vani đi biển và khám phá những điều thú vị bên bờ sóng.
 age: B
-look: default,default|book,flower
-tags: #NhậnLỗi
-# hook|phong_khach|💥||||
-T? Á! Bình hoa của mẹ rơi vỡ rồi!
-V? Anh Tôm làm vỡ rồi!
-# problem|phong_khach|🏺||||
-T~ Anh sợ mẹ giận quá.
-V. Hay mình giấu đi nhé?
-# explore|phong_khach|🏺 💔||r|
-T! Không, nói thật với mẹ mới đúng.
-V! Anh nói: mẹ ơi, con xin lỗi.
-T. Rồi con sẽ giúp mẹ dọn mảnh vỡ.
-# answer|phong_khach|👩 🤗 🌸||||
-V. Mẹ ôm anh và không giận nữa.
-T. Nói thật và xin lỗi là rất dũng cảm.
-# interact|phong_khach|🏺||r|4
-V? Bé lỡ làm sai, bé nên làm gì?
-# end|phong_khach|🤗 💖|||
-T! Nói thật và xin lỗi! Bé dũng cảm lắm!
+field: Trái Đất & thời tiết
+look: explorer,party|magnifier,flag
+tags: #Biển #KhámPháThiênNhiên #BéHọc
+mau: Chuyến đi nhập vai
+# hook|bien|🌊 🏖️|||0
+V! Ôi, sóng chạy đến chân Vani rồi!
+T! Chào mừng đến chuyến đi biển!
+# explore|bien|🌊 🧂|||0
+T. Nước biển mặn lắm, em đừng uống nhé.
+V. Mặn như muối đó anh!
+# explore|bien|🐚 🦀 🐟|||0
+V! Em nhặt được vỏ sò xinh này.
+T. Dưới nước còn có cua và cá nữa.
+# interact|bien|🌊 🐚 🐟|||4
+T? Bé thấy dưới biển có những bạn nào?
+# end|bien|🌊 👪|||0
+V. Chơi biển phải nắm tay mẹ nhé.
+T! Biển đẹp, nhưng phải an toàn.
 
 === kham 31
-title: Nói Thật Để Không Phải Giấu
-cover: Em nói thật đi!
-goal: Biết nói thật, thấy nhẹ lòng khi nói thật
-tip: Nghe bé kể chuyện sai lỗi bằng giọng bình tĩnh, khen bé vì đã dám nói.
-desc: Vani lỡ ăn mất cái bánh của Tôm. Cô bé phân vân nói dối hay nói thật.
+title: Lá Cờ Đỏ Sao Vàng
+cover: Lá cờ Tổ quốc
+goal: Nhận biết quốc kỳ Việt Nam: nền đỏ, ngôi sao vàng năm cánh, biết cờ tượng trưng cho đất nước
+tip: Cùng bé chào cờ, cho bé vẽ hoặc tô lá cờ Tổ quốc, kể về ngày Quốc khánh
+desc: Lá cờ bay phấp phới trước cổng trường là lá cờ của đất nước mình.
 age: B
-look: chef,chef|book,flower
-tags: #NóiThật
-# hook|bep|🍰||||
-T? Ơ! Bánh của anh đâu mất rồi?
-V? Hu hu, em lỡ ăn mất...
-# problem|bep|🍰 😟||||
-V~ Em sợ anh giận.
-T. Em nghĩ xem, nên nói thật hay nói dối?
-# explore|bep|🍰 💬 💖||r|
-V! Em xin lỗi anh, em ăn bánh của anh.
-T! Anh không giận. Em nói thật rất dũng cảm.
-V. Em thấy nhẹ lòng hơn rồi.
-# answer|bep|🍰 🤗||||
-T. Nói thật làm mình vui và thoải mái.
-V. Lần sau em sẽ hỏi trước khi lấy.
-# interact|bep|🍰||r|4
-T? Bé lỡ làm sai, nói thật hay nói dối?
-# end|bep|🤗 💖|||
-V! Nói thật! Bé giỏi lắm!
+field: Văn hóa & quê hương
+look: party,party|flag,flag
+tags: #LáCờTổQuốc #ViệtNam #KhámPháQuêHương
+mau: Bản tin phóng viên
+# hook|lop_hoc|🚩 ⭐|||0
+V? Anh ơi, lá cờ này là cờ gì vậy?
+T! Cờ Tổ quốc đó em!
+# explore|lop_hoc|🟥 ⭐|||0
+T. Cờ có nền màu đỏ, giữa có ngôi sao vàng.
+V. Ngôi sao có năm cánh nhọn nhọn!
+# answer|lop_hoc|🚩 🏫|||0
+T. Đây là lá cờ của đất nước Việt Nam mình.
+V! Mình đứng nghiêm chào cờ thật trang nghiêm.
+# interact|lop_hoc|🚩 ⭐ 🟥|||4
+V? Bé chỉ ngôi sao vàng trên lá cờ nào?
+# end|lop_hoc|🚩 ⭐|||0
+T. Cờ đỏ sao vàng là cờ Việt Nam.
+V! Mình yêu đất nước Việt Nam!
 
 === kham 32
-title: Ổ Điện Không Phải Đồ Chơi
-cover: Tránh xa ổ điện!
-goal: Không nghịch ổ điện, gọi người lớn khi thấy nguy hiểm
-tip: Dán nắp che ổ điện và dặn bé: gọi bố mẹ ngay, đừng chạm vào.
-desc: Em bé tò mò ổ điện trên tường. Anh em biết dừng lại và gọi người lớn.
-age: B
-look: default,default|book,wand
-tags: #AnToànChoBé
-# hook|phong_khach|🔌||||
-V? Anh ơi, cái lỗ này là gì thế?
-T? Dừng lại! Đừng chạm vào!
-# problem|phong_khach|⚡||||
-T~ Đó là ổ điện. Điện nguy hiểm lắm.
-V. Em chỉ muốn sờ thử thôi.
-# explore|phong_khach|⚡ ✋ 🚫||r|
-T! Điện có thể làm đau mình rất nhiều.
-V! Không cắm que, không chạm tay vào.
-T. Thấy ổ điện, mình đi ra chỗ khác.
-# answer|phong_khach|👩 👨 📣||||
-V. Cần giúp thì gọi mẹ hoặc bố ngay.
-T. Mình gọi to: mẹ ơi, có ổ điện!
-# interact|phong_khach|🔌 🚫||r|4
-V? Thấy ổ điện, bé nên làm gì?
-# end|phong_khach|👩 💖|||
-T! Tránh xa và gọi mẹ! Bé giỏi lắm!
-
-=== kham 33
-title: Nắm Tay Mẹ Khi Qua Đường
-cover: Qua đường thật an toàn
-goal: Nắm tay người lớn, nhìn đèn tín hiệu khi qua đường
-tip: Thực hành qua đường thật: dừng lại, nhìn hai bên, nắm tay người lớn.
-desc: Hai anh em đứng trước đường đông xe. Cùng nhìn đèn tín hiệu và nắm tay mẹ.
-age: B
-look: default,default|flag,book
-tags: #AnToànGiaoThông
-# hook|cho_que|🚗 🚌||||
-V? Xe nhiều quá! Em muốn chạy qua!
-T? Dừng lại! Đừng chạy!
-# problem|cho_que|🚦||||
-T~ Xe chạy nhanh, rất nguy hiểm.
-V. Vậy làm sao qua được?
-# explore|cho_que|🔴 🟢 🚶||r|
-T! Đèn đỏ thì dừng lại.
-V! Đèn xanh thì mình mới đi.
-T. Nhớ nắm tay mẹ, nhìn hai bên đường.
-# answer|cho_que|👩 🧒 🚸||||
-V. Em nắm chặt tay mẹ rồi.
-T. Đi chậm, đi trên vạch cho người đi bộ.
-# interact|cho_que|🔴 🟢||r|4
-V? Đèn đỏ thì mình làm gì?
-# end|cho_que|🟢 🚶|||
-T! Dừng lại! Bé nhớ nắm tay mẹ nhé!
-
-=== kham 34
-title: Có Người Lạ Rủ Đi Chơi
-cover: Bé nói không và tìm mẹ
-goal: Không đi theo người lạ, nói không và tìm người thân
-tip: Dặn bé: ai rủ đi mà bố mẹ không biết thì nói không, chạy lại chỗ người thân.
-desc: Một người lạ rủ Vani đi lấy kẹo. Anh em nói không và chạy đến chỗ mẹ.
-age: B
-look: default,default|book,flower
-tags: #AnToànChoBé
-# hook|san_choi|🍭||||
-V? Có chú kia cho em kẹo kìa!
-T? Dừng lại, em có biết chú đó không?
-# problem|san_choi|🍭 ❓||||
-T~ Chú đó là người lạ, mình chưa quen.
-V. Chú rủ em đi lấy kẹo nhiều hơn.
-# explore|san_choi|🙅 🏃 👩||r|
-T! Mình nói không to: không, cháu không đi!
-V! Rồi chạy ngay đến chỗ mẹ.
-T. Kể mẹ nghe chuyện vừa xảy ra.
-# answer|san_choi|👩 🤗 💖||||
-V. Em nói không rồi, em an toàn.
-T. Chỉ đi khi mẹ hay người thân đồng ý.
-# interact|san_choi|🙅 👩||r|4
-V? Có người lạ rủ bé đi, bé nói gì?
-# end|san_choi|👩 🤗|||
-T! Không! Rồi chạy tìm mẹ ngay!
-
-=== kham 35
 title: Hạt Đậu Biết Làm Phép
 cover: Hạt nảy mầm!
 goal: Hiểu hạt nảy mầm thành cây khi có nước, đất và nắng
 tip: Cho bé gieo hạt đậu vào bông ẩm và quan sát mỗi ngày.
 desc: Hạt đậu nhỏ xíu, mà thành cây lớn. Anh em theo dõi hạt đậu nảy mầm từng ngày.
 age: B
+field: Thực vật
 look: explorer,explorer|magnifier,flower
 tags: #HạtNảyMầm
 # hook|vuon|🫘||||
@@ -943,6 +862,86 @@ V? Hạt đậu cần gì để thành cây?
 # end|vuon|🌱 🌿|||
 T! Nước, đất và nắng! Cây lớn rồi!
 
+=== kham 33
+title: Quả Trứng Biến Thành Bướm Thế Nào?
+cover: Từ trứng thành bướm
+goal: Biết bướm lớn lên qua bốn bước: trứng, sâu, nhộng, bướm
+tip: Xem tranh hoặc video vòng đời bướm cùng bé, cho bé tự kể lại bằng lời
+desc: Con sâu bé xíu rồi sẽ thành bướm xinh đẹp. Phép màu đó diễn ra thế nào?
+age: B
+field: Động vật
+look: explorer,default|magnifier,flower
+tags: #Bướm #VòngĐời #KhámPháThiênNhiên
+mau: Kể chuyện từng bước
+# hook|vuon|🐛 🍃|||0
+V? Ơ, con sâu đâu rồi anh ơi?
+T? Có ai thấy con sâu không nhỉ?
+# explore|vuon|🥚 🐛|||0
+T. Bướm mẹ đẻ trứng nhỏ xíu trên lá.
+V. Trứng nở ra sâu, sâu ăn lá thật nhiều!
+# explore|vuon|🐛 🛌|||0
+T~ Sâu lớn rồi làm kén, nằm ngủ trong đó.
+V! Ngủ xong thì sao hả anh?
+# answer|vuon|🦋 🌸|||0
+T! Kén mở ra, bướm xinh bay lên trời!
+# interact|vuon|🥚 🐛 🛌 🦋|||4
+V? Bé thử chỉ xem bướm là bước cuối cùng nào?
+# end|vuon|🥚 🐛 🛌 🦋|||0
+T. Trứng, sâu, kén, rồi bướm!
+V! Phép màu của thiên nhiên đó.
+
+=== kham 34
+title: Thình Thịch, Tim Đang Đập
+cover: Trái tim bé nhỏ
+goal: Biết tim nằm trong ngực đập suốt ngày, chạy nhảy thì tim đập nhanh hơn
+tip: Cho bé đặt tay lên ngực, cảm nhận nhịp tim khi nghỉ và khi vừa chạy nhảy
+desc: Đặt tay lên ngực nghe thình thịch. Đó là gì nhỉ?
+age: B
+field: Cơ thể
+look: doctor,doctor|magnifier,flower
+tags: #TráiTim #CơThể #KhámPháCơThể
+mau: Bác sĩ nhập vai
+# hook|phong_khach|🩺 ❤️|||0
+V? Ơ, ngực Vani cứ thình thịch!
+T! Bác sĩ Tôm khám cho em nhé!
+# explore|phong_khach|❤️ 🩺|||0
+T. Đó là tim của em đang đập đó.
+V. Tim ở trong ngực, đập suốt cả ngày!
+# explore|san_choi|🏃 ❤️|||0
+V. Em chạy một vòng rồi nè!
+T! Tim em đập nhanh hơn rồi đó.
+# interact|phong_khach|❤️ 😴 🏃|||4
+T? Bé đặt tay lên ngực, nghe tim đập nhé!
+# end|phong_khach|❤️ 🏃 😴|||0
+V. Chạy nhiều tim đập nhanh.
+T! Nghỉ ngơi thì tim đập chậm lại.
+
+=== kham 35
+title: Nam Châm Hút Được Gì?
+cover: Nam châm kỳ diệu
+goal: Biết nam châm hút được đồ vật bằng sắt như kẹp giấy, không hút giấy hay nhựa
+tip: Cho bé thử nam châm với nhiều đồ vật trong nhà và ghi lại vật nào bị hút
+desc: Chiếc nam châm nhỏ có sức mạnh bí ẩn. Nó hút được những gì?
+age: B
+field: Khoa học vui
+look: doctor,explorer|magnifier,wand
+tags: #NamChâm #ThíNghiệmVui #KhámPháKhoaHọc
+mau: Đố vui ba vòng
+# hook|lop_hoc|🧲 📎|||0
+T? Ơ, kẹp giấy tự nhảy lên rồi!
+V? Phép thuật à anh Tôm?
+# explore|lop_hoc|🧲 📎 📌|||0
+T. Là nam châm đó em. Nó hút kẹp giấy sắt.
+V! Nó dính chặt luôn kìa!
+# explore|lop_hoc|🧲 📄 🧸|||0
+T~ Thử với tờ giấy nhé. Không hút!
+V. Gấu bông cũng không bị hút.
+# interact|lop_hoc|🧲 📎 📄 🧸|||4
+T? Bé đoán nam châm hút được món nào?
+# end|lop_hoc|🧲 📎 🧸|||0
+V! Nam châm hút đồ bằng sắt.
+T. Giấy và gấu bông thì không.
+
 === kham 36
 title: Mưa Từ Đâu Rơi Xuống?
 cover: Mưa đến từ đâu?
@@ -950,6 +949,7 @@ goal: Hiểu đơn giản: nước bốc hơi, mây, mưa
 tip: Đun nước cho bốc hơi và cho bé nhìn hơi nước đọng lại trên nắp nồi.
 desc: Trời đang nắng bỗng mưa. Anh em tìm hiểu nước đi lên trời rồi rơi xuống thế nào.
 age: B
+field: Trái Đất & thời tiết
 look: rain,rain|umbrella,wand
 tags: #MưaTừĐâu
 # hook|troi_mua|🌧️||||
@@ -971,56 +971,132 @@ V? Bé nhớ không, mưa rơi từ đâu xuống?
 T! Từ đám mây! Bé giỏi quá!
 
 === kham 37
-title: Bánh Chưng Xanh Ngày Tết
-cover: Tết có gì vui?
-goal: Hiểu một nét văn hóa Tết Việt: bánh chưng, hoa, lì xì
-tip: Cho bé xem cảnh gói bánh chưng hoặc cùng bé trang trí cành hoa đào, hoa mai.
-desc: Cả nhà chuẩn bị Tết. Anh em tìm hiểu bánh chưng, hoa đào, hoa mai và lì xì.
+title: Hạt Gạo Từ Đâu Mà Có?
+cover: Thức ăn từ đâu?
+goal: Biết nguồn gốc thức ăn: gạo từ cây lúa, trứng từ gà, sữa từ bò
+tip: Khi ăn cơm, hỏi bé hạt gạo từ đâu mà có, kể về công lao của người nông dân
+desc: Bát cơm thơm ngon bắt đầu từ một hạt thóc nhỏ ngoài đồng. Cùng theo dõi hành trình nhé!
 age: B
-look: party,party|balloon,flag
-tags: #Tết #VănHóaViệt
-# hook|phong_khach|🧧||||
-V? Ôi! Nhà mình đầy đồ đỏ đẹp quá!
-T? Sắp Tết rồi đó em!
-# problem|phong_khach|🧧 🌸||||
-V~ Tết có gì mà mọi người vui thế?
-T. Anh kể cho em nghe nhé!
-# explore|phong_khach|🟩 🌸 🧧 🏮||r|
-T! Bánh chưng gói bằng lá dong xanh.
-V! Hoa đào hồng, hoa mai vàng đón xuân.
-T. Người lớn lì xì cho bé lấy may.
-# answer|phong_khach|🧧 👪 🌸||||
-V. Tết là lúc cả nhà quây quần.
-T. Mình chúc ông bà sống lâu, khỏe mạnh.
-# interact|phong_khach|🟩 🌸||r|4
-V? Bé nào biết, bánh chưng gói bằng lá gì?
-# end|phong_khach|🟩 🧧|||
-T! Lá dong! Chúc bé năm mới vui vẻ!
+field: Thế giới quanh bé
+look: chef,explorer|brush,magnifier
+tags: #NguồnGốcThứcĂn #KhámPháThếGiới #BéHọc
+mau: Thám tử tìm manh mối
+# hook|bep|🍚 🥛 🥚|||0
+V? Cơm này từ đâu ra vậy anh?
+T! Thám tử Tôm lần theo dấu nhé!
+# explore|dong_que|🌾 🌱|||0
+T. Cơm làm từ gạo, gạo lấy từ cây lúa.
+V. Bác nông dân gặt lúa ngoài đồng!
+# explore|dong_que|🐔 🥚 🐄 🥛|||0
+T. Gà đẻ ra trứng, bò cho mình sữa.
+V! Mình phải biết ơn những người làm ra thức ăn.
+# interact|dong_que|🌾 🥚 🥛|||4
+T? Bé đoán trứng đến từ con vật nào?
+# end|bep|🍚 🌾 🥚 🐔 🥛 🐄|||0
+V! Trứng từ gà, sữa từ bò.
+T. Bé nhớ ăn hết cơm nhé.
 
 === kham 38
-title: Đèn Lồng Rước Trung Thu
-cover: Trung thu có gì?
-goal: Hiểu nét văn hóa Trung thu: đèn lồng, bánh, mặt trăng
-tip: Cùng bé làm đèn lồng giấy và kể về chị Hằng, chú Cuội.
-desc: Đêm trăng tròn, anh em rước đèn lồng. Hai bạn tìm hiểu bánh trung thu và ánh trăng.
+title: Cây Cầu Bên Dòng Sông Quê Em
+cover: Quê hương Quảng Trị
+goal: Biết cầu Hiền Lương bắc qua sông Bến Hải ở Quảng Trị, một địa danh gắn với khát vọng hòa bình
+tip: Nếu có dịp, đưa bé đến thăm di tích quê hương và kể cho bé nghe câu chuyện địa phương
+desc: Quê hương Quảng Trị có một cây cầu nổi tiếng bắc qua dòng sông Bến Hải.
+age: C
+field: Văn hóa & quê hương
+look: explorer,default|flag,flower
+tags: #QuảngTrị #QuêHương #KhámPháQuêHương
+mau: Chuyến đi nhập vai
+# hook|dong_que|🌉 🌊|||0
+V? Anh ơi, cây cầu này tên là gì?
+T! Cầu Hiền Lương đó em!
+# explore|dong_que|🌉 🌊|||0
+T. Cầu bắc qua dòng sông Bến Hải.
+V. Cầu ở Quảng Trị quê mình phải không anh?
+# answer|dong_que|🚩 🕊️|||0
+T! Đúng rồi, cầu nằm ở Quảng Trị.
+V. Nơi ấy nhắc mình yêu hòa bình!
+# interact|dong_que|🌉 🕊️ 🌊|||4
+T? Bé thử kể tên quê hương mình nào?
+# end|dong_que|🌉 🚩 🕊️|||0
+V! Quảng Trị có cầu Hiền Lương.
+T. Mình yêu quê hương nhé.
+
+=== kham 39
+title: Cây Để Trong Tối Sao Vàng Lá?
+cover: Cây cần ánh nắng
+goal: Hiểu cây xanh cần ánh sáng mặt trời để lớn khỏe
+tip: Đặt hai chậu cây nhỏ, một chậu chỗ sáng, một chậu chỗ ít sáng, cùng bé quan sát sau vài ngày
+desc: Hai chậu cây, một chậu tươi xanh và một chậu ủ rũ. Vì sao nhỉ?
 age: B
-look: party,party|balloon,wand
-tags: #TrungThu #VănHóaViệt
-# hook|dong_que|🏮||||
-V? Anh ơi! Đèn của em tắt rồi!
-T? Nến hết rồi, mình thay đèn mới!
-# problem|dong_que|🏮 🌕||||
-T~ Đêm nay trăng tròn, đẹp quá!
-V. Trung thu có gì vui hả anh?
-# explore|dong_que|🏮 🥮 🌕 🐇||r|
-T! Mình rước đèn lồng đi chơi.
-V! Có bánh trung thu thơm thơm.
-T. Ông trăng tròn như cái đĩa vàng.
-# answer|dong_que|🌕 🥮 🏮||||
-V. Trung thu là tết của các bạn nhỏ.
-T. Cả nhà quây quần ngắm trăng.
-# interact|dong_que|🏮 🥮 🌕||r|4
-V? Bé thích nhất thứ nào ở Trung thu?
-# end|dong_que|🏮 🌕|||
-T! Rước đèn dưới trăng! Vui quá!
+field: Thực vật
+look: default,explorer|flower,magnifier
+tags: #CâyCối #ÁnhNắng #KhámPháThiênNhiên
+mau: Thí nghiệm dự đoán
+# hook|phong_khach|🪴 🍂|||0
+V? Ôi, cây của Vani vàng lá rồi!
+T? Sao cây lại ủ rũ vậy nhỉ?
+# problem|phong_ngu|🪴 🌑|||0
+T~ Chậu này để trong góc tối cả tuần.
+V~ Còn chậu kia ở cạnh cửa sổ nắng.
+# explore|vuon|🌱 ☀️ 💧|||0
+T. Cây cần nắng và nước để lớn lên.
+V! Nắng giúp lá xanh tươi, khỏe mạnh!
+# interact|phong_khach|🪴 ☀️ 🌑|||4
+T? Bé nghĩ nên đặt cây ở chỗ nắng hay chỗ tối?
+# end|phong_khach|🪴 ☀️ 💧 🌱|||0
+V! Chỗ có nắng! Cây vui lắm.
+T. Nắng và nước giúp cây xanh tốt.
+
+=== kham 40
+title: Quả Táo Rơi Xuống Đâu?
+cover: Vì sao vật rơi?
+goal: Hiểu rằng mọi vật thả ra đều rơi xuống đất
+tip: Cho bé thả các vật nhẹ an toàn, như bóng bay, lá, bông gòn, để thấy mọi vật đều rơi xuống
+desc: Thả quả táo thì nó rơi xuống chứ không bay lên. Vì sao nhỉ?
+age: B
+field: Khoa học vui
+look: explorer,default|magnifier,flower
+tags: #VậtRơi #ThíNghiệmVui #KhámPháKhoaHọc
+mau: Tranh luận Tôm sai Vani sửa
+# hook|vuon|🍎 🌳|||0
+T? Anh thả quả táo, nó sẽ bay lên chứ?
+V? Không đâu anh Tôm ơi!
+# explore|vuon|🍎 ⬇️|||0
+V. Em thả thử nhé… Táo rơi xuống đất!
+T! Ôi, đúng rồi, rơi xuống thật!
+# explore|vuon|🍃 🧸 ⬇️|||0
+T~ Thử với lá và gấu bông xem.
+V. Lá bay chậm, nhưng cũng rơi xuống.
+# interact|vuon|🍎 🍃 🧸|||4
+V? Bé thả đồ chơi ra, nó rơi lên hay xuống?
+# end|vuon|🍎 ⬇️ 🌍|||0
+T. Trái Đất kéo mọi vật xuống.
+V! Vật gì thả ra cũng rơi xuống!
+
+=== kham 41
+title: Sau Cơn Mưa Có Gì Đẹp?
+cover: Cầu vồng bảy màu
+goal: Biết cầu vồng xuất hiện khi vừa mưa vừa có nắng, nhận biết các màu của cầu vồng
+tip: Chỉ cho bé thấy cầu vồng nhỏ khi phun nước nhẹ ngoài nắng bằng vòi tưới hoa
+desc: Mưa tạnh rồi, trên trời hiện ra một dải màu. Là gì thế nhỉ?
+age: B
+field: Trái Đất & thời tiết
+look: rain,rain|umbrella,umbrella
+tags: #CầuVồng #ThờiTiết #KhámPháThiênNhiên
+mau: Bản tin phóng viên
+# hook|troi_mua|☔ 🌧️|||0
+V! Mưa to quá, Vani ướt hết rồi!
+T? Mưa mãi thế này à?
+# explore|troi_mua|🌧️ ☀️|||0
+T! Nhìn kìa! Mưa tạnh, nắng lên rồi!
+V! Có dải màu trên trời kìa anh!
+# answer|san_choi|🌈|||0
+T. Đó là cầu vồng. Có nắng và hạt mưa mới có.
+V. Cầu vồng có đỏ, cam, vàng, xanh lá, xanh dương, chàm, tím!
+# interact|san_choi|🌈 ☀️ 🌧️|||4
+T? Bé chỉ màu đỏ trên cầu vồng nào?
+# end|san_choi|🌈 ☀️|||0
+V! Mưa gặp nắng, cầu vồng hiện ra.
+T. Đẹp quá, mình cùng ngắm nhé.
 

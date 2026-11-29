@@ -85,14 +85,15 @@ def main():
     script["series"] = ser
     code = f"TV{st['n'] + 1:03d}"
     mp4 = os.path.join(a.out, f"{code}.mp4")
+    script["ep_no"] = ns + 1  # số tập trong chuyên mục (hiện trên nhãn video)
     total = render.render(script, mp4, mode)
     shutil.copy(mp4.replace(".mp4", "_cover.jpg"), os.path.join(a.out, "cover.jpg"))
     shutil.copy(mp4, os.path.join(a.out, "latest.mp4"))
-    meta = dict(code=code, series=ser, series_label=SI["label"], duration=round(total, 1), **{k: script.get(k) for k in
+    meta = dict(code=code, series=ser, series_label=SI["label"], ep_no=ns + 1, duration=round(total, 1), **{k: script.get(k) for k in
                 ("title", "topic", "age_group", "goal", "parent_tip", "description", "hashtags", "tom_outfit", "vani_outfit")})
     script["hashtags"] = list(dict.fromkeys(script.get("hashtags", []) + SI["tags"]))
     meta["hashtags"] = script["hashtags"]
-    meta["caption"] = f"[{SI['label']}] {script['title']}\n\n{script.get('description', '')}\n\nGợi ý cho ba mẹ: {script.get('parent_tip', '')}\n\n" + " ".join(script.get("hashtags", []))
+    meta["caption"] = f"[{SI['label']} · Tập {ns + 1}] {script['title']}\n\n{script.get('description', '')}\n\nGợi ý cho ba mẹ: {script.get('parent_tip', '')}\n\n" + " ".join(script.get("hashtags", []))
     json.dump(meta, open(os.path.join(a.out, "meta.json"), "w"), ensure_ascii=False, indent=2)
     json.dump(script, open(os.path.join(a.out, f"{code}.json"), "w"), ensure_ascii=False, indent=2)
     if not a.demo:

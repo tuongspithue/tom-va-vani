@@ -1,0 +1,340 @@
+=== ky 0
+title: Xem Thêm Một Chút Nữa Thôi!
+cover: Xem màn hình vừa đủ
+goal: Biết xem điện thoại, ti vi vừa đủ rồi dừng, và có nhiều trò chơi vui khác để làm
+tip: Cùng bé thỏa thuận thời gian xem trước khi bật màn hình, dùng đồng hồ hẹn giờ để bé nhìn thấy
+desc: Xem hoạt hình hoài không muốn tắt. Làm sao để biết dừng đúng lúc?
+age: C
+look: pajama,default|book,flower
+tags: #MànHình #KỹNăngSống #BéHọcKỹNăng
+field: Sức khỏe & nếp sống
+mau: Tranh luận Tôm sai Vani sửa
+# hook|phong_khach|📺 📱 😵||0
+V! Anh Tôm xem ti vi hoài, mắt đỏ rồi!
+T- Thêm một chút nữa thôi mà…
+# problem|phong_khach|📺 👀 ⏰||0
+V~ Xem lâu quá, mắt mỏi và đau đầu.
+T~ Ừ nhỉ, anh thấy mắt cay cay.
+# explore|phong_khach|⏰ 📺||0
+V. Mẹ đặt đồng hồ hẹn giờ rồi anh.
+T. Hết giờ thì mình tắt ngay nhé.
+# explore|san_choi|⚽ 🧩 📚||0
+V! Mình đi chơi bóng, xếp hình, đọc sách!
+T! Nhiều trò vui hơn ti vi nữa.
+# interact|phong_khach|📺 ⏰ ⚽ 🧩||4
+T? Bé chọn: tắt ti vi đi chơi, hay xem thêm nữa?
+# end|san_choi|⚽ 🧩 ⏰||0
+V. Xem vừa đủ rồi tắt máy.
+T! Mắt khỏe, bé thêm vui.
+
+=== ky 0
+title: Ngồi Xe Phải Làm Gì Nhỉ?
+cover: Đội mũ, cài dây an toàn
+goal: Biết đội mũ bảo hiểm khi đi xe máy, xe đạp và ngồi yên, cài dây an toàn khi đi ô tô
+tip: Làm gương: luôn đội mũ và cài dây an toàn, giải thích cho bé vì sao cần làm vậy
+desc: Trước khi xe chạy, mình cần làm gì để được an toàn? Cùng xem bản tin nhé!
+age: B
+look: sport,sport|flag,balloon
+tags: #AnToànGiaoThông #KỹNăngSống #BéHọcKỹNăng
+field: An toàn bản thân
+mau: Bản tin phóng viên
+# hook|san_choi|🚲 🛵 🚗||0
+T! Alo alo! Bản tin an toàn giao thông!
+V? Anh Tôm, đi xe cần làm gì trước tiên?
+# explore|san_choi|⛑️ 🚲||0
+T. Đi xe đạp, xe máy phải đội mũ bảo hiểm.
+V. Mũ che đầu, bảo vệ mình khi bị ngã!
+# explore|san_choi|🚗 💺 🔒||0
+T. Đi ô tô thì ngồi ghế và cài dây an toàn.
+V! Cài kêu tách một tiếng là xong!
+# interact|san_choi|⛑️ 🚗 🔒||4
+T? Bé thử làm động tác cài dây an toàn nào!
+# end|san_choi|⛑️ 💺 🔒||0
+V. Đội mũ, cài dây, ngồi ngoan.
+T! An toàn là trên hết.
+
+=== ky 0
+title: Chú Heo Đất Đói Bụng
+cover: Bé tiết kiệm tiền
+goal: Biết để dành tiền vào heo đất, chờ đủ rồi mới mua món mình muốn
+tip: Cho bé một heo đất, cùng bé đếm số tiền để dành mỗi tuần và đặt mục tiêu mua một món nhỏ
+desc: Muốn mua món đồ chơi to mà tiền chưa đủ. Phải làm sao đây?
+age: C
+look: default,party|flower,balloon
+tags: #TiếtKiệm #KỹNăngSống #BéHọcKỹNăng
+field: Tự chủ & tư duy
+mau: Câu chuyện có vần
+# hook|cho_que|🧸 💰||0
+V- Món đồ chơi đẹp quá, mà con hết tiền rồi!
+T? Tiền ở đâu đây nhỉ?
+# problem|phong_khach|🐷 🪙 🪙||0
+T. Mình có chú heo đất nè em.
+V. Mỗi ngày cho heo ăn một đồng xu nhé!
+# explore|phong_khach|🐷 🪙 🪙 🪙 🪙||0
+T. Đồng này, đồng này, heo càng nặng.
+V! Càng ngày càng nhiều tiền!
+# interact|phong_khach|🐷 🪙 🧸||4
+V? Bé nghĩ cần để dành bao lâu để mua gấu bông?
+# end|cho_que|🐷 🪙 🧸||0
+T. Để dành từng chút, đủ rồi mua.
+V! Kiên nhẫn là có tất cả.
+
+=== ky 0
+title: Kim Ngắn, Kim Dài Chỉ Gì Đây?
+cover: Học xem đồng hồ
+goal: Làm quen đồng hồ: kim ngắn chỉ giờ, kim dài chỉ phút, đọc giờ đúng
+tip: Dùng đồng hồ kim thật trong nhà, mỗi lần đến giờ ăn hoặc đi ngủ hỏi bé giờ đó là mấy giờ
+desc: Ai cũng nói đến giờ rồi mà bé không hiểu. Cùng học xem đồng hồ nhé!
+age: C
+look: explorer,default|magnifier,flower
+tags: #ĐồngHồ #KỹNăngSống #BéHọcKỹNăng
+field: Tự chủ & tư duy
+mau: Thám tử tìm manh mối
+# hook|phong_khach|🕐 🔔||0
+V? Mẹ bảo đến giờ rồi, giờ nào vậy anh?
+T! Thám tử Tôm đọc đồng hồ nhé!
+# explore|phong_khach|🕐||0
+T. Kim ngắn chỉ giờ, kim dài chỉ phút.
+V. Kim dài chỉ số mười hai là giờ đúng!
+# explore|phong_khach|🕗 🍽️||0
+T~ Kim ngắn chỉ số tám, kim dài số mười hai.
+V! Tám giờ đúng rồi, ăn sáng thôi!
+# interact|phong_khach|🕐 🕗 🕘||4
+T? Bé thử chỉ kim ngắn trên đồng hồ nào!
+# end|phong_khach|🕐 🕗||0
+V. Kim ngắn chỉ giờ, kim dài chỉ phút.
+T. Học xem đồng hồ vui ghê!
+
+=== ky 0
+title: Con Nói Trước Cả Lớp Được Không?
+cover: Bé tự tin nói to
+goal: Biết hít thở, nói chậm và rõ khi nói trước nhiều người, dù hồi hộp vẫn thử
+tip: Cho bé tập nói trước gương hoặc trước gia đình một câu chuyện ngắn, khen cố gắng của bé
+desc: Đến lượt nói trước cả lớp, tim đập thình thịch. Làm sao để tự tin?
+age: C
+look: default,party|book,flag
+tags: #TựTin #KỹNăngSống #BéHọcKỹNăng
+field: Giao tiếp & lễ phép
+mau: Câu chuyện nhập vai
+# hook|lop_hoc|🎤 😰 👥||0
+V- Đến lượt con rồi, tim đập thình thịch!
+T? Vani đừng lo, anh giúp em nhé!
+# explore|lop_hoc|🌬️ 🎈||0
+T. Hít vào thật sâu như thổi bóng bay.
+V. Rồi thở ra từ từ, chậm chậm.
+# explore|lop_hoc|🎤 🗣️ 👥||0
+T. Em nói chậm, to và nhìn các bạn.
+V! Em nói được rồi, các bạn vỗ tay!
+# interact|lop_hoc|🎤 🎈 👏||4
+T? Bé thử hít sâu rồi nói tên mình thật to!
+# end|lop_hoc|🎤 👏 ⭐||0
+V. Thử một lần, em sẽ giỏi hơn.
+T! Hít sâu, nói chậm là tự tin.
+
+=== ky 0
+title: Tập Đi Xe Đạp Từng Bước
+cover: Mục tiêu nhỏ mỗi ngày
+goal: Biết chia việc khó thành các bước nhỏ và luyện tập mỗi ngày để đạt mục tiêu
+tip: Giúp bé đặt mục tiêu nhỏ có thể hoàn thành trong vài ngày và cùng ăn mừng khi bé làm được
+desc: Muốn đạp xe thật giỏi mà thấy khó quá. Làm sao để từ từ làm được?
+age: C
+look: sport,sport|flag,balloon
+tags: #MụcTiêu #KiênTrì #BéHọcKỹNăng
+field: Tự chủ & tư duy
+mau: Hành trình bốn bước
+# hook|san_choi|🚲 😟||0
+V- Em ngã xe hoài, em không đạp được!
+T? Mình đi từng bước nhé em!
+# explore|san_choi|🚲 🦶||0
+T. Bước một: ngồi lên xe, hai chân chạm đất.
+V. Bước hai: đẩy chân đi chậm chậm.
+# explore|san_choi|🚲 🦶 ⭐||0
+T. Bước ba: nhấc chân lên, đạp nhẹ.
+V! Bước bốn: đạp xa hơn mỗi ngày!
+# interact|san_choi|🚲 ⭐ 🦶||4
+T? Bé đoán Vani đang ở bước thứ mấy nào?
+# end|san_choi|🚲 ⭐ 🎉||0
+V! Từng bước nhỏ, em đạp được rồi!
+T. Làm mỗi ngày một chút là giỏi.
+
+=== ky 0
+title: Bạn Đeo Kính Có Gì Lạ Đâu
+cover: Mỗi bạn một khác
+goal: Biết mỗi người có điểm khác nhau và cần tôn trọng, không chê cười ngoại hình hay đặc điểm của bạn
+tip: Khi bé nhận xét về sự khác biệt của người khác, nhẹ nhàng giải thích ai cũng có điểm riêng đáng quý
+desc: Bạn mới đeo kính và bị bạn khác cười. Mình nên làm gì để bạn không buồn?
+age: C
+look: default,default|book,flower
+tags: #TônTrọng #KỹNăngSống #BéHọcKỹNăng
+field: Bạn bè & xã hội
+mau: Câu chuyện nhập vai
+# hook|lop_hoc|👓 😞||0
+V- Bạn đeo kính bị các bạn cười kìa!
+T? Vậy mình nên làm gì nhỉ?
+# explore|lop_hoc|👓 👀||0
+T. Bạn đeo kính để nhìn rõ hơn.
+V. Đeo kính có gì lạ đâu anh!
+# explore|san_choi|👫 🤝 😊||0
+T. Ai cũng có điểm khác nhau.
+V! Mình đến làm bạn và cùng chơi nhé!
+# interact|san_choi|👓 🤝 😊||4
+T? Bé nghĩ nên cười bạn hay làm bạn?
+# end|san_choi|👫 🤝 💛||0
+V. Khác nhau cũng đáng quý.
+T! Chúng mình cùng chơi vui nhé.
+
+=== ky 0
+title: Nói Nhỏ Thôi, Đây Là Thư Viện
+cover: Giữ trật tự nơi công cộng
+goal: Biết giữ yên lặng ở thư viện, đi nhẹ, nói nhỏ và không làm phiền người khác ở nơi công cộng
+tip: Trước khi vào nơi công cộng, nhắc bé quy tắc và khen bé khi giữ đúng
+desc: Vào thư viện mà chạy nhảy, nói to thì sao nhỉ? Cùng học cách cư xử nơi công cộng.
+age: B
+look: default,default|book,book
+tags: #ThưViện #LễPhép #BéHọcKỹNăng
+field: Giao tiếp & lễ phép
+mau: Tranh luận Tôm sai Vani sửa
+# hook|lop_hoc|📚 🏃 🔊||0
+T! Chạy thi nào Vani ơi, hô hô!
+V? Anh ơi, nhỏ tiếng thôi, đây là thư viện!
+# problem|lop_hoc|📚 🤫 😠||0
+V~ Các bạn đang đọc sách, cần yên tĩnh.
+T- À, anh làm ồn rồi, xin lỗi nhé.
+# explore|lop_hoc|🚶 🤫 📖||0
+V. Mình đi nhẹ nhàng, nói thật nhỏ.
+T. Rồi chọn sách đọc cùng nhau nhé.
+# interact|lop_hoc|📚 🤫 🏃||4
+V? Trong thư viện, bé nên chạy hay đi nhẹ?
+# end|lop_hoc|📚 🤫 ⭐||0
+T. Nơi công cộng nhớ nói nhỏ.
+V! Giữ yên lặng là tôn trọng mọi người.
+
+=== ky 0
+title: Vết Xước Nhỏ, Phải Làm Sao?
+cover: Xử lý vết xước nhỏ
+goal: Biết rửa vết xước nhỏ bằng nước sạch và báo cho người lớn khi bị đau hay chảy máu
+tip: Cho bé nhớ rằng khi bị đau thì nói ngay với người lớn; bé không tự dùng thuốc hay đồ nhọn
+desc: Ngã xe xước đầu gối, đau rát. Bé nên làm gì khi bị xước?
+age: B
+look: doctor,default|magnifier,flower
+tags: #SơCứu #KỹNăngSống #BéHọcKỹNăng
+field: An toàn bản thân
+mau: Bác sĩ nhập vai
+# hook|san_choi|🦵 🩸 😢||0
+V- Ui da! Đầu gối em xước rồi!
+T! Bác sĩ Tôm đến đây!
+# explore|san_choi|🗣️ 👩||0
+T. Việc đầu tiên: gọi người lớn đến.
+V. Em kêu mẹ ơi, mẹ chạy đến!
+# explore|bep|🚰 💧 🩹||0
+T. Mẹ rửa vết xước bằng nước sạch.
+V. Rồi dán băng cá nhân cho con.
+# interact|bep|🦵 🚰 🩹||4
+T? Bé bị xước, bé sẽ nói với ai nào?
+# end|bep|🩹 💛||0
+V. Bị đau phải báo người lớn.
+T! Có người lớn, em không sợ nữa.
+
+=== ky 0
+title: Vòi Nước Quên Khóa Rồi
+cover: Tiết kiệm nước
+goal: Biết khóa vòi nước khi không dùng và dùng nước vừa đủ khi rửa tay, đánh răng
+tip: Cùng bé thử đặt một xô dưới vòi nước đang chảy để thấy nước hao nhiều thế nào
+desc: Nước cứ chảy ào ào mà không ai dùng. Làm sao để tiết kiệm nước?
+age: B
+look: default,default|flower,brush
+tags: #TiếtKiệmNước #KỹNăngSống #BéHọcKỹNăng
+field: Việc nhà & trách nhiệm
+mau: Thám tử tìm manh mối
+# hook|bep|🚰 💧 💧||0
+V? Ơ, nước chảy hoài kìa anh!
+T! Ai quên khóa vòi nước rồi?
+# problem|bep|🚰 🪣 💦||0
+T~ Nước chảy đầy cả xô luôn rồi.
+V. Phí nước quá, nước quý lắm đó!
+# explore|bep|🚰 🤲 🪥||0
+T. Rửa tay xong thì khóa vòi lại.
+V. Đánh răng cũng khóa vòi khi chà nhé!
+# interact|bep|🚰 🪣 🪥||4
+T? Bé nhớ khóa vòi khi nào nhỉ?
+# end|bep|🚰 🌍 💙||0
+V. Tiết kiệm nước là yêu Trái Đất.
+T! Mình luôn khóa vòi nước nhé.
+
+=== ky 0
+title: Trời Mưa Rồi, Mặc Gì Đây?
+cover: Chọn đồ theo thời tiết
+goal: Biết chọn áo quần phù hợp thời tiết: áo mưa khi mưa, áo ấm khi lạnh, mũ nón khi nắng
+tip: Mỗi sáng cho bé nhìn thời tiết ngoài cửa sổ rồi tự chọn quần áo phù hợp
+desc: Trời mưa mà Vani định mặc áo mỏng và đi dép. Chọn đồ thế nào mới đúng?
+age: B
+look: rain,default|umbrella,flower
+tags: #ThờiTiết #TựPhụcVụ #BéHọcKỹNăng
+field: Tự phục vụ
+mau: Đố vui ba vòng
+# hook|troi_mua|🌧️ 👗 🩴||0
+V! Hôm nay em mặc váy mỏng đi chơi!
+T? Ơ, trời đang mưa mà em!
+# explore|troi_mua|🌧️ 🧥 ☂️||0
+T. Trời mưa thì mặc áo mưa, mang ô.
+V. Chân đi ủng cho khỏi ướt!
+# explore|vuon|❄️ 🧣 🧤||0
+T. Trời lạnh thì mặc áo ấm, đội khăn.
+V! Trời nắng thì đội mũ nón nhé.
+# interact|vuon|🧣 ☂️ 👒||4
+T? Trời nắng, bé chọn đội cái gì nào?
+# end|vuon|☂️ 🧣 👒||0
+V. Thời tiết nào, đồ ấy.
+T. Chọn đúng đồ, bé không bị ốm.
+
+=== ky 0
+title: Có Khói, Chạy Đi Gọi Người Lớn!
+cover: Khi thấy cháy, làm gì?
+goal: Khi thấy khói hoặc lửa, hô to báo người lớn và đi ra ngoài; biết số cứu hỏa là một một bốn
+tip: Cùng bé tập một lần: nghe chuông báo, đi thật nhanh ra ngoài; dặn bé không trốn trong nhà
+desc: Thấy khói bay lên thì bé phải làm gì cho an toàn? Cùng luyện tập nhé!
+age: C
+look: explorer,default|flag,flower
+tags: #AnToànChoBé #PhòngCháy #BéHọcKỹNăng
+field: An toàn bản thân
+mau: Luyện tập thoát hiểm
+# hook|bep|💨 🔥 🚨||0
+V! Có khói bay kìa anh ơi!
+T! Mình không lại gần, đi báo ngay!
+# explore|phong_khach|🗣️ 👩 👨||0
+T. Việc một: hô to cho người lớn biết.
+V. Việc hai: đi ra khỏi nhà thật nhanh.
+# explore|san_choi|🚪 🏃 📞||0
+T. Đứng ngoài, người lớn gọi một một bốn.
+V! Chú cứu hỏa sẽ đến ngay!
+# interact|san_choi|🗣️ 🚪 📞||4
+T? Bé nhớ: thấy khói, bé hô to cho ai biết?
+# end|san_choi|🚒 🚪 👪||0
+V. Không chơi với lửa, thấy khói là báo.
+T! Ra ngoài thật nhanh, thật an toàn.
+
+=== ky 0
+title: Bát Cơm Có Cả Thịt Cá Rau
+cover: Ăn đủ món cho khỏe
+goal: Hiểu ăn đủ các nhóm thức ăn: cơm, thịt cá, rau củ, trái cây giúp cơ thể khỏe và lớn
+tip: Mỗi bữa cho bé thử một chút món mới, không ép, khen khi bé thử
+desc: Bé chỉ muốn ăn cơm trắng, không thích rau và cá. Ăn đủ món có lợi gì?
+age: B
+look: chef,chef|brush,flower
+tags: #ĂnUống #SứcKhỏe #BéHọcKỹNăng
+field: Sức khỏe & nếp sống
+mau: Nhà hàng gọi món
+# hook|bep|🍚 🥦 🐟||0
+V- Em chỉ ăn cơm thôi, không ăn rau cá!
+T? Vani ơi, đầu bếp Tôm có thực đơn đây!
+# explore|bep|🍚 🐟 🥩||0
+T. Cơm cho sức khỏe, cá thịt giúp mình lớn.
+V. Cá thơm ngon, em ăn thử nhé!
+# explore|bep|🥦 🥕 🍎||0
+T. Rau củ giúp bụng khỏe, da đẹp.
+V! Trái cây ngọt ngọt thật là ngon!
+# interact|bep|🍚 🐟 🥦 🍎||4
+T? Bé thử ăn một miếng rau xem sao nhé!
+# end|bep|🍚 🐟 🥦 🍎||0
+V. Ăn đủ món, em lớn nhanh.
+T! Cơm, cá, rau, cùng ăn nhé.

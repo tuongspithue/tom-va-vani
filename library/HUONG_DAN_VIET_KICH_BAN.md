@@ -26,6 +26,8 @@ desc: 1-2 câu mô tả bài đăng
 age: A            (A = 2–3 tuổi, B = 4–5 tuổi, C = 6–7 tuổi)
 look: chef,party|magnifier,flower     (áo Tôm,áo Vani | đồ cầm Tôm,đồ cầm Vani)
 tags: #ThẺ1 #ThẺ2
+field: Tên lĩnh vực (đúng như trong GIAO_TRINH.md, chỉ dùng cho ky và kham; dem và chu có thể bỏ trống)
+mau: Tên mẫu kịch bản (vd Thám tử tìm manh mối)
 # hook|bep|🍎x3|||0
 V? Ơ! Bánh đâu rồi?
 ```
@@ -64,3 +66,9 @@ Trước khi commit, chạy `python3 library/catalog.py` để làm mới `libra
 
 ## Giới hạn của chương trình (phong cách phải nằm trong giới hạn này)
 Chỉ có hai nhân vật Tôm và Vani, 8 bộ áo, 8 đồ cầm, 10 phông nền; mọi thứ khác (phóng viên, điện thoại, nhà hàng, thám tử, bản tin...) thể hiện bằng LỜI THOẠI + emoji trong props (📺 🎤 📞 ✉️ 🔍...) + đổi áo/phông cho hợp. Không có nhân vật phụ, không có chữ chạy ngoài thẻ big, giọng đọc không hát được (đồng dao chỉ đọc có vần). Đã kiểm tra render với thẻ `2+3`, `ngh`, hai loại emoji trong một cảnh, phong cách bản tin/điện thoại: chạy đúng. `audit.py` chỉ nhận ra khoảng 40 từ khoá đồ vật, nên vẫn phải tự đọc lại từng cảnh để thêm emoji.
+
+## Lưu ý quan trọng khi viết tiêu đề cảnh
+Thứ tự cột là `# phase|bg|props|big|flags|pause`. Cảnh không có thẻ lớn và không có cờ thì phải viết ĐỦ ba dấu gạch đứng sau props: `# hook|vuon|🐝 🌸|||0` (viết `||0` là sai, bị coi là cờ và kịch bản bị bỏ qua). `check.py` và `loader.py` sẽ báo "thiếu cảnh có pause" khi sai kiểu này. Bắt buộc chạy `python3 -c "import sys;sys.path.insert(0,'.');from library import loader;print({s:len(loader.load(s)) for s in ('dem','chu','kham','ky')})"` trước khi commit và so với số bài mong đợi; nếu thấy dòng "[thư viện] bỏ qua" thì sửa ngay.
+
+## Quy tắc chống trùng lặp
+Trước khi viết bài mới, đọc `DANH_SACH_KICH_BAN.md` (cột Tiêu đề, Lĩnh vực, Mục tiêu). Không viết bài có cùng mục tiêu với bài đã có. Chuyên mục `kham` chỉ khám phá thế giới; chuyên mục `ky` chỉ kỹ năng, thói quen, đạo đức, an toàn. Dùng các mẫu: Thám tử tìm manh mối; Thí nghiệm dự đoán; Đố vui ba vòng; Bản tin phóng viên; Tranh luận Tôm sai Vani sửa; Câu chuyện có vần; Chuyến đi nhập vai; Nhà hàng gọi món; Bác sĩ nhập vai; Hành trình bốn bước; Luyện tập thoát hiểm; Kể chuyện từng bước. Độ dài lời thoại 60-115 từ là chấp nhận được (video 28-50 giây); bài tuổi A có thể ngắn.

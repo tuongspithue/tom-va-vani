@@ -14,10 +14,10 @@ for s, nm in NAMES.items():
     items = loader.load(s); n = used.get(s, 0)
     tot += len(items); d = min(n, len(items)); done += d
     sec += [f"## {nm} (`{s}`): {len(items)} bài, đã đăng {d}, còn {len(items) - d}", "",
-            "| # | Trạng thái | Tiêu đề | Chủ đề / mục tiêu | Tuổi |", "|---|---|---|---|---|"]
+            "| Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |", "|---|---|---|---|---|---|---|"]
     for i, sc in enumerate(items):
         g = sc.get("goal", "").replace("|", "/")
-        sec.append(f"| {i + 1} | {'✅' if i < n else '⏳'} | {sc.get('title', '').replace('|', '/')} | {g} | {sc.get('age_group', '')[:1]} |")
+        sec.append(f"| {i + 1} | {'✅' if i < n else '⏳'} | {sc.get('title', '').replace('|', '/')} | {sc.get('field', '')} | {sc.get('mau', '')} | {g} | {sc.get('age_group', '')[:1]} |")
     sec.append("")
 out.insert(3, f"**Tổng: {tot} bài, đã đăng {done}, còn {tot - done}.**"); out.insert(4, "")
 open(os.path.join(HERE, "DANH_SACH_KICH_BAN.md"), "w", encoding="utf-8").write("\n".join(out + sec))
