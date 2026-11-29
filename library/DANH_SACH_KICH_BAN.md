@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 282 bài, đã đăng 10, còn 272.**
+**Tổng: 302 bài, đã đăng 10, còn 292.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 70 bài, đã đăng 2, còn 68
@@ -222,7 +222,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 60 | ⏳ | Áo Dài Việt Nam Đẹp Thế Nào? | Văn hóa & quê hương | Hộp quà bí mật | Biết áo dài là trang phục truyền thống của người Việt, dài tới gần chân, mặc vào dịp lễ Tết | B |
 | 61 | ⏳ | Giọt Nước Đi Vòng Quanh Thế Nào? | Trái Đất & thời tiết | Đố vui ba vòng | Thử thách ôn tập: nước đi từ mưa xuống sông ra biển, rồi bốc hơi lên mây | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 79 bài, đã đăng 5, còn 74
+## BÉ HỌC KỸ NĂNG (`ky`): 99 bài, đã đăng 5, còn 94
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -305,3 +305,23 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 77 | ⏳ | Bạn Đeo Kính Có Gì Lạ Đâu | Bạn bè & xã hội | Câu chuyện nhập vai | Biết mỗi người có điểm khác nhau và cần tôn trọng, không chê cười ngoại hình hay đặc điểm của bạn | C |
 | 78 | ⏳ | Kim Ngắn, Kim Dài Chỉ Gì Đây? | Tự chủ & tư duy | Thám tử tìm manh mối | Làm quen đồng hồ: kim ngắn chỉ giờ, kim dài chỉ phút, đọc giờ đúng | C |
 | 79 | ⏳ | Tập Đi Xe Đạp Từng Bước | Tự chủ & tư duy | Hành trình bốn bước | Biết chia việc khó thành các bước nhỏ và luyện tập mỗi ngày để đạt mục tiêu | C |
+| 80 | ⏳ | Cho Mình Chơi Với Nhé! | Bạn bè & xã hội | Tranh luận Tôm sai Vani sửa | Biết nói lời rủ chơi, xin vào nhóm chơi và đón bạn mới vào nhóm | B |
+| 81 | ⏳ | Tóc Rối Như Tổ Chim | Tự phục vụ | Tôm làm sai Vani sửa | Biết tự chải tóc theo thứ tự: lấy lược, chải từ ngọn lên gốc nhẹ nhàng, nhìn gương kiểm tra | A |
+| 82 | ⏳ | Giường Biến Hình Trong Bốn Bước | Việc nhà & trách nhiệm | Hành trình bốn bước | Biết tự dọn giường: kéo chăn phẳng, xếp gối, gấp chăn, cất gấu bông | B |
+| 83 | ⏳ | Đi Chợ Cùng Mẹ Trả Tiền Làm Sao? | Tự chủ & tư duy | Nhà hàng gọi món | Biết khi mua đồ phải đưa tiền, nhận tiền thừa và nói cảm ơn người bán | C |
+| 84 | ⏳ | Hắt Xì Bay Khắp Nơi | Sức khỏe & nếp sống | Thí nghiệm dự đoán | Biết che miệng bằng khuỷu tay hoặc khăn giấy khi ho, hắt hơi và rửa tay sau đó | B |
+| 85 | ⏳ | Môi Khô Rồi, Cơ Thể Cần Gì? | Sức khỏe & nếp sống | Bản tin phóng viên | Biết uống nước khi khát và uống đủ nước trong ngày, nhất là khi chơi nhiều hay trời nóng | B |
+| 86 | ⏳ | Hai Thùng Rác Hai Màu | Việc nhà & trách nhiệm | Đố vui ba vòng | Biết phân loại rác đơn giản: rác ăn được thành phân vào thùng xanh, giấy chai nhựa vào thùng vàng | C |
+| 87 | ⏳ | Người Lạ Nhắn Tin Cho Con | An toàn bản thân | Câu chuyện nhập vai | Biết khi có người lạ nhắn tin, không trả lời và báo ngay cho bố mẹ, không gửi ảnh hay nói tên địa chỉ | C |
+| 88 | ⏳ | Lá Thư Kế Hoạch Của Một Ngày | Tự chủ & tư duy | Thư từ điện thoại | Biết sắp xếp các việc trong ngày theo buổi sáng, trưa, chiều, tối và làm theo kế hoạch | C |
+| 89 | ⏳ | Chú Chó Lạ Ngoài Cổng | An toàn bản thân | Kể chuyện từng bước | Biết khi gặp chó mèo lạ thì đứng yên, không chạy, không chạm vào và gọi người lớn | B |
+| 90 | ⏳ | Thấy Bạn Bị Đẩy, Mình Làm Gì? | Bạn bè & xã hội | Tranh luận Tôm sai Vani sửa | Khi thấy bạn bị bắt nạt, biết đến bên bạn, rủ bạn đi và kể với thầy cô, không cổ vũ hay cười theo | C |
+| 91 | ⏳ | Alô, Ông Ơi! Con Nhớ Ông | Giao tiếp & lễ phép | Thư từ điện thoại | Biết nói chuyện điện thoại lịch sự với ông bà: chào, nói chậm, kể chuyện vui, chào tạm biệt | B |
+| 92 | ⏳ | Bà Xách Nặng Quá, Giúp Nhé? | Bạn bè & xã hội | Đố vui ba vòng | Biết hỏi và giúp người già việc nhỏ vừa sức như xách túi nhẹ, mở cửa, nhường chỗ, và nói lời lễ phép | B |
+| 93 | ⏳ | Em Bé Khóc Òa, Anh Làm Gì? | Việc nhà & trách nhiệm | Câu chuyện nhập vai | Biết dỗ em nhỏ nhẹ nhàng: hỏi em, lấy đồ chơi, hát nhỏ và gọi mẹ khi cần, không bế em một mình | B |
+| 94 | ⏳ | Hộp Bút Màu Chung Của Lớp | Việc nhà & trách nhiệm | Thám tử tìm manh mối | Biết giữ gìn, dùng nhẹ tay và trả đúng chỗ đồ dùng chung của lớp | B |
+| 95 | ⏳ | Vẽ Hỏng Rồi, Mình Vẽ Lại Nhé! | Tự chủ & tư duy | Thử thách ba vòng | Biết khi làm sai thì hít thở, thử làm lại và hiểu sai cũng là cách học | B |
+| 96 | ⏳ | Bạn Không Ăn Được Món Này | An toàn bản thân | Nhà hàng gọi món | Biết có bạn không ăn được một số món, không ép bạn ăn, hỏi người lớn trước khi chia đồ ăn và nói với người lớn nếu thấy khó chịu sau khi ăn | B |
+| 97 | ⏳ | Trưa Nắng Cần Nghỉ Một Chút | Sức khỏe & nếp sống | Tranh luận Tôm sai Vani sửa | Biết nghỉ trưa để cơ thể khỏe, buổi chiều học và chơi vui hơn | A |
+| 98 | ⏳ | Xin Lỗi Bằng Một Việc Làm | Giao tiếp & lễ phép | Hành trình bốn bước | Biết xin lỗi bằng lời và sửa lỗi bằng việc làm, ví dụ giúp nhặt đồ, đền đồ chơi hay lau chỗ làm bẩn | C |
+| 99 | ⏳ | Thử Thách Bé Tự Lập Ba Vòng | Tự phục vụ | Thử thách ba vòng | Ôn tập các kỹ năng tự lập: dọn giường, chải tóc, chuẩn bị cặp, xếp thứ tự việc buổi sáng | C |

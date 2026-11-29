@@ -1,0 +1,580 @@
+// Đợt 20 bài ky, bài 80-99: chuyển từ Cấp 2 sang Cấp 3, tự lập, tiền, thời gian, an toàn mạng, trách nhiệm.
+=== ky 80
+title: Cho Mình Chơi Với Nhé!
+cover: Xin vào nhóm chơi
+goal: Biết nói lời rủ chơi, xin vào nhóm chơi và đón bạn mới vào nhóm
+tip: Cùng bé tập nói câu "Cho mình chơi với nhé" và tập đáp lại "Vào đây chơi cùng nhé"
+desc: Vani đứng nhìn các bạn chơi mà không dám xin vào. Làm sao để được chơi cùng?
+age: B
+field: Bạn bè & xã hội
+look: sport,party|flag,flower
+tags: #KếtBạn #NhómChơi #BéHọcKỹNăng
+mau: Tranh luận Tôm sai Vani sửa
+# hook|san_choi|🧒 👧 ⚽|||0
+V- Các bạn chơi vui quá, em muốn chơi!
+T? Sao em không vào chơi cùng?
+# problem|san_choi|😟 ⚽|||0
+V- Em sợ các bạn không cho em chơi.
+T~ Hay là em đứng đợi mãi nhé?
+# explore|san_choi|🙋 ⚽|||0
+V. Đứng đợi thì chẳng ai biết em muốn chơi.
+T! Em nói thử đi: cho mình chơi với nhé!
+# explore|san_choi|⚽ 🤝 😊|||0
+V! Các bạn đáp: vào đây chơi cùng nào!
+T. Nói lời xin đẹp thì bạn vui lòng cho vào.
+# interact|san_choi|🧒 👧 ⚽ 🙋|||4
+T? Bé nói thử câu xin vào chơi nào!
+# end|san_choi|⚽ 🤝 😊|||0
+V! Em xin được rồi, vui quá!
+T. Biết nói lời xin, em có thêm bạn.
+
+=== ky 81
+title: Tóc Rối Như Tổ Chim
+cover: Tự chải tóc gọn gàng
+goal: Biết tự chải tóc theo thứ tự: lấy lược, chải từ ngọn lên gốc nhẹ nhàng, nhìn gương kiểm tra
+tip: Cho bé tự chọn chiếc lược của mình và chải tóc trước gương mỗi sáng, khen khi bé tự làm
+desc: Tóc Tôm rối như tổ chim. Vani chỉ cách tự chải tóc thật nhẹ nhàng.
+age: A
+field: Tự phục vụ
+look: default,pajama|brush,flower
+tags: #TựChảiTóc #TựPhụcVụ #BéHọcKỹNăng
+mau: Tôm làm sai Vani sửa
+# hook|phong_ngu|🐦 💇|||0
+V? Anh Tôm ơi, tóc anh như tổ chim!
+T! Anh chải ngay đây!
+# problem|phong_ngu|💇 🪮|||0
+T. Anh chải mạnh một cái thật nhanh!
+V! Úi, anh kéo tóc đau rồi kìa!
+# explore|phong_ngu|🪮 💇|||0
+V. Phải chải nhẹ nhàng từ ngọn tóc lên.
+T. Chải nhẹ nhẹ, tóc không đau nữa.
+# explore|phong_ngu|🪞 😊|||0
+T! Anh soi gương xem, tóc gọn rồi!
+V. Em cũng tự chải được nữa.
+# interact|phong_ngu|🪮 🪞 💇|||4
+T? Bé chọn xem, đồ nào dùng để chải tóc?
+# end|phong_ngu|🪮 🪞 😊|||0
+V. Cái lược dùng để chải tóc.
+T! Tóc gọn gàng, mình thật xinh!
+
+=== ky 82
+title: Giường Biến Hình Trong Bốn Bước
+cover: Tự dọn giường
+goal: Biết tự dọn giường: kéo chăn phẳng, xếp gối, gấp chăn, cất gấu bông
+tip: Cho bé dọn giường theo bốn bước mỗi sáng, chấp nhận chưa thật phẳng và khen sự cố gắng
+desc: Sáng dậy giường như bãi chiến trường. Cùng dọn giường trong bốn bước nhé!
+age: B
+field: Việc nhà & trách nhiệm
+look: pajama,pajama|book,balloon
+tags: #DọnGiường #TráchNhiệm #BéHọcKỹNăng
+mau: Hành trình bốn bước
+# hook|phong_ngu|🛏️ 🧸 🌀|||0
+T? Giường ơi, sao em lộn xộn thế này?
+V! Giường cần biến hình gọn gàng thôi!
+# explore|phong_ngu|🛏️ 🧣|||0
+V. Bước một: kéo chăn cho phẳng.
+T. Bước hai: xếp gối ngay ngắn.
+# explore|phong_ngu|🛏️ 🛌 🧸|||0
+V. Bước ba: gấp chăn lại một nửa.
+T! Bước bốn: đặt gấu bông lên giường!
+# problem|phong_ngu|🛏️ 🧸|||0
+T~ Anh quên bước nào nhỉ?
+V. Anh nhớ lại theo thứ tự nhé.
+# interact|phong_ngu|🛏️ 🧸 🛌|||5
+T? Bé đoán, bước một là gì nào?
+# end|phong_ngu|🛏️ 🧸 ✨|||0
+V! Giường gọn gàng, em thích quá!
+T. Bốn bước nhỏ, ngày mới vui hơn.
+
+=== ky 83
+title: Đi Chợ Cùng Mẹ Trả Tiền Làm Sao?
+cover: Mua rau và trả tiền
+goal: Biết khi mua đồ phải đưa tiền, nhận tiền thừa và nói cảm ơn người bán
+tip: Cho bé cầm tiền thật của mình đưa người bán ở chợ và đếm tiền thừa cùng bé
+desc: Mua rau ở chợ phải trả tiền. Cùng Tôm và Vani tập mua đồ nhé!
+age: C
+field: Tự chủ & tư duy
+look: default,default|flower,magnifier
+tags: #ĐiChợ #TiềnBạc #BéHọcKỹNăng
+mau: Nhà hàng gọi món
+# hook|cho_que|🥬 🍅 🧺|||0
+V? Mua rau mà em chưa có tiền, làm sao?
+T! Mua đồ thì phải trả tiền cho bác bán!
+# explore|cho_que|🥬 💵|||0
+T. Mình hỏi: bác ơi, rau này bao nhiêu ạ?
+V. Bác nói: rau này mười nghìn đồng.
+# explore|cho_que|💵 💴 🥬|||0
+T! Anh đưa bác hai mươi nghìn đồng.
+V. Bác thối lại mười nghìn đồng cho mình.
+# problem|cho_que|🥬 💵 😊|||0
+V! Mình nói cảm ơn bác nhé!
+T. Cảm ơn bác ạ, bác bán rau ngon quá!
+# interact|cho_que|🥬 💵 🙏|||4
+T? Bé nói xem, mua xong mình nói gì với bác?
+# end|cho_que|🥬 🧺 🙏|||0
+V. Mua đồ phải trả tiền và nhận tiền thừa.
+T! Nhớ nói cảm ơn người bán nhé.
+
+=== ky 84
+title: Hắt Xì Bay Khắp Nơi
+cover: Che miệng khi hắt xì
+goal: Biết che miệng bằng khuỷu tay hoặc khăn giấy khi ho, hắt hơi và rửa tay sau đó
+tip: Cùng bé tập hắt xì vào khuỷu tay và bỏ khăn giấy vào thùng rác, nhớ rửa tay sau đó
+desc: Hắt xì mạnh làm vi khuẩn bay khắp phòng. Cùng học cách che miệng nhé!
+age: B
+field: Sức khỏe & nếp sống
+look: doctor,default|magnifier,flower
+tags: #HắtXì #SứcKhỏe #BéHọcKỹNăng
+mau: Thí nghiệm dự đoán
+# hook|phong_khach|🤧 💨|||0
+T? Hắt xì! Có gì bay ra thế nhỉ?
+V! Vi khuẩn bay khắp phòng kìa anh!
+# problem|phong_khach|🤧 🦠|||0
+V. Nếu không che miệng, bạn bên cạnh dễ ốm.
+T~ Vậy mình phải che bằng gì nhỉ?
+# explore|phong_khach|🤧 💪|||0
+V. Che bằng khuỷu tay hoặc khăn giấy nhé.
+T. Anh hắt xì vào khuỷu tay thử xem.
+# explore|phong_khach|🧻 🗑️ 🧼|||0
+T! Khăn giấy dùng xong bỏ vào thùng rác.
+V. Rồi rửa tay bằng xà phòng sạch sẽ.
+# interact|phong_khach|🤧 💪 🧻|||4
+T? Bé chỉ xem, hắt xì thì che bằng gì?
+# end|phong_khach|💪 🧻 🧼|||0
+V! Che miệng và rửa tay nhé!
+T. Mình khỏe, bạn bè cũng khỏe.
+
+=== ky 85
+title: Môi Khô Rồi, Cơ Thể Cần Gì?
+cover: Uống đủ nước mỗi ngày
+goal: Biết uống nước khi khát và uống đủ nước trong ngày, nhất là khi chơi nhiều hay trời nóng
+tip: Để bình nước của bé ở chỗ bé tự lấy được và nhắc bé uống vài ngụm sau mỗi lần chơi
+desc: Chơi mãi môi khô, đầu mệt. Phóng viên Vani tìm ra bí mật của cơ thể.
+age: B
+field: Sức khỏe & nếp sống
+look: sport,party|balloon,magnifier
+tags: #UốngNước #SứcKhỏe #BéHọcKỹNăng
+mau: Bản tin phóng viên
+# hook|san_choi|🏃 🥵 ☀️|||0
+V? Bản tin nóng: anh Tôm chơi nhiều, môi khô quá!
+T- Anh mệt và khát quá em ơi.
+# problem|san_choi|🎤 🥵|||0
+V. Phóng viên hỏi: anh cần gì lúc này?
+T~ Anh nghĩ chắc là đi ngủ ngay.
+# explore|san_choi|🚰 🥤|||0
+V! Không phải, cơ thể cần uống nước!
+T. Anh uống từng ngụm nhỏ nhé.
+# explore|san_choi|🥤 😊 🏃|||0
+T! Ôi, uống nước xong khỏe hẳn!
+V. Chơi nhiều, trời nóng thì uống nước đều nhé.
+# interact|san_choi|🥤 🥵 ☀️|||4
+T? Bé đoán, khát thì mình nên uống gì?
+# end|san_choi|🥤 😊 💧|||0
+V. Khát thì uống nước lọc.
+T! Uống đủ nước, cơ thể khỏe ghê.
+
+=== ky 86
+title: Hai Thùng Rác Hai Màu
+cover: Phân loại rác dễ dàng
+goal: Biết phân loại rác đơn giản: rác ăn được thành phân vào thùng xanh, giấy chai nhựa vào thùng vàng
+tip: Đặt hai thùng nhỏ ở nhà và cho bé tự bỏ rác vào đúng thùng mỗi ngày, cùng bé nói tên từng loại rác
+desc: Vỏ chuối hay chai nhựa, vào thùng nào đây? Đố vui ba vòng cùng Tôm và Vani!
+age: C
+field: Việc nhà & trách nhiệm
+look: explorer,default|flower,magnifier
+tags: #PhânLoạiRác #BảoVệMôiTrường #BéHọcKỹNăng
+mau: Đố vui ba vòng
+# hook|vuon|🍌 🍼 🗑️|||0
+T? Vỏ chuối với chai nhựa để chung thùng sao?
+V! Không được, phải chia hai thùng nhé!
+# explore|vuon|🍌 🥬 🟢|||0
+V. Vòng một: vỏ chuối, rau thừa.
+T. Rác ăn được thì bỏ thùng xanh.
+# explore|vuon|🍼 📰 🟡|||0
+V. Vòng hai: chai nhựa, giấy báo.
+T! Chai và giấy bỏ thùng vàng nhé!
+# explore|vuon|🥫 🥤 🟡|||0
+V. Vòng ba: lon nước, ly nhựa.
+T~ Mấy thứ này sạch, bỏ thùng vàng.
+# interact|vuon|🍌 🍼 🟢 🟡|||4
+T? Bé chọn xem, vỏ chuối bỏ thùng màu gì?
+# end|vuon|🍌 🟢 🍼 🟡|||0
+V! Vỏ chuối bỏ thùng xanh.
+T. Chai nhựa bỏ thùng vàng, đúng rồi!
+
+=== ky 87
+title: Người Lạ Nhắn Tin Cho Con
+cover: Gặp người lạ trên mạng
+goal: Biết khi có người lạ nhắn tin, không trả lời và báo ngay cho bố mẹ, không gửi ảnh hay nói tên địa chỉ
+tip: Ngồi cùng bé khi bé dùng điện thoại, thống nhất luật "ai lạ nhắn tin thì gọi mẹ" và khen bé khi làm đúng
+desc: Có tin nhắn của một người lạ trên điện thoại. Bé nên làm gì cho an toàn?
+age: C
+field: An toàn bản thân
+look: default,default|book,flower
+tags: #AnToànMạng #NgườiLạ #BéHọcKỹNăng
+mau: Câu chuyện nhập vai
+# hook|phong_khach|📱 💬 ❓|||0
+V? Anh ơi, có người lạ nhắn tin cho em!
+T! Em đừng trả lời vội nhé!
+# problem|phong_khach|📱 🧑|||0
+V~ Người lạ hỏi tên và nhà em ở đâu.
+T. Mình không nói tên, không nói nhà cho người lạ.
+# explore|phong_khach|📱 🙅|||0
+V. Em cũng không gửi ảnh của em, đúng không?
+T! Đúng rồi, việc đó cần đợi mẹ biết.
+# explore|phong_khach|📱 👩 🤗|||0
+V. Em đưa điện thoại cho mẹ xem nhé.
+T. Mẹ sẽ giúp mình xử lý an toàn.
+# interact|phong_khach|📱 👩 🙅|||4
+T? Bé nghĩ, người lạ nhắn tin thì kể với ai?
+# end|phong_khach|📱 👩 💛|||0
+V. Người lạ nhắn thì báo mẹ ngay.
+T! Báo người lớn là em giỏi lắm.
+
+=== ky 88
+title: Lá Thư Kế Hoạch Của Một Ngày
+cover: Lập kế hoạch cả ngày
+goal: Biết sắp xếp các việc trong ngày theo buổi sáng, trưa, chiều, tối và làm theo kế hoạch
+tip: Cùng bé vẽ hoặc dán hình các việc trong ngày lên tờ giấy, cho bé tự tick khi xong từng việc
+desc: Mẹ viết thư cho Tôm kế hoạch cả ngày. Cùng đọc thư và làm theo nhé!
+age: C
+field: Tự chủ & tư duy
+look: default,sport|book,flag
+tags: #KếHoạchNgày #QuảnLýThờiGian #BéHọcKỹNăng
+mau: Thư từ điện thoại
+# hook|lop_hoc|✉️ 📋|||0
+V! Anh ơi, mẹ gửi thư cho anh này!
+T? Thư viết gì thế em?
+# explore|lop_hoc|🌅 🪥 🍳|||0
+V. Buổi sáng: đánh răng, ăn sáng.
+T. Rồi đi học, vui lắm!
+# explore|lop_hoc|🍚 😴 📚|||0
+V. Buổi trưa: ăn cơm, ngủ trưa.
+T! Buổi chiều đọc sách nữa nhé!
+# explore|lop_hoc|🌙 🛁 🛏️|||0
+V. Buổi tối: tắm, đọc truyện, đi ngủ.
+T. Có kế hoạch, mình không quên việc nào.
+# interact|lop_hoc|📋 🌅 🌙|||4
+T? Bé nói xem, đánh răng buổi sáng hay buổi tối?
+# end|lop_hoc|📋 ✅ 😊|||0
+V! Kế hoạch giúp mình làm đủ việc.
+T. Làm xong là mình tự hào ghê!
+
+=== ky 89
+title: Chú Chó Lạ Ngoài Cổng
+cover: Gặp chó mèo lạ
+goal: Biết khi gặp chó mèo lạ thì đứng yên, không chạy, không chạm vào và gọi người lớn
+tip: Dạy bé hỏi chủ chó trước khi xoa, và đứng yên, không la hét khi chó lạ lại gần
+desc: Có chú chó lạ ngoài cổng. Mình nên làm gì để an toàn và bình tĩnh?
+age: B
+field: An toàn bản thân
+look: rain,default|umbrella,flower
+tags: #ChóLạ #AnToàn #BéHọcKỹNăng
+mau: Kể chuyện từng bước
+# hook|dong_que|🐕 🚪|||0
+V! Anh ơi, có chú chó lạ ngoài cổng!
+T? Mình làm gì bây giờ nhỉ?
+# explore|dong_que|🐕 🧍|||0
+T. Bước một: mình đứng yên, không chạy.
+V. Chạy thì chó có thể chạy theo mình.
+# explore|dong_que|🐕 🙅|||0
+V. Bước hai: không chạm vào chó lạ.
+T! Chó lạ chưa quen mình, có thể sợ.
+# explore|dong_que|👩 🏠|||0
+T. Bước ba: gọi mẹ hoặc người lớn.
+V. Rồi mình đi vào nhà thật nhẹ.
+# interact|dong_que|🐕 🧍 👩|||4
+T? Bé chọn xem, thấy chó lạ thì chạy hay đứng yên?
+# end|dong_que|🐕 🧍 👩|||0
+V! Đứng yên và gọi người lớn.
+T. Mình bình tĩnh là mình an toàn.
+
+=== ky 90
+title: Thấy Bạn Bị Đẩy, Mình Làm Gì?
+cover: Giúp bạn bị bắt nạt
+goal: Khi thấy bạn bị bắt nạt, biết đến bên bạn, rủ bạn đi và kể với thầy cô, không cổ vũ hay cười theo
+tip: Dạy bé không cười theo, không tự đánh trả, và biết tìm thầy cô hoặc người lớn tin cậy để báo
+desc: Một bạn bị đẩy ngã trong lớp. Vani và Tôm nghĩ cách giúp bạn an toàn.
+age: C
+field: Bạn bè & xã hội
+look: default,default|book,flag
+tags: #BắtNạt #GiúpBạn #BéHọcKỹNăng
+mau: Tranh luận Tôm sai Vani sửa
+# hook|lop_hoc|😢 👦 🪑|||0
+V- Anh ơi, bạn bị đẩy ngã rồi!
+T? Anh cười cho vui nhé?
+# problem|lop_hoc|😢 🙅|||0
+V. Không đâu, cười làm bạn buồn hơn.
+T~ Vậy anh đẩy lại bạn kia nhé?
+# explore|lop_hoc|🙅 🤝|||0
+V. Đánh nhau không giúp được ai.
+T! Anh đến hỏi thăm: bạn có sao không?
+# explore|lop_hoc|🏫 💬|||0
+V. Rồi mình đi kể với cô giáo.
+T. Cô sẽ giúp cả lớp được an toàn.
+# interact|lop_hoc|😢 🤝 🧑|||4
+T? Bé chọn xem, thấy bạn bị đẩy thì nên làm gì?
+# end|lop_hoc|🤝 🧑 💛|||0
+V! Hỏi thăm bạn và kể với cô.
+T. Mình giúp bạn là mình tốt bụng.
+
+=== ky 91
+title: Alô, Ông Ơi! Con Nhớ Ông
+cover: Gọi điện cho ông bà
+goal: Biết nói chuyện điện thoại lịch sự với ông bà: chào, nói chậm, kể chuyện vui, chào tạm biệt
+tip: Cho bé gọi video hoặc gọi điện cho ông bà mỗi tuần và gợi bé kể một chuyện vui trong ngày
+desc: Tôm nhớ ông nội ở quê. Cùng gọi điện cho ông thật lễ phép nhé!
+age: B
+field: Giao tiếp & lễ phép
+look: pajama,default|flower,book
+tags: #GọiĐiện #ÔngBà #BéHọcKỹNăng
+mau: Thư từ điện thoại
+# hook|phong_khach|👴 📞 💛|||0
+T- Anh nhớ ông nội ở quê quá!
+V! Mình gọi điện cho ông đi anh!
+# explore|phong_khach|📞 👴|||0
+T. Alô, con chào ông ạ!
+V. Ông ơi, ông có khỏe không ạ?
+# explore|phong_khach|📞 😊 🌸|||0
+T! Ông ơi, hôm nay con tập vẽ hoa!
+V. Con nói chậm để ông nghe rõ nhé.
+# problem|phong_khach|📞 👴 🤗|||0
+T. Ông khen con giỏi, ông vui lắm!
+V. Mình còn phải chào ông trước khi tắt máy.
+# interact|phong_khach|📞 👴 🙋|||4
+T? Bé nói thử câu chào ông trước khi tắt máy nào!
+# end|phong_khach|📞 👴 💛|||0
+V. Con chào ông ạ, hẹn gặp ông nhé!
+T! Gọi cho ông bà, ông bà vui lắm.
+
+=== ky 92
+title: Bà Xách Nặng Quá, Giúp Nhé?
+cover: Giúp người lớn tuổi
+goal: Biết hỏi và giúp người già việc nhỏ vừa sức như xách túi nhẹ, mở cửa, nhường chỗ, và nói lời lễ phép
+tip: Cho bé giúp ông bà việc vừa sức mỗi ngày, dặn bé không tự đi theo người lạ dù chỉ giúp đỡ
+desc: Bà hàng xóm xách giỏ nặng quá. Tôm và Vani nghĩ xem giúp bà thế nào.
+age: B
+field: Bạn bè & xã hội
+look: explorer,default|flag,flower
+tags: #GiúpĐỡ #NgườiGià #BéHọcKỹNăng
+mau: Đố vui ba vòng
+# hook|dong_que|👵 🧺 😓|||0
+V? Anh ơi, bà xách giỏ nặng quá!
+T! Mình giúp bà được không nhỉ?
+# explore|dong_que|👵 🚪 🙋|||0
+T. Vòng một: mở cửa giúp bà thật nhẹ.
+V. Con chào bà ạ, bà đi từ từ nhé!
+# explore|dong_que|👵 🪑 🌳|||0
+V. Vòng hai: mời bà ngồi nghỉ dưới cây.
+T. Mời bà ngồi nghỉ, bà mỏi chân rồi.
+# problem|dong_que|🧺 🍎 👵|||0
+T~ Vòng ba: giỏ nặng, mình xách giúp được không?
+V. Mình hỏi bà trước, rồi gọi mẹ cùng giúp.
+# interact|dong_que|👵 🧺 🪑 🚪|||4
+T? Bé chọn xem, giúp bà bằng cách nào?
+# end|dong_que|👵 🙏 💛|||0
+V! Mở cửa, mời bà ngồi nghỉ.
+T. Giúp người già là em ngoan.
+
+=== ky 93
+title: Em Bé Khóc Òa, Anh Làm Gì?
+cover: Biết chăm em nhỏ
+goal: Biết dỗ em nhỏ nhẹ nhàng: hỏi em, lấy đồ chơi, hát nhỏ và gọi mẹ khi cần, không bế em một mình
+tip: Cho bé làm trợ lý đưa khăn, đồ chơi cho em, và nhắc bé không bế em nếu mẹ chưa cho phép
+desc: Em bé khóc òa mà mẹ đang bận. Anh Tôm giúp mẹ dỗ em thế nào?
+age: B
+field: Việc nhà & trách nhiệm
+look: pajama,pajama|balloon,flower
+tags: #ChămEm #TráchNhiệm #BéHọcKỹNăng
+mau: Câu chuyện nhập vai
+# hook|phong_ngu|👶 😭|||0
+V! Anh ơi, em bé khóc òa kìa!
+T? Mẹ đang bận, mình làm sao đây?
+# explore|phong_ngu|👶 🧸|||0
+T. Anh đưa em chú gấu bông nhé.
+V. Em bé thích gấu bông lắm!
+# explore|phong_ngu|👶 🎵 🤗|||0
+V. Mình hát nhỏ cho em nghe đi anh.
+T! Ru em ngủ, em đừng khóc nữa nhé!
+# problem|phong_ngu|👶 😭 👩|||0
+T~ Em vẫn khóc, hay là em đói rồi?
+V. Mình gọi mẹ giúp, không bế em một mình.
+# interact|phong_ngu|👶 👩 🧸|||4
+T? Bé nghĩ, em khóc mãi thì gọi ai?
+# end|phong_ngu|👶 👩 💛|||0
+V. Em đã cười rồi, mẹ ơi!
+T! Anh giúp mẹ chăm em là ngoan nhất.
+
+=== ky 94
+title: Hộp Bút Màu Chung Của Lớp
+cover: Giữ gìn đồ dùng chung
+goal: Biết giữ gìn, dùng nhẹ tay và trả đúng chỗ đồ dùng chung của lớp
+tip: Tạo một góc đồ dùng chung có hộp đựng và cùng bé tập cất đúng chỗ sau khi dùng
+desc: Bút màu chung của lớp bị gãy và mất nắp. Thám tử Tôm tìm cách giữ gìn.
+age: B
+field: Việc nhà & trách nhiệm
+look: explorer,party|magnifier,flower
+tags: #ĐồDùngChung #GiữGìn #BéHọcKỹNăng
+mau: Thám tử tìm manh mối
+# hook|lop_hoc|🖍️ 🧰 😟|||0
+V- Bút màu của lớp gãy hết rồi anh!
+T? Thám tử Tôm điều tra nhé!
+# explore|lop_hoc|🖍️ 🔍|||0
+T~ Manh mối một: nắp bút nằm trên sàn nhà.
+V. Có bạn dùng xong không đậy nắp!
+# explore|lop_hoc|🖍️ 💥|||0
+T. Manh mối hai: bút bị bẻ mạnh tay.
+V! Vẽ thì phải cầm nhẹ nhàng thôi!
+# explore|lop_hoc|🖍️ 🧰 ✅|||0
+V. Dùng xong thì đậy nắp, cất vào hộp.
+T. Đồ chung là của cả lớp nên mình giữ gìn.
+# interact|lop_hoc|🖍️ 🧰 💥|||4
+T? Bé nghĩ, dùng bút xong mình phải làm gì?
+# end|lop_hoc|🖍️ 🧰 😊|||0
+V! Dùng nhẹ tay, cất đúng chỗ.
+T. Đồ chung của lớp, cả lớp giữ gìn.
+
+=== ky 95
+title: Vẽ Hỏng Rồi, Mình Vẽ Lại Nhé!
+cover: Làm lại khi chưa đúng
+goal: Biết khi làm sai thì hít thở, thử làm lại và hiểu sai cũng là cách học
+tip: Khi bé làm sai, khen sự cố gắng trước, rồi cùng bé thử lại một lần nữa và ăn mừng khi bé làm được
+desc: Vani vẽ hỏng bức tranh và muốn vứt đi. Tôm giúp em thử lại ba lần.
+age: B
+field: Tự chủ & tư duy
+look: party,party|brush,wand
+tags: #LàmLại #KiênTrì #BéHọcKỹNăng
+mau: Thử thách ba vòng
+# hook|phong_khach|🎨 🖌️ 😣|||0
+V- Em vẽ hỏng rồi, em vứt đi thôi!
+T? Khoan đã em, mình thử lại nào!
+# problem|phong_khach|🎨 😢|||0
+V- Em thấy mình vẽ dở quá.
+T. Ai làm sai cũng thấy buồn một chút.
+# explore|phong_khach|🎨 🌬️|||0
+T! Vòng một: hít thở sâu thật sâu.
+V. Vòng hai: lấy tờ giấy mới nhé.
+# explore|phong_khach|🖌️ 🌈 🌻|||0
+T. Vòng ba: vẽ lại, lần này đẹp hơn!
+V! Ơ, em vẽ được bông hoa rồi!
+# interact|phong_khach|🎨 🌻 🙋|||4
+T? Bé nói, vẽ hỏng thì mình làm gì?
+# end|phong_khach|🎨 🌻 🎉|||0
+V! Em thử lại và em làm được!
+T. Sai rồi làm lại, em càng giỏi.
+
+=== ky 96
+title: Bạn Không Ăn Được Món Này
+cover: Bạn bị dị ứng thức ăn
+goal: Biết có bạn không ăn được một số món, không ép bạn ăn, hỏi người lớn trước khi chia đồ ăn và nói với người lớn nếu thấy khó chịu sau khi ăn
+tip: Dạy bé hỏi người lớn trước khi cho bạn đồ ăn và không ép ai ăn món họ nói là không ăn được
+desc: Tôm mang bánh chia cho bạn, nhưng bạn nói không ăn được. Mình nên làm gì?
+age: B
+field: An toàn bản thân
+look: chef,default|flower,flag
+tags: #DịỨng #TônTrọng #BéHọcKỹNăng
+mau: Nhà hàng gọi món
+# hook|bep|🍪 🥜 🧒|||0
+T! Bạn ơi, mời bạn ăn bánh của mình!
+V? Bạn nói bạn không ăn được món này!
+# problem|bep|🍪 🙅|||0
+T~ Ăn một miếng thôi mà, ngon lắm!
+V. Anh đừng ép bạn, bạn ăn vào sẽ khó chịu.
+# explore|bep|🥛 🍎|||0
+V. Có bạn bị dị ứng với một vài món ăn.
+T. Anh hiểu rồi, mình không ép bạn nữa.
+# explore|bep|👩 🍪 ❓|||0
+V! Trước khi chia đồ ăn, mình hỏi mẹ trước.
+T. Và mình mời bạn món khác bạn ăn được!
+# interact|bep|🍪 🙅 👩 🍎|||4
+T? Bé nghĩ, bạn nói không ăn được thì mình có ép không?
+# end|bep|🍎 🤝 💛|||0
+V. Không ép bạn, và hỏi mẹ trước.
+T! Mình quan tâm bạn thật nhiều.
+
+=== ky 97
+title: Trưa Nắng Cần Nghỉ Một Chút
+cover: Ngủ trưa cho khỏe
+goal: Biết nghỉ trưa để cơ thể khỏe, buổi chiều học và chơi vui hơn
+tip: Giữ giờ ngủ trưa đều đặn, phòng yên tĩnh, mát và cho bé ôm gấu bông quen thuộc
+desc: Tôm chơi mãi không chịu ngủ trưa, chiều ngáp ngắn ngáp dài. Vì sao thế nhỉ?
+age: A
+field: Sức khỏe & nếp sống
+look: pajama,default|balloon,flower
+tags: #NgủTrưa #SứcKhỏe #BéHọcKỹNăng
+mau: Tranh luận Tôm sai Vani sửa
+# hook|phong_khach|🥱 ☀️ 🧸|||0
+V? Anh Tôm ngáp hoài kìa!
+T- Anh buồn ngủ quá, chơi không nổi!
+# problem|phong_khach|🧸 🏃|||0
+T. Nhưng anh không muốn ngủ trưa đâu.
+V. Anh chơi mãi nên chiều thấy mệt đó.
+# explore|phong_ngu|😴 🛏️ 🌙|||0
+V. Ngủ trưa một chút, cơ thể được nghỉ.
+T. Chiều dậy anh khỏe hơn nhỉ?
+# explore|phong_ngu|😊 🏃 ⚽ 🧸|||0
+V! Dậy rồi chơi bóng vui hơn nhiều.
+T. Anh ngủ trưa nhé, em ôm gấu bông.
+# interact|phong_ngu|😴 🧸 ☀️|||4
+T? Bé nói, trưa mình nên chơi hay nghỉ?
+# end|phong_ngu|😴 🧸 😊|||0
+V. Ngủ trưa giúp cơ thể khỏe.
+T! Dậy rồi mình vui hơn.
+
+=== ky 98
+title: Xin Lỗi Bằng Một Việc Làm
+cover: Xin lỗi bằng hành động
+goal: Biết xin lỗi bằng lời và sửa lỗi bằng việc làm, ví dụ giúp nhặt đồ, đền đồ chơi hay lau chỗ làm bẩn
+tip: Khi bé làm sai, hướng dẫn bé nói xin lỗi và hỏi "con giúp được gì?" để bé tự chọn việc sửa lỗi
+desc: Tôm làm đổ hộp bi của bạn. Chỉ nói xin lỗi đã đủ chưa, hay cần làm thêm?
+age: C
+field: Giao tiếp & lễ phép
+look: sport,sport|flag,balloon
+tags: #XinLỗi #SửaLỗi #BéHọcKỹNăng
+mau: Hành trình bốn bước
+# hook|san_choi|🔴 🔵 💥|||0
+V! Ôi, anh làm đổ hộp bi của bạn rồi!
+T- Anh lỡ tay thôi mà.
+# explore|san_choi|😞 🧒|||0
+V. Bước một: nói xin lỗi bạn thật chân thành.
+T. Xin lỗi bạn, mình lỡ làm đổ bi.
+# explore|san_choi|🔴 🔵 🧺|||0
+V. Bước hai: giúp bạn nhặt bi lên.
+T! Bước ba: nhặt đủ vào hộp, không sót viên nào.
+# problem|san_choi|🔴 🔵 ✅|||0
+V. Bước bốn: nhớ cẩn thận lần sau.
+T. Anh sẽ đi chậm, không chạy gần bạn.
+# interact|san_choi|🔴 🔵 🧺 🤝|||5
+T? Bé nghĩ, ngoài lời xin lỗi, mình làm gì nữa?
+# end|san_choi|🔴 🔵 🤝|||0
+V! Xin lỗi và nhặt giúp bạn.
+T. Làm đúng, bạn vui lòng tha thứ.
+
+=== ky 99
+title: Thử Thách Bé Tự Lập Ba Vòng
+cover: Ôn bài tự lập
+goal: Ôn tập các kỹ năng tự lập: dọn giường, chải tóc, chuẩn bị cặp, xếp thứ tự việc buổi sáng
+tip: Dán bảng thử thách ba việc buổi sáng của bé và cùng ăn mừng khi bé hoàn thành mà không cần nhắc
+desc: Thử thách buổi sáng ba vòng: dọn giường, chải tóc, chuẩn bị cặp. Ai làm xong trước?
+age: C
+field: Tự phục vụ
+look: sport,party|flag,balloon
+tags: #TựLập #ÔnTập #BéHọcKỹNăng
+mau: Thử thách ba vòng
+# hook|phong_ngu|🏁 ⏰ 🌅|||0
+V! Thử thách buổi sáng bắt đầu rồi anh!
+T? Ba vòng, mình làm xong được không?
+# explore|phong_ngu|🛏️ 🧸|||0
+T. Vòng một: dọn giường cho gọn.
+V. Kéo chăn phẳng, xếp gối ngay ngắn.
+# explore|phong_ngu|🪮 🪞|||0
+V. Vòng hai: chải tóc nhẹ nhàng.
+T! Soi gương xem, tóc gọn rồi!
+# explore|phong_khach|🎒 📚 ✏️|||0
+T. Vòng ba: bỏ sách vở vào cặp.
+V~ Em kiểm tra lại, đủ rồi chưa nhỉ?
+# interact|phong_khach|🛏️ 🪮 🎒 ⏰|||5
+T? Bé nói xem, ba vòng gồm những việc gì?
+# end|phong_khach|🛏️ 🪮 🎒 🏆|||0
+V! Dọn giường, chải tóc, soạn cặp.
+T. Mình tự làm được hết, giỏi quá!
