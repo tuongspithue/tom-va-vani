@@ -1,5 +1,5 @@
 {
- "n": 19,
+ "n": 20,
  "episodes": [
   {
    "code": "TV001",
@@ -197,10 +197,27 @@
    "topic": "BÉ TẬP ĐẾM — Vịt Con Đi Đâu Rồi?",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-28"
+  },
+  {
+   "code": "TV020",
+   "series": "kham",
+   "opening": "Ơ! Ai kêu trong bụi cây thế?",
+   "bg": "vuon",
+   "emoji": [
+    "❓",
+    "🐱",
+    "🐶",
+    "🐔",
+    "🐾"
+   ],
+   "title": "Tiếng Kêu Của Ai Thế Nhỉ?",
+   "topic": "BÉ KHÁM PHÁ — Tiếng Kêu Của Ai Thế Nhỉ?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-29"
   }
  ],
  "series": {
-  "kham": 1,
+  "kham": 2,
   "ky": 3,
   "dem": 1
  }
