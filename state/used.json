@@ -1,5 +1,5 @@
 {
- "n": 21,
+ "n": 22,
  "episodes": [
   {
    "code": "TV001",
@@ -233,10 +233,29 @@
    "topic": "BÉ HỌC KỸ NĂNG — Nhà Vệ Sinh Không Đáng Sợ",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-29"
+  },
+  {
+   "code": "TV022",
+   "series": "kham",
+   "opening": "Ơ! Bông hoa cúi đầu xuống rồi!",
+   "bg": "vuon",
+   "emoji": [
+    "🥀",
+    "☀️",
+    "💧",
+    "🪴",
+    "🌸",
+    "🥤",
+    "😋"
+   ],
+   "title": "Cây Héo Vì Khát Nước",
+   "topic": "BÉ KHÁM PHÁ — Cây Héo Vì Khát Nước",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-29"
   }
  ],
  "series": {
-  "kham": 2,
+  "kham": 3,
   "ky": 4,
   "dem": 1
  }
