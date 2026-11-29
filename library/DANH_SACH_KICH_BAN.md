@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 242 bài, đã đăng 10, còn 232.**
+**Tổng: 262 bài, đã đăng 10, còn 252.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 70 bài, đã đăng 2, còn 68
@@ -79,7 +79,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 69 | ⏳ | Mấy Giờ Rồi? Kim Ngắn Chỉ Số Ba |  |  | Đọc giờ đúng trên đồng hồ: ba giờ, bốn giờ | C |
 | 70 | ⏳ | Hành Trình Bốn Trạm Của Anh Em Tôm Vani |  |  | Ôn tập tổng hợp cấp hai: lời văn, so sánh, quy luật, tiền, chẵn lẻ | B |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 52 bài, đã đăng 0, còn 52
+## BÉ HỌC CHỮ CÁI (`chu`): 72 bài, đã đăng 0, còn 72
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -135,6 +135,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 50 | ⏳ | Bể Cá Hay Bé Cá? Tôm Viết Sai Rồi |  |  | Nhận biết dấu hỏi: bé và bể | B |
 | 51 | ⏳ | Vẽ Tranh Hay Ve Sầu? Hai Tiếng Khác Nhau |  |  | Nhận biết dấu ngã: ve và vẽ | B |
 | 52 | ⏳ | Mẹ Đâu Rồi? Dấu Nặng Và Sáu Dấu Thanh |  |  | Nhận biết dấu nặng (mẹ) và ôn sáu dấu thanh với ba, bà, bá, bả, bã, bạ | B |
+| 53 | ⏳ | Nhà Hàng Của Tôm: Món Cam Ở Đâu? |  | Nhà hàng gọi món | Nhận biết vần am và đánh vần tiếng cam (cờ am cam) | B |
+| 54 | ⏳ | Cây Đàn Biến Mất Trong Phòng Khách |  | Đồ vật biến mất | Nhận biết vần an và đánh vần tiếng đàn (đờ an đan, huyền đàn) | B |
+| 55 | ⏳ | Chuyến Đi Biển: Xúc Cát Đầy Xô |  | Chuyến đi nhập vai | Nhận biết vần at và đánh vần tiếng cát (cờ at cat, sắc cát) | B |
+| 56 | ⏳ | Hộp Bí Mật Kêu Lạch Cạch |  | Hộp quà bí mật | Nhận biết vần ap và đánh vần tiếng sáp (sờ ap sap, sắc sáp) | B |
+| 57 | ⏳ | Đom Đóm Thắp Sáng Đêm Vườn |  | Kể chuyện đêm | Nhận biết vần om và đánh vần tiếng đom, đóm (đờ om đom, sắc đóm) | B |
+| 58 | ⏳ | Thám Tử Nhí Tìm Hòn Đá Biến Mất |  | Thám tử tìm manh mối | Nhận biết vần on và đánh vần tiếng hòn (hờ on hon, huyền hòn) | B |
+| 59 | ⏳ | Bản Tin Nóng: Que Kem Đang Tan |  | Bản tin phóng viên | Nhận biết vần em và đánh vần tiếng kem (ca em kem) | B |
+| 60 | ⏳ | Đèn Pin Hỏng Giữa Đêm Tối |  | Máy móc trục trặc cần sửa | Nhận biết vần en và đánh vần tiếng đèn (đờ en đen, huyền đèn) | B |
+| 61 | ⏳ | Chú Vẹt Nói Lại Lời Tôm |  | Vani hỏi tại sao | Nhận biết vần et và đánh vần tiếng vẹt (vờ et vet, nặng vẹt) | B |
+| 62 | ⏳ | Đố Vui Ba Vòng: Cam, Đèn, Vẹt |  | Đố vui ba vòng | Ôn ba vần am, en, et qua các tiếng cam, đèn, vẹt | C |
+| 63 | ⏳ | Lá Cờ Bay, Cá Cờ Bơi |  | Câu chuyện có vần | Đọc từ có hai tiếng ghép lại: lá cờ, cá cờ | B |
+| 64 | ⏳ | Sáng Mai Đi Học, Ba Lô Ở Đâu? |  | Nhiệm vụ khẩn | Đọc từ hai tiếng ba lô (bờ a ba, lờ ô lô) | B |
+| 65 | ⏳ | Ai Cùng Vần An? Anh Em Tranh Luận |  | Tranh luận rồi cùng thử | Tìm các tiếng chung vần an: đàn, màn, san | C |
+| 66 | ⏳ | Chó Kêu Meo Meo? Tôm Nói Sai Rồi! |  | Ngược đời cố tình sai | Nhận biết phụ âm ghép ch (chờ) qua tiếng chó (chờ o cho, sắc chó) | B |
+| 67 | ⏳ | Tiệc Trà Của Bà: Trà Bắt Đầu Bằng Gì? |  | Nhập vai tiệc trà | Nhận biết phụ âm ghép tr (trờ) qua tiếng trà (trờ a tra, huyền trà) | B |
+| 68 | ⏳ | Alo, Chú Khỉ Gọi Điện Cho Tôm |  | Điện thoại, thư từ | Nhận biết phụ âm ghép kh (khờ) qua tiếng khỉ (khờ i khi, hỏi khỉ) | B |
+| 69 | ⏳ | Chim Non Lạc Đường Đi Tìm Nhà |  | Hành trình bốn bước | Nhận biết phụ âm ghép nh (nhờ) qua tiếng nhà (nhờ a nha, huyền nhà) | B |
+| 70 | ⏳ | Chú Thỏ Khóc Vì Mất Cà Rốt |  | Kể chuyện cổ tích ngắn | Nhận biết phụ âm ghép th (thờ) qua tiếng thỏ (thờ o tho, hỏi thỏ) | B |
+| 71 | ⏳ | Nhà Hàng Của Tôm: Một Bát Phở Nóng |  | Nhà hàng gọi món | Nhận biết phụ âm ghép ph (phờ) qua tiếng phở (phờ ơ phơ, hỏi phở) | B |
+| 72 | ⏳ | Mua Bắp Ngô Ở Chợ Quê, Tôm Đọc Sai |  | Tôm làm sai Vani sửa | Nhận biết phụ âm ghép ng (ngờ) qua tiếng ngô (ngờ ô ngô) | C |
 
 ## BÉ KHÁM PHÁ (`kham`): 41 bài, đã đăng 3, còn 38
 

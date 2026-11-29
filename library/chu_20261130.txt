@@ -1,0 +1,560 @@
+// BÉ HỌC CHỮ CÁI bài 53-72: vần am, an, at, ap, om, on, em, en, et; ôn vần; từ hai tiếng; tiếng chung vần; phụ âm ghép ch, tr, kh, nh, th, ph, ng
+=== chu 53
+title: Nhà Hàng Của Tôm: Món Cam Ở Đâu?
+cover: Vần am
+goal: Nhận biết vần am và đánh vần tiếng cam (cờ am cam)
+tip: Cho bé chỉ quả cam thật và đọc to: cờ, am, cam.
+desc: Nhà hàng của Tôm quên mất tên món cam. Anh em đánh vần để gọi món đúng.
+age: B
+look: chef,chef|book,flower
+tags: #VầnAm #TiếngCam
+mau: Nhà hàng gọi món
+# hook|bep|🍊||||
+V? Anh bếp ơi! Món cam đâu rồi?
+T? Ôi! Anh quên tên món này mất!
+# problem|bep|🍊 📝||||
+T~ Tên món này có vần am đó.
+V. Mình đánh vần cùng nhau nhé.
+# explore|bep|🍊|am|r|
+T! A, mờ, am. Đây là vần am.
+V! Cờ, am, cam. Cam vàng ngọt lắm!
+T. Bé đọc theo: am, am, cam!
+# answer|bep|🍊 🍽️|cam||
+V. Vần am ghép với cờ thành cam.
+T. Anh nhớ rồi, món cam ra ngay!
+# interact|bep|🍊||r|5
+V? Bé nghe nhé: cam. Có vần am không?
+# end|bep|🍊 🍽️|am||
+T! Có vần am! Cam ngọt quá, bé giỏi lắm!
+
+=== chu 54
+title: Cây Đàn Biến Mất Trong Phòng Khách
+cover: Vần an
+goal: Nhận biết vần an và đánh vần tiếng đàn (đờ an đan, huyền đàn)
+tip: Cho bé gõ nhịp theo từng tiếng: đờ, an, đan, đàn.
+desc: Cây đàn của Vani biến mất. Anh em tìm đàn và học vần an cùng bé.
+age: B
+look: default,pajama|flower,book
+tags: #VầnAn #TiếngĐàn
+mau: Đồ vật biến mất
+# hook|phong_khach|🎸 ❓||||
+V? Ơ! Cây đàn của em đâu rồi?
+T? Mới đặt đây mà! Anh tìm với!
+# problem|phong_khach|🎸 🔍||||
+T~ Tên cây đàn có vần an đó.
+V. Đờ, an, đan. Thêm dấu huyền là đàn.
+# explore|phong_khach|🎸 🎹|an|r|
+T! A, nờ, an. Đây là vần an.
+V! Đờ, an, đan. Dấu huyền thành đàn!
+T. Bé đọc theo: an, an, đàn!
+# answer|phong_khach|🎸 🪑 🎵|đàn||
+V. Cây đàn nằm cạnh ghế kìa!
+T. Anh gảy một bản nhạc nhé!
+# interact|phong_khach|🎸||r|5
+V? Bé nghe nhé: đàn. Có vần an không?
+# end|phong_khach|🎸 🎵|an||
+T! Có vần an! Tiếng đàn thật vui tai!
+
+=== chu 55
+title: Chuyến Đi Biển: Xúc Cát Đầy Xô
+cover: Vần at
+goal: Nhận biết vần at và đánh vần tiếng cát (cờ at cat, sắc cát)
+tip: Cho bé chơi cát hoặc gạo, vừa xúc vừa đọc: at, at, cát.
+desc: Anh em ra biển xúc cát và học đánh vần tiếng cát có vần at.
+age: B
+look: sport,sport|flag,flower
+tags: #VầnAt #TiếngCát
+mau: Chuyến đi nhập vai
+# hook|bien|🏖️ 🪣||||
+V! Tới biển rồi! Nhìn cát kìa!
+T? Anh xúc đầy xô, mà đọc sao nhỉ?
+# problem|bien|🏖️ 🪣||||
+T~ Cát có vần at đó.
+V. Cờ, at, cat. Dấu sắc thành cát.
+# explore|bien|🏖️ 🪣|at|r|
+T! A, tờ, at. Đây là vần at.
+V! Cờ, at, cat. Dấu sắc thành cát!
+T. Bé đọc theo: at, at, cát!
+# answer|bien|🏖️ 🪣 🏰|cát||
+V. Anh xúc cát đầy xô nè!
+T. Mình xây lâu đài cát nhé!
+# interact|bien|🏖️||r|5
+V? Bé nghe nhé: cát. Có vần at không?
+# end|bien|🏖️ 🏰|at||
+T! Có vần at! Lâu đài cát thật to!
+
+=== chu 56
+title: Hộp Bí Mật Kêu Lạch Cạch
+cover: Vần ap
+goal: Nhận biết vần ap và đánh vần tiếng sáp (sờ ap sap, sắc sáp)
+tip: Cho bé tô một nét bằng sáp màu và đọc: ap, ap, sáp.
+desc: Hộp bí mật có gợi ý về vần ap. Bé đoán xem bên trong là sáp màu.
+age: B
+look: party,default|wand,brush
+tags: #VầnAp #TiếngSáp
+mau: Hộp quà bí mật
+# hook|lop_hoc|🎁||||
+V? Hộp bí mật kêu lạch cạch!
+T? Bên trong là gì vậy ta?
+# problem|lop_hoc|🎁 ❓||||
+T~ Gợi ý: tên nó có vần ap.
+V. Em đoán là thứ để tô màu!
+# explore|lop_hoc|🎁 🖍️|ap|r|
+T! A, pờ, ap. Đây là vần ap.
+V! Sờ, ap, sap. Dấu sắc thành sáp!
+T. Bé đọc theo: ap, ap, sáp!
+# answer|lop_hoc|🎁 🖍️|sáp||
+T. Mở hộp ra nào! Là sáp màu!
+V. Mình tô một bức tranh nhé!
+# interact|lop_hoc|🖍️||r|5
+V? Bé nghe nhé: sáp. Có vần ap không?
+# end|lop_hoc|🖍️ 🎨|ap||
+T! Có vần ap! Sáp màu thật rực rỡ!
+
+=== chu 57
+title: Đom Đóm Thắp Sáng Đêm Vườn
+cover: Vần om
+goal: Nhận biết vần om và đánh vần tiếng đom, đóm (đờ om đom, sắc đóm)
+tip: Tắt đèn, cùng bé tưởng tượng đốm sáng bay và đọc: om, om, đóm.
+desc: Đêm tối trong vườn có đốm sáng bay. Bé học vần om qua tên đom đóm.
+age: B
+look: pajama,pajama|book,wand
+tags: #VầnOm #ĐomĐóm
+mau: Kể chuyện đêm
+# hook|vuon|🌙 ✨ 🌳||||
+V? Tối quá! Mà có đốm sáng bay kìa!
+T? Là con gì mà biết phát sáng?
+# problem|vuon|🪲 ✨||||
+T~ Tên nó là đom đóm đó.
+V. Hai tiếng này cùng có vần om.
+# explore|vuon|🪲 ✨|om|r|
+T! O, mờ, om. Đây là vần om.
+V! Đờ, om, đom. Dấu sắc thành đóm!
+T. Bé đọc theo: om, om, đóm!
+# answer|vuon|🪲 🌙 🌳|đóm||
+V. Đom đóm bay lượn quanh vườn.
+T. Chúng thắp sáng cả đêm tối.
+# interact|vuon|🪲||r|5
+V? Bé nghe nhé: đóm. Có vần om không?
+# end|vuon|🪲 ✨|om||
+T! Có vần om! Đom đóm lấp lánh quá!
+
+=== chu 58
+title: Thám Tử Nhí Tìm Hòn Đá Biến Mất
+cover: Vần on
+goal: Nhận biết vần on và đánh vần tiếng hòn (hờ on hon, huyền hòn)
+tip: Cho bé nhặt một hòn đá nhỏ, cầm trên tay và đọc: on, on, hòn.
+desc: Hòn đá bên ruộng biến mất. Thám tử Vani tìm đá và học vần on.
+age: B
+look: explorer,explorer|magnifier,magnifier
+tags: #VầnOn #HònĐá
+mau: Thám tử tìm manh mối
+# hook|dong_que|🪨 🌾||||
+T? Hòn đá bên bờ ruộng đâu mất rồi?
+V? Thám tử Vani sẽ tìm ra ngay!
+# problem|dong_que|🪨 🔍||||
+T~ Em đọc tên hòn đá đi.
+V. Hờ, on, hon. Thêm dấu huyền là hòn.
+# explore|dong_que|🪨 🔍|on|r|
+T! O, nờ, on. Đây là vần on.
+V! Hờ, on, hon. Dấu huyền thành hòn!
+T. Bé đọc theo: on, on, hòn!
+# answer|dong_que|🪨 🌾|hòn||
+V. Hòn đá lăn xuống ruộng kìa!
+T. Anh nhặt về rồi, giỏi quá!
+# interact|dong_que|🪨||r|5
+V? Bé nghe nhé: hòn. Có vần on không?
+# end|dong_que|🪨 🔍|on||
+T! Có vần on! Thám tử giỏi lắm!
+
+=== chu 59
+title: Bản Tin Nóng: Que Kem Đang Tan
+cover: Vần em
+goal: Nhận biết vần em và đánh vần tiếng kem (ca em kem)
+tip: Cho bé cầm một vật lạnh và đọc to: em, em, kem.
+desc: Phóng viên Tôm đưa tin que kem tan giữa sân chơi. Bé học vần em qua tiếng kem.
+age: B
+look: default,default|flag,flower
+tags: #VầnEm #TiếngKem
+mau: Bản tin phóng viên
+# hook|san_choi|📺 🍦 🎤||||
+V! Bản tin nóng! Que kem đang tan chảy!
+T? Phóng viên Tôm có mặt ở sân chơi!
+# problem|san_choi|🍦 ☀️||||
+T~ Trời nắng, kem tan mất rồi.
+V. Tên món này có vần em đó.
+# explore|san_choi|🍦|em|r|
+T! E, mờ, em. Đây là vần em.
+V! Ca, em, kem. Kem lạnh và ngọt!
+T. Bé đọc theo: em, em, kem!
+# answer|san_choi|🍦 🍨|kem||
+V. Mình ăn kem nhanh kẻo tan!
+T. Ngon quá, kem mát lạnh luôn!
+# interact|san_choi|🍦||r|5
+V? Bé nghe nhé: kem. Có vần em không?
+# end|san_choi|🍦 📺|em||
+T! Có vần em! Bản tin xin dừng ở đây!
+
+=== chu 60
+title: Đèn Pin Hỏng Giữa Đêm Tối
+cover: Vần en
+goal: Nhận biết vần en và đánh vần tiếng đèn (đờ en đen, huyền đèn)
+tip: Bật tắt đèn pin cùng bé và đọc: en, en, đèn.
+desc: Đèn pin không sáng nữa. Anh em sửa đèn và học vần en trong tiếng đèn.
+age: B
+look: pajama,pajama|wand,book
+tags: #VầnEn #TiếngĐèn
+mau: Máy móc trục trặc cần sửa
+# hook|phong_ngu|🔦 🌙||||
+T? Đèn pin không sáng nữa rồi!
+V? Em sợ tối! Mình sửa đèn nào!
+# problem|phong_ngu|🔦 🔧||||
+V~ Tên nó có vần en đó anh.
+T. Đờ, en, đen. Thêm dấu huyền là đèn.
+# explore|phong_ngu|🔦 💡|en|r|
+T! E, nờ, en. Đây là vần en.
+V! Đờ, en, đen. Dấu huyền thành đèn!
+T. Bé đọc theo: en, en, đèn!
+# answer|phong_ngu|🔦 🔋 💡|đèn||
+V. Thay pin mới là đèn sáng thôi!
+T. Sáng rồi! Hết tối rồi nhé!
+# interact|phong_ngu|💡||r|5
+V? Bé nghe nhé: đèn. Có vần en không?
+# end|phong_ngu|🔦 💡|en||
+T! Có vần en! Đèn pin sáng trưng rồi!
+
+=== chu 61
+title: Chú Vẹt Nói Lại Lời Tôm
+cover: Vần et
+goal: Nhận biết vần et và đánh vần tiếng vẹt (vờ et vet, nặng vẹt)
+tip: Cho bé nói một câu ngắn rồi giả làm vẹt nhắc lại, cuối cùng đọc: et, et, vẹt.
+desc: Chú vẹt nhắc lại lời Tôm. Vani hỏi tại sao và bé học vần et trong tiếng vẹt.
+age: B
+look: explorer,default|flag,flower
+tags: #VầnEt #ChúVẹt
+mau: Vani hỏi tại sao
+# hook|cho_que|🦜||||
+T? Ơ! Con vẹt nói giống anh kìa!
+V? Sao nó nói được vậy hả anh?
+# problem|cho_que|🦜 ❓||||
+T~ Vẹt nghe rồi bắt chước đó em.
+V. Tên vẹt có vần et nè.
+# explore|cho_que|🦜|et|r|
+T! E, tờ, et. Đây là vần et.
+V! Vờ, et, vet. Dấu nặng thành vẹt!
+T. Bé đọc theo: et, et, vẹt!
+# answer|cho_que|🦜 👋|vẹt||
+V. Vẹt ơi, chào bạn nhé!
+T. Vẹt chào lại giống hệt luôn!
+# interact|cho_que|🦜||r|5
+V? Bé nghe nhé: vẹt. Có vần et không?
+# end|cho_que|🦜 🎉|et||
+T! Có vần et! Chú vẹt thật thông minh!
+
+=== chu 62
+title: Đố Vui Ba Vòng: Cam, Đèn, Vẹt
+cover: Ôn các vần
+goal: Ôn ba vần am, en, et qua các tiếng cam, đèn, vẹt
+tip: Cho bé tự chọn một vòng và đọc to cả ba tiếng: cam, đèn, vẹt.
+desc: Anh em thi đố vui ba vòng để ôn vần am, en, et. Bé cùng trả lời nhé.
+age: C
+look: party,party|book,flag
+tags: #ÔnVần #ĐốVui
+mau: Đố vui ba vòng
+# hook|lop_hoc|🏆||||
+V? Thi đố vui ba vòng nào!
+T? Anh sẽ thắng em cho xem!
+# problem|lop_hoc|🏆 ❓||||
+T~ Mỗi vòng có một vần.
+V. Nghe thật kỹ rồi trả lời nhé!
+# explore|lop_hoc|🍊 💡 🦜||r|
+V! Vòng một: cờ, am, cam. Vần am!
+T! Vòng hai: đờ, en, đen, đèn. Vần en!
+V. Vòng ba: vờ, et, vet, vẹt. Vần et!
+# answer|lop_hoc|🍊 💡 🦜|||
+T. Anh nhớ cả ba vần rồi!
+V. Cam, đèn, vẹt. Ba vần khác nhau!
+# interact|lop_hoc|🦜||r|5
+V? Bé nghe nhé: vẹt. Vần am, en hay et?
+# end|lop_hoc|🦜 🏆|et||
+T! Là vần et! Bé thắng cả ba vòng!
+
+=== chu 63
+title: Lá Cờ Bay, Cá Cờ Bơi
+cover: Đọc từ hai tiếng
+goal: Đọc từ có hai tiếng ghép lại: lá cờ, cá cờ
+tip: Cho bé vỗ tay hai lần khi đọc mỗi từ hai tiếng.
+desc: Vani thấy lá cờ và cá cờ. Hai tiếng ghép thành một từ trong câu có vần.
+age: B
+look: default,party|flag,flower
+tags: #TừHaiTiếng #LáCờ #CáCờ
+mau: Câu chuyện có vần
+# hook|phong_khach|🍃 🚩 🐠||||
+V? Em thấy lá cờ và cá cờ kìa!
+T? Hai từ này nghe giống nhau thế!
+# problem|phong_khach|🚩 🐠||||
+T~ Cả hai đều có tiếng cờ.
+V. Mỗi từ gồm hai tiếng ghép lại.
+# explore|phong_khach|🍃 🚩 🐠|lá cờ|r|
+T! Lá, cờ. Ghép lại là lá cờ!
+V! Cá, cờ. Ghép lại là cá cờ!
+T. Hai tiếng ghép thành một từ.
+# answer|phong_khach|🚩 🐠|cá cờ||
+V. Lá cờ bay phấp phới, cá cờ bơi thảnh thơi.
+T. Hai anh em cùng vui chơi!
+# interact|phong_khach|🐠 🚩||r|5
+V? Bé nghe nhé: cá cờ. Có mấy tiếng?
+# end|phong_khach|🐠 🚩|cá cờ||
+T! Hai tiếng: cá và cờ! Bé giỏi quá!
+
+=== chu 64
+title: Sáng Mai Đi Học, Ba Lô Ở Đâu?
+cover: Ba lô
+goal: Đọc từ hai tiếng ba lô (bờ a ba, lờ ô lô)
+tip: Chỉ vào ba lô thật của bé và đọc hai tiếng: ba, lô, ba lô.
+desc: Trễ giờ đi học mà ba lô biến mất. Anh em tìm ba lô và đọc từ hai tiếng.
+age: B
+look: sport,default|book,flag
+tags: #TừHaiTiếng #BaLô
+mau: Nhiệm vụ khẩn
+# hook|phong_ngu|🎒 ⏰||||
+V? Trễ giờ rồi! Ba lô đâu mất?
+T? Anh tìm không thấy, nguy to rồi!
+# problem|phong_ngu|⏰ 🎒||||
+T~ Ba lô gồm hai tiếng ghép nhau.
+V. Anh đọc từng tiếng cho em nghe.
+# explore|phong_ngu|🎒|ba lô|r|
+T! Bờ, a, ba. Lờ, ô, lô.
+V! Ba lô! Hai tiếng ghép thành một từ.
+T. Bé đọc theo: ba, lô, ba lô!
+# answer|phong_ngu|🎒 🚪 📚|ba lô||
+V. Ba lô nằm sau cánh cửa kìa!
+T. Anh bỏ sách vào rồi đi học!
+# interact|phong_ngu|🎒||r|5
+V? Bé cùng đọc nhé: ba, lô, ba lô!
+# end|phong_ngu|🎒 🏫|ba lô||
+T! Bé đọc đúng rồi! Mình đến lớp kịp giờ!
+
+=== chu 65
+title: Ai Cùng Vần An? Anh Em Tranh Luận
+cover: Tiếng chung vần
+goal: Tìm các tiếng chung vần an: đàn, màn, san
+tip: Cho bé đọc to và tìm thêm một tiếng nghe cuối giống tiếng đàn.
+desc: Tôm bảo đàn, màn, san cùng một vần. Vani cãi, rồi hai anh em cùng thử.
+age: C
+look: default,default|magnifier,book
+tags: #TiếngChungVần #VầnAn
+mau: Tranh luận rồi cùng thử
+# hook|vuon|🎸 🖥️ 🪸||||
+T. Đàn, màn, san hô cùng một vần đó!
+V? Không đâu! Chúng khác nhau mà!
+# problem|vuon|🎸 🖥️||||
+V~ Để em thử. Đờ, an, đan. Mờ, an, man.
+T. Thấy chưa? Đều có vần an!
+# explore|vuon|🎸 🖥️ 🪸|an|r|
+T! Đàn, màn, san. Nghe cuối giống nhau.
+V! Ba tiếng này đều có vần an!
+T. Tiếng chung vần nghe cuối giống nhau.
+# answer|vuon|🎸 🖥️ 🪸|an||
+V. Anh nói đúng rồi, em xin lỗi!
+T. Không sao, mình thử thêm nhé!
+# interact|vuon|🎸 🖥️ 🍊||r|5
+V? Tiếng nào chung vần với đàn: màn hay cam?
+# end|vuon|🖥️ 🎸|an||
+T! Màn chung vần an với đàn! Bé giỏi lắm!
+
+=== chu 66
+title: Chó Kêu Meo Meo? Tôm Nói Sai Rồi!
+cover: Chữ ch
+goal: Nhận biết phụ âm ghép ch (chờ) qua tiếng chó (chờ o cho, sắc chó)
+tip: Cho bé làm tiếng chó sủa và đọc: chờ, chó.
+desc: Tôm cố tình nói chó kêu meo meo. Bé bắt lỗi và học chữ ch trong tiếng chó.
+age: B
+look: explorer,default|flag,magnifier
+tags: #ChữCh #TiếngChó
+mau: Ngược đời cố tình sai
+# hook|dong_que|🐕||||
+T. Anh thấy con chó kêu meo meo!
+V? Ơ! Anh nói đúng chưa nhỉ?
+# problem|dong_que|🐕 🐱||||
+V~ Chó kêu gâu gâu, mèo mới kêu meo meo!
+T. Ừ nhỉ! Anh nhầm rồi.
+# explore|dong_que|🐕 🐱|ch|r|
+V! Chờ do cờ và hờ ghép lại.
+T! Chờ, o, cho. Dấu sắc thành chó!
+V. Bé đọc theo: chờ, chó, chó!
+# answer|dong_que|🐕 🏠|chó||
+T. Chó kêu gâu gâu, gâu gâu!
+V. Chó giữ nhà giỏi lắm!
+# interact|dong_que|🐕 🐱||r|5
+V? Chó hay mèo bắt đầu bằng chờ?
+# end|dong_que|🐕 🎉|ch||
+T! Là chó! Chờ, chó, chó!
+
+=== chu 67
+title: Tiệc Trà Của Bà: Trà Bắt Đầu Bằng Gì?
+cover: Chữ tr
+goal: Nhận biết phụ âm ghép tr (trờ) qua tiếng trà (trờ a tra, huyền trà)
+tip: Cùng bé rót nước vào chén nhỏ, đọc: trờ, trà.
+desc: Bà mời anh em uống trà. Bé học chữ tr và phân biệt với chữ ch.
+age: B
+look: default,party|flower,flag
+tags: #ChữTr #TiếngTrà
+mau: Nhập vai tiệc trà
+# hook|phong_khach|🍵 👵||||
+V? Bà mời mình uống trà đó!
+T? Trà gì mà thơm thế nhỉ?
+# problem|phong_khach|🍵 ❓||||
+T~ Chữ đầu của trà là gì?
+V. Là trờ, do tờ và rờ ghép lại.
+# explore|phong_khach|🍵|tr|r|
+V! Trờ, a, tra. Dấu huyền là trà!
+T! Trà nóng bốc khói thơm lừng.
+V. Bé đọc theo: trờ, trà, trà!
+# answer|phong_khach|🍵 👵|trà||
+T. Bà rót trà ra chén rồi.
+V. Mình cảm ơn bà nhé!
+# interact|phong_khach|🍵||r|5
+V? Bé nghe nhé: trà. Bắt đầu bằng trờ hay chờ?
+# end|phong_khach|🍵 👵|tr||
+T! Là trờ! Bà cười vui lắm!
+
+=== chu 68
+title: Alo, Chú Khỉ Gọi Điện Cho Tôm
+cover: Chữ kh
+goal: Nhận biết phụ âm ghép kh (khờ) qua tiếng khỉ (khờ i khi, hỏi khỉ)
+tip: Cho bé giả làm khỉ cầm điện thoại và đọc: khờ, khỉ.
+desc: Chú khỉ gọi điện thoại cho anh em. Bé học chữ kh qua tiếng khỉ.
+age: B
+look: party,party|book,wand
+tags: #ChữKh #TiếngKhỉ
+mau: Điện thoại, thư từ
+# hook|san_choi|📞 🐒||||
+T? Điện thoại reo! Ai gọi vậy ta?
+V? Alo! Là chú khỉ gọi đó!
+# problem|san_choi|📞 🐒||||
+V~ Khỉ bắt đầu bằng chữ khờ.
+T. Khờ do cờ và hờ ghép lại.
+# explore|san_choi|🐒 🍌|kh|r|
+V! Khờ, i, khi. Dấu hỏi là khỉ!
+T! Khỉ thích ăn chuối lắm.
+V. Bé đọc theo: khờ, khỉ, khỉ!
+# answer|san_choi|🐒 🍌|khỉ||
+T. Khỉ mời hai bạn tới chơi.
+V. Mình mang chuối tặng khỉ nhé!
+# interact|san_choi|🐒||r|5
+T? Bé nghe nhé: khỉ. Bắt đầu bằng khờ hay chờ?
+# end|san_choi|🐒 🍌|kh||
+V! Là khờ! Khỉ cảm ơn bé nhiều!
+
+=== chu 69
+title: Chim Non Lạc Đường Đi Tìm Nhà
+cover: Chữ nh
+goal: Nhận biết phụ âm ghép nh (nhờ) qua tiếng nhà (nhờ a nha, huyền nhà)
+tip: Vẽ một ngôi nhà nhỏ cùng bé và đọc: nhờ, nhà.
+desc: Chim non lạc đường. Anh em dẫn chim về nhà và học chữ nh.
+age: B
+look: explorer,explorer|flag,flower
+tags: #ChữNh #TiếngNhà
+mau: Hành trình bốn bước
+# hook|dong_que|🐥 ❓||||
+T? Chim non lạc rồi! Nhà nó đâu?
+V? Mình giúp chim tìm nhà nhé!
+# problem|dong_que|🐥 ❓||||
+T~ Từ cần tìm bắt đầu bằng nhờ.
+V. Nhờ do nờ và hờ ghép lại.
+# explore|dong_que|🌾 🌉 🏠|nh|r|
+V! Nhờ, a, nha. Dấu huyền là nhà!
+T! Mình đi qua ruộng, qua cầu, tới nhà!
+V. Bé đọc theo: nhờ, nhà, nhà!
+# answer|dong_que|🐥 🏠|nhà||
+V. Mẹ chim đang đợi trong nhà.
+T. Chim non về nhà rồi, vui quá!
+# interact|dong_que|🏠||r|5
+V? Bé nghe nhé: nhà. Bắt đầu bằng nhờ hay chờ?
+# end|dong_que|🐥 🏠|nh||
+T! Là nhờ! Chim non về nhà an toàn!
+
+=== chu 70
+title: Chú Thỏ Khóc Vì Mất Cà Rốt
+cover: Chữ th
+goal: Nhận biết phụ âm ghép th (thờ) qua tiếng thỏ (thờ o tho, hỏi thỏ)
+tip: Cho bé nhảy như thỏ và đọc: thờ, thỏ.
+desc: Chú thỏ khóc vì mất cà rốt. Anh em giúp thỏ và học chữ th.
+age: B
+look: default,default|flower,book
+tags: #ChữTh #TiếngThỏ
+mau: Kể chuyện cổ tích ngắn
+# hook|vuon|🐰 🥕 😢||||
+V? Chú thỏ khóc kìa! Cà rốt mất rồi!
+T? Ai lấy mất cà rốt của thỏ vậy?
+# problem|vuon|🐰 😢||||
+T~ Thỏ bắt đầu bằng chữ thờ.
+V. Thờ do tờ và hờ ghép lại.
+# explore|vuon|🐰 🥕|th|r|
+V! Thờ, o, tho. Dấu hỏi là thỏ!
+T! Thỏ ăn cà rốt, nhảy tưng tưng.
+V. Bé đọc theo: thờ, thỏ, thỏ!
+# answer|vuon|🐰 🥕 🕳️|thỏ||
+T. Cà rốt rơi xuống hang rồi!
+V. Anh nhặt lên trả thỏ nhé!
+# interact|vuon|🐰||r|5
+V? Bé nghe nhé: thỏ. Bắt đầu bằng thờ hay trờ?
+# end|vuon|🐰 🥕|th||
+T! Là thờ! Thỏ vui vì có cà rốt!
+
+=== chu 71
+title: Nhà Hàng Của Tôm: Một Bát Phở Nóng
+cover: Chữ ph
+goal: Nhận biết phụ âm ghép ph (phờ) qua tiếng phở (phờ ơ phơ, hỏi phở)
+tip: Cho bé giả làm khách gọi món và đọc: phờ, phở.
+desc: Vani gọi một bát phở ở nhà hàng của Tôm. Bé học chữ ph qua tiếng phở.
+age: B
+look: chef,chef|book,flower
+tags: #ChữPh #TiếngPhở
+mau: Nhà hàng gọi món
+# hook|bep|🍜||||
+V? Anh bếp ơi! Em đói quá rồi!
+T? Khách muốn gọi món gì đây?
+# problem|bep|🍜 📝||||
+V~ Em gọi món có chữ phờ.
+T. Phờ do pờ và hờ ghép lại.
+# explore|bep|🍜 🧅|ph|r|
+V! Phờ, ơ, phơ. Dấu hỏi là phở!
+T! Phở nóng thơm mùi hành.
+V. Bé đọc theo: phờ, phở, phở!
+# answer|bep|🍜 🥢|phở||
+T. Một bát phở ra ngay đây!
+V. Em cảm ơn đầu bếp Tôm!
+# interact|bep|🍜||r|5
+T? Bé nghe nhé: phở. Bắt đầu bằng phờ hay pờ?
+# end|bep|🍜 🥢|ph||
+V! Là phờ! Phở ngon quá!
+
+=== chu 72
+title: Mua Bắp Ngô Ở Chợ Quê, Tôm Đọc Sai
+cover: Chữ ng
+goal: Nhận biết phụ âm ghép ng (ngờ) qua tiếng ngô (ngờ ô ngô)
+tip: Cho bé xem bắp ngô thật và đọc: ngờ, ngô.
+desc: Tôm mua bắp gô thay vì bắp ngô. Vani sửa lại và bé học chữ ng.
+age: C
+look: default,default|flag,flower
+tags: #ChữNg #TiếngNgô
+mau: Tôm làm sai Vani sửa
+# hook|cho_que|🌽||||
+T. Anh mua hai bắp gô nhé!
+V? Ơ! Anh đọc đúng chưa nhỉ?
+# problem|cho_que|🌽 ❓||||
+V~ Anh đọc thiếu một âm rồi.
+T~ Chữ đầu là ngờ, do nờ và gờ ghép lại.
+# explore|cho_que|🌽|ng|r|
+V! Ngờ, ô, ngô. Bắp ngô vàng ươm!
+T! Ngô luộc nóng hổi, thơm lắm.
+V. Bé đọc theo: ngờ, ngô, ngô!
+# answer|cho_que|🌽x2|ngô||
+T. Anh hiểu rồi, mua hai bắp ngô!
+V. Em cảm ơn bác nhé!
+# interact|cho_que|🌽||r|5
+V? Bé nghe nhé: ngô. Bắt đầu bằng ngờ hay nờ?
+# end|cho_que|🌽|ng||
+T! Là ngờ! Ngô luộc ngon lắm!
