@@ -6,6 +6,8 @@ on:
     - cron: "0 9 * * *"
     - cron: "0 13 * * *"
   workflow_dispatch:
+    inputs:
+      series: {description: 'dem|chu|kham|ky (để trống = theo giờ)', required: false, default: ''}
   push: {paths: ['.run-now']}   # sửa file .run-now để chạy ngay
 permissions: {contents: write}
 concurrency: {group: tomvani, cancel-in-progress: false}
@@ -26,7 +28,11 @@ jobs:
       - run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-color-emoji
           pip install -r requirements.txt
-      - run: python -u run.py
+      - name: Tạo video (chuyên mục theo giờ; hoặc dòng 2 của .run-now / ô series khi chạy tay)
+        run: |
+          S="${{ github.event.inputs.series }}"
+          if [ -z "$S" ] && [ "${{ github.event_name }}" = "push" ]; then S="$(sed -n 2p .run-now | tr -d '[:space:]')"; fi
+          case "$S" in dem|chu|kham|ky) python -u run.py --series "$S";; *) python -u run.py;; esac
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
       - name: Đăng Facebook Reels Reels + Story (bỏ qua nếu chưa có token)
         if: env.FB_PAGE_TOKEN != ''
