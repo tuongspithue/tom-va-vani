@@ -1,5 +1,5 @@
 {
- "n": 23,
+ "n": 24,
  "episodes": [
   {
    "code": "TV001",
@@ -270,11 +270,24 @@
    "topic": "BÉ HỌC KỸ NĂNG — Tên Đầy Đủ Của Con Là Gì?",
    "age": "B (4–5 tuổi)",
    "date": "2026-11-29"
+  },
+  {
+   "code": "TV024",
+   "series": "dem",
+   "opening": "Ơ! Gà con đâu hết rồi?",
+   "bg": "san_choi",
+   "emoji": [
+    "🐥"
+   ],
+   "title": "Ba Chú Gà Con Chạy Đua",
+   "topic": "BÉ TẬP ĐẾM — Ba Chú Gà Con Chạy Đua",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-29"
   }
  ],
  "series": {
   "kham": 3,
   "ky": 5,
-  "dem": 1
+  "dem": 2
  }
 }
