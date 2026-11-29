@@ -1,5 +1,5 @@
 {
- "n": 22,
+ "n": 23,
  "episodes": [
   {
    "code": "TV001",
@@ -252,11 +252,29 @@
    "topic": "BÉ KHÁM PHÁ — Cây Héo Vì Khát Nước",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-29"
+  },
+  {
+   "code": "TV023",
+   "series": "ky",
+   "opening": "Cô hỏi tên anh là gì, anh lúng túng!",
+   "bg": "lop_hoc",
+   "emoji": [
+    "👩",
+    "❓",
+    "📛",
+    "👨",
+    "😊",
+    "💖"
+   ],
+   "title": "Tên Đầy Đủ Của Con Là Gì?",
+   "topic": "BÉ HỌC KỸ NĂNG — Tên Đầy Đủ Của Con Là Gì?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-11-29"
   }
  ],
  "series": {
   "kham": 3,
-  "ky": 4,
+  "ky": 5,
   "dem": 1
  }
 }
