@@ -1,15 +1,15 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 222 bài, đã đăng 7, còn 215.**
+**Tổng: 242 bài, đã đăng 10, còn 232.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 50 bài, đã đăng 1, còn 49
+## BÉ TẬP ĐẾM (`dem`): 70 bài, đã đăng 2, còn 68
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
 | 1 | ✅ | Vịt Con Đi Đâu Rồi? |  |  | Nhận biết số 1 và số 2, đếm một và hai | A |
-| 2 | ⏳ | Ba Chú Gà Con Chạy Đua |  |  | Nhận biết số 3, đếm 1-2-3 | A |
+| 2 | ✅ | Ba Chú Gà Con Chạy Đua |  |  | Nhận biết số 3, đếm 1-2-3 | A |
 | 3 | ⏳ | Bánh Quy Của Ai Nhiều Hơn? |  |  | Đếm 1-3 và hiểu số cuối cùng là tổng số | A |
 | 4 | ⏳ | Bốn Cái Chân Của Chú Chó |  |  | Nhận biết số 4, đếm đến bốn | A |
 | 5 | ⏳ | Bàn Tay Có Năm Ngón |  |  | Nhận biết số 5, đếm bằng ngón tay | A |
@@ -58,6 +58,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 48 | ⏳ | Cuộc Đua Ba Vòng Cộng Trừ |  |  | Ôn cộng, trừ, tách số trong phạm vi mười | B |
 | 49 | ⏳ | Hồ Cá Nhà Bác Hải |  |  | Bài toán lời văn đơn giản: thêm vào | B |
 | 50 | ⏳ | Sau Mưa, Ốc Sên Bò Đi Bớt |  |  | Bài toán lời văn đơn giản: bớt đi | B |
+| 51 | ⏳ | Hai Giỏ Trứng Của Bà Gộp Lại |  |  | Bài toán lời văn đơn giản: gộp lại | B |
+| 52 | ⏳ | Ai Có Nhiều Bi Hơn, Nhiều Hơn Mấy? |  |  | So sánh nhiều hơn bao nhiêu bằng cách ghép cặp rồi trừ | B |
+| 53 | ⏳ | Bản Tin Hội Chợ: Ai Ít Hơn? |  |  | So sánh ít hơn bao nhiêu bằng phép trừ | B |
+| 54 | ⏳ | Hộp Quà Bí Mật: Hình Nào Ba Cạnh? |  |  | Đếm cạnh hình tam giác và hình vuông | B |
+| 55 | ⏳ | Tôm Nói Sai Số Góc Của Cửa Sổ |  |  | Đếm góc của hình chữ nhật và tam giác | B |
+| 56 | ⏳ | Chuỗi Hạt Đứt, Hạt Nào Tiếp Theo? |  |  | Nhận ra quy luật hai màu xen kẽ đỏ xanh đỏ xanh | B |
+| 57 | ⏳ | Thám Tử Và Hàng Rào Hoa Bí Ẩn |  |  | Nhận ra quy luật hai hoa hồng một hoa cúc | B |
+| 58 | ⏳ | Xe Buýt Chạy Qua Trạm Hai Mươi Mốt |  |  | Đếm các số từ hai mươi mốt đến ba mươi | B |
+| 59 | ⏳ | Chục Cà Rốt Ở Vườn Của Ông |  |  | Đếm theo chục: mười, hai mươi, ba mươi | B |
+| 60 | ⏳ | Ba Hộp Kẹo Và Năm Viên Lẻ |  |  | Đọc số có chục và đơn vị trong phạm vi năm mươi: ba chục và năm viên | B |
+| 61 | ⏳ | Quán Bánh Bao Mười Cộng Năm |  |  | Phép cộng mười cộng một số: mười cộng năm bằng mười lăm | B |
+| 62 | ⏳ | Thư Của Bà Gửi Mười Hai Quả Cam |  |  | Phép cộng trong phạm vi hai mươi không nhớ: mười hai cộng ba | B |
+| 63 | ⏳ | Máy Thổi Bóng Bị Hỏng Mất Ba Quả |  |  | Phép trừ trong phạm vi hai mươi không nhớ: mười lăm trừ ba | B |
+| 64 | ⏳ | Về Mười Cho Dễ: Mười Bốn Trừ Bốn |  |  | Phép trừ mười bốn trừ bốn bằng mười, trừ để về mười | B |
+| 65 | ⏳ | Phi Hành Gia Vượt Ba Trạm Cộng Trừ |  |  | Ôn phép cộng và phép trừ trong phạm vi hai mươi không nhớ | B |
+| 66 | ⏳ | Bạn Nhảy Cặp Đôi: Chẵn Hay Lẻ? |  |  | Nhận biết số chẵn và số lẻ bằng cách ghép cặp | C |
+| 67 | ⏳ | Tiệm Tạp Hoá: Hai Tờ Một Nghìn Đồng |  |  | Nhận biết tờ một nghìn đồng, hai nghìn đồng và cộng tiền đơn giản | C |
+| 68 | ⏳ | Cãi Nhau Chuyện Bút Chì Dài Hay Ngắn |  |  | So sánh độ dài: dài hơn, ngắn hơn bằng cách đặt thẳng một đầu | B |
+| 69 | ⏳ | Mấy Giờ Rồi? Kim Ngắn Chỉ Số Ba |  |  | Đọc giờ đúng trên đồng hồ: ba giờ, bốn giờ | C |
+| 70 | ⏳ | Hành Trình Bốn Trạm Của Anh Em Tôm Vani |  |  | Ôn tập tổng hợp cấp hai: lời văn, so sánh, quy luật, tiền, chẵn lẻ | B |
 
 ## BÉ HỌC CHỮ CÁI (`chu`): 52 bài, đã đăng 0, còn 52
 
@@ -116,13 +136,13 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 51 | ⏳ | Vẽ Tranh Hay Ve Sầu? Hai Tiếng Khác Nhau |  |  | Nhận biết dấu ngã: ve và vẽ | B |
 | 52 | ⏳ | Mẹ Đâu Rồi? Dấu Nặng Và Sáu Dấu Thanh |  |  | Nhận biết dấu nặng (mẹ) và ôn sáu dấu thanh với ba, bà, bá, bả, bã, bạ | B |
 
-## BÉ KHÁM PHÁ (`kham`): 41 bài, đã đăng 2, còn 39
+## BÉ KHÁM PHÁ (`kham`): 41 bài, đã đăng 3, còn 38
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
 | 1 | ✅ | Ai Tô Đỏ Quả Chuối Vàng? | Màu sắc & hình |  | Nhận biết màu đỏ qua đồ vật quen thuộc | A |
 | 2 | ✅ | Tiếng Kêu Của Ai Thế Nhỉ? | Động vật |  | Nhận biết tiếng kêu của mèo, chó, gà | A |
-| 3 | ⏳ | Cây Héo Vì Khát Nước | Thực vật |  | Biết cây cần nước, cơ thể cũng cần uống đủ nước | A |
+| 3 | ✅ | Cây Héo Vì Khát Nước | Thực vật |  | Biết cây cần nước, cơ thể cũng cần uống đủ nước | A |
 | 4 | ⏳ | Bữa Trưa Của Các Bạn Thú | Động vật | Nhà hàng gọi món | Biết mỗi con vật có thức ăn riêng: thỏ ăn cà rốt, mèo ăn cá, bò ăn cỏ | A |
 | 5 | ⏳ | Đầu, Vai, Gối, Chân Đi Đâu? | Cơ thể |  | Gọi tên bộ phận cơ thể: đầu, vai, tay, gối, chân | A |
 | 6 | ⏳ | Nóng Hay Lạnh? Chạm Vào Là Biết | Khoa học vui |  | Phân biệt nóng – lạnh, tránh vật nóng | B |
@@ -162,7 +182,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 40 | ⏳ | Quả Táo Rơi Xuống Đâu? | Khoa học vui | Tranh luận Tôm sai Vani sửa | Hiểu rằng mọi vật thả ra đều rơi xuống đất | B |
 | 41 | ⏳ | Sau Cơn Mưa Có Gì Đẹp? | Trái Đất & thời tiết | Bản tin phóng viên | Biết cầu vồng xuất hiện khi vừa mưa vừa có nắng, nhận biết các màu của cầu vồng | B |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 79 bài, đã đăng 4, còn 75
+## BÉ HỌC KỸ NĂNG (`ky`): 79 bài, đã đăng 5, còn 74
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -170,7 +190,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 2 | ✅ | Đôi Giày Đi Nhầm Chân | Tự phục vụ |  | Tự đi giày đúng chân trái, chân phải | B |
 | 3 | ✅ | Hạt Cơm Rơi Khắp Bàn | Tự phục vụ |  | Tự xúc ăn bằng thìa, ăn gọn gàng | A |
 | 4 | ✅ | Nhà Vệ Sinh Không Đáng Sợ | Tự phục vụ |  | Biết báo khi buồn đi vệ sinh, tự giữ vệ sinh | A |
-| 5 | ⏳ | Tên Đầy Đủ Của Con Là Gì? | An toàn bản thân |  | Biết họ tên đầy đủ của bé và tên bố mẹ | B |
+| 5 | ✅ | Tên Đầy Đủ Của Con Là Gì? | An toàn bản thân |  | Biết họ tên đầy đủ của bé và tên bố mẹ | B |
 | 6 | ⏳ | Bàn Tay Tôm Lem Nhem | Tự phục vụ |  | Rửa tay bằng xà phòng trước khi ăn | A |
 | 7 | ⏳ | Một Chiếc Khăn, Một Chiếc Bàn Sạch | Việc nhà & trách nhiệm |  | Biết giúp việc nhà nhỏ: lau bàn, gấp khăn | B |
 | 8 | ⏳ | Đồng Hồ Báo Giờ Đi Ngủ | Sức khỏe & nếp sống |  | Ngủ đúng giờ để cơ thể khỏe, buổi tối thư giãn | A |
