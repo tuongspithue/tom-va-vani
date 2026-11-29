@@ -1,5 +1,5 @@
 {
- "n": 24,
+ "n": 25,
  "episodes": [
   {
    "code": "TV001",
@@ -283,11 +283,24 @@
    "topic": "BÉ TẬP ĐẾM — Ba Chú Gà Con Chạy Đua",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-29"
+  },
+  {
+   "code": "TV025",
+   "series": "dem",
+   "opening": "Ôi! Bánh quy sắp rơi xuống đất!",
+   "bg": "bep",
+   "emoji": [
+    "🍪"
+   ],
+   "title": "Bánh Quy Của Ai Nhiều Hơn?",
+   "topic": "BÉ TẬP ĐẾM — Bánh Quy Của Ai Nhiều Hơn?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-29"
   }
  ],
  "series": {
   "kham": 3,
   "ky": 5,
-  "dem": 2
+  "dem": 3
  }
 }
