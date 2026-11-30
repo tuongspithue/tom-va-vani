@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 342 bài, đã đăng 13, còn 329.**
+**Tổng: 362 bài, đã đăng 13, còn 349.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 90 bài, đã đăng 3, còn 87
@@ -196,7 +196,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 91 | ⏳ | Cô Giáo Tôm Dạy Đọc Câu Năm Chữ |  | Nhập vai cô giáo | Đọc câu năm chữ "Bà có giỏ cá to" từng chữ một | C |
 | 92 | ⏳ | Che Mưa Hay Tre Mưa? Tôm Nghe Nhầm |  | Thám tử tìm manh mối | Phân biệt phụ âm ch (chờ) và tr (trờ) qua che và tre | C |
 
-## BÉ KHÁM PHÁ (`kham`): 61 bài, đã đăng 4, còn 57
+## BÉ KHÁM PHÁ (`kham`): 81 bài, đã đăng 4, còn 77
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -261,6 +261,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 59 | ⏳ | Phở Thơm Nóng Có Những Gì? | Văn hóa & quê hương | Nhà hàng gọi món | Biết phở là món ăn quen thuộc của người Việt, gồm nước dùng, bánh phở, thịt và rau thơm | B |
 | 60 | ⏳ | Áo Dài Việt Nam Đẹp Thế Nào? | Văn hóa & quê hương | Hộp quà bí mật | Biết áo dài là trang phục truyền thống của người Việt, dài tới gần chân, mặc vào dịp lễ Tết | B |
 | 61 | ⏳ | Giọt Nước Đi Vòng Quanh Thế Nào? | Trái Đất & thời tiết | Đố vui ba vòng | Thử thách ôn tập: nước đi từ mưa xuống sông ra biển, rồi bốc hơi lên mây | C |
+| 62 | ⏳ | Mặt Trời Là Ngôi Sao Gì Thế? | Trái Đất & thời tiết | Bản tin phóng viên | Biết Mặt Trời là ngôi sao rất lớn, cho ánh sáng và hơi ấm, và không nhìn thẳng vào Mặt Trời | B |
+| 63 | ⏳ | Anh Cầm Bản Đồ Ngược Rồi! | Văn hóa & quê hương | Chuyến đi nhập vai | Biết Hà Nội là thủ đô của Việt Nam, có Hồ Gươm, tháp Rùa và Văn Miếu | B |
+| 64 | ⏳ | Trăng Có Tự Bật Đèn Không? | Trái Đất & thời tiết | Thí nghiệm dự đoán | Biết Mặt Trăng không tự phát sáng mà sáng nhờ phản chiếu ánh sáng Mặt Trời | C |
+| 65 | ⏳ | Ba Xô Lẫn Lộn: Đất, Cát Hay Đá? | Khoa học vui | Đố vui ba vòng | Phân biệt đất mềm giữ nước và nuôi cây, cát rời hạt nhỏ dễ chảy, đá cứng và nặng | B |
+| 66 | ⏳ | Hộp Quà Tròn Tròn Có Gì Thế? | Trái Đất & thời tiết | Hộp quà bí mật | Biết quả địa cầu là mô hình của Trái Đất, Trái Đất hình tròn và có biển rộng hơn đất liền | C |
+| 67 | ⏳ | Vặn Vòi Nước Sao Chẳng Thấy Gì? | Thế giới quanh bé | Hành trình bốn bước | Biết nước máy đi từ sông hồ qua nhà máy lọc, theo ống ngầm đến vòi nước nhà mình | B |
+| 68 | ⏳ | Mặt Trời Chạy Mất, Trời Tối Thui! | Trái Đất & thời tiết | Tranh luận Tôm sai Vani sửa | Hiểu Trái Đất tự xoay quanh mình, phía hướng về Mặt Trời là ban ngày, phía quay đi là ban đêm | C |
+| 69 | ⏳ | Đảo Gì Mà Nhiều Không Đếm Xuể? | Văn hóa & quê hương | Bản tin phóng viên | Biết Vịnh Hạ Long ở Quảng Ninh có rất nhiều đảo đá vôi giữa biển và là di sản thiên nhiên thế giới | B |
+| 70 | ⏳ | Mô Hình Hành Tinh Bị Rơi Lộn Xộn | Trái Đất & thời tiết | Kể chuyện đêm | Biết Mặt Trời ở giữa, có tám hành tinh quay quanh và Trái Đất là hành tinh nhà mình | C |
+| 71 | ⏳ | Chợ Gì Bán Hàng Trên Sông? | Văn hóa & quê hương | Nhà hàng gọi món | Biết chợ nổi miền Tây là chợ họp trên sông, người ta bán và mua hàng trên thuyền, treo hàng lên sào để rao | B |
+| 72 | ⏳ | Núi Gì Mà Phun Khói Thế? | Trái Đất & thời tiết | Chuyến đi nhập vai | Biết núi lửa phun dung nham nóng từ lòng đất, dung nham nguội thì hóa thành đá cứng, và chỉ ngắm núi lửa từ xa | C |
+| 73 | ⏳ | Đàn Bầu Có Mấy Dây Thế Nhỉ? | Văn hóa & quê hương | Câu chuyện có vần | Biết một số nhạc cụ dân tộc Việt Nam: đàn bầu chỉ có một dây, sáo trúc làm từ ống trúc, đàn t'rưng làm từ ống nứa | B |
+| 74 | ⏳ | Quạt Nhỏ Hết Pin, Làm Sao Đây? | Khoa học vui | Máy móc trục trặc cần sửa | Biết nắng và gió có thể làm ra điện: pin mặt trời hứng nắng, cối gió quay làm điện, không tạo khói | C |
+| 75 | ⏳ | Bản Đồ Bị Cắt Làm Ba Mảnh Rồi! | Văn hóa & quê hương | Đố vui ba vòng | Biết nước Việt Nam có ba miền Bắc, Trung, Nam; Hà Nội ở miền Bắc, Quảng Trị ở miền Trung | C |
+| 76 | ⏳ | Chai Cũ Nằm Đầy Góc Nhà! | Thế giới quanh bé | Thám tử tìm manh mối | Biết một số đồ cũ như chai nhựa, giấy cũ có thể được tái chế thành đồ mới | C |
+| 77 | ⏳ | Vì Sao Cả Nước Cùng Nghỉ Lễ? | Văn hóa & quê hương | Kể chuyện từng bước | Biết các Vua Hùng dựng nước Văn Lang, ngày Giỗ Tổ Hùng Vương là mùng mười tháng ba âm lịch, đền Hùng ở Phú Thọ | C |
+| 78 | ⏳ | Bức Thư Từ Quảng Trị Gửi Bé | Văn hóa & quê hương | Thư từ | Biết Quảng Trị ở miền Trung, có biển Cửa Tùng cát vàng, đảo Cồn Cỏ xanh giữa biển và cà phê Khe Sanh thơm ngon | B |
+| 79 | ⏳ | Hai Chị Em Cưỡi Voi Là Ai Thế? | Văn hóa & quê hương | Kể chuyện cổ tích ngắn | Biết chuyện Hai Bà Trưng, hai chị em Trưng Trắc và Trưng Nhị cưỡi voi đứng lên bảo vệ đất nước từ rất lâu rồi | C |
+| 80 | ⏳ | Ảnh Ai Treo Trên Tường Lớp Mình? | Văn hóa & quê hương | Vani hỏi tại sao Tôm trả lời | Biết Bác Hồ là vị lãnh tụ kính yêu của dân tộc, rất yêu thiếu nhi và dạy các cháu yêu Tổ quốc, yêu đồng bào, học tập tốt | C |
+| 81 | ⏳ | Thử Thách Ôn Tập: Ba Bạn Trên Trời | Trái Đất & thời tiết | Leo thang thử thách ba vòng | Thử thách ôn tập: Mặt Trời cho ánh sáng, Mặt Trăng sáng nhờ Mặt Trời, Trái Đất xoay tạo ra ngày và đêm | C |
 
 ## BÉ HỌC KỸ NĂNG (`ky`): 99 bài, đã đăng 6, còn 93
 

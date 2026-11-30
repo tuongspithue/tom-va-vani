@@ -1,0 +1,580 @@
+// Đợt 20 bài kham, bài 62-81: Cấp 3 - Mặt Trời, Mặt Trăng, Trái Đất, khoa học quanh bé, văn hóa và quê hương (tuổi B-C).
+=== kham 62
+title: Mặt Trời Là Ngôi Sao Gì Thế?
+cover: Ngôi sao cho hơi ấm
+goal: Biết Mặt Trời là ngôi sao rất lớn, cho ánh sáng và hơi ấm, và không nhìn thẳng vào Mặt Trời
+tip: Cùng bé ra chỗ nắng nhẹ, đưa tay cảm nhận hơi ấm, nhắc bé đội mũ và không nhìn thẳng lên Mặt Trời
+desc: Mây che mất nắng, sân chơi lạnh ngay. Mặt Trời cho chúng ta những gì nhỉ?
+age: B
+field: Trái Đất & thời tiết
+look: sport,default|flag,flower
+tags: #MặtTrời #KhámPháThiênNhiên #BéKhámPhá
+mau: Bản tin phóng viên
+# hook|san_choi|☁️ 🥶|||0
+T? Ôi, sao sân chơi lạnh và tối thế?
+V? Mặt Trời bị mây che mất rồi!
+# problem|san_choi|☁️ ☀️ 📺|||0
+T~ Anh làm phóng viên, đưa tin về Mặt Trời nhé!
+V. Mời phóng viên Tôm đưa tin.
+# explore|san_choi|☀️ 💡 🌡️|||0
+T! Mặt Trời là ngôi sao khổng lồ, ở rất xa.
+V. Mặt Trời cho ta ánh sáng và hơi ấm.
+# explore|vuon|🌱 ☀️ 🕶️|||0
+T. Nhờ nắng, cây xanh lớn lên được.
+V! Nhưng đừng nhìn thẳng vào Mặt Trời nhé, hại mắt đó!
+# interact|san_choi|☀️ 🌱 💡 🕶️|||5
+V? Bé nhớ không, Mặt Trời cho ta những gì?
+# end|san_choi|☀️ 🌱 💡|||0
+T. Mặt Trời cho ánh sáng và hơi ấm.
+V! Mình cảm ơn Mặt Trời nhé!
+
+=== kham 63
+title: Anh Cầm Bản Đồ Ngược Rồi!
+cover: Thủ đô của nước mình
+goal: Biết Hà Nội là thủ đô của Việt Nam, có Hồ Gươm, tháp Rùa và Văn Miếu
+tip: Cùng bé xem ảnh Hồ Gươm hoặc tháp Rùa và kể cho bé nghe Hà Nội là thủ đô của nước mình
+desc: Tôm cầm bản đồ ngược, hai bạn lạc ở đâu nhỉ? Cùng dạo chơi thủ đô Hà Nội nào!
+age: B
+field: Văn hóa & quê hương
+look: explorer,default|magnifier,book
+tags: #HàNội #ThủĐô #VănHóaViệt
+mau: Chuyến đi nhập vai
+# hook|phong_khach|🗺️ 🙃|||0
+V? Anh cầm bản đồ ngược rồi kìa!
+T? Ôi, vậy mình đang ở thành phố nào?
+# problem|phong_khach|🗺️ 🏙️ 🇻🇳|||0
+V. Mình đang ở Hà Nội, thủ đô của Việt Nam.
+T! Hà Nội có gì đẹp, mình đi dạo nhé!
+# explore|san_choi|🐢 🌳 💧|||0
+T. Đây là Hồ Gươm, giữa hồ có tháp Rùa.
+V. Chuyện xưa kể có rùa vàng đòi lại gươm thần.
+# explore|san_choi|🚲 🌸 🏛️|||0
+T! Phố cổ có nhiều xe đạp và hàng hoa.
+V. Còn Văn Miếu là ngôi trường rất xưa của nước mình.
+# interact|san_choi|🐢 🌸 🏛️|||5
+V? Bé nhớ hồ nào nằm giữa thành phố Hà Nội?
+# end|san_choi|🐢 🏙️ 🇻🇳|||0
+T. Hà Nội là thủ đô, có Hồ Gươm đẹp.
+V! Việt Nam mình thật đáng yêu!
+
+=== kham 64
+title: Trăng Có Tự Bật Đèn Không?
+cover: Trăng sáng nhờ ai?
+goal: Biết Mặt Trăng không tự phát sáng mà sáng nhờ phản chiếu ánh sáng Mặt Trời
+tip: Tối nay cùng bé ngắm trăng từ cửa sổ rồi dùng đèn pin chiếu vào quả bóng để thấy bóng sáng lên
+desc: Trăng sáng vằng vặc, nhưng trăng có tự bật đèn không? Hai bạn thử bằng đèn pin nhé!
+age: C
+field: Trái Đất & thời tiết
+look: pajama,pajama|magnifier,wand
+tags: #MặtTrăng #ThíNghiệmVui #KhámPháVũTrụ
+mau: Thí nghiệm dự đoán
+# hook|phong_ngu|🌙 ✨ 💡|||0
+T? Trăng sáng quá, trăng tự bật đèn à?
+V? Chúng mình thử xem nhé!
+# problem|phong_ngu|🔦 ⚽ 🌑|||0
+V. Quả bóng này là Mặt Trăng, đèn pin là Mặt Trời.
+T~ Chưa chiếu đèn thì quả bóng tối thui.
+# explore|phong_ngu|🔦 ⚽ ✨ 💡|||0
+T! Chiếu đèn pin vào, quả bóng sáng lên rồi!
+V. Mặt Trăng cũng vậy, nhận ánh sáng từ Mặt Trời.
+# explore|phong_ngu|🌙 ☀️ 🔦|||0
+V. Mặt Trăng không tự sáng đâu anh.
+T! Trăng chỉ phản chiếu ánh sáng Mặt Trời thôi!
+# interact|phong_ngu|🌙 ☀️ ⚽ 🔦|||5
+V? Bé đoán xem, trăng sáng nhờ đâu?
+# end|phong_ngu|🌙 ☀️ ✨|||0
+T. Trăng sáng nhờ ánh sáng Mặt Trời.
+V! Trăng giống tấm gương nhỏ trên trời!
+
+=== kham 65
+title: Ba Xô Lẫn Lộn: Đất, Cát Hay Đá?
+cover: Đất, cát, đá khác gì?
+goal: Phân biệt đất mềm giữ nước và nuôi cây, cát rời hạt nhỏ dễ chảy, đá cứng và nặng
+tip: Cho bé sờ và bốc thử đất, cát, đá ngoài sân rồi rửa tay sạch sau khi chơi
+desc: Ba xô đất, cát, đá bị lẫn lộn hết. Bé giúp hai bạn phân biệt nào!
+age: B
+field: Khoa học vui
+look: default,rain|magnifier,umbrella
+tags: #ĐấtCátĐá #KhoaHọcVui #KhámPháThiênNhiên
+mau: Đố vui ba vòng
+# hook|vuon|🪣 🟫 🏖️ 🪨|||0
+T? Ba xô đất, cát, đá lẫn lộn hết rồi!
+V. Anh em mình chơi đố vui ba vòng nhé.
+# explore|vuon|🏖️ ⏳|||0
+V. Vòng một: cát. Bốc lên, cát chảy rơi như nước.
+T! Cát có hạt nhỏ xíu, rất dễ rơi.
+# explore|vuon|🪨 💪|||0
+T. Vòng hai: đá. Cầm lên thấy cứng và nặng.
+V. Đá không bóp mềm được đâu.
+# explore|vuon|🟫 💧 🪴|||0
+V! Vòng ba: đất. Đất ẩm, mềm, dễ nặn.
+T. Cây trồng trong đất sẽ lớn lên.
+# interact|vuon|🟫 🏖️ 🪨 🪴|||5
+V? Bé nhớ không, trồng cây thì dùng gì?
+# end|vuon|🟫 🪴 🌱|||0
+T. Trồng cây dùng đất mềm và ẩm.
+V! Cát thì rơi, đá thì cứng!
+
+=== kham 66
+title: Hộp Quà Tròn Tròn Có Gì Thế?
+cover: Quả địa cầu bí mật
+goal: Biết quả địa cầu là mô hình của Trái Đất, Trái Đất hình tròn và có biển rộng hơn đất liền
+tip: Cùng bé xoay quả địa cầu hoặc xem ảnh Trái Đất và chỉ vào nước Việt Nam nhỏ xíu trên đó
+desc: Hộp quà tròn tròn bí mật, mở ra là Trái Đất thu nhỏ. Bé đoán trước đi nhé!
+age: C
+field: Trái Đất & thời tiết
+look: default,party|book,balloon
+tags: #TráiĐất #ĐịaCầu #KhámPháThếGiới
+mau: Hộp quà bí mật
+# hook|lop_hoc|🎁 ❓|||0
+V? Hộp quà này tròn và nặng ghê!
+T? Trong hộp có gì nhỉ, mở ra xem!
+# problem|lop_hoc|🎁 🌍|||0
+T! Ôi, là quả địa cầu đó!
+V. Quả địa cầu là Trái Đất thu nhỏ.
+# explore|lop_hoc|🌍 🌊 ⚽|||0
+V. Trái Đất tròn như quả bóng khổng lồ.
+T. Màu xanh là biển, biển rộng hơn đất liền.
+# explore|lop_hoc|🌏 🇻🇳 🔍|||0
+T! Nước Việt Nam mình đây, nhỏ xíu à!
+V. Nhỏ mà thân thương, là nhà của mình.
+# interact|lop_hoc|🌍 🌊 ⚽|||5
+V? Bé đoán xem, Trái Đất hình gì?
+# end|lop_hoc|🌍 🌊 🇻🇳|||0
+T. Trái Đất có hình tròn.
+V! Trên đó có biển xanh và nước mình!
+
+=== kham 67
+title: Vặn Vòi Nước Sao Chẳng Thấy Gì?
+cover: Nước đi đâu về?
+goal: Biết nước máy đi từ sông hồ qua nhà máy lọc, theo ống ngầm đến vòi nước nhà mình
+tip: Cùng bé mở vòi nước, nhìn dòng nước chảy rồi kể bốn bước nước đi để đến nhà mình
+desc: Vặn vòi mà nước chưa chảy, nước đang đi đường dài đấy! Cùng theo bốn bước nhé.
+age: B
+field: Thế giới quanh bé
+look: chef,default|brush,magnifier
+tags: #NướcSạch #HànhTrìnhBốnBước #ThếGiớiQuanhBé
+mau: Hành trình bốn bước
+# hook|bep|🚰 ❓|||0
+T? Vặn vòi nước mà chưa thấy gì cả!
+V? Nước đang đi đường dài đó anh.
+# explore|dong_que|🏞️ 💧|||0
+V. Bước một: lấy nước từ sông hồ.
+T! Nước còn đục, chưa uống được.
+# explore|phong_khach|🏭 🧪 💧|||0
+T. Bước hai: nhà máy lọc cho nước sạch.
+V. Bước ba: nước theo ống đi dưới đất.
+# explore|bep|🔧 🚰 🏠|||0
+V! Bước bốn: nước tới vòi nhà mình.
+T! Vặn vòi là nước chảy ra rồi!
+# interact|bep|🏞️ 🏭 🔧 🚰|||5
+V? Bé nhớ không, nước đi qua đâu để được lọc sạch?
+# end|bep|🏭 💧 🚰|||0
+T. Nước được lọc sạch ở nhà máy.
+V. Nước sạch đi theo ống tới vòi nhà mình.
+
+=== kham 68
+title: Mặt Trời Chạy Mất, Trời Tối Thui!
+cover: Vì sao có đêm?
+goal: Hiểu Trái Đất tự xoay quanh mình, phía hướng về Mặt Trời là ban ngày, phía quay đi là ban đêm
+tip: Dùng đèn pin và quả bóng xoay chậm trong phòng tối để bé thấy một nửa quả bóng sáng, một nửa tối
+desc: Tôm tưởng Mặt Trời chạy mất nên trời tối. Vani giải thích bí mật của ngày và đêm!
+age: C
+field: Trái Đất & thời tiết
+look: sport,pajama|magnifier,book
+tags: #NgàyĐêm #TráiĐấtXoay #KhámPháVũTrụ
+mau: Tranh luận Tôm sai Vani sửa
+# hook|phong_ngu|🌃 ☀️ 💨|||0
+T? Mặt Trời chạy mất rồi, trời tối thui!
+V? Anh Tôm nghĩ vậy thật à?
+# problem|phong_ngu|☀️ 🌍 🏃|||0
+T~ Chắc Mặt Trời chạy sang nhà khác chơi.
+V. Không phải đâu, Mặt Trời đứng yên mà.
+# explore|phong_ngu|🔦 🌍 🔄|||0
+V! Trái Đất tự xoay như con quay.
+T. Phía hướng về Mặt Trời thì sáng, là ban ngày.
+# explore|phong_ngu|🌍 🌙 ⭐|||0
+V. Phía quay đi khỏi Mặt Trời thì tối, là ban đêm.
+T! Trái Đất xoay mãi nên ngày đêm cứ đến!
+# interact|phong_ngu|🌍 🔦 🌙 ☀️|||5
+V? Bé đoán xem, phía quay lưng Mặt Trời là ban gì?
+# end|phong_ngu|🌍 🌙 ⭐|||0
+T. Phía quay đi khỏi Mặt Trời là ban đêm.
+V! Trái Đất xoay nên có ngày và đêm!
+
+=== kham 69
+title: Đảo Gì Mà Nhiều Không Đếm Xuể?
+cover: Kỳ quan Hạ Long
+goal: Biết Vịnh Hạ Long ở Quảng Ninh có rất nhiều đảo đá vôi giữa biển và là di sản thiên nhiên thế giới
+tip: Cùng bé xem ảnh hoặc video về Vịnh Hạ Long và để bé tả hình dáng những hòn đảo
+desc: Giữa biển có rất nhiều đảo đá xanh, nhiều đến đếm không xuể. Cùng xem bản tin Hạ Long!
+age: B
+field: Văn hóa & quê hương
+look: explorer,rain|flag,umbrella
+tags: #VịnhHạLong #DiSảnThếGiới #QuêHươngĐấtNước
+mau: Bản tin phóng viên
+# hook|bien|🏝️ 🏝️ 🏝️ ❓|||0
+T? Ôi, nhiều đảo quá, đếm không xuể!
+V. Đây là Vịnh Hạ Long đó anh.
+# problem|bien|🎤 📺 🌊|||0
+V. Mời phóng viên Tôm đưa tin từ Hạ Long.
+T~ Tin nóng: Hạ Long ở tỉnh Quảng Ninh!
+# explore|bien|🏝️ ⛰️ 🌊|||0
+T! Có rất nhiều đảo đá vôi mọc lên giữa biển xanh.
+V. Mỗi đảo có hình dáng riêng, thật kỳ lạ.
+# explore|bien|⛵ 🐟 🌅|||0
+V. Thuyền buồm đi giữa các đảo thật đẹp.
+T. Hạ Long là di sản thiên nhiên của thế giới!
+# interact|bien|🏝️ ⛵ 🌊|||5
+V? Giữa Vịnh Hạ Long có rất nhiều gì nhỉ?
+# end|bien|🏝️ ⛵ 🌅|||0
+T. Hạ Long có rất nhiều đảo đá.
+V! Quê hương mình đẹp quá!
+
+=== kham 70
+title: Mô Hình Hành Tinh Bị Rơi Lộn Xộn
+cover: Nhà mình là hành tinh nào?
+goal: Biết Mặt Trời ở giữa, có tám hành tinh quay quanh và Trái Đất là hành tinh nhà mình
+tip: Cùng bé vẽ Mặt Trời ở giữa và tám vòng tròn quanh nó, rồi tô màu Trái Đất là hành tinh nhà mình
+desc: Mô hình hệ Mặt Trời rơi lộn xộn, bé giúp hai bạn xếp lại. Nhà mình là hành tinh nào nhỉ?
+age: C
+field: Trái Đất & thời tiết
+look: pajama,party|book,wand
+tags: #HệMặtTrời #HànhTinh #KhámPháVũTrụ
+mau: Kể chuyện đêm
+# hook|phong_ngu|🪐 ☀️ 🌍 💥|||0
+T? Ôi, mô hình hành tinh rơi lộn xộn rồi!
+V. Mình xếp lại cùng nhau nhé.
+# problem|phong_ngu|☀️ ❓|||0
+V. Trước tiên là Mặt Trời đứng ở giữa.
+T~ Còn các hành tinh thì sao nhỉ?
+# explore|phong_ngu|☀️ 🪐 🌍 🔴|||0
+T. Có tám hành tinh quay quanh Mặt Trời.
+V! Sao Hỏa màu đỏ, Trái Đất xanh xinh đẹp.
+# explore|phong_ngu|🪐 💍 🌍|||0
+V. Sao Thổ có vành đai như chiếc nhẫn.
+T! Trái Đất là hành tinh thứ ba, nhà của mình!
+# interact|phong_ngu|🌍 🪐 ☀️ 🔴|||5
+V? Bé nhớ không, nhà mình là hành tinh nào?
+# end|phong_ngu|🌍 ☀️ 🪐|||0
+T. Nhà mình là hành tinh Trái Đất.
+V! Trái Đất quay quanh Mặt Trời!
+
+=== kham 71
+title: Chợ Gì Bán Hàng Trên Sông?
+cover: Chợ nổi miền Tây
+goal: Biết chợ nổi miền Tây là chợ họp trên sông, người ta bán và mua hàng trên thuyền, treo hàng lên sào để rao
+tip: Cùng bé xem ảnh chợ nổi và chơi trò bán hàng trên thuyền với trái cây thật hoặc đồ chơi
+desc: Có một chợ họp ngay trên sông, mua bán bằng thuyền. Cùng đi chợ nổi miền Tây nào!
+age: B
+field: Văn hóa & quê hương
+look: chef,explorer|flower,magnifier
+tags: #ChợNổi #MiềnTây #VănHóaViệt
+mau: Nhà hàng gọi món
+# hook|cho_que|🛶 🍍 🍌|||0
+T? Ơ, sao chợ này bán hàng trên sông?
+V. Đây là chợ nổi miền Tây đó anh.
+# problem|cho_que|🛶 🍉 🥭|||0
+V. Mời anh Tôm gọi món, em bán hàng nhé!
+T~ Cho anh xem hàng trên thuyền nào.
+# explore|cho_que|🍍 🍉 🥭 🍌|||0
+V. Thuyền em bán dưa hấu, xoài, chuối và dứa.
+T! Chị bán hàng treo hàng lên cây sào cho dễ thấy!
+# explore|cho_que|🛶 💰 🍌|||0
+T. Anh lấy một nải chuối nhé.
+V. Mua xong, anh chèo thuyền đi tiếp thôi.
+# interact|cho_que|🛶 🍍 🍌 🍉|||5
+V? Bé nhớ không, chợ nổi họp ở đâu?
+# end|cho_que|🛶 🌊 🍍|||0
+T. Chợ nổi họp ở trên sông.
+V! Người ta mua bán ngay trên thuyền!
+
+=== kham 72
+title: Núi Gì Mà Phun Khói Thế?
+cover: Núi lửa phun trào
+goal: Biết núi lửa phun dung nham nóng từ lòng đất, dung nham nguội thì hóa thành đá cứng, và chỉ ngắm núi lửa từ xa
+tip: Cùng bé xem ảnh hoặc hình vẽ núi lửa và nhắc bé rằng những nơi nóng như vậy chỉ ngắm từ xa
+desc: Có ngọn núi phun khói và lửa, đó là núi lửa. Cùng thám hiểm an toàn qua tranh nhé!
+age: C
+field: Trái Đất & thời tiết
+look: explorer,explorer|magnifier,flag
+tags: #NúiLửa #TráiĐất #KhámPháThiênNhiên
+mau: Chuyến đi nhập vai
+# hook|dong_que|🌋 💨|||0
+V? Ngọn núi kia sao phun khói bay lên?
+T? Đó là núi gì mà lạ thế?
+# problem|dong_que|🌋 🔥|||0
+T! Đó là núi lửa, anh biết rồi!
+V. Hôm nay mình làm nhà thám hiểm xem tranh núi lửa nhé.
+# explore|dong_que|🌋 🔥 🌡️|||0
+V. Dưới lòng đất rất nóng, đá nóng chảy ra.
+T. Đá nóng chảy phun lên gọi là dung nham.
+# explore|dong_que|🪨 ❄️ 🔭|||0
+T! Dung nham nguội đi thì hóa thành đá cứng.
+V. Núi lửa nóng lắm, mình chỉ ngắm từ xa thôi.
+# interact|dong_que|🌋 🪨 🔥|||5
+V? Bé đoán xem, dung nham nguội thành gì?
+# end|dong_que|🌋 🪨 🔭|||0
+T. Dung nham nguội thành đá cứng.
+V! Núi lửa chỉ ngắm từ xa thôi nhé!
+
+=== kham 73
+title: Đàn Bầu Có Mấy Dây Thế Nhỉ?
+cover: Nhạc cụ Việt Nam
+goal: Biết một số nhạc cụ dân tộc Việt Nam: đàn bầu chỉ có một dây, sáo trúc làm từ ống trúc, đàn t'rưng làm từ ống nứa
+tip: Cùng bé nghe thử tiếng đàn bầu hoặc sáo trúc trên nhạc nền, rồi cho bé gõ thử vào ống nhựa để nghe tiếng
+desc: Đàn gì mà chỉ có một dây? Cùng nghe câu chuyện có vần về nhạc cụ quê hương nhé!
+age: B
+field: Văn hóa & quê hương
+look: party,default|flower,book
+tags: #ĐànBầu #NhạcCụDânTộc #VănHóaViệt
+mau: Câu chuyện có vần
+# hook|phong_khach|🎶 🎵|||0
+T? Tiếng đàn gì mà nghe ngọt ngào thế?
+V. Đàn bầu đó anh, nghe em kể có vần nhé.
+# explore|phong_khach|🎼 🎵|||0
+V. Đàn bầu chỉ có một dây.
+T. Gảy nhẹ, tiếng ngân vang như hát ru.
+# explore|phong_khach|🎋 🎶|||0
+T! Sáo trúc làm từ ống trúc.
+V. Thổi hơi vào, tiếng sáo bay xa xa.
+# explore|phong_khach|🎵 🌳 🎶|||0
+V. Đàn t'rưng ở Tây Nguyên làm từ ống nứa.
+T! Gõ lên là kêu, vui như suối chảy.
+# interact|phong_khach|🎼 🎋 🎶|||5
+V? Bé nhớ không, đàn bầu có mấy dây?
+# end|phong_khach|🎼 🎵 🎶|||0
+T. Đàn bầu chỉ có một dây.
+V! Nhạc cụ nước mình thật hay!
+
+=== kham 74
+title: Quạt Nhỏ Hết Pin, Làm Sao Đây?
+cover: Điện từ nắng và gió
+goal: Biết nắng và gió có thể làm ra điện: pin mặt trời hứng nắng, cối gió quay làm điện, không tạo khói
+tip: Cùng bé chơi quạt giấy hoặc chong chóng để thấy gió làm quay, nói rằng gió lớn có thể quay cánh quạt khổng lồ
+desc: Quạt nhỏ hết pin rồi! May là có nắng và gió giúp làm ra điện. Cùng tìm hiểu nhé!
+age: C
+field: Khoa học vui
+look: sport,chef|magnifier,brush
+tags: #NăngLượng #PinMặtTrời #KhoaHọcVui
+mau: Máy móc trục trặc cần sửa
+# hook|vuon|🪭 🔋 💤|||0
+T? Quạt nhỏ im re, hết pin mất rồi!
+V. Mình nhờ Mặt Trời giúp nhé!
+# problem|vuon|🔋 ☀️ 🔆|||0
+V! Gắn tấm pin mặt trời cho quạt nhé.
+T~ Tấm pin này làm gì được nhỉ?
+# explore|vuon|☀️ 🔋 ⚡|||0
+V. Pin mặt trời hứng nắng và làm ra điện.
+T! Quạt quay vù vù rồi!
+# explore|vuon|💨 ⚡ 🌬️|||0
+T. Gió mạnh cũng làm quay cánh quạt khổng lồ.
+V. Quay như thế cũng làm ra điện, không có khói.
+# interact|vuon|☀️ 🔋 💨 ⚡|||5
+V? Bé nhớ không, pin mặt trời cần gì để làm điện?
+# end|vuon|☀️ ⚡ 🔋|||0
+T. Pin mặt trời cần ánh nắng.
+V! Nắng và gió đều làm ra điện!
+
+=== kham 75
+title: Bản Đồ Bị Cắt Làm Ba Mảnh Rồi!
+cover: Ba miền một nhà
+goal: Biết nước Việt Nam có ba miền Bắc, Trung, Nam; Hà Nội ở miền Bắc, Quảng Trị ở miền Trung
+tip: Cùng bé nhìn bản đồ Việt Nam hình chữ S, chỉ ra Hà Nội, Quảng Trị và thành phố Cần Thơ
+desc: Bản đồ Việt Nam bị cắt thành ba mảnh. Hãy ghép lại và đoán Quảng Trị thuộc miền nào nhé!
+age: C
+field: Văn hóa & quê hương
+look: default,explorer|flag,magnifier
+tags: #BaMiền #BảnĐồViệtNam #QuêHươngĐấtNước
+mau: Đố vui ba vòng
+# hook|lop_hoc|🗺️ ✂️ 🧩|||0
+V? Bản đồ nước mình bị cắt làm ba mảnh!
+T. Ghép lại chơi đố vui ba vòng nhé.
+# explore|lop_hoc|🗺️ 🇻🇳|||0
+T. Việt Nam dài như chữ S, có ba miền.
+V! Phía trên là miền Bắc, có Hà Nội.
+# explore|lop_hoc|🗺️ 🧩 🌊|||0
+V. Phần giữa là miền Trung, có Huế và Quảng Trị.
+T. Phần dưới là miền Nam, có Cần Thơ.
+# explore|lop_hoc|🗺️ 🧩 🇻🇳|||0
+T! Ba mảnh ghép lại thành một nước!
+V. Ba miền cùng là một nhà.
+# interact|lop_hoc|🗺️ 🧩 🇻🇳|||5
+V? Bé đoán xem, Quảng Trị thuộc miền nào?
+# end|lop_hoc|🗺️ 🇻🇳|||0
+T. Quảng Trị thuộc miền Trung.
+V! Việt Nam mình có ba miền, một nhà!
+
+=== kham 76
+title: Chai Cũ Nằm Đầy Góc Nhà!
+cover: Đồ cũ thành đồ mới
+goal: Biết một số đồ cũ như chai nhựa, giấy cũ có thể được tái chế thành đồ mới
+tip: Cùng bé gom chai nhựa sạch, giấy cũ để làm đồ chơi hoặc bỏ vào thùng tái chế
+desc: Chai cũ, giấy cũ chất đầy góc nhà. Hai thám tử tìm xem chúng biến thành gì nhé!
+age: C
+field: Thế giới quanh bé
+look: default,explorer|magnifier,flower
+tags: #TáiChế #BảoVệMôiTrường #ThếGiớiQuanhBé
+mau: Thám tử tìm manh mối
+# hook|phong_khach|🧴 📰 🥫|||0
+T? Chai cũ, giấy cũ nằm đầy góc nhà!
+V? Chúng đi đâu rồi cũng được nhỉ?
+# problem|phong_khach|🔍 🧴 📰|||0
+V. Hai thám tử mình đi tìm manh mối nhé.
+T~ Manh mối một: chai nhựa sạch.
+# explore|phong_khach|♻️ 🧴 👕|||0
+T! Chai nhựa sạch được nấu chảy thành sợi.
+V. Sợi ấy dệt thành áo mới đó anh.
+# explore|phong_khach|♻️ 📰 📄|||0
+V. Manh mối hai: giấy cũ được nghiền ra.
+T. Rồi làm thành giấy mới dùng lại được.
+# interact|phong_khach|♻️ 📰 🧴 📄|||5
+V? Bé nhớ không, giấy cũ làm lại thành gì?
+# end|phong_khach|♻️ 📄 👕|||0
+T. Giấy cũ làm lại thành giấy mới.
+V! Đồ cũ cũng thành đồ mới được!
+
+=== kham 77
+title: Vì Sao Cả Nước Cùng Nghỉ Lễ?
+cover: Giỗ Tổ Hùng Vương
+goal: Biết các Vua Hùng dựng nước Văn Lang, ngày Giỗ Tổ Hùng Vương là mùng mười tháng ba âm lịch, đền Hùng ở Phú Thọ
+tip: Kể cho bé nghe câu chuyện Lạc Long Quân và Âu Cơ ngắn gọn, rồi nhắc bé người Việt cùng một cội nguồn
+desc: Cả nước cùng nghỉ lễ để nhớ về một vị vua xa xưa. Cùng nghe chuyện Vua Hùng nhé!
+age: C
+field: Văn hóa & quê hương
+look: party,default|flag,book
+tags: #GiỗTổHùngVương #NguồnCội #VănHóaViệt
+mau: Kể chuyện từng bước
+# hook|dong_que|🎊 🏫 📅|||0
+V? Sao cả nước cùng nghỉ lễ nhỉ?
+T? Ngày gì mà ai cũng vui thế?
+# problem|dong_que|👑 🏯|||0
+T! Anh nhớ rồi, là Giỗ Tổ Hùng Vương!
+V. Nghe anh kể từng bước nhé.
+# explore|dong_que|👑 🌾 🏯|||0
+T. Bước một: các Vua Hùng dựng nên nước Văn Lang.
+V. Đền Hùng ở Phú Thọ thờ các vua.
+# explore|dong_que|🕯️ 🌸 🇻🇳|||0
+V! Bước hai: người Việt là con cháu Rồng Cháu Tiên.
+T. Mọi người thắp hương để nhớ nguồn cội.
+# interact|dong_que|📅 🕯️ 🌸|||5
+V? Bé nhớ không, Giỗ Tổ vào ngày mùng mấy?
+# end|dong_que|📅 👑 🌸|||0
+T. Giỗ Tổ là ngày mùng mười tháng ba.
+V! Mình nhớ ơn các Vua Hùng!
+
+=== kham 78
+title: Bức Thư Từ Quảng Trị Gửi Bé
+cover: Quảng Trị có gì đẹp?
+goal: Biết Quảng Trị ở miền Trung, có biển Cửa Tùng cát vàng, đảo Cồn Cỏ xanh giữa biển và cà phê Khe Sanh thơm ngon
+tip: Cùng bé xem ảnh biển Cửa Tùng hoặc đảo Cồn Cỏ và kể về vùng đất Quảng Trị
+desc: Một bức thư gửi từ Quảng Trị kể về biển xanh, đảo xanh và cà phê thơm. Cùng đọc nhé!
+age: B
+field: Văn hóa & quê hương
+look: explorer,party|flag,flower
+tags: #QuảngTrị #QuêHương #ĐịaDanhViệtNam
+mau: Thư từ
+# hook|bien|✉️ 🌊|||0
+V? Có thư gửi cho hai anh em này!
+T? Thư từ đâu gửi đến thế?
+# problem|bien|✉️ 📮 🇻🇳|||0
+T! Thư từ Quảng Trị, miền Trung nước mình!
+V. Mình mở ra đọc cùng nhé.
+# explore|bien|🏖️ 🌊 ☀️|||0
+V. Thư kể: Quảng Trị có biển Cửa Tùng cát vàng.
+T. Nước biển trong xanh, sóng vỗ rì rào.
+# explore|bien|🏝️ ☕ 🌿|||0
+T! Giữa biển có đảo Cồn Cỏ xanh mướt.
+V. Vùng Khe Sanh nổi tiếng với cà phê thơm.
+# interact|bien|🏖️ 🏝️ ☕ ✉️|||5
+V? Bé nhớ tên bãi biển cát vàng ở Quảng Trị không?
+# end|bien|🏖️ 🌊 ✉️|||0
+T. Đó là biển Cửa Tùng.
+V! Quảng Trị quê mình thật đẹp!
+
+=== kham 79
+title: Hai Chị Em Cưỡi Voi Là Ai Thế?
+cover: Hai Bà Trưng
+goal: Biết chuyện Hai Bà Trưng, hai chị em Trưng Trắc và Trưng Nhị cưỡi voi đứng lên bảo vệ đất nước từ rất lâu rồi
+tip: Kể bé nghe chuyện Hai Bà Trưng ngắn gọn rồi cùng bé vẽ hai chị em cưỡi voi
+desc: Hai chị em cưỡi voi oai phong trong truyện xưa là ai nhỉ? Cùng nghe chuyện nhé!
+age: C
+field: Văn hóa & quê hương
+look: default,explorer|flag,flower
+tags: #HaiBàTrưng #AnhHùngDânTộc #TruyệnCổ
+mau: Kể chuyện cổ tích ngắn
+# hook|vuon|🐘 👸 🚩|||0
+V? Hai chị em nào cưỡi voi oai thế?
+T. Anh biết, đó là Hai Bà Trưng!
+# problem|vuon|🏯 📜|||0
+V. Kể em nghe với, chuyện từ bao giờ ạ?
+T. Cách đây gần hai nghìn năm đấy.
+# explore|vuon|👸 👸 🇻🇳|||0
+T. Hai chị em là Trưng Trắc và Trưng Nhị.
+V! Hai bà thương dân, muốn giữ yên đất nước.
+# explore|vuon|🐘 🚩 🌸|||0
+T. Hai bà cưỡi voi, cùng nhau đứng lên.
+V. Mọi người kính trọng và nhớ ơn hai bà.
+# interact|vuon|🐘 👸 🚩|||5
+V? Bé nhớ không, Hai Bà Trưng cưỡi con gì?
+# end|vuon|🐘 👸 🇻🇳|||0
+T. Hai Bà Trưng cưỡi voi.
+V! Mình nhớ ơn hai bà!
+
+=== kham 80
+title: Ảnh Ai Treo Trên Tường Lớp Mình?
+cover: Bác Hồ yêu thiếu nhi
+goal: Biết Bác Hồ là vị lãnh tụ kính yêu của dân tộc, rất yêu thiếu nhi và dạy các cháu yêu Tổ quốc, yêu đồng bào, học tập tốt
+tip: Cùng bé xem ảnh Bác Hồ với thiếu nhi và đọc to một câu Bác dạy: yêu Tổ quốc, yêu đồng bào
+desc: Bức ảnh treo trên tường lớp học là của ai? Vani hỏi, Tôm kể về Bác Hồ kính yêu.
+age: C
+field: Văn hóa & quê hương
+look: default,default|book,flag
+tags: #BácHồ #ThiếuNhi #LòngBiếtƠn
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|lop_hoc|🖼️ 🏫 ❓|||0
+V? Anh ơi, ảnh ai treo trên tường lớp mình?
+T. Đó là Bác Hồ kính yêu đó em.
+# problem|lop_hoc|🖼️ ❤️|||0
+V? Tại sao ai cũng yêu Bác Hồ vậy anh?
+T~ Để anh kể em nghe nhé.
+# explore|lop_hoc|🧒 ❤️ 🇻🇳|||0
+T. Bác Hồ rất yêu các cháu thiếu nhi.
+V. Bác thường viết thư và thăm các cháu.
+# explore|lop_hoc|📖 🇻🇳 🏫|||0
+T! Bác dạy: yêu Tổ quốc, yêu đồng bào.
+V. Bác cũng dặn các cháu học tập thật tốt.
+# interact|lop_hoc|🧒 ❤️ 📖|||5
+V? Bé nhớ không, Bác Hồ rất yêu ai?
+# end|lop_hoc|🧒 ❤️ 🇻🇳|||0
+T. Bác Hồ rất yêu các cháu thiếu nhi.
+V! Cháu ngoan học giỏi để Bác vui!
+
+=== kham 81
+title: Thử Thách Ôn Tập: Ba Bạn Trên Trời
+cover: Mặt Trời, trăng, Trái Đất
+goal: Thử thách ôn tập: Mặt Trời cho ánh sáng, Mặt Trăng sáng nhờ Mặt Trời, Trái Đất xoay tạo ra ngày và đêm
+tip: Cùng bé dùng đèn pin và quả bóng để diễn lại ba bạn Mặt Trời, Mặt Trăng, Trái Đất
+desc: Ôn lại ba người bạn trên trời qua ba vòng thử thách. Bé nhớ được mấy vòng nào?
+age: C
+field: Trái Đất & thời tiết
+look: sport,party|magnifier,balloon
+tags: #ÔnTập #MặtTrời #MặtTrăng
+mau: Leo thang thử thách ba vòng
+# hook|san_choi|☀️ 🌙 🌍 ❓|||0
+V? Ba bạn trên trời đang chờ thử thách!
+T! Mình leo ba vòng ôn tập nhé!
+# explore|san_choi|☀️ 💡|||0
+T. Vòng một: Mặt Trời là ngôi sao.
+V. Mặt Trời cho ánh sáng và hơi ấm.
+# explore|san_choi|🌙 🔦 ✨|||0
+V! Vòng hai: Mặt Trăng không tự sáng.
+T. Trăng sáng nhờ ánh sáng Mặt Trời.
+# explore|san_choi|🌍 🔄 🌃|||0
+T. Vòng ba: Trái Đất tự xoay quanh mình.
+V! Xoay nên có ngày và có đêm.
+# interact|san_choi|☀️ 🌙 🌍|||5
+V? Bé nhớ không, trăng sáng nhờ ai?
+# end|san_choi|☀️ 🌙 🌍|||0
+T. Trăng sáng nhờ Mặt Trời.
+V! Bé giỏi quá, qua ba vòng rồi!
