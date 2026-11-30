@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 362 bài, đã đăng 13, còn 349.**
+**Tổng: 382 bài, đã đăng 13, còn 369.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 90 bài, đã đăng 3, còn 87
@@ -282,7 +282,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 80 | ⏳ | Ảnh Ai Treo Trên Tường Lớp Mình? | Văn hóa & quê hương | Vani hỏi tại sao Tôm trả lời | Biết Bác Hồ là vị lãnh tụ kính yêu của dân tộc, rất yêu thiếu nhi và dạy các cháu yêu Tổ quốc, yêu đồng bào, học tập tốt | C |
 | 81 | ⏳ | Thử Thách Ôn Tập: Ba Bạn Trên Trời | Trái Đất & thời tiết | Leo thang thử thách ba vòng | Thử thách ôn tập: Mặt Trời cho ánh sáng, Mặt Trăng sáng nhờ Mặt Trời, Trái Đất xoay tạo ra ngày và đêm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 99 bài, đã đăng 6, còn 93
+## BÉ HỌC KỸ NĂNG (`ky`): 119 bài, đã đăng 6, còn 113
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -385,3 +385,23 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 97 | ⏳ | Trưa Nắng Cần Nghỉ Một Chút | Sức khỏe & nếp sống | Tranh luận Tôm sai Vani sửa | Biết nghỉ trưa để cơ thể khỏe, buổi chiều học và chơi vui hơn | A |
 | 98 | ⏳ | Xin Lỗi Bằng Một Việc Làm | Giao tiếp & lễ phép | Hành trình bốn bước | Biết xin lỗi bằng lời và sửa lỗi bằng việc làm, ví dụ giúp nhặt đồ, đền đồ chơi hay lau chỗ làm bẩn | C |
 | 99 | ⏳ | Thử Thách Bé Tự Lập Ba Vòng | Tự phục vụ | Thử thách ba vòng | Ôn tập các kỹ năng tự lập: dọn giường, chải tóc, chuẩn bị cặp, xếp thứ tự việc buổi sáng | C |
+| 100 | ⏳ | Tiền Của Mẹ Từ Đâu Mà Có? | Tự chủ & tư duy | Vani hỏi tại sao Tôm trả lời | Hiểu tiền có được nhờ làm việc, không tự ý lấy tiền của người lớn | B |
+| 101 | ⏳ | Đi Chợ Mà Quên Mua Cà Rốt | Tự chủ & tư duy | Nhà hàng gọi món | Biết lập danh sách trước khi mua sắm để mua đủ và không mua thừa | B |
+| 102 | ⏳ | Cần Hay Chỉ Là Muốn? | Tự chủ & tư duy | Đố vui ba vòng | Phân biệt đồ mình cần với đồ mình chỉ muốn khi mua sắm | C |
+| 103 | ⏳ | Mục Tiêu Nhỏ: Đọc Một Trang Sách | Tự chủ & tư duy | Leo thang thử thách ba vòng | Biết đặt mục tiêu nhỏ vừa sức, làm mỗi ngày và ăn mừng khi hoàn thành | C |
+| 104 | ⏳ | Bài Chưa Xong Mà Đồng Hồ Chạy | Tự chủ & tư duy | Tôm làm sai Vani sửa | Biết hẹn giờ, làm việc cần làm trước rồi mới chơi | C |
+| 105 | ⏳ | Cặp Của Con, Con Tự Xách | Việc nhà & trách nhiệm | Thám tử tìm manh mối | Hiểu trách nhiệm với đồ dùng và việc của chính mình | B |
+| 106 | ⏳ | Chai Nhựa Cũ Thành Chậu Cây | Việc nhà & trách nhiệm | Kể chuyện từng bước | Biết tái sử dụng đồ cũ, bảo vệ môi trường thay vì bỏ đi ngay | C |
+| 107 | ⏳ | Hộp Quà Bật Lên Trên Màn Hình | An toàn bản thân | Hộp bí mật | Không bấm vào hộp quà hay quảng cáo bật lên, hỏi người lớn trước | C |
+| 108 | ⏳ | Mật Khẩu Là Bí Mật Của Con | An toàn bản thân | Tranh luận Tôm sai Vani sửa | Biết giữ bí mật mật khẩu và thông tin riêng, chỉ nói với bố mẹ | C |
+| 109 | ⏳ | Phanh Xe Đạp Kêu Rít Rít | An toàn bản thân | Luyện tập tình huống | Biết đi xe đạp chậm trong sân, nhìn phía trước và bóp phanh khi cần | C |
+| 110 | ⏳ | Nồi Canh Còn Nóng Lắm | An toàn bản thân | Bác sĩ nhập vai | Biết tránh xa nồi nóng, bếp, nước sôi và gọi người lớn khi cần | B |
+| 111 | ⏳ | Lời Cảm Ơn Gửi Chú Lao Công | Giao tiếp & lễ phép | Thư từ điện thoại | Biết ơn những người lao động thầm lặng và nói lời cảm ơn | B |
+| 112 | ⏳ | Bạn Ngồi Xe Lăn Muốn Vào Lớp | Bạn bè & xã hội | Câu chuyện nhập vai | Biết giúp bạn khuyết tật đúng cách: hỏi trước, tôn trọng, cùng chơi | C |
+| 113 | ⏳ | Bài Khó Quá, Mình Thử Từng Bước | Tự chủ & tư duy | Hành trình bốn bước | Biết đọc kỹ đề, thử làm trước rồi mới nhờ giúp khi gặp bài khó | C |
+| 114 | ⏳ | Ngày Đầu Đến Lớp Tim Đập Thình Thịch | Cảm xúc | Kể chuyện từng bước | Nhận biết lo lắng ngày đầu đến lớp và biết cách làm mình bình tĩnh | B |
+| 115 | ⏳ | Hai Bạn Cùng Kể, Mình Cùng Nghe | Bạn bè & xã hội | Bản tin phóng viên | Biết nghe cả hai bên khi bạn tranh cãi rồi cùng tìm cách giải quyết | C |
+| 116 | ⏳ | Bí Mật Làm Con Lo Lắng | An toàn bản thân | Hộp bí mật | Phân biệt bí mật vui và bí mật làm bé lo lắng, biết kể với người lớn tin cậy | C |
+| 117 | ⏳ | Bàn Tay Năm Người Tin Cậy | An toàn bản thân | Kể chuyện từng bước | Biết kể ra năm người lớn tin cậy để tìm giúp đỡ khi cần | B |
+| 118 | ⏳ | Ai Đánh Rơi Chiếc Ví Nhỏ? | Tự chủ & tư duy | Thám tử tìm manh mối | Biết trung thực khi nhặt được của rơi, đưa cho người lớn để trả lại | C |
+| 119 | ⏳ | Thử Thách Ba Vòng Tiền Và Thời Gian | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập kỹ năng biết cần hay muốn, lập danh sách, hẹn giờ làm việc trước chơi sau | C |
