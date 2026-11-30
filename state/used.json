@@ -1,5 +1,5 @@
 {
- "n": 26,
+ "n": 27,
  "episodes": [
   {
    "code": "TV001",
@@ -315,11 +315,30 @@
    "topic": "BÉ KHÁM PHÁ — Bữa Trưa Của Các Bạn Thú",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-30"
+  },
+  {
+   "code": "TV027",
+   "series": "ky",
+   "opening": "Anh Tôm! Tay anh bẩn quá kìa!",
+   "bg": "bep",
+   "emoji": [
+    "🍪",
+    "🦠",
+    "🧼",
+    "🚿",
+    "💧",
+    "🫧",
+    "🙌"
+   ],
+   "title": "Bàn Tay Tôm Lem Nhem",
+   "topic": "BÉ HỌC KỸ NĂNG — Bàn Tay Tôm Lem Nhem",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-30"
   }
  ],
  "series": {
   "kham": 4,
-  "ky": 5,
+  "ky": 6,
   "dem": 3
  }
 }
