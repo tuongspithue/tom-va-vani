@@ -1,5 +1,5 @@
 {
- "n": 27,
+ "n": 28,
  "episodes": [
   {
    "code": "TV001",
@@ -334,11 +334,26 @@
    "topic": "BÉ HỌC KỸ NĂNG — Bàn Tay Tôm Lem Nhem",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-30"
+  },
+  {
+   "code": "TV028",
+   "series": "dem",
+   "opening": "Ôi! Cái ghế bị lắc lư!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🪑",
+    "🐶",
+    "🐱"
+   ],
+   "title": "Bốn Cái Chân Của Chú Chó",
+   "topic": "BÉ TẬP ĐẾM — Bốn Cái Chân Của Chú Chó",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-30"
   }
  ],
  "series": {
   "kham": 4,
   "ky": 6,
-  "dem": 3
+  "dem": 4
  }
 }
