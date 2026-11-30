@@ -1,16 +1,16 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 302 bài, đã đăng 10, còn 292.**
+**Tổng: 322 bài, đã đăng 13, còn 309.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 70 bài, đã đăng 2, còn 68
+## BÉ TẬP ĐẾM (`dem`): 90 bài, đã đăng 3, còn 87
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
 | 1 | ✅ | Vịt Con Đi Đâu Rồi? |  |  | Nhận biết số 1 và số 2, đếm một và hai | A |
 | 2 | ✅ | Ba Chú Gà Con Chạy Đua |  |  | Nhận biết số 3, đếm 1-2-3 | A |
-| 3 | ⏳ | Bánh Quy Của Ai Nhiều Hơn? |  |  | Đếm 1-3 và hiểu số cuối cùng là tổng số | A |
+| 3 | ✅ | Bánh Quy Của Ai Nhiều Hơn? |  |  | Đếm 1-3 và hiểu số cuối cùng là tổng số | A |
 | 4 | ⏳ | Bốn Cái Chân Của Chú Chó |  |  | Nhận biết số 4, đếm đến bốn | A |
 | 5 | ⏳ | Bàn Tay Có Năm Ngón |  |  | Nhận biết số 5, đếm bằng ngón tay | A |
 | 6 | ⏳ | Đồ Chơi Chạy Mất Rồi |  |  | Đếm đến năm bằng đồ chơi, mỗi món đếm một lần | A |
@@ -78,6 +78,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 68 | ⏳ | Cãi Nhau Chuyện Bút Chì Dài Hay Ngắn |  |  | So sánh độ dài: dài hơn, ngắn hơn bằng cách đặt thẳng một đầu | B |
 | 69 | ⏳ | Mấy Giờ Rồi? Kim Ngắn Chỉ Số Ba |  |  | Đọc giờ đúng trên đồng hồ: ba giờ, bốn giờ | C |
 | 70 | ⏳ | Hành Trình Bốn Trạm Của Anh Em Tôm Vani |  |  | Ôn tập tổng hợp cấp hai: lời văn, so sánh, quy luật, tiền, chẵn lẻ | B |
+| 71 | ⏳ | Một Trăm Quả Dứa, Đếm Sao Đây? |  |  | Đếm theo chục đến một trăm: mười, hai mươi, … một trăm | C |
+| 72 | ⏳ | Máy Cộng Biết Tuốt Kêu Bíp Bíp |  |  | Phép cộng có nhớ trong phạm vi hai mươi: chín cộng bốn, tách để thành mười | C |
+| 73 | ⏳ | Tôm Nói Tám Cộng Sáu Là Mười Ba |  |  | Cộng có nhớ: tám cộng sáu bằng mười bốn, sửa lỗi tính sai | C |
+| 74 | ⏳ | Tiệm Bánh Còn Lại Mấy Cái Bánh? |  |  | Phép trừ có nhớ trong phạm vi hai mươi: mười ba trừ năm, trừ về mười | C |
+| 75 | ⏳ | Ba Bậc Vỏ Sò, Giải Đúng Mới Lên |  |  | Ôn cộng trừ có nhớ trong phạm vi hai mươi qua ba vòng khó dần | C |
+| 76 | ⏳ | Nhà Hàng Gọi Ba Đĩa, Mỗi Đĩa Hai Cái |  |  | Nhóm bằng nhau: ba đĩa, mỗi đĩa hai cái, tất cả là sáu | B |
+| 77 | ⏳ | Thi Đố Vui: Bốn Bàn Tay Có Mấy Ngón? |  |  | Nhóm năm: đếm cách năm trên các bàn tay, bốn bàn tay có hai mươi ngón | B |
+| 78 | ⏳ | Thám Tử Và Ba Túi Kẹo Mười Viên |  |  | Nhóm mười: ba túi, mỗi túi mười viên kẹo, đếm mười, hai mươi, ba mươi | C |
+| 79 | ⏳ | Chia Kẹo Đều Cho Bốn Bạn Nhỏ |  |  | Chia đều: tám viên kẹo chia cho bốn bạn, mỗi bạn hai viên | B |
+| 80 | ⏳ | Bản Tin Chợ Quê: Bốn Rổ Cam |  |  | Ôn nhóm bằng nhau và chia đều: bốn rổ mỗi rổ ba quả, chia lại cho các bạn | C |
+| 81 | ⏳ | Một Nửa Của Mười Viên Kẹo |  |  | Một nửa: chia thành hai phần bằng nhau, một nửa của mười là năm | B |
+| 82 | ⏳ | Cái Pizza Chia Bốn, Một Phần Tư |  |  | Một phần tư: chia thành bốn phần bằng nhau, lấy một phần | C |
+| 83 | ⏳ | Giường Của Tôm Dài Bao Nhiêu Gang? |  |  | Đo độ dài bằng gang tay: đếm số gang, so sánh dài hơn ngắn hơn | B |
+| 84 | ⏳ | Sân Chơi Dài Bao Nhiêu Bước Chân? |  |  | Đo độ dài bằng bước chân: đếm bước từ cây đến cổng | B |
+| 85 | ⏳ | Thứ Mấy Rồi? Bảy Ngày Trong Tuần |  |  | Lịch tuần: bảy ngày, thứ hai đến chủ nhật, ngày liền sau | B |
+| 86 | ⏳ | Còn Mấy Ngày Nữa Là Sinh Nhật Vani? |  |  | Lịch tháng: đếm số ngày còn lại bằng phép trừ, tám trừ hai bằng sáu | C |
+| 87 | ⏳ | Đi Chợ Mua Kẹo, Thối Lại Mấy Nghìn? |  |  | Tiền Việt: trả năm nghìn đồng, mua ba nghìn đồng, thối lại hai nghìn đồng | C |
+| 88 | ⏳ | Bốn Bước Của Hộp Bi Xanh |  |  | Bài toán hai bước: có năm viên bi, được thêm ba, cho bạn hai, còn sáu | C |
+| 89 | ⏳ | Rùa Leo Núi, Ba Bước Mỗi Ngày |  |  | Quy luật dãy số cộng thêm ba: ba, sáu, chín, mười hai | C |
+| 90 | ⏳ | Thi Đố Vui Bốn Vòng, Ai Đứng Cuối? |  |  | Ôn tập cấp ba và trò chơi logic: nhóm đều, chia đều, một nửa, thứ tự trong hàng | C |
 
 ## BÉ HỌC CHỮ CÁI (`chu`): 72 bài, đã đăng 0, còn 72
 
@@ -156,14 +176,14 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 71 | ⏳ | Nhà Hàng Của Tôm: Một Bát Phở Nóng |  | Nhà hàng gọi món | Nhận biết phụ âm ghép ph (phờ) qua tiếng phở (phờ ơ phơ, hỏi phở) | B |
 | 72 | ⏳ | Mua Bắp Ngô Ở Chợ Quê, Tôm Đọc Sai |  | Tôm làm sai Vani sửa | Nhận biết phụ âm ghép ng (ngờ) qua tiếng ngô (ngờ ô ngô) | C |
 
-## BÉ KHÁM PHÁ (`kham`): 61 bài, đã đăng 3, còn 58
+## BÉ KHÁM PHÁ (`kham`): 61 bài, đã đăng 4, còn 57
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
 | 1 | ✅ | Ai Tô Đỏ Quả Chuối Vàng? | Màu sắc & hình |  | Nhận biết màu đỏ qua đồ vật quen thuộc | A |
 | 2 | ✅ | Tiếng Kêu Của Ai Thế Nhỉ? | Động vật |  | Nhận biết tiếng kêu của mèo, chó, gà | A |
 | 3 | ✅ | Cây Héo Vì Khát Nước | Thực vật |  | Biết cây cần nước, cơ thể cũng cần uống đủ nước | A |
-| 4 | ⏳ | Bữa Trưa Của Các Bạn Thú | Động vật | Nhà hàng gọi món | Biết mỗi con vật có thức ăn riêng: thỏ ăn cà rốt, mèo ăn cá, bò ăn cỏ | A |
+| 4 | ✅ | Bữa Trưa Của Các Bạn Thú | Động vật | Nhà hàng gọi món | Biết mỗi con vật có thức ăn riêng: thỏ ăn cà rốt, mèo ăn cá, bò ăn cỏ | A |
 | 5 | ⏳ | Đầu, Vai, Gối, Chân Đi Đâu? | Cơ thể |  | Gọi tên bộ phận cơ thể: đầu, vai, tay, gối, chân | A |
 | 6 | ⏳ | Nóng Hay Lạnh? Chạm Vào Là Biết | Khoa học vui |  | Phân biệt nóng – lạnh, tránh vật nóng | B |
 | 7 | ⏳ | Mặt Trời Đi Ngủ Rồi | Trái Đất & thời tiết |  | Hiểu ngày có mặt trời, đêm có mặt trăng và sao | A |
@@ -222,7 +242,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 60 | ⏳ | Áo Dài Việt Nam Đẹp Thế Nào? | Văn hóa & quê hương | Hộp quà bí mật | Biết áo dài là trang phục truyền thống của người Việt, dài tới gần chân, mặc vào dịp lễ Tết | B |
 | 61 | ⏳ | Giọt Nước Đi Vòng Quanh Thế Nào? | Trái Đất & thời tiết | Đố vui ba vòng | Thử thách ôn tập: nước đi từ mưa xuống sông ra biển, rồi bốc hơi lên mây | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 99 bài, đã đăng 5, còn 94
+## BÉ HỌC KỸ NĂNG (`ky`): 99 bài, đã đăng 6, còn 93
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -231,7 +251,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 3 | ✅ | Hạt Cơm Rơi Khắp Bàn | Tự phục vụ |  | Tự xúc ăn bằng thìa, ăn gọn gàng | A |
 | 4 | ✅ | Nhà Vệ Sinh Không Đáng Sợ | Tự phục vụ |  | Biết báo khi buồn đi vệ sinh, tự giữ vệ sinh | A |
 | 5 | ✅ | Tên Đầy Đủ Của Con Là Gì? | An toàn bản thân |  | Biết họ tên đầy đủ của bé và tên bố mẹ | B |
-| 6 | ⏳ | Bàn Tay Tôm Lem Nhem | Tự phục vụ |  | Rửa tay bằng xà phòng trước khi ăn | A |
+| 6 | ✅ | Bàn Tay Tôm Lem Nhem | Tự phục vụ |  | Rửa tay bằng xà phòng trước khi ăn | A |
 | 7 | ⏳ | Một Chiếc Khăn, Một Chiếc Bàn Sạch | Việc nhà & trách nhiệm |  | Biết giúp việc nhà nhỏ: lau bàn, gấp khăn | B |
 | 8 | ⏳ | Đồng Hồ Báo Giờ Đi Ngủ | Sức khỏe & nếp sống |  | Ngủ đúng giờ để cơ thể khỏe, buổi tối thư giãn | A |
 | 9 | ⏳ | Con Cần Giúp, Mẹ Ơi! | Giao tiếp & lễ phép |  | Biết nói con cần giúp khi gặp khó khăn | B |

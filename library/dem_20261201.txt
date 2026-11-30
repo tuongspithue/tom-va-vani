@@ -1,0 +1,521 @@
+// 20 kịch bản BÉ TẬP ĐẾM, bài 71-90 (cấp 3): số đến 100, cộng trừ có nhớ trong 20, nhóm bằng nhau, chia đều, một nửa và một phần tư, đo gang tay và bước chân, lịch, tiền thối, bài toán hai bước, quy luật, logic.
+=== dem 71
+title: Một Trăm Quả Dứa, Đếm Sao Đây?
+cover: Đếm chục đến một trăm
+goal: Đếm theo chục đến một trăm: mười, hai mươi, … một trăm
+tip: Khi xếp bút hay kẹo, cùng bé gom thành từng chục rồi đếm mười, hai mươi, ba mươi.
+desc: Tôm đếm từng quả dứa mỏi miệng, Vani chỉ cách gom chục để đếm tới một trăm.
+age: C
+look: explorer,default|flag,flower
+tags: #ĐếmĐếnMộtTrăm #ĐếmChục
+# hook|cho_que|🍍 📦||||
+T? Ôi, một trăm quả dứa! Đếm mỏi miệng quá!
+V? Tôm đếm từng quả hả? Đến tối mất!
+# problem|cho_que|🍍x10 📦||||
+V~ Mình bỏ mười quả vào một hộp.
+T. Mười quả là một hộp, gọn ghê!
+# explore|cho_que|📦x10|100|r|
+V! Đếm theo hộp nhé. Mười, hai mươi, ba mươi, bốn mươi, năm mươi.
+T! Sáu mươi, bảy mươi, tám mươi, chín mươi, một trăm!
+# answer|cho_que|📦x10 🍍|100||
+V. Mười hộp, mỗi hộp mười quả, là một trăm quả.
+T. Đếm theo chục nhanh hơn nhiều!
+# interact|cho_que|📦x8 🍍|||5
+T? Có tám hộp, mỗi hộp mười quả. Đếm theo chục là bao nhiêu quả?
+# end|cho_que|📦x8 🍍|80||
+V! Mười, hai mươi, … tám mươi! Có tám mươi quả dứa!
+
+=== dem 72
+title: Máy Cộng Biết Tuốt Kêu Bíp Bíp
+cover: Chín cộng bốn bằng mấy?
+goal: Phép cộng có nhớ trong phạm vi hai mươi: chín cộng bốn, tách để thành mười
+tip: Khi cộng chín cộng bốn, cùng bé lấy một từ số bốn sang số chín cho đủ mười.
+desc: Cái máy cộng bị kẹt, hai anh em tách số để cộng qua mười.
+age: C
+look: default,pajama|magnifier,book
+tags: #CộngCóNhớ #TáchĐểThànhMười
+# hook|phong_khach|🤖 🔢||||
+V? Cái máy cộng cứ kêu bíp bíp rồi đứng im!
+T? Nó kẹt rồi! Chín cộng bốn là mấy?
+# problem|phong_khach|🍎x9 🍐x4||||
+T~ Chín quả táo, bốn quả lê.
+V. Mình không có máy, tự tính được không nhỉ?
+# explore|phong_khach|🍎x9 🍐x4|9+4||
+V! Chín cần thêm một để đủ mười.
+T! Lấy một từ bốn sang. Còn lại ba.
+V. Mười cộng ba là mười ba.
+# answer|phong_khach|🍎x9 🍐x4|9+4||
+T. Chín cộng bốn bằng mười ba. Máy chạy rồi!
+# interact|phong_khach|🍎x8 🍐x3|||5
+V? Tám cộng ba bằng mấy? Tách ba thành hai và một nhé.
+# end|phong_khach|🍎x8 🍐x3|8+3||
+T! Tám với hai là mười, thêm một là mười một!
+
+=== dem 73
+title: Tôm Nói Tám Cộng Sáu Là Mười Ba
+cover: Tôm tính sai rồi!
+goal: Cộng có nhớ: tám cộng sáu bằng mười bốn, sửa lỗi tính sai
+tip: Cho bé tự bắt lỗi: ba mẹ cố ý tính sai rồi hỏi bé có đúng không.
+desc: Tôm tính sai, Vani cùng bạn nhỏ kiểm tra bằng cách tách số.
+age: C
+look: sport,explorer|flag,magnifier
+tags: #CộngCóNhớ #TômLàmSai
+# hook|vuon|🍓x8 🍇x6||||
+T! Tám cộng sáu bằng mười ba! Đúng không?
+V? Ơ, nghe chưa đúng lắm đâu!
+# problem|vuon|🍓x8 🍇x6||||
+V~ Mình kiểm tra lại cho chắc nhé.
+T. Được thôi, Tôm hơi nhanh tay.
+# explore|vuon|🍓x8 🍇x6|8+6||
+V! Tám cần thêm hai là đủ mười.
+T! Sáu bỏ hai đi, còn bốn.
+V. Mười thêm bốn là mười bốn.
+# answer|vuon|🍓x8 🍇x6|8+6||
+T- Tôm sai rồi. Tám cộng sáu bằng mười bốn.
+V. Không sao, biết sửa là giỏi.
+# interact|vuon|🍓x7 🍇x5|||5
+V? Bảy cộng năm bằng mấy? Thêm ba cho đủ mười nhé.
+# end|vuon|🍓x7 🍇x5|7+5||
+T! Bảy thêm ba là mười, còn hai nữa, là mười hai!
+
+=== dem 74
+title: Tiệm Bánh Còn Lại Mấy Cái Bánh?
+cover: Mười ba trừ năm
+goal: Phép trừ có nhớ trong phạm vi hai mươi: mười ba trừ năm, trừ về mười
+tip: Khi trừ qua mười, cùng bé trừ về mười trước rồi trừ nốt phần còn lại.
+desc: Vani bán bánh quy ở tiệm, Tôm tính xem sau khi bán còn lại mấy cái.
+age: C
+look: chef,party|wand,balloon
+tags: #TrừCóNhớ #TrừVềMười
+# hook|san_choi|🍪x13 🏪||||
+V! Tiệm bánh có mười ba cái bánh quy!
+T? Khách mua năm cái. Còn lại mấy cái?
+# problem|san_choi|🍪x13||||
+T~ Mười ba trừ năm khó quá.
+V. Mình trừ ba trước để về mười.
+# explore|san_choi|🍪x10|13-5||
+V! Mười ba trừ ba còn mười.
+T! Năm trừ ba còn hai. Mười trừ hai còn tám.
+# answer|san_choi|🍪x8|13-5||
+V. Mười ba trừ năm còn tám cái bánh quy.
+T. Trừ về mười cho dễ!
+# interact|san_choi|🍪x12|||5
+T? Có mười hai cái bánh quy, bán bốn cái. Còn mấy cái?
+# end|san_choi|🍪x8|12-4||
+V! Mười hai trừ hai còn mười, trừ hai nữa còn tám!
+
+=== dem 75
+title: Ba Bậc Vỏ Sò, Giải Đúng Mới Lên
+cover: Thử thách ba bậc thang
+goal: Ôn cộng trừ có nhớ trong phạm vi hai mươi qua ba vòng khó dần
+tip: Cho bé chọn thử thách: ba mẹ đố một phép tính mỗi bậc, bé trả lời đúng thì leo lên.
+desc: Hai anh em leo ba bậc thang vỏ sò, mỗi bậc là một phép tính.
+age: C
+look: explorer,sport|flag,balloon
+tags: #ÔnTậpCộngTrừ #ThửThách
+# hook|bien|🐚 🌊||||
+V! Cầu thang vỏ sò có ba bậc!
+T? Giải đúng phép tính mới được lên bậc!
+# problem|bien|🐚x9 🦀x2|9+2||
+V~ Bậc một. Chín cộng hai bằng mấy?
+T. Chín thêm một là mười, thêm một nữa là mười một!
+# explore|bien|🐚x8 🦀x5|8+5||
+V. Bậc hai. Tám cộng năm bằng mấy?
+T! Tám thêm hai là mười, năm bỏ hai còn ba. Là mười ba!
+# answer|bien|🐚x15|15-6||
+V! Bậc ba. Mười lăm trừ sáu bằng mấy?
+T. Mười lăm trừ năm còn mười, trừ một nữa còn chín!
+# interact|bien|🐚x14 🦀x4|||5
+V? Mười bốn trừ bốn bằng mấy? Về mười ngay nhé!
+# end|bien|🐚x10|14-4||
+T! Mười bốn trừ bốn bằng mười! Hai anh em lên đỉnh rồi!
+
+=== dem 76
+title: Nhà Hàng Gọi Ba Đĩa, Mỗi Đĩa Hai Cái
+cover: Ba nhóm, mỗi nhóm hai
+goal: Nhóm bằng nhau: ba đĩa, mỗi đĩa hai cái, tất cả là sáu
+tip: Khi bày bát đũa, cùng bé đếm: mỗi bạn hai chiếc, ba bạn thì mấy chiếc.
+desc: Khách gọi ba đĩa bánh rán, mỗi đĩa hai cái, bé đếm nhóm bằng nhau.
+age: B
+look: chef,default|brush,flower
+tags: #NhómBằngNhau #NhàHàng
+# hook|bep|🍽️x3 🍩||||
+V? Khách gọi ba đĩa bánh rán!
+T? Mỗi đĩa hai cái. Tất cả mấy cái nhỉ?
+# problem|bep|🍽️x3 🍩x6||||
+T~ Ba đĩa, mỗi đĩa hai cái bánh rán.
+V. Mình đếm theo từng đĩa nhé.
+# explore|bep|🍩x6|2+2+2|r|
+V! Đĩa một có hai cái.
+T! Thêm đĩa hai là bốn. Thêm đĩa ba là sáu!
+# answer|bep|🍽️x3 🍩x6|2+2+2||
+V. Ba nhóm hai cái, tất cả là sáu cái bánh rán.
+# interact|bep|🍽️x4 🍩x8|||5
+T? Bốn đĩa, mỗi đĩa hai cái. Tất cả mấy cái bánh rán?
+# end|bep|🍽️x4 🍩x8|2+2+2||
+V! Hai, bốn, sáu, tám! Có tám cái bánh rán!
+
+=== dem 77
+title: Thi Đố Vui: Bốn Bàn Tay Có Mấy Ngón?
+cover: Mỗi bàn tay năm ngón
+goal: Nhóm năm: đếm cách năm trên các bàn tay, bốn bàn tay có hai mươi ngón
+tip: Cùng bé giơ các bàn tay của cả nhà, mỗi tay năm ngón, đếm năm, mười, mười lăm.
+desc: Thi đố vui xem nhiều bàn tay có bao nhiêu ngón, bé đếm theo năm.
+age: B
+look: party,explorer|flag,magnifier
+tags: #ĐếmCáchNăm #ĐốVui
+# hook|lop_hoc|✋x4||||
+T! Vòng đố vui đây! Bốn bàn tay có mấy ngón?
+V? Ôi, đếm từng ngón rối quá!
+# problem|lop_hoc|✋||||
+V~ Mỗi bàn tay có mấy ngón nhỉ?
+T. Một bàn tay có năm ngón!
+# explore|lop_hoc|✋x4|4x5|r|
+V! Đếm theo bàn tay nhé. Năm, mười, mười lăm, hai mươi!
+T! Bốn bàn tay có hai mươi ngón!
+# answer|lop_hoc|✋x4|20||
+V. Mỗi tay năm ngón, bốn tay là hai mươi ngón.
+T. Đếm cách năm nhanh ghê!
+# interact|lop_hoc|✋x3|||5
+V? Ba bàn tay, mỗi tay năm ngón. Tất cả mấy ngón?
+# end|lop_hoc|✋x3|15||
+T! Năm, mười, mười lăm! Là mười lăm ngón tay!
+
+=== dem 78
+title: Thám Tử Và Ba Túi Kẹo Mười Viên
+cover: Ba túi, mỗi túi mười
+goal: Nhóm mười: ba túi, mỗi túi mười viên kẹo, đếm mười, hai mươi, ba mươi
+tip: Gom đồ chơi nhỏ thành từng túi mười cái, cùng bé đếm theo túi.
+desc: Thám tử Tôm đếm kẹo trong ba túi để tìm ra số kẹo bị thiếu.
+age: C
+look: explorer,default|magnifier,flower
+tags: #NhómMười #ThámTử
+# hook|dong_que|🛍️x3 🍬||||
+T? Ba túi kẹo, mà ai đó nói thiếu kẹo!
+V? Cần thám tử đếm cho đúng!
+# problem|dong_que|🛍️x3 🍬x10||||
+V~ Mỗi túi có mười viên kẹo.
+T. Ba túi như vậy. Tất cả mấy viên?
+# explore|dong_que|🛍️x3|3x10|r|
+V! Túi một mười viên. Túi hai là hai mươi.
+T! Túi ba là ba mươi viên!
+# answer|dong_que|🛍️x3 🍬x10|30||
+V. Ba túi, mỗi túi mười viên, là ba mươi viên kẹo.
+T. Đủ cả, không ai lấy kẹo!
+# interact|dong_que|🛍️x4 🍬x10|||5
+T? Bốn túi, mỗi túi mười viên. Tất cả mấy viên kẹo?
+# end|dong_que|🛍️x4 🍬x10|40||
+V! Mười, hai mươi, ba mươi, bốn mươi viên kẹo!
+
+=== dem 79
+title: Chia Kẹo Đều Cho Bốn Bạn Nhỏ
+cover: Tám viên chia bốn bạn
+goal: Chia đều: tám viên kẹo chia cho bốn bạn, mỗi bạn hai viên
+tip: Khi chia bánh trong nhà, cùng bé chia từng viên một cho đến khi hết, ai cũng bằng nhau.
+desc: Tôm muốn chia nhiều cho bạn đầu tiên, Vani chỉ cách chia đều cho công bằng.
+age: B
+look: default,party|balloon,wand
+tags: #ChiaĐều #CôngBằng
+# hook|phong_khach|🍬x8 🧒x4||||
+T! Tám viên kẹo, bốn bạn nhỏ!
+T. Cho bạn đầu năm viên nhé!
+V? Vậy các bạn còn lại thì sao?
+# problem|phong_khach|🍬x8 🧒x4||||
+T~ À, các bạn khác sẽ buồn mất.
+V. Mình chia đều, ai cũng bằng nhau nhé.
+# explore|phong_khach|🍬x8 🧒x4||r|
+V! Mỗi bạn một viên trước. Rồi thêm một viên nữa.
+T! Mỗi bạn được hai viên, vừa hết tám viên!
+# answer|phong_khach|🍬x8 🧒x4|8÷4||
+V. Tám viên chia bốn bạn, mỗi bạn hai viên.
+T. Chia đều thì ai cũng vui!
+# interact|phong_khach|🍪x6 🧒x2|||5
+V? Sáu cái bánh quy chia cho hai bạn. Mỗi bạn mấy cái?
+# end|phong_khach|🍪x6 🧒x2|6÷2||
+T! Mỗi bạn ba cái bánh quy, vừa đủ sáu cái!
+
+=== dem 80
+title: Bản Tin Chợ Quê: Bốn Rổ Cam
+cover: Nhóm đều và chia đều
+goal: Ôn nhóm bằng nhau và chia đều: bốn rổ mỗi rổ ba quả, chia lại cho các bạn
+tip: Hỏi bé khi xếp đồ: có mấy nhóm, mỗi nhóm mấy cái, rồi chia lại cho đều.
+desc: Phóng viên Tôm đưa tin chợ quê có bốn rổ cam, rồi cả hai chia cam cho bạn.
+age: C
+look: default,default|flag,magnifier
+tags: #BảnTin #ÔnNhómĐều
+# hook|cho_que|📺 🎤 🧺x4||||
+T! Tin nóng từ chợ quê! Có bốn rổ cam!
+V? Mỗi rổ ba quả. Tất cả mấy quả?
+# problem|cho_que|🧺x4 🍊x12||||
+T~ Ba, sáu, chín, mười hai quả cam.
+V. Giờ mình chia đều cho ba bạn nhé.
+# explore|cho_que|🍊x12 🧒x3|12÷3||
+V! Mỗi bạn một quả. Chia thêm vòng nữa, vòng nữa.
+T! Mỗi bạn nhận bốn quả cam!
+# answer|cho_que|🍊x12 🧒x3|12÷3||
+V. Mười hai quả chia ba bạn, mỗi bạn bốn quả.
+T. Xin hết bản tin chợ quê!
+# interact|cho_que|🍊x12 🧒x2|||5
+T? Mười hai quả cam chia cho hai bạn. Mỗi bạn mấy quả?
+# end|cho_que|🍊x12 🧒x2|12÷2||
+V! Mỗi bạn sáu quả cam, hai bạn cộng lại là mười hai!
+
+=== dem 81
+title: Một Nửa Của Mười Viên Kẹo
+cover: Một nửa là mấy viên?
+goal: Một nửa: chia thành hai phần bằng nhau, một nửa của mười là năm
+tip: Khi chia đôi đồ vật, cùng bé nói: một nửa cho em, một nửa cho anh.
+desc: Hai anh em chia đôi kẹo, bé biết một nửa của mười là năm.
+age: B
+look: chef,pajama|wand,book
+tags: #MộtNửa #ChiaĐôi
+# hook|bep|🍬x10||||
+T! Mười viên kẹo, mình ăn một nửa thôi!
+V? Một nửa là mấy viên nhỉ?
+# problem|bep|🍬x10||||
+T~ Một nửa là chia làm hai phần.
+V. Hai phần phải bằng nhau mới đúng.
+# explore|bep|🍬x5 🍭x5|1/2|r|
+V! Một cho Tôm, một cho Vani. Cứ chia như vậy.
+T! Mỗi bên được năm viên, vừa hết!
+# answer|bep|🍬x5 🍭x5|1/2||
+V. Một nửa của mười là năm.
+T. Hai phần bằng nhau, không ai thiệt.
+# interact|bep|🍪x8|||5
+V? Có tám cái bánh quy. Một nửa là mấy cái?
+# end|bep|🍪x4 🥠x4|1/2||
+T! Chia hai phần bằng nhau, mỗi phần bốn cái!
+
+=== dem 82
+title: Cái Pizza Chia Bốn, Một Phần Tư
+cover: Một phần tư là gì?
+goal: Một phần tư: chia thành bốn phần bằng nhau, lấy một phần
+tip: Cắt bánh hay quả thành bốn phần bằng nhau, cùng bé chỉ một phần là một phần tư.
+desc: Cả nhà ăn pizza ngoài vườn, hai anh em học một phần tư.
+age: C
+look: party,sport|flag,balloon
+tags: #MộtPhầnTư #Pizza
+# hook|vuon|🍕||||
+V! Cái pizza thơm quá! Bốn bạn cùng ăn!
+T? Chia sao cho ai cũng bằng nhau?
+# problem|vuon|🍕 🧒x4||||
+T~ Cắt thành bốn miếng nhé.
+V. Bốn miếng phải bằng nhau mới công bằng.
+# explore|vuon|🍕x4|1/4|r|
+V! Bốn miếng bằng nhau. Mỗi bạn một miếng.
+T! Một miếng là một phần tư cái pizza!
+# answer|vuon|🍕x4|1/4||
+V. Chia bốn phần bằng nhau, mỗi phần là một phần tư.
+T. Bốn phần tư ghép lại là cả cái pizza.
+# interact|vuon|🍇x8|||5
+V? Có tám quả nho. Một phần tư là mấy quả?
+# end|vuon|🍇x2 🍇x2 🍇x2 🍇x2|1/4||
+T! Chia bốn phần, mỗi phần hai quả nho!
+
+=== dem 83
+title: Giường Của Tôm Dài Bao Nhiêu Gang?
+cover: Đo bằng gang tay
+goal: Đo độ dài bằng gang tay: đếm số gang, so sánh dài hơn ngắn hơn
+tip: Cùng bé dùng gang tay đo cuốn sách, bàn ăn; nhớ đo bằng cùng một bàn tay.
+desc: Hai anh em đo chiếc giường bằng gang tay và đếm xem dài bao nhiêu gang.
+age: B
+look: pajama,pajama|book,wand
+tags: #ĐoGangTay #ĐộDài
+# hook|phong_ngu|🛏️ 📏||||
+T? Giường của Tôm dài lắm! Dài bao nhiêu nhỉ?
+V? Mình không có thước, làm sao đo?
+# problem|phong_ngu|🛏️ 🖐️||||
+V~ Mình dùng gang tay nhé.
+T. Mở bàn tay ra, đặt nối nhau.
+# explore|phong_ngu|🛏️ 🖐️x6|6|c|
+V! Một gang, hai gang, ba gang.
+T! Bốn gang, năm gang, sáu gang!
+# answer|phong_ngu|🛏️ 🖐️x6|6||
+V. Giường dài sáu gang tay.
+T. Nhớ đo bằng cùng một bàn tay nhé.
+# interact|phong_ngu|🛏️ 🛏️ 🖐️x3 🖐️x6|||5
+T? Giường nhỏ dài ba gang, giường to dài sáu gang. Giường nào dài hơn?
+# end|phong_ngu|🛏️ 🖐️x6|6||
+V! Giường sáu gang dài hơn, giường ba gang ngắn hơn!
+
+=== dem 84
+title: Sân Chơi Dài Bao Nhiêu Bước Chân?
+cover: Đo bằng bước chân
+goal: Đo độ dài bằng bước chân: đếm bước từ cây đến cổng
+tip: Cho bé đi từ cửa đến bàn, vừa đi vừa đếm bước, rồi so sánh với người khác.
+desc: Tôm bước chân đo sân chơi từ cái cây đến cổng, Vani đếm theo.
+age: B
+look: sport,party|flag,balloon
+tags: #ĐoBướcChân #ĐộDài
+# hook|san_choi|🌳 🚪||||
+V? Từ cái cây đến cổng dài bao nhiêu?
+T? Không có thước, đo bằng chân được không?
+# problem|san_choi|🌳 👣 🚪||||
+T~ Mình bước từng bước, bước thật đều.
+V. Vani sẽ đếm, bắt đầu từ cái cây.
+# explore|san_choi|🌳 👣x8 🚪|8|c|
+V! Một, hai, ba, bốn.
+T! Năm, sáu, bảy, tám bước!
+# answer|san_choi|🌳 👣x8 🚪|8||
+V. Từ cái cây đến cổng là tám bước chân.
+T. Bước đều thì đếm mới đúng.
+# interact|san_choi|🚪 👣x10 🌳|||5
+V? Từ cổng về lại cái cây là mười bước. Em đi về hết mấy bước?
+# end|san_choi|🚪 👣x10 🌳|10||
+T! Đi hay về đều là mười bước chân!
+
+=== dem 85
+title: Thứ Mấy Rồi? Bảy Ngày Trong Tuần
+cover: Một tuần có bảy ngày
+goal: Lịch tuần: bảy ngày, thứ hai đến chủ nhật, ngày liền sau
+tip: Treo tờ lịch, cùng bé chỉ hôm nay là thứ mấy và ngày mai là thứ mấy.
+desc: Hai anh em đọc vần các ngày trong tuần để biết ngày mai là thứ mấy.
+age: B
+look: default,explorer|book,flag
+tags: #LịchTuần #BảyNgày
+# hook|lop_hoc|📅||||
+V? Mẹ hẹn đi chợ vào ngày mai!
+T? Nhưng hôm nay là thứ mấy nhỉ?
+# problem|lop_hoc|📅x7||||
+T~ Một tuần có bảy ngày.
+V. Mình đọc vần cho dễ nhớ nhé.
+# explore|lop_hoc|📅x7|7|r|
+V! Thứ hai, thứ ba, thứ tư, thứ năm.
+T! Thứ sáu, thứ bảy, rồi chủ nhật. Là đủ bảy ngày!
+# answer|lop_hoc|📅x7|7||
+V. Hết chủ nhật lại đến thứ hai, vòng tiếp.
+T. Một tuần luôn có bảy ngày.
+# interact|lop_hoc|📅x7|||5
+T? Hôm nay là thứ sáu. Ngày mai là thứ mấy?
+# end|lop_hoc|📅x7|||
+V! Thứ bảy! Sau thứ sáu là thứ bảy!
+
+=== dem 86
+title: Còn Mấy Ngày Nữa Là Sinh Nhật Vani?
+cover: Đếm ngày trên lịch
+goal: Lịch tháng: đếm số ngày còn lại bằng phép trừ, tám trừ hai bằng sáu
+tip: Khoanh ngày sinh nhật trên lịch, cùng bé đếm còn mấy ngày nữa là đến.
+desc: Vani háo hức sinh nhật, Tôm cùng đếm trên lịch còn bao nhiêu ngày.
+age: C
+look: party,party|balloon,flower
+tags: #LịchTháng #ĐếmNgày
+# hook|phong_khach|📅 🎂||||
+V! Sinh nhật Vani là ngày mùng tám!
+T? Hôm nay mùng hai. Còn mấy ngày nữa?
+# problem|phong_khach|📅 🎂||||
+T~ Mình đếm từ ngày mai nhé.
+V. Mùng ba, mùng bốn, mùng năm.
+# explore|phong_khach|📅 🎂 🎈x6|8-2|c|
+V! Mùng sáu, mùng bảy, mùng tám nữa.
+T! Mỗi ngày là một quả bóng bay!
+# answer|phong_khach|📅 🎂 🎈x6|8-2||
+V. Tám trừ hai bằng sáu. Còn sáu ngày!
+T. Đếm ngày bằng phép trừ cũng được.
+# interact|phong_khach|📅 🚌 🎈x5|||5
+T? Hôm nay mùng bốn, đi chơi mùng chín. Còn mấy ngày nữa?
+# end|phong_khach|📅 🚌 🎈x5|9-4||
+V! Chín trừ bốn bằng năm. Còn năm ngày!
+
+=== dem 87
+title: Đi Chợ Mua Kẹo, Thối Lại Mấy Nghìn?
+cover: Trả tiền và thối lại
+goal: Tiền Việt: trả năm nghìn đồng, mua ba nghìn đồng, thối lại hai nghìn đồng
+tip: Cho bé cầm tiền thật đi mua đồ nhỏ, cùng bé tính tiền thối lại bằng phép trừ.
+desc: Tôm đi chợ mua kẹo, đưa năm nghìn đồng và tính tiền thối lại.
+age: C
+look: default,rain|flower,umbrella
+tags: #TiềnViệt #TiềnThối
+# hook|cho_que|🍬 💰||||
+T! Kẹo ba nghìn đồng một gói! Tôm mua nhé!
+V? Tôm đưa năm nghìn thì thối lại bao nhiêu?
+# problem|cho_que|🍬 💰x5||||
+T~ Năm nghìn đồng đưa cô bán hàng.
+V. Kẹo ba nghìn, phải trừ đi ba.
+# explore|cho_que|💰x5|5-3||
+V! Năm nghìn trừ ba nghìn.
+T! Năm, bốn, ba, rồi còn hai nghìn!
+# answer|cho_que|💰x2 🍬|5-3||
+V. Cô thối lại hai nghìn đồng.
+T. Mua đồ nhớ đếm tiền thối nhé.
+# interact|cho_que|🥖 💰x5|||5
+V? Ổ bánh mì bốn nghìn đồng. Đưa năm nghìn thì thối lại mấy nghìn?
+# end|cho_que|🥖 💰|5-4||
+T! Năm trừ bốn còn một. Thối lại một nghìn đồng!
+
+=== dem 88
+title: Bốn Bước Của Hộp Bi Xanh
+cover: Thêm vào rồi cho đi
+goal: Bài toán hai bước: có năm viên bi, được thêm ba, cho bạn hai, còn sáu
+tip: Với bài toán nhiều bước, cùng bé làm từng bước và nói kết quả sau mỗi bước.
+desc: Kể chuyện từng bước về hộp bi xanh: thêm vào, rồi cho bạn bớt đi.
+age: C
+look: sport,default|flag,flower
+tags: #BàiToánHaiBước #KểTừngBước
+# hook|vuon|🔵x5||||
+T! Tôm có năm viên bi xanh!
+V? Vani sẽ cho thêm, rồi Tôm lại cho bạn.
+# problem|vuon|🔵x5 🔵x3||||
+V. Bước một, Vani cho Tôm thêm ba viên.
+T~ Năm cộng ba, bằng tám viên.
+# explore|vuon|🔵x8 🧒|8-2||
+T. Bước hai, Tôm cho bạn Nam hai viên.
+V! Tám viên bớt hai viên. Còn mấy viên?
+# answer|vuon|🔵x6 🔴x2|8-2||
+V. Tám trừ hai còn sáu viên bi.
+T. Làm từng bước, không sợ nhầm.
+# interact|vuon|🔵x4 🔴x2|||5
+V? Có bốn viên bi, thêm hai viên, rồi cho bạn ba viên. Còn mấy viên?
+# end|vuon|🔵x3|||
+T! Bốn thêm hai là sáu, trừ ba còn ba viên!
+
+=== dem 89
+title: Rùa Leo Núi, Ba Bước Mỗi Ngày
+cover: Số tiếp theo là số nào?
+goal: Quy luật dãy số cộng thêm ba: ba, sáu, chín, mười hai
+tip: Đố bé dãy số có quy luật như ba, sáu, chín, rồi hỏi số tiếp theo là số nào.
+desc: Chú rùa leo núi mỗi ngày ba bước, bé tìm số bước tiếp theo.
+age: C
+look: explorer,default|flag,magnifier
+tags: #QuyLuật #DãySố
+# hook|dong_que|🐢 ⛰️||||
+V! Chú rùa leo núi, mỗi ngày ba bước!
+T? Ngày bốn rùa sẽ leo đến bước thứ mấy?
+# problem|dong_que|🐢 ⛰️||||
+T~ Ngày một, ba bước. Ngày hai, sáu bước.
+V. Ngày ba, chín bước.
+# explore|dong_que|🐢x4 ⛰️|3,6,9|r|
+V! Mỗi ngày thêm ba bước.
+T! Ba, sáu, chín, rồi mười hai!
+# answer|dong_que|🐢 ⛰️|3,6,9|r|
+V. Ngày bốn rùa leo đến bước mười hai.
+T. Dãy số cứ thêm ba là ra.
+# interact|dong_que|🐢 ⛰️|1,4,7||5
+T? Một, bốn, bảy. Mỗi lần thêm ba. Số tiếp theo là số mấy?
+# end|dong_que|🐢 ⛰️|10||
+V! Bảy thêm ba là mười! Dãy là một, bốn, bảy, mười!
+
+=== dem 90
+title: Thi Đố Vui Bốn Vòng, Ai Đứng Cuối?
+cover: Thử thách tổng hợp
+goal: Ôn tập cấp ba và trò chơi logic: nhóm đều, chia đều, một nửa, thứ tự trong hàng
+tip: Cùng bé chơi đố logic: ai đứng trước, ai đứng sau, ai đứng cuối hàng.
+desc: Thi đố vui bốn vòng, vòng cuối là câu đố xếp hàng, bé suy luận ai đứng cuối.
+age: C
+look: party,explorer|flag,magnifier
+tags: #ÔnTập #Logic
+# hook|san_choi|🏆 🎤||||
+T! Thi đố vui bốn vòng bắt đầu!
+V? Vòng một: hai đĩa, mỗi đĩa ba quả táo. Mấy quả?
+# problem|san_choi|🍎x6 🍽️x2||||
+T~ Ba, sáu! Có sáu quả táo.
+V. Vòng hai: tám cái bánh, một nửa là mấy?
+# explore|san_choi|🍪x4 🥠x4 🍬x12|1/2||
+T! Một nửa của tám là bốn cái bánh.
+V! Vòng ba: mười hai kẹo chia ba bạn, mỗi bạn mấy?
+# answer|san_choi|🍬x12 🧒x3|12÷3||
+T. Mỗi bạn bốn viên kẹo.
+V. Vòng bốn là câu đố xếp hàng, khó nhất!
+# interact|san_choi|🧒 👦 👧|||5
+V? Mai đứng đầu. Lan đứng sau Nam. Ai đứng cuối hàng?
+# end|san_choi|🧒 👦 👧|||
+T! Mai, Nam, Lan. Lan đứng cuối hàng!
