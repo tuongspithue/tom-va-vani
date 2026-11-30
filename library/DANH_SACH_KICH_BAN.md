@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 322 bài, đã đăng 13, còn 309.**
+**Tổng: 342 bài, đã đăng 13, còn 329.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 90 bài, đã đăng 3, còn 87
@@ -99,7 +99,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 89 | ⏳ | Rùa Leo Núi, Ba Bước Mỗi Ngày |  |  | Quy luật dãy số cộng thêm ba: ba, sáu, chín, mười hai | C |
 | 90 | ⏳ | Thi Đố Vui Bốn Vòng, Ai Đứng Cuối? |  |  | Ôn tập cấp ba và trò chơi logic: nhóm đều, chia đều, một nửa, thứ tự trong hàng | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 72 bài, đã đăng 0, còn 72
+## BÉ HỌC CHỮ CÁI (`chu`): 92 bài, đã đăng 0, còn 92
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -175,6 +175,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 70 | ⏳ | Chú Thỏ Khóc Vì Mất Cà Rốt |  | Kể chuyện cổ tích ngắn | Nhận biết phụ âm ghép th (thờ) qua tiếng thỏ (thờ o tho, hỏi thỏ) | B |
 | 71 | ⏳ | Nhà Hàng Của Tôm: Một Bát Phở Nóng |  | Nhà hàng gọi món | Nhận biết phụ âm ghép ph (phờ) qua tiếng phở (phờ ơ phơ, hỏi phở) | B |
 | 72 | ⏳ | Mua Bắp Ngô Ở Chợ Quê, Tôm Đọc Sai |  | Tôm làm sai Vani sửa | Nhận biết phụ âm ghép ng (ngờ) qua tiếng ngô (ngờ ô ngô) | C |
+| 73 | ⏳ | Thám Tử Nhí Tìm Cái Ghế Biến Mất |  | Thám tử tìm manh mối | Nhận biết phụ âm ghép gh (gờ) qua tiếng ghế (gờ ê ghê, sắc ghế) | B |
+| 74 | ⏳ | Chú Nghé Con Đi Lạc Giữa Đồng |  | Kể chuyện cổ tích ngắn | Nhận biết phụ âm ghép ngh (ngờ) qua tiếng nghé (ngờ ê nghê, sắc nghé) | B |
+| 75 | ⏳ | Vani Đi Chợ, Giỏ Đâu Mà Đựng Rau? |  | Đi chợ gọi món | Nhận biết phụ âm ghép gi (dờ) qua tiếng giỏ (giờ o gio, hỏi giỏ) | B |
+| 76 | ⏳ | Hộp Quà Bí Mật Kêu Lăn Lốc |  | Hộp quà bí mật | Nhận biết phụ âm ghép qu (quờ) qua tiếng quả (quờ a qua, hỏi quả) | B |
+| 77 | ⏳ | Tôm Viết Bảng Mà Chữ Bị Nhòe |  | Tôm làm sai Vani sửa | Nhận biết vần ang và đánh vần tiếng bảng (bờ ang bang, hỏi bảng) | B |
+| 78 | ⏳ | Bản Tin Nóng: Quả Chanh Rơi Khỏi Cây |  | Bản tin phóng viên | Nhận biết vần anh và đánh vần tiếng chanh (chờ anh chanh) | C |
+| 79 | ⏳ | Mưa Xong Rồi, Măng Mọc Đâu Cũng Có? |  | Ngược đời cố tình sai | Nhận biết vần ăng và đánh vần tiếng măng (mờ ăng măng) | C |
+| 80 | ⏳ | Đố Vui Ba Vòng: Ghế, Giỏ, Quả |  | Đố vui ba vòng | Ôn ba phụ âm ghép gh, gi, qu qua các tiếng ghế, giỏ, quả | C |
+| 81 | ⏳ | Quán Nước Mía Của Vani |  | Nhập vai quán nước | Nhận biết vần ia và đánh vần tiếng mía (mờ ia mia, sắc mía) | C |
+| 82 | ⏳ | Chú Cua Đi Ngang Trên Bãi Cát |  | Chuyến đi nhập vai | Nhận biết vần ua và đánh vần tiếng cua (cờ ua cua) | B |
+| 83 | ⏳ | Vì Sao Quả Dừa Có Nước Ngọt? |  | Vani hỏi tại sao | Nhận biết vần ưa và đánh vần tiếng dừa (dờ ưa dưa, huyền dừa) | C |
+| 84 | ⏳ | Nhiệm Vụ Khẩn: Hái Hoa Tặng Cô |  | Nhiệm vụ khẩn | Nhận biết vần oa và đánh vần tiếng hoa (hờ oa hoa) | C |
+| 85 | ⏳ | Ai Khoe Tranh Đẹp Hơn? Hai Anh Em Cãi Nhau |  | Tranh luận rồi cùng thử | Nhận biết vần oe và đánh vần tiếng khoe (khờ oe khoe) | C |
+| 86 | ⏳ | Alo, Bà Ơi, Bà Ở Huế Có Khỏe Không? |  | Điện thoại, thư từ | Nhận biết vần uê và đánh vần tiếng Huế (hờ uê huê, sắc Huế) | C |
+| 87 | ⏳ | Thử Thách Ba Vòng Giành Huy Hiệu |  | Thách đố leo thang ba vòng | Nhận biết vần uy và đánh vần tiếng huy (hờ uy huy) trong từ huy hiệu | C |
+| 88 | ⏳ | Hành Trình Bốn Bước: Mía, Cua, Dừa |  | Hành trình bốn bước | Ôn ba vần ia, ua, ưa qua các tiếng mía, cua, dừa | C |
+| 89 | ⏳ | Chuyện Có Vần Trước Giờ Ngủ: Mẹ Có Cá |  | Câu chuyện có vần | Đọc câu ba chữ "Mẹ có cá" từng chữ một | C |
+| 90 | ⏳ | Mẹ Dặn Đi Chợ Mà Tôm Quên Mất |  | Nhiệm vụ nhớ lời dặn | Đọc câu bốn chữ "Mẹ mua quả cam" từng chữ một | C |
+| 91 | ⏳ | Cô Giáo Tôm Dạy Đọc Câu Năm Chữ |  | Nhập vai cô giáo | Đọc câu năm chữ "Bà có giỏ cá to" từng chữ một | C |
+| 92 | ⏳ | Che Mưa Hay Tre Mưa? Tôm Nghe Nhầm |  | Thám tử tìm manh mối | Phân biệt phụ âm ch (chờ) và tr (trờ) qua che và tre | C |
 
 ## BÉ KHÁM PHÁ (`kham`): 61 bài, đã đăng 4, còn 57
 

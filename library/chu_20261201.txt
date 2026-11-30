@@ -1,0 +1,542 @@
+// BÉ HỌC CHỮ CÁI, bài 73-92 (ngày 01/12/2026): phụ âm ghép gh, ngh, gi, qu; vần ang, anh, ăng; ia, ua, ưa; oa, oe, uê, uy; đọc câu
+=== chu 73
+title: Thám Tử Nhí Tìm Cái Ghế Biến Mất
+cover: Chữ gh
+goal: Nhận biết phụ âm ghép gh (gờ) qua tiếng ghế (gờ ê ghê, sắc ghế)
+tip: Cho bé chỉ chiếc ghế trong nhà và đọc to: gờ, ghế.
+desc: Cái ghế biến mất khỏi bàn ăn. Thám tử nhí tìm ra và học chữ gh trong tiếng ghế.
+age: B
+look: explorer,explorer|magnifier,flag
+tags: #ChữGh #TiếngGhế
+mau: Thám tử tìm manh mối
+# hook|bep|🪑 🍽️||||
+V? Ơ! Cái ghế của em đâu rồi?
+T? Ghế biến mất khỏi bàn ăn sao?
+# problem|bep|🔍 🪑||||
+T~ Thám tử nhí phải đọc tên nó đã.
+V~ Ghế, bắt đầu bằng gờ, do gờ và hờ ghép lại.
+# explore|bep|🪑|gh|r|
+T! Gờ, ê, ghê. Dấu sắc thành ghế!
+V! À, ghế nằm sau cánh cửa kìa!
+T. Bé đọc theo: gờ, ghế, ghế!
+# answer|bep|🪑 🚪|ghế||
+V. Em tìm ra ghế rồi!
+T. Giờ mình ngồi ăn cơm thôi.
+# interact|bep|🪑 🍽️||r|5
+V? Bé nghe nhé: ghế. Bắt đầu bằng gờ ghép hay cờ?
+# end|bep|🪑 🎉|gh||
+T! Là gờ ghép! Ghế, ghế, ghế!
+=== chu 74
+title: Chú Nghé Con Đi Lạc Giữa Đồng
+cover: Chữ ngh
+goal: Nhận biết phụ âm ghép ngh (ngờ) qua tiếng nghé (ngờ ê nghê, sắc nghé)
+tip: Kể cho bé nghe nghé là con của trâu, rồi đọc: ngờ, nghé.
+desc: Chuyện cổ tích ngắn về chú nghé con đi lạc. Bé học chữ ngh trong tiếng nghé.
+age: B
+look: pajama,pajama|book,wand
+tags: #ChữNgh #TiếngNghé
+mau: Kể chuyện cổ tích ngắn
+# hook|phong_ngu|📖 🐃||||
+V. Ngày xưa có chú nghé con lạc mẹ.
+T? Ôi! Nghé con có khóc không?
+# problem|phong_ngu|🐃 😢 🌾||||
+V- Nghé khóc ò ò, gọi mẹ mãi.
+T~ Tên chú là nghé. Bắt đầu bằng ngh, đọc là ngờ.
+# explore|phong_ngu|🐃|ngh|r|
+V! Ngờ, ê, nghê. Dấu sắc thành nghé!
+T! Mẹ trâu nghe tiếng, chạy tới ngay.
+V. Bé đọc theo: ngờ, nghé, nghé!
+# answer|phong_ngu|🐃 🌾 🏠|nghé||
+T. Nghé gặp mẹ rồi, vui quá!
+V. Hai mẹ con cùng về nhà.
+# interact|phong_ngu|🐃 🌾||r|5
+V? Chú nghé con bắt đầu bằng ngh hay gh?
+# end|phong_ngu|🐃 🎉|ngh||
+T! Là ngh! Nghé con ngoan lắm!
+=== chu 75
+title: Vani Đi Chợ, Giỏ Đâu Mà Đựng Rau?
+cover: Chữ gi
+goal: Nhận biết phụ âm ghép gi (dờ) qua tiếng giỏ (giờ o gio, hỏi giỏ)
+tip: Cho bé cầm cái giỏ thật và đọc: dờ, giỏ.
+desc: Vani đi chợ mà quên giỏ. Bé học chữ gi trong tiếng giỏ.
+age: B
+look: default,default|flower,flag
+tags: #ChữGi #TiếngGiỏ
+mau: Đi chợ gọi món
+# hook|cho_que|🥬 🥕 🛒||||
+V! Em mua rau, mua cà rốt rồi!
+T? Nhưng em bỏ rau vào đâu đây?
+# problem|cho_que|🥬 🥕 ❓||||
+T~ Cần cái đồ đan bằng tre, tên bắt đầu bằng gi.
+V~ Gi đọc là dờ, giống chữ d.
+# explore|cho_que|🧺|gi|r|
+T! Dờ, o, dò, hỏi thành giỏ!
+V! Bà bán hàng cho em mượn giỏ đây.
+T. Bé đọc theo: dờ, giỏ, giỏ!
+# answer|cho_que|🧺 🥬 🥕|giỏ||
+V. Rau xanh, cà rốt đỏ, vào giỏ hết!
+T. Giỏ đầy rồi, về nhà thôi.
+# interact|cho_que|🧺 🥬||r|5
+V? Bé nghe nhé: giỏ. Chữ đầu là gi hay gh?
+# end|cho_que|🧺 🎉|gi||
+T! Là gi! Giỏ đầy rau ngon!
+=== chu 76
+title: Hộp Quà Bí Mật Kêu Lăn Lốc
+cover: Chữ qu
+goal: Nhận biết phụ âm ghép qu (quờ) qua tiếng quả (quờ a qua, hỏi quả)
+tip: Cho bé chọn một quả thật trong nhà và đọc: quờ, quả.
+desc: Trong hộp quà bí mật có thứ lăn lốc cốc. Bé đoán ra và học chữ qu trong tiếng quả.
+age: B
+look: party,party|book,wand
+tags: #ChữQu #TiếngQuả
+mau: Hộp quà bí mật
+# hook|phong_khach|🎁 ❓||||
+T? Hộp quà bí mật kêu lốc cốc!
+V? Bên trong có gì thế nhỉ?
+# problem|phong_khach|🎁 ❓||||
+V~ Gợi ý: nó tròn, ăn được, tên bắt đầu bằng qu.
+T~ Qu đọc là quờ, hai chữ đi liền nhau.
+# explore|phong_khach|🍎|qu|r|
+V! Quờ, a, qua. Dấu hỏi thành quả!
+T! Mở hộp ra, là quả táo đỏ!
+V. Bé đọc theo: quờ, quả, quả!
+# answer|phong_khach|🍎 🍊 🍌|quả||
+T. Quả táo, quả cam, quả chuối.
+V. Quả nào cũng thơm ngon!
+# interact|phong_khach|🍎 🍊||r|5
+V? Bé nghe nhé: quả. Chữ đầu là qu hay cờ?
+# end|phong_khach|🍎 🎉|qu||
+T! Là qu! Quả táo ngọt lắm!
+=== chu 77
+title: Tôm Viết Bảng Mà Chữ Bị Nhòe
+cover: Vần ang
+goal: Nhận biết vần ang và đánh vần tiếng bảng (bờ ang bang, hỏi bảng)
+tip: Cho bé chỉ vào cái bảng hoặc tờ giấy và đọc: ang, bang, bảng.
+desc: Tôm viết tên cái bảng mà bị nhòe. Bé học vần ang trong tiếng bảng.
+age: B
+look: default,default|book,brush
+tags: #VầnAng #TiếngBảng
+mau: Tôm làm sai Vani sửa
+# hook|lop_hoc|📝 🖍️||||
+T. Anh viết chữ bản lên bảng nè!
+V? Ơ! Anh viết đã đúng chưa?
+# problem|lop_hoc|📝 ❓||||
+V~ Trong tiếng này có vần ang, không phải an.
+T~ Ang là a với ngờ ghép lại.
+# explore|lop_hoc|📝|ang|r|
+V! Bờ, ang, bang. Dấu hỏi thành bảng!
+T! Anh sửa lại: bảng đen rồi.
+V. Bé đọc theo: ang, bang, bảng!
+# answer|lop_hoc|📝 🖍️|bảng||
+T. Chữ bảng đẹp rồi nhé.
+V. Em cảm ơn anh nhiều!
+# interact|lop_hoc|📝||r|5
+V? Bé nghe nhé: bảng. Vần là ang hay an?
+# end|lop_hoc|📝 🎉|ang||
+T! Là ang! Bảng, bảng, bảng!
+=== chu 78
+title: Bản Tin Nóng: Quả Chanh Rơi Khỏi Cây
+cover: Vần anh
+goal: Nhận biết vần anh và đánh vần tiếng chanh (chờ anh chanh)
+tip: Cho bé ngửi hoặc cầm quả chanh thật và đọc: anh, chanh.
+desc: Bản tin phóng viên về quả chanh rơi khỏi cây. Bé học vần anh trong tiếng chanh.
+age: C
+look: sport,default|book,flag
+tags: #VầnAnh #TiếngChanh
+mau: Bản tin phóng viên
+# hook|vuon|📺 🎤 🍋||||
+V! Bản tin nóng đây các bạn ơi!
+T? Quả gì vừa rơi khỏi cây thế?
+# problem|vuon|🍋 🌳 ❓||||
+V~ Quả màu vàng, rất chua, tên có vần anh.
+T~ Anh là a với nhờ hợp lại, đọc là anh.
+# explore|vuon|🍋|anh|r|
+T! Chờ, anh, chanh. Là quả chanh!
+V! Chanh vàng rơi xuống cỏ xanh.
+T. Bé đọc theo: anh, chanh, chanh!
+# answer|vuon|🍋 🌳 🥤|chanh||
+V. Mẹ vắt chanh pha nước mát.
+T. Bản tin xin kết thúc tại đây!
+# interact|vuon|🍋 🍊||r|5
+V? Bé nghe nhé: chanh. Vần là anh hay an?
+# end|vuon|🍋 🎉|anh||
+T! Là anh! Chanh chua mà thơm!
+=== chu 79
+title: Mưa Xong Rồi, Măng Mọc Đâu Cũng Có?
+cover: Vần ăng
+goal: Nhận biết vần ăng và đánh vần tiếng măng (mờ ăng măng)
+tip: Cho bé xem hình hoặc măng tre thật và đọc: ăng, măng.
+desc: Tôm nói ngược là măng mọc trên trời. Bé bắt lỗi và học vần ăng trong tiếng măng.
+age: C
+look: rain,rain|umbrella,umbrella
+tags: #VầnĂng #TiếngMăng
+mau: Ngược đời cố tình sai
+# hook|dong_que|🎋 🌧️||||
+T. Anh thấy măng mọc trên mây đó!
+V? Ơ! Anh nói thế có đúng không?
+# problem|dong_que|🎋 ☁️ ❓||||
+V~ Măng mọc dưới đất, sau cơn mưa mới đúng.
+T. À, anh đùa thôi! Tiếng măng có vần ăng.
+# explore|dong_que|🎋|ăng|r|
+V! Mờ, ăng, măng. Ă ngắn, rồi ngờ!
+T! Măng non nhú lên từ gốc tre.
+V. Bé đọc theo: ăng, măng, măng!
+# answer|dong_que|🎋 🌱 🍲|măng||
+T. Mẹ nấu canh măng thơm lắm.
+V. Măng giòn giòn, ngon thật!
+# interact|dong_que|🎋 ☁️||r|5
+V? Bé nghe nhé: măng. Vần là ăng hay ang?
+# end|dong_que|🎋 🎉|ăng||
+T! Là ăng! Măng mọc dưới đất nhé!
+=== chu 80
+title: Đố Vui Ba Vòng: Ghế, Giỏ, Quả
+cover: Ôn gh, gi, qu
+goal: Ôn ba phụ âm ghép gh, gi, qu qua các tiếng ghế, giỏ, quả
+tip: Chơi trò chỉ đồ vật trong nhà rồi hỏi bé nó bắt đầu bằng gờ, dờ hay quờ.
+desc: Ba vòng đố vui ôn gh, gi, qu. Bé trả lời từng vòng cùng Tôm và Vani.
+age: C
+look: sport,sport|flag,flag
+tags: #ĐốVui #ÔnChữGhép
+mau: Đố vui ba vòng
+# hook|san_choi|🏆 🪑 🧺 🍎||||
+V! Thi đố vui ba vòng nào!
+T! Mình ôn chữ ghép đã học!
+# problem|san_choi|🪑 ❓||||
+V. Vòng một: ghế, ghế bắt đầu bằng gờ ghép.
+T. Vòng hai: giỏ, bắt đầu bằng dờ.
+# explore|san_choi|🧺 🍎|qu|r|
+V. Vòng ba: quả, bắt đầu bằng quờ.
+T! Gờ, ghế. Dờ, giỏ. Quờ, quả!
+V. Bé đọc theo ba tiếng nhé!
+# answer|san_choi|🪑 🧺 🍎|ghế||
+T. Ghế, giỏ, quả. Hay quá!
+V. Hai anh em được huy chương!
+# interact|san_choi|🪑 🧺 🍎||r|5
+V? Bé nghe nhé: quả. Bắt đầu bằng gờ, dờ hay quờ?
+# end|san_choi|🍎 🏆|quả||
+T! Là quờ! Quả, quả, quả!
+=== chu 81
+title: Quán Nước Mía Của Vani
+cover: Vần ia
+goal: Nhận biết vần ia và đánh vần tiếng mía (mờ ia mia, sắc mía)
+tip: Cho bé xem cây mía hoặc ly nước mía và đọc: ia, mía.
+desc: Vani mở quán nước mía, Tôm gọi món. Bé học vần ia trong tiếng mía.
+age: C
+look: chef,default|flower,book
+tags: #VầnIa #TiếngMía
+mau: Nhập vai quán nước
+# hook|cho_que|🥤 🌾||||
+V! Quán nước mía mới mở đây!
+T? Cho anh một ly nhé!
+# problem|cho_que|🥤 ❓||||
+V~ Tên thứ nước này có vần ia.
+T~ Ia là i với a ghép lại.
+# explore|cho_que|🥤|ia|r|
+V! Mờ, ia, mia. Dấu sắc thành mía!
+T! Mía ngọt ép ra nước mát lạnh.
+V. Bé đọc theo: ia, mía, mía!
+# answer|cho_que|🥤 🥤|mía||
+T. Hai ly nước mía đây ạ!
+V. Chúc anh uống ngon miệng!
+# interact|cho_que|🥤||r|5
+V? Bé nghe nhé: mía. Vần là ia hay ua?
+# end|cho_que|🥤 🎉|ia||
+T! Là ia! Nước mía ngọt thanh!
+=== chu 82
+title: Chú Cua Đi Ngang Trên Bãi Cát
+cover: Vần ua
+goal: Nhận biết vần ua và đánh vần tiếng cua (cờ ua cua)
+tip: Cho bé bò ngang như cua và đọc to: ua, cua.
+desc: Anh em ra biển gặp chú cua đi ngang. Bé học vần ua trong tiếng cua.
+age: B
+look: sport,sport|flag,flower
+tags: #VầnUa #TiếngCua
+mau: Chuyến đi nhập vai
+# hook|bien|🦀 🏖️||||
+T? Ơ kìa! Con gì đi ngang trên cát?
+V! Là con cua đỏ đó anh!
+# problem|bien|🦀 ❓||||
+V~ Tên con này có vần ua.
+T~ Ua là u với a hợp lại.
+# explore|bien|🦀|ua|r|
+T! Cờ, ua, cua. Cua có hai càng to!
+V! Cua bò ngang, lách tách, lách tách.
+T. Bé đọc theo: ua, cua, cua!
+# answer|bien|🦀 🌊 🏖️|cua||
+V. Chú cua chui vào hang rồi.
+T. Mình vẫy tay chào cua nhé!
+# interact|bien|🦀 🐟||r|5
+V? Bé nghe nhé: cua. Vần là ua hay ia?
+# end|bien|🦀 🎉|ua||
+T! Là ua! Cua bò ngang đó!
+=== chu 83
+title: Vì Sao Quả Dừa Có Nước Ngọt?
+cover: Vần ưa
+goal: Nhận biết vần ưa và đánh vần tiếng dừa (dờ ưa dưa, huyền dừa)
+tip: Cho bé xem quả dừa hoặc hình quả dừa và đọc: ưa, dừa.
+desc: Vani hỏi tại sao dừa có nước ngọt. Bé học vần ưa trong tiếng dừa.
+age: C
+look: explorer,default|magnifier,book
+tags: #VầnƯa #TiếngDừa
+mau: Vani hỏi tại sao
+# hook|vuon|🥥 🌴||||
+V? Tôm ơi, quả này là quả gì?
+T. Là quả dừa mọc trên cây cao.
+# problem|vuon|🥥 💧 ❓||||
+V? Tại sao bên trong dừa có nước?
+T~ Dừa hút nước từ đất lên. Tên dừa có vần ưa.
+# explore|vuon|🥥|ưa|r|
+T! Dờ, ưa, dưa. Dấu huyền thành dừa!
+V! Ư có râu, rồi đến a.
+T. Bé đọc theo: ưa, dừa, dừa!
+# answer|vuon|🥥 💧 🌴|dừa||
+V. Em hiểu rồi! Nước dừa mát lắm.
+T. Dừa còn có cơm trắng thơm.
+# interact|vuon|🥥 🌴||r|5
+V? Bé nghe nhé: dừa. Vần là ưa hay ua?
+# end|vuon|🥥 🎉|ưa||
+T! Là ưa! Dừa, dừa, dừa!
+=== chu 84
+title: Nhiệm Vụ Khẩn: Hái Hoa Tặng Cô
+cover: Vần oa
+goal: Nhận biết vần oa và đánh vần tiếng hoa (hờ oa hoa)
+tip: Cho bé chỉ bông hoa thật hoặc hình hoa và đọc: oa, hoa.
+desc: Sắp đến giờ tặng hoa cô giáo mà chưa có hoa. Bé học vần oa trong tiếng hoa.
+age: C
+look: party,party|flower,flower
+tags: #VầnOa #TiếngHoa
+mau: Nhiệm vụ khẩn
+# hook|lop_hoc|🌸 ⏰ 🏫||||
+V! Gần đến giờ rồi, em chưa có hoa!
+T? Cô giáo sắp vào lớp mất rồi!
+# problem|lop_hoc|🌸 ⏰ ❓||||
+T~ Nhiệm vụ khẩn: tìm bông hoa đẹp nhất.
+V~ Tên hoa có vần oa, o với a ghép lại.
+# explore|lop_hoc|🌸|oa|r|
+T! Hờ, oa, hoa. Là bông hoa hồng!
+V! Hoa đỏ thắm, thơm thơm.
+T. Bé đọc theo: oa, hoa, hoa!
+# answer|lop_hoc|🌸 🌹|hoa||
+V. Tặng cô bông hoa này nhé!
+T. Cô giáo cười thật tươi!
+# interact|lop_hoc|🌸 🌹||r|5
+V? Bé nghe nhé: hoa. Vần là oa hay ua?
+# end|lop_hoc|🌸 🎉|oa||
+T! Là oa! Hoa tặng cô thật đẹp!
+=== chu 85
+title: Ai Khoe Tranh Đẹp Hơn? Hai Anh Em Cãi Nhau
+cover: Vần oe
+goal: Nhận biết vần oe và đánh vần tiếng khoe (khờ oe khoe)
+tip: Cho bé khoe một bức tranh của mình và đọc: oe, khoe.
+desc: Tôm và Vani tranh nhau khoe tranh. Bé học vần oe trong tiếng khoe.
+age: C
+look: default,default|brush,brush
+tags: #VầnOe #TiếngKhoe
+mau: Tranh luận rồi cùng thử
+# hook|phong_ngu|🖼️ 🖼️||||
+T! Tranh anh vẽ đẹp hơn!
+V! Không, tranh em đẹp hơn cơ!
+# problem|phong_ngu|🖼️ 🖼️ ❓||||
+T~ Hai anh em đang khoe nhau đó.
+V~ Khoe có vần oe, o với e ghép lại.
+# explore|phong_ngu|🖼️|oe|r|
+V! Khờ, oe, khoe. Khoe tranh với mẹ!
+T! Anh em khoe nhau rồi cùng vui.
+V. Bé đọc theo: oe, khoe, khoe!
+# answer|phong_ngu|🖼️ 🖼️ 👩|khoe||
+T. Tranh nào cũng đẹp hết.
+V. Mình cùng treo lên tường nhé!
+# interact|phong_ngu|🖼️ 🖼️||r|5
+V? Bé nghe nhé: khoe. Vần là oe hay oa?
+# end|phong_ngu|🖼️ 🎉|oe||
+T! Là oe! Bé khoe tranh nhé!
+=== chu 86
+title: Alo, Bà Ơi, Bà Ở Huế Có Khỏe Không?
+cover: Vần uê
+goal: Nhận biết vần uê và đánh vần tiếng Huế (hờ uê huê, sắc Huế)
+tip: Chỉ cho bé nơi bà con ở xa trên bản đồ hoặc cho bé gọi điện cho bà.
+desc: Anh em gọi điện hỏi thăm bà ở Huế. Bé học vần uê trong tiếng Huế.
+age: C
+look: default,default|flag,flower
+tags: #VầnUê #TiếngHuế
+mau: Điện thoại, thư từ
+# hook|phong_khach|📞 👵||||
+V! Tôm ơi, mình gọi cho bà đi!
+T. Alo, alo! Bà ơi, bà có nghe không?
+# problem|phong_khach|📞 🏯 ❓||||
+V~ Bà đang ở thành phố nào nhỉ?
+T~ Bà ở Huế, tên có vần uê.
+# explore|phong_khach|🏯|uê|r|
+T! Hờ, uê, huê. Dấu sắc thành Huế!
+V! Ở Huế có cung điện và sông Hương.
+T. Bé đọc theo: uê, Huế, Huế!
+# answer|phong_khach|📞 🏯 👵|Huế||
+V. Bà ở Huế khỏe lắm.
+T. Bà nhắn mình về chơi đó!
+# interact|phong_khach|🏯 📞||r|5
+V? Bé nghe nhé: Huế. Vần là uê hay oe?
+# end|phong_khach|🏯 🎉|uê||
+T! Là uê! Huế quê bà đó!
+=== chu 87
+title: Thử Thách Ba Vòng Giành Huy Hiệu
+cover: Vần uy
+goal: Nhận biết vần uy và đánh vần tiếng huy (hờ uy huy) trong từ huy hiệu
+tip: Cho bé tự làm một huy hiệu bằng giấy và đọc: uy, huy.
+desc: Anh em thi ba vòng để giành huy hiệu. Bé học vần uy trong tiếng huy.
+age: C
+look: sport,sport|flag,flag
+tags: #VầnUy #HuyHiệu
+mau: Thách đố leo thang ba vòng
+# hook|san_choi|🏅 🏃||||
+T! Ai chạy nhanh được huy hiệu!
+V! Mình thi ba vòng nhé!
+# problem|san_choi|🏅 ❓||||
+V~ Vòng một: đọc tên phần thưởng.
+T~ Là huy hiệu. Tiếng đầu có vần uy.
+# explore|san_choi|🏅|uy|r|
+V! Hờ, uy, huy. U với y ghép lại.
+T! Vòng hai chạy nhanh, vòng ba nhảy xa!
+V. Bé đọc theo: uy, huy, huy!
+# answer|san_choi|🏅 🏃 🏁|huy||
+T. Anh về đích rồi!
+V. Em cũng đến nơi, hai huy hiệu!
+# interact|san_choi|🏅||r|5
+V? Bé nghe nhé: huy. Vần là uy hay ui?
+# end|san_choi|🏅 🎉|uy||
+T! Là uy! Huy hiệu sáng lấp lánh!
+=== chu 88
+title: Hành Trình Bốn Bước: Mía, Cua, Dừa
+cover: Ôn ia, ua, ưa
+goal: Ôn ba vần ia, ua, ưa qua các tiếng mía, cua, dừa
+tip: Cho bé nhắc lại ba tiếng mía, cua, dừa và chỉ hình tương ứng.
+desc: Hành trình qua vườn, bãi biển và chợ để ôn ba vần ia, ua, ưa.
+age: C
+look: explorer,explorer|flag,magnifier
+tags: #ÔnVần #HànhTrình
+mau: Hành trình bốn bước
+# hook|dong_que|🗺️ 🎒||||
+T! Hành trình bốn bước bắt đầu!
+V! Mỗi bước gặp một vần đã học. Mình cùng đọc to nhé!
+# problem|dong_que|🥤 🦀 🥥||||
+V. Bước một: mía, vần ia.
+T. Bước hai: cua, vần ua. Cua bò ngang trên cát.
+# explore|dong_que|🥤 🦀 🥥|ưa|r|
+V. Bước ba: dừa, vần ưa.
+T! Mía, ia. Cua, ua. Dừa, ưa!
+V. Bé đọc theo ba tiếng nhé!
+# answer|dong_que|🥤 🦀 🥥 🏁|mía||
+T. Bước bốn: mình về đích rồi!
+V. Hành trình thật vui!
+# interact|dong_que|🥤 🦀 🥥||r|5
+V? Bé nghe nhé: dừa. Vần là ia, ua hay ưa?
+# end|dong_que|🥥 🎉|ưa||
+T! Là ưa! Dừa, dừa, dừa!
+=== chu 89
+title: Chuyện Có Vần Trước Giờ Ngủ: Mẹ Có Cá
+cover: Đọc câu ba chữ
+goal: Đọc câu ba chữ "Mẹ có cá" từng chữ một
+tip: Cho bé chỉ từng chữ trong câu và đọc chậm: mẹ, có, cá.
+desc: Anh em tập đọc câu ba chữ trước giờ đi ngủ. Bé đọc theo từng chữ.
+age: C
+look: pajama,pajama|book,book
+tags: #ĐọcCâu #MẹCóCá
+mau: Câu chuyện có vần
+# hook|phong_ngu|📖 🌙||||
+V. Sắp đến giờ ngủ rồi anh ơi!
+T? Em đọc cho anh một câu nhé?
+# problem|phong_ngu|📖 ❓||||
+V~ Câu này có ba chữ thôi.
+T~ Mình đọc từng chữ một cho chậm.
+# explore|phong_ngu|👩 🐟|mẹ có cá|r|
+V! Mẹ. Có. Cá. Mẹ có cá!
+T! Mẹ nấu cá thơm cho cả nhà.
+V. Bé đọc theo: mẹ, có, cá!
+# answer|phong_ngu|👩 🐟 🍚|||
+T. Mẹ có cá, nhà mình ăn cơm!
+V. Mình đọc được cả câu rồi!
+# interact|phong_ngu|👩 🐟||r|5
+V? Mẹ có gì nhỉ? Bé đọc to nhé!
+# end|phong_ngu|👩 🐟 🎉||
+T! Mẹ có cá! Chúc bé ngủ ngon!
+=== chu 90
+title: Mẹ Dặn Đi Chợ Mà Tôm Quên Mất
+cover: Đọc câu bốn chữ
+goal: Đọc câu bốn chữ "Mẹ mua quả cam" từng chữ một
+tip: Viết câu lên giấy cho bé chỉ từng chữ và đọc: mẹ, mua, quả, cam.
+desc: Tôm quên mẹ dặn mua gì. Vani đọc câu bốn chữ trong giấy nhắc để cùng nhớ lại.
+age: C
+look: default,explorer|flag,flower
+tags: #ĐọcCâu #QuảCam
+mau: Nhiệm vụ nhớ lời dặn
+# hook|cho_que|🛒 🧾||||
+T? Mẹ dặn mua gì ta? Anh quên rồi!
+V! Mẹ có viết giấy nhắc đây này!
+# problem|cho_que|🧾 ❓||||
+V~ Câu này có bốn chữ thôi, không dài đâu.
+T~ Mình đọc từng chữ cho đúng nhé.
+# explore|cho_que|🧾 🍊|mẹ mua|r|
+V! Mẹ. Mua. Quả. Cam.
+T! Mẹ mua quả cam!
+V. Bé đọc theo: mẹ, mua, quả, cam!
+# answer|cho_que|🍊 🍊 🛒||
+T. Anh nhớ rồi, mua cam cho mẹ!
+V. Giấy nhắc giúp mình nhiều lắm!
+T. Lần sau anh sẽ đọc giấy trước.
+# interact|cho_que|🧾 🍊||r|5
+V? Mẹ mua quả gì? Bé đọc thử nhé!
+# end|cho_que|🍊 🎉||
+T! Quả cam! Mẹ mua quả cam!
+=== chu 91
+title: Cô Giáo Tôm Dạy Đọc Câu Năm Chữ
+cover: Đọc câu năm chữ
+goal: Đọc câu năm chữ "Bà có giỏ cá to" từng chữ một
+tip: Cho bé chỉ từng chữ của câu và đọc chậm cùng cả nhà.
+desc: Tôm làm cô giáo, Vani làm học trò. Bé tập đọc câu năm chữ.
+age: C
+look: default,party|book,wand
+tags: #ĐọcCâu #CôGiáoTôm
+mau: Nhập vai cô giáo
+# hook|lop_hoc|📚 🖍️||||
+T? Ôi! Cô Tôm quên cách đọc câu rồi!
+V. Đừng lo, em làm học trò giúp cô!
+# problem|lop_hoc|📚 ❓||||
+T~ Cô viết một câu năm chữ lên bảng.
+V~ Em sẽ đọc từng chữ một ạ.
+# explore|lop_hoc|👵 🧺 🐟|bà có giỏ|r|
+V! Bà. Có. Giỏ. Cá. To.
+T! Bà có giỏ cá to!
+V. Bé đọc theo: bà, có, giỏ, cá, to!
+# answer|lop_hoc|👵 🧺 🐟|||
+T. Em đọc đúng hết, giỏi lắm!
+V. Em cảm ơn cô Tôm!
+# interact|lop_hoc|👵 🧺 🐟||r|5
+V? Bà có cái gì to? Bé đọc to nhé!
+# end|lop_hoc|🧺 🐟 🎉||
+T! Giỏ cá to! Cả lớp vỗ tay!
+=== chu 92
+title: Che Mưa Hay Tre Mưa? Tôm Nghe Nhầm
+cover: Phân biệt ch và tr
+goal: Phân biệt phụ âm ch (chờ) và tr (trờ) qua che và tre
+tip: Cho bé nói chậm chờ, che và trờ, tre để nghe khác nhau.
+desc: Tôm nghe nhầm che thành tre. Thám tử nhí giúp bé phân biệt ch và tr.
+age: C
+look: rain,explorer|umbrella,magnifier
+tags: #PhânBiệtChTr #CheTre
+mau: Thám tử tìm manh mối
+# hook|troi_mua|🌧️ ☔||||
+V! Mưa to rồi! Anh che mưa đi!
+T? Anh lấy tre đây! Đúng chưa nhỉ?
+# problem|troi_mua|🎋 ☔ ❓||||
+V~ Tre là cây, che mưa là cái ô.
+T~ Hai tiếng nghe giống mà khác chữ đầu.
+# explore|troi_mua|☔ 🎋|ch|r|
+V! Chờ, e, che. Là che mưa bằng ô!
+T! Trờ, e, tre. Là cây tre xanh!
+V. Bé đọc theo: che, che, tre, tre!
+# answer|troi_mua|☔ 🎋|che||
+T. Anh hiểu rồi, che mưa bằng ô!
+V. Còn tre thì mọc ở vườn.
+# interact|troi_mua|☔ 🎋||r|5
+V? Che mưa hay tre mưa? Bé nghe chữ đầu nhé!
+# end|troi_mua|☔ 🎉|ch||
+T! Là chờ! Che mưa, che mưa!
