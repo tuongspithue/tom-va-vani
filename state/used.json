@@ -1,5 +1,5 @@
 {
- "n": 25,
+ "n": 26,
  "episodes": [
   {
    "code": "TV001",
@@ -296,10 +296,29 @@
    "topic": "BÉ TẬP ĐẾM — Bánh Quy Của Ai Nhiều Hơn?",
    "age": "A (2–3 tuổi)",
    "date": "2026-11-29"
+  },
+  {
+   "code": "TV026",
+   "series": "kham",
+   "opening": "Ôi, ba bạn thú đói bụng quá!",
+   "bg": "bep",
+   "emoji": [
+    "🐰",
+    "🐱",
+    "🐄",
+    "🐦",
+    "🥕",
+    "🐟",
+    "🌿"
+   ],
+   "title": "Bữa Trưa Của Các Bạn Thú",
+   "topic": "BÉ KHÁM PHÁ — Bữa Trưa Của Các Bạn Thú",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-30"
   }
  ],
  "series": {
-  "kham": 3,
+  "kham": 4,
   "ky": 5,
   "dem": 3
  }
