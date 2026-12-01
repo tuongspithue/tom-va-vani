@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 442 bài, đã đăng 16, còn 426.**
+**Tổng: 462 bài, đã đăng 16, còn 446.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 110 bài, đã đăng 4, còn 106
@@ -342,7 +342,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 100 | ⏳ | Sơn Tinh Thủy Tinh Đánh Nhau Vì Ai? | Văn hóa & quê hương | Kể chuyện từng bước | Biết truyện Sơn Tinh Thủy Tinh thời Vua Hùng: Sơn Tinh là thần núi, Thủy Tinh là thần nước, truyện kể về nước lũ dâng | C |
 | 101 | ⏳ | Thử Thách Ôn Tập: Ba Nơi Đẹp Quê Mình | Văn hóa & quê hương | Đố vui ba vòng | Thử thách ôn tập: Hồ Gươm ở Hà Nội, sông Hương ở Huế, biển Cửa Tùng ở Quảng Trị | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 119 bài, đã đăng 7, còn 112
+## BÉ HỌC KỸ NĂNG (`ky`): 139 bài, đã đăng 7, còn 132
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -465,3 +465,23 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 117 | ⏳ | Bàn Tay Năm Người Tin Cậy | An toàn bản thân | Kể chuyện từng bước | Biết kể ra năm người lớn tin cậy để tìm giúp đỡ khi cần | B |
 | 118 | ⏳ | Ai Đánh Rơi Chiếc Ví Nhỏ? | Tự chủ & tư duy | Thám tử tìm manh mối | Biết trung thực khi nhặt được của rơi, đưa cho người lớn để trả lại | C |
 | 119 | ⏳ | Thử Thách Ba Vòng Tiền Và Thời Gian | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập kỹ năng biết cần hay muốn, lập danh sách, hẹn giờ làm việc trước chơi sau | C |
+| 120 | ⏳ | Vòi Nước Chảy Mà Chẳng Ai Dùng | Việc nhà & trách nhiệm | Thí nghiệm dự đoán | Biết khóa vòi khi đánh răng để tiết kiệm nước | B |
+| 121 | ⏳ | Tự Pha Cốc Nước Chanh Mát Lạnh | Tự phục vụ | Hành trình bốn bước | Biết tự pha một cốc nước đơn giản theo bốn bước, giữ vệ sinh và lau gọn | B |
+| 122 | ⏳ | Ba Số Gọi Khi Có Chuyện Khẩn | An toàn bản thân | Luyện tập tình huống | Biết có số điện thoại khẩn cấp và nhờ người lớn gọi giúp, tự gọi khi không có người lớn | C |
+| 123 | ⏳ | Bạn Trêu Tôm Mãi, Tôm Kể Với Cô | Bạn bè & xã hội | Kể chuyện từng bước | Biết nói "dừng lại" rồi kể với cô giáo khi bị bạn trêu chọc nhiều lần | C |
+| 124 | ⏳ | Bài Kiểm Tra Chưa Cao, Buồn Quá | Cảm xúc | Vani hỏi tại sao Tôm trả lời | Biết chấp nhận thất vọng, tìm lý do và thử lại thay vì bỏ cuộc | C |
+| 125 | ⏳ | Cái Bóng Lạ Trong Phòng Tối | Cảm xúc | Thám tử tìm manh mối | Giảm sợ bóng tối bằng cách bật đèn ngủ, nhìn kỹ và nói với bố mẹ | B |
+| 126 | ⏳ | Mẹ Nói Không Mua, Con Làm Gì? | Tự chủ & tư duy | Tranh luận Tôm sai Vani sửa | Bình tĩnh khi bị từ chối mua đồ chơi, không khóc lóc đòi hỏi, biết nói lại nhẹ nhàng | C |
+| 127 | ⏳ | Lịch Tuần Của Tôm Và Vani | Tự chủ & tư duy | Bản tin phóng viên | Biết các ngày trong tuần và lập lịch tuần đơn giản cho việc học và chơi | C |
+| 128 | ⏳ | Hẹn Bạn Mà Đến Muộn Rồi | Giao tiếp & lễ phép | Tôm làm sai Vani sửa | Hiểu đúng giờ là tôn trọng bạn, biết chuẩn bị sớm và xin lỗi khi đến trễ | C |
+| 129 | ⏳ | Bạn Mới Nói Giọng Khác Mình | Bạn bè & xã hội | Câu chuyện nhập vai | Biết tôn trọng bạn có giọng nói và thói quen khác mình, không cười chê | C |
+| 130 | ⏳ | Chụp Ảnh Bạn Phải Hỏi Trước | An toàn bản thân | Tranh luận Tôm sai Vani sửa | Biết xin phép trước khi chụp ảnh bạn hay gửi ảnh cho người khác, nhờ người lớn khi đăng lên mạng | C |
+| 131 | ⏳ | Đầu Bé Là Cái Máy Bị Nhiễu | Tự chủ & tư duy | Máy móc trục trặc cần sửa | Biết chuẩn bị chỗ học yên tĩnh, tắt thứ làm phân tâm để tự học bài | C |
+| 132 | ⏳ | Chảy Máu Cam, Bé Đừng Hoảng | An toàn bản thân | Bác sĩ nhập vai | Biết bình tĩnh ngồi xuống, bóp nhẹ mũi và báo người lớn khi bị chảy máu cam | C |
+| 133 | ⏳ | Nắng Gắt Thì Nhớ Gì Nhỉ? | Sức khỏe & nếp sống | Đố vui ba vòng | Biết đội mũ, uống nước và tìm chỗ mát khi ra nắng to | B |
+| 134 | ⏳ | Thiệp Gửi Bạn Ốm Mau Khỏe | Giao tiếp & lễ phép | Thư từ điện thoại | Biết hỏi thăm, viết hay vẽ thiệp động viên khi bạn bị ốm | B |
+| 135 | ⏳ | Ba Điều Biết Ơn Trong Hộp Bí Mật | Cảm xúc | Hộp bí mật | Tập nhớ ba điều biết ơn mỗi ngày và nói lời cảm ơn | C |
+| 136 | ⏳ | Chú Rùa Xấu Hổ Chui Vào Mai | Cảm xúc | Truyện cổ tích ngắn | Hiểu xấu hổ là cảm xúc bình thường, nói sai không sao và có thể cười cùng bạn rồi thử lại | C |
+| 137 | ⏳ | Bạn Nói Không Chơi, Mình Làm Sao? | Bạn bè & xã hội | Ngược đời cố tình sai | Biết tôn trọng khi bạn không muốn chơi hoặc không muốn bị ôm, không ép bạn | C |
+| 138 | ⏳ | Việc Nhà Cuối Tuần Có Vần Có Điệu | Việc nhà & trách nhiệm | Câu chuyện có vần | Biết phối hợp chia việc nhà cuối tuần, mỗi người một việc, không ngại làm | C |
+| 139 | ⏳ | Thử Thách Ba Vòng Bình Tĩnh Và An Toàn | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập kỹ năng bình tĩnh khi buồn, nhờ người lớn khi gặp chuyện và gọi số khẩn cấp | C |
