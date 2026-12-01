@@ -1,5 +1,5 @@
 {
- "n": 30,
+ "n": 31,
  "episodes": [
   {
    "code": "TV001",
@@ -383,12 +383,25 @@
    "topic": "BÉ HỌC KỸ NĂNG — Một Chiếc Khăn, Một Chiếc Bàn Sạch",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-01"
+  },
+  {
+   "code": "TV031",
+   "series": "dem",
+   "opening": "Kẹo của em đâu mất rồi?",
+   "bg": "phong_khach",
+   "emoji": [
+    "🍬"
+   ],
+   "title": "Bàn Tay Có Năm Ngón",
+   "topic": "BÉ TẬP ĐẾM — Bàn Tay Có Năm Ngón",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-01"
   }
  ],
  "series": {
   "kham": 4,
   "ky": 7,
-  "dem": 4,
+  "dem": 5,
   "chu": 1
  }
 }
