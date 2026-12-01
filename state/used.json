@@ -1,5 +1,5 @@
 {
- "n": 29,
+ "n": 30,
  "episodes": [
   {
    "code": "TV001",
@@ -364,11 +364,30 @@
    "topic": "BÉ HỌC CHỮ CÁI — Chữ Gì Trốn Mất Trong Chiếc Áo?",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-01"
+  },
+  {
+   "code": "TV030",
+   "series": "ky",
+   "opening": "Ôi! Bàn ăn bẩn quá!",
+   "bg": "bep",
+   "emoji": [
+    "🍽️",
+    "🧽",
+    "💧",
+    "🧻",
+    "✨",
+    "😊",
+    "💖"
+   ],
+   "title": "Một Chiếc Khăn, Một Chiếc Bàn Sạch",
+   "topic": "BÉ HỌC KỸ NĂNG — Một Chiếc Khăn, Một Chiếc Bàn Sạch",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-01"
   }
  ],
  "series": {
   "kham": 4,
-  "ky": 6,
+  "ky": 7,
   "dem": 4,
   "chu": 1
  }
