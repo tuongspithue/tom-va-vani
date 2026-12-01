@@ -1,0 +1,580 @@
+// Đợt 20 bài kham, bài 82-101: Trái Đất, khoa học vui, động vật, văn hóa quê hương (Cấp 3, tuổi B-C).
+=== kham 82
+title: Đất Dưới Chân Cũng Biết Rung?
+cover: Động đất là gì?
+goal: Biết vỏ Trái Đất gồm nhiều mảng lớn, khi các mảng xô vào nhau thì đất rung lên gọi là động đất
+tip: Cùng bé đặt hai bàn tay lên mặt bàn rồi nhẹ nhàng đẩy vào nhau để hình dung các mảng đất xô nhau
+desc: Ly nước trên bàn rung rung, đất cũng biết rung nữa. Vani hỏi, Tôm giải thích nhé!
+age: C
+field: Trái Đất & thời tiết
+look: explorer,default|magnifier,book
+tags: #ĐộngĐất #TráiĐất #KhámPháKhoaHọc
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|phong_khach|🥛 🧸|||0
+V? Anh ơi, ly nước trên bàn rung rung!
+T? Ơ, tại sao bàn tự rung thế nhỉ?
+# problem|phong_khach|📺 🌍 ❓|||0
+V? Trên tivi nói đất rung gọi là gì ạ?
+T. Đó là động đất, để anh kể em nghe.
+# explore|phong_khach|🌍 🧩|||0
+T. Vỏ Trái Đất giống nhiều mảnh ghép lớn.
+V. Các mảnh ghép nằm sát cạnh nhau phải không anh?
+# explore|phong_khach|🌍 🧩 ↔️|||0
+T! Đôi khi các mảnh xô vào nhau, đất rung lên.
+V. Thì ra đó là động đất!
+# interact|phong_khach|🌍 🧩 ❓|||5
+T? Bé nhớ không, đất rung lên gọi là gì?
+# end|phong_khach|🌍 🧩|||0
+V. Đất rung lên gọi là động đất.
+T! Vì các mảnh vỏ Trái Đất xô vào nhau.
+
+=== kham 83
+title: Quả Địa Cầu Màu Xanh Là Gì?
+cover: Hộp quà địa cầu
+goal: Biết màu xanh dương trên quả địa cầu là biển và đại dương, nước nhiều hơn đất liền
+tip: Cùng bé xoay quả địa cầu hoặc xem ảnh Trái Đất, tìm màu xanh dương rồi tìm Việt Nam
+desc: Mở hộp quà ra có một quả địa cầu thật lạ. Vì sao có nhiều màu xanh thế?
+age: B
+field: Trái Đất & thời tiết
+look: party,default|flower,book
+tags: #ĐịaCầu #BiểnVàĐạiDương #KhámPháTráiĐất
+mau: Hộp quà bí mật
+# hook|lop_hoc|🎁 ❓|||0
+V! Có hộp quà to đặt trên bàn!
+T? Bên trong là gì nhỉ, mở ra xem nào!
+# problem|lop_hoc|🎁 🌍 ❓|||0
+V! Là quả địa cầu tròn tròn!
+T? Sao nó có nhiều màu xanh thế?
+# explore|lop_hoc|🌍 🌊 💧|||0
+T. Màu xanh dương là biển và đại dương.
+V. Nước nhiều hơn đất liền đó anh!
+# explore|lop_hoc|🌍 🟩 🗺️|||0
+V. Màu xanh lá và màu vàng là đất liền.
+T! Nước Việt Nam chỉ là một chấm nhỏ xíu.
+# interact|lop_hoc|🌍 🌊 🟩|||5
+V? Bé chỉ xem, màu xanh dương là gì?
+# end|lop_hoc|🌍 🌊 💧|||0
+T. Màu xanh dương là biển và đại dương.
+V! Trái Đất có rất nhiều nước.
+
+=== kham 84
+title: Kim Nhỏ Chỉ Hướng Nào?
+cover: Bí mật la bàn
+goal: Biết kim la bàn luôn chỉ về hướng bắc vì Trái Đất giống một nam châm khổng lồ
+tip: Cùng bé cầm la bàn đứng yên ngoài sân, chờ kim ngừng xoay rồi tìm hướng bắc
+desc: Cái kim nhỏ xíu mà biết chỉ đường. Thám tử Tôm đi tìm bí mật của la bàn nhé!
+age: C
+field: Khoa học vui
+look: explorer,explorer|magnifier,flag
+tags: #LaBàn #NamChâm #KhoaHọcVui
+mau: Thám tử tìm manh mối
+# hook|dong_que|🧭 🌳|||0
+V? Anh ơi, mình đi hướng nào về nhà?
+T! Thám tử Tôm có la bàn đây!
+# problem|dong_que|🧭 ❓|||0
+V? Sao kim la bàn cứ xoay xoay vậy anh?
+T~ Mình chờ kim đứng yên rồi xem.
+# explore|dong_que|🧭 🧲 🌍|||0
+V! Kim đứng yên rồi, chỉ về một hướng!
+T. Trái Đất như một nam châm khổng lồ kéo kim.
+# explore|dong_que|🧭 ⬆️ 🏠|||0
+T. Đầu kim chỉ về hướng bắc.
+V. Có la bàn, mình biết đường về nhà rồi!
+# interact|dong_que|🧭 ⬆️ 🧲|||5
+T? Bé nhớ không, kim la bàn chỉ hướng nào?
+# end|dong_que|🧭 ⬆️ 🌍|||0
+V. Kim la bàn chỉ về hướng bắc.
+T! Nhờ Trái Đất là nam châm lớn.
+
+=== kham 85
+title: Muối Đi Đâu Mất Rồi?
+cover: Muối tan trong nước
+goal: Biết muối tan trong nước nên không còn thấy hạt muối nhưng vẫn ở trong nước, còn cát thì không tan
+tip: Cùng bé khuấy muối và cát vào hai cốc nước, quan sát chất nào biến mất, chất nào lắng xuống đáy
+desc: Muối bỏ vào nước rồi biến mất. Cùng đoán xem muối đi đâu nhé!
+age: C
+field: Khoa học vui
+look: chef,default|wand,flower
+tags: #MuốiTan #ThíNghiệmVui #KhoaHọcVui
+mau: Thí nghiệm dự đoán
+# hook|bep|🧂 🥛|||0
+T? Muối bỏ vào nước, muối đâu rồi?
+V! Ơ, biến mất thật rồi anh!
+# problem|bep|🥄 🧂 🥛 ❓|||0
+T~ Mình đoán xem muối đi đâu nhé.
+V. Em đoán muối tan vào nước.
+# explore|bep|🧂 💧 🥄|||0
+V. Khuấy lên, muối tan thành hạt rất nhỏ.
+T! Muối vẫn còn trong nước, nước thành nước muối.
+# explore|bep|🏖️ 🥛 🥄|||0
+T. Giờ thử bỏ cát vào xem.
+V. Cát không tan, nằm yên dưới đáy cốc.
+# interact|bep|🧂 🏖️ 🥛|||5
+V? Bé đoán xem, muối hay cát tan trong nước?
+# end|bep|🧂 🥛|||0
+T. Muối tan trong nước.
+V! Còn cát thì không tan.
+
+=== kham 86
+title: Nơi Nào Khát Nước Nhất?
+cover: Bản tin sa mạc
+goal: Biết sa mạc nắng nóng, rất ít mưa; xương rồng trữ nước trong thân, lạc đà có bướu chứa mỡ để đi xa
+tip: Cùng bé tìm ảnh sa mạc và xương rồng, hỏi bé xem cây ở đó sống bằng cách nào
+desc: Phóng viên Vani đang ở sa mạc nóng bỏng. Cây và con vật ở đó uống nước ở đâu?
+age: C
+field: Trái Đất & thời tiết
+look: explorer,default|flag,magnifier
+tags: #SaMạc #XươngRồng #KhámPháTráiĐất
+mau: Bản tin phóng viên
+# hook|san_choi|📺 🎤 🏜️|||0
+V! Bản tin đây! Vani đang ở sa mạc!
+T? Sa mạc có gì lạ vậy em?
+# problem|san_choi|🏜️ ☀️ 💧|||0
+V. Ở đây nắng nóng, hầu như không có mưa.
+T? Vậy cây và con vật uống nước ở đâu?
+# explore|san_choi|🌵 💧|||0
+V! Xương rồng trữ nước trong thân.
+T. Nên xương rồng sống được ở sa mạc.
+# explore|san_choi|🐫 🏜️|||0
+V. Lạc đà có bướu chứa mỡ.
+T! Nhờ vậy lạc đà đi được rất xa.
+# interact|san_choi|🏜️ 🌵 🐫|||5
+T? Bé nhớ không, sa mạc có nhiều mưa không?
+# end|san_choi|🏜️ ☀️ 🌵|||0
+V. Sa mạc rất ít mưa.
+T! Bản tin hôm nay xin dừng ở đây.
+
+=== kham 87
+title: Chim Nào Cũng Biết Bay?
+cover: Đố vui loài chim
+goal: Biết chim có lông vũ, có mỏ, đẻ trứng; phần lớn chim biết bay nhưng chim cánh cụt không bay được mà bơi giỏi
+tip: Cùng bé xem ảnh các loài chim, tìm xem chim nào bay, chim nào bơi
+desc: Đố vui ba vòng về loài chim, có bạn chim không biết bay đó! Bé đoán được không?
+age: B
+field: Động vật
+look: default,sport|flower,balloon
+tags: #LoàiChim #ĐốVui #KhámPháThiênNhiên
+mau: Đố vui ba vòng
+# hook|vuon|🐦 🪶 ❓|||0
+T! Đố vui ba vòng về loài chim nhé!
+V? Vòng một là gì thế anh?
+# problem|vuon|🪶 🥚 🐦|||0
+T. Vòng một: chim có lông vũ và có mỏ.
+V. Chim còn đẻ trứng nữa.
+# explore|vuon|🦅 🕊️ 🐦|||0
+V! Vòng hai: đại bàng bay rất cao.
+T. Chim bồ câu cũng bay giỏi lắm.
+# explore|vuon|🐧 🐦 🌊|||0
+T? Vòng ba: chim nào không bay được?
+V. Chim cánh cụt! Bạn ấy bơi rất giỏi.
+# interact|vuon|🐧 🦅 🐦|||5
+T? Bé chỉ xem, chim nào không biết bay?
+# end|vuon|🐧 🐦 🌊|||0
+V. Chim cánh cụt không bay được.
+T! Nhưng bạn ấy bơi rất giỏi.
+
+=== kham 88
+title: Gấu Ngủ Một Giấc Dài?
+cover: Ngủ đông là gì?
+goal: Biết vì sao một số con vật như gấu, ếch, nhím ngủ dài trong mùa lạnh: vì khó tìm thức ăn
+tip: Cùng bé xem ảnh gấu trong hang tuyết, rồi hỏi bé mùa lạnh bé thích làm gì
+desc: Mùa đông tuyết phủ trắng, bạn gấu làm gì nhỉ? Nghe Tôm kể chuyện trước giờ ngủ nhé.
+age: B
+field: Động vật
+look: pajama,pajama|book,flower
+tags: #NgủĐông #ConGấu #KểChuyệnĐêm
+mau: Kể chuyện đêm
+# hook|phong_ngu|🌙 🐻 ❄️|||0
+V? Anh ơi, mùa đông gấu làm gì ạ?
+T. Em nằm xuống, anh kể em nghe nhé.
+# problem|phong_ngu|❄️ 🌨️ 🍯|||0
+T. Ở xứ lạnh, mùa đông tuyết phủ trắng.
+V? Thức ăn khó tìm quá nhỉ?
+# explore|phong_ngu|🐻 🕳️ 💤|||0
+T. Trước đó gấu ăn thật nhiều để có sức.
+V. Rồi gấu vào hang, ngủ một giấc thật dài.
+# explore|phong_ngu|🐸 🦔 🌸|||0
+T. Ếch và nhím cũng ngủ dài như vậy.
+V! Xuân đến, các bạn thức dậy ra chơi.
+# interact|phong_ngu|🐻 ❄️ 💤|||5
+T? Bé nhớ không, mùa đông gấu làm gì?
+# end|phong_ngu|🐻 💤 🌙|||0
+V. Gấu ngủ một giấc dài trong hang.
+T! Chúc bé cũng ngủ ngon nhé.
+
+=== kham 89
+title: Bóng Bay Hút Giấy Vụn!
+cover: Phép màu điện tĩnh
+goal: Biết bóng bay cọ vào len sẽ mang điện tĩnh và hút được những mảnh giấy vụn nhẹ
+tip: Người lớn thổi bóng và làm cùng bé; cọ bóng vào áo len rồi đưa lại gần giấy vụn. Không để bé ngậm hay cắn bóng
+desc: Bóng bay mà hút được giấy vụn, thật không nhỉ? Hai anh em cùng thử nhé!
+age: C
+field: Khoa học vui
+look: party,default|balloon,wand
+tags: #ĐiệnTĩnh #BóngBay #ThíNghiệmVui
+mau: Hai bé tranh luận rồi cùng thử
+# hook|phong_khach|🎈 📄|||0
+T! Bóng bay hút được giấy vụn đấy!
+V? Anh đùa em à, bóng đâu có tay!
+# problem|phong_khach|🎈 📄 ❓|||0
+T. Em cứ thử đi rồi biết.
+V~ Thử thì thử, em cần làm gì ạ?
+# explore|phong_khach|🎈 🧶|||0
+T. Cọ bóng bay vào áo len thật nhiều lần.
+V. Em cọ rồi đây!
+# explore|phong_khach|🎈 📄 ✨|||0
+V! Giấy vụn bay lên dính vào bóng!
+T. Bóng mang điện tĩnh nên hút được giấy nhẹ.
+# interact|phong_khach|🎈 📄 🧶|||5
+V? Bé nhớ không, cọ bóng vào len thì bóng hút được gì?
+# end|phong_khach|🎈 📄 ✨|||0
+T. Bóng bay hút được giấy vụn.
+V! Anh nói đúng, thật kỳ diệu!
+
+=== kham 90
+title: Cuộn Len To Hay Sỏi Nhỏ Nặng?
+cover: Cái nào nặng hơn?
+goal: Biết vật to chưa chắc đã nặng, muốn biết nặng nhẹ phải dùng cân
+tip: Cùng bé so sánh bằng tay hai món đồ to nhỏ khác nhau, đoán trước rồi mới cân hoặc so sánh
+desc: Cuộn len to đùng và viên sỏi nhỏ xíu, bên nào nặng hơn? Tôm đoán sai rồi!
+age: B
+field: Khoa học vui
+look: default,sport|book,flag
+tags: #NặngNhẹ #CáiCân #KhoaHọcVui
+mau: Tranh luận Tôm sai Vani sửa
+# hook|cho_que|⚖️ 🧶 🪨|||0
+T! Cuộn len to thế, chắc nặng hơn sỏi!
+V? Mình đặt lên cân thử nhé.
+# problem|cho_que|⚖️ 🧶 🪨|||0
+V. Anh nhìn nè, bên sỏi chúi xuống.
+T? Ơ, sao viên sỏi nhỏ lại nặng hơn?
+# explore|cho_que|🪨 🧶|||0
+V. To không có nghĩa là nặng đó anh.
+T. Sỏi đặc nên nặng, len xốp nên nhẹ.
+# explore|cho_que|⚖️ 🍎 🎈|||0
+V. Quả táo nặng hơn quả bóng bay.
+T! Nhìn thôi chưa đủ, phải cân mới biết.
+# interact|cho_que|⚖️ 🧶 🪨|||5
+V? Bé đoán xem, len hay sỏi nặng hơn?
+# end|cho_que|⚖️ 🪨 🧶|||0
+T. Viên sỏi nặng hơn cuộn len.
+V! Muốn biết nặng nhẹ thì đem lên cân.
+
+=== kham 91
+title: Thử Thách Ôn Tập: Phép Màu Khoa Học
+cover: Ba trò khoa học vui
+goal: Thử thách ôn tập: kim la bàn chỉ hướng bắc, muối tan trong nước, bóng bay cọ len hút giấy vụn
+tip: Cùng bé làm lại một trong ba trò: la bàn, muối tan hoặc bóng bay hút giấy, rồi nhờ bé giải thích
+desc: Ba vòng ôn tập khoa học vui, la bàn, muối và bóng bay. Bé nhớ được mấy vòng?
+age: C
+field: Khoa học vui
+look: sport,party|magnifier,balloon
+tags: #ÔnTập #KhoaHọcVui #ThíNghiệmVui
+mau: Leo thang thử thách ba vòng
+# hook|san_choi|🧭 🧂 🎈 ❓|||0
+V? Ba bạn khoa học đang chờ thử thách!
+T! Mình leo ba vòng nhé!
+# problem|san_choi|🧭 🧲|||0
+T. Vòng một: kim la bàn chỉ về hướng bắc.
+V. Vì Trái Đất như nam châm khổng lồ.
+# explore|san_choi|🧂 🥛 🏖️|||0
+V! Vòng hai: muối bỏ vào nước thì tan.
+T. Còn cát thì không tan.
+# explore|san_choi|🎈 🧶 📄|||0
+T. Vòng ba: cọ bóng bay vào len.
+V! Bóng hút được giấy vụn đó!
+# interact|san_choi|🧭 🧂 🎈|||5
+V? Bé nhớ không, muối bỏ vào nước thì sao?
+# end|san_choi|🧂 🥛|||0
+T. Muối tan trong nước.
+V! Bé giỏi quá, qua ba vòng rồi!
+
+=== kham 92
+title: Rùa Vàng Đòi Gươm Ở Hồ Nào?
+cover: Sự tích Hồ Gươm
+goal: Biết Hồ Gươm (Hoàn Kiếm) nằm giữa thủ đô Hà Nội, gắn với truyền thuyết vua Lê Lợi trả gươm cho rùa vàng
+tip: Kể bé nghe truyền thuyết Hồ Gươm, rồi cùng bé xem ảnh Tháp Rùa giữa hồ
+desc: Vì sao hồ giữa Hà Nội có tên là Hồ Gươm? Nghe Tôm kể chuyện rùa vàng nhé!
+age: C
+field: Văn hóa & quê hương
+look: default,default|book,flag
+tags: #HồGươm #HàNội #TruyệnCổ
+mau: Kể chuyện cổ tích ngắn
+# hook|vuon|🐢 🌊 ❓|||0
+V? Anh ơi, Hồ Gươm có rùa thật không?
+T. Có chuyện về rùa vàng đó em.
+# problem|vuon|🏞️ 🏯 🌇|||0
+T. Hồ Gươm nằm giữa Hà Nội, thủ đô nước mình.
+V. Kể em nghe chuyện đi anh!
+# explore|vuon|⚔️ 👑 🐢|||0
+T. Ngày xưa vua Lê Lợi có thanh gươm thần đánh giặc.
+V! Dẹp giặc xong, rùa vàng nổi lên đòi gươm.
+# explore|vuon|⚔️ 🐢 🌊|||0
+T. Vua trả gươm cho rùa vàng giữa hồ.
+V. Vì thế hồ có tên là Hồ Gươm.
+# interact|vuon|🐢 ⚔️ 🏞️|||5
+T? Bé nhớ không, vua trả gươm cho ai?
+# end|vuon|🐢 ⚔️ 👑|||0
+V. Vua trả gươm cho rùa vàng.
+T! Hồ Gươm ở thủ đô Hà Nội.
+
+=== kham 93
+title: Đi Thuyền Trên Sông Hương
+cover: Huế có gì đẹp?
+goal: Biết Huế ở miền Trung, có sông Hương, Kinh thành nơi các vua nhà Nguyễn từng ở, nón lá và bún bò Huế
+tip: Cùng bé xem ảnh sông Hương và Kinh thành Huế, hỏi bé thích gì nhất
+desc: Hai anh em nhập vai du khách đi thuyền trên sông Hương thơ mộng ở Huế.
+age: C
+field: Văn hóa & quê hương
+look: explorer,party|flag,flower
+tags: #Huế #SôngHương #VănHóaViệt
+mau: Chuyến đi nhập vai
+# hook|dong_que|⛵ 🌊|||0
+V! Mình đi thuyền trên sông Hương nhé!
+T? Sông Hương ở vùng nào thế em?
+# problem|dong_que|🗺️ 🇻🇳 ⛵|||0
+V. Ở Huế, miền Trung nước mình đó anh.
+T. Huế có gì đẹp để mình ngắm?
+# explore|dong_que|🏯 👑 🌊|||0
+V. Huế có Kinh thành, nơi các vua nhà Nguyễn từng ở.
+T! Đó là di sản thế giới đó.
+# explore|dong_que|👒 🍜 ⛵|||0
+T. Các bạn Huế hay đội nón lá.
+V. Mình còn được ăn bún bò Huế thơm nữa.
+# interact|dong_que|⛵ 🏯 🌊|||5
+V? Bé nhớ không, thuyền đi trên con sông nào?
+# end|dong_que|⛵ 🌊 🏯|||0
+T. Mình đi trên sông Hương.
+V! Huế đẹp và có nhiều chuyện xưa.
+
+=== kham 94
+title: Quan Họ Hát Đối Có Vần
+cover: Quan họ Bắc Ninh
+goal: Biết quan họ là dân ca Bắc Ninh, hai bên hát đối đáp với nhau, mặc áo tứ thân, là di sản văn hóa của thế giới
+tip: Cho bé nghe một đoạn quan họ ngắn và hỏi bé nghe thấy giọng hát thế nào
+desc: Anh hát trước, em hát sau, hai bên đối đáp rất vui. Đó là quan họ Bắc Ninh đó!
+age: C
+field: Văn hóa & quê hương
+look: party,party|flower,flag
+tags: #QuanHọ #BắcNinh #DânCaViệt
+mau: Câu chuyện có vần
+# hook|san_choi|🎶 👘|||0
+V? Tiếng hát gì ngọt ngào thế anh?
+T! Quan họ Bắc Ninh đó em!
+# problem|san_choi|🎤 👘 🎶|||0
+T. Anh hát trước, em hát sau.
+V. Hai bên đối đáp cùng nhau vui vầy.
+# explore|san_choi|👘 👒 🎶|||0
+T. Chị mặc áo tứ thân, đội nón quai thao.
+V. Nhìn ai cũng duyên dáng, thướt tha.
+# explore|san_choi|🌸 🎊 🎶|||0
+V! Mùa xuân có hội Lim hát quan họ.
+T. Quan họ là di sản của cả thế giới.
+# interact|san_choi|🎤 🎶 👘|||5
+T? Hai bên thay nhau hát gọi là hát gì?
+# end|san_choi|🎤 🎶 👘|||0
+V. Đó là hát đối đáp.
+T! Quan họ ở vùng Bắc Ninh.
+
+=== kham 95
+title: Tiếng Cồng Chiêng Gọi Ai Thế?
+cover: Cồng chiêng Tây Nguyên
+goal: Biết cồng chiêng là nhạc cụ bằng đồng của các dân tộc Tây Nguyên, vang lên trong lễ hội, là di sản của thế giới
+tip: Cho bé nghe một đoạn cồng chiêng ngắn và vỗ tay theo nhịp cùng bé
+desc: Điện thoại reo, đầu dây bên kia có tiếng boong boong vang xa. Là tiếng gì nhỉ?
+age: C
+field: Văn hóa & quê hương
+look: default,explorer|flag,flower
+tags: #CồngChiêng #TâyNguyên #VănHóaViệt
+mau: Gọi điện thoại
+# hook|phong_khach|📞 🎶|||0
+T? Alo, ai đó? Sao nghe tiếng boong boong?
+V? Tiếng gì mà vang xa thế anh?
+# problem|phong_khach|📞 ⛰️ 🔥|||0
+T. Bạn gọi từ Tây Nguyên, bên bếp lửa.
+V! Bạn bảo đó là tiếng cồng chiêng!
+# explore|phong_khach|🥁 🎶|||0
+T. Cồng chiêng làm bằng đồng, gõ lên rất vang.
+V. Nhiều dân tộc Tây Nguyên cùng chơi cồng chiêng.
+# explore|phong_khach|🌾 🎉 🥁|||0
+V. Tiếng chiêng vang trong lễ hội và mùa gặt.
+T! Cồng chiêng Tây Nguyên là di sản của thế giới.
+# interact|phong_khach|📞 🥁 ⛰️|||5
+V? Bé đoán xem, nhạc cụ nào vang boong boong ở Tây Nguyên?
+# end|phong_khach|🥁 ⛰️ 🎶|||0
+T. Đó là cồng chiêng Tây Nguyên.
+V! Tiếng chiêng vang vọng núi rừng.
+
+=== kham 96
+title: Bản Làng Nào Áo Nhiều Màu?
+cover: Hộp quà từ vùng núi
+goal: Biết nước Việt Nam có năm mươi bốn dân tộc anh em, mỗi dân tộc có trang phục và hoa văn thổ cẩm riêng
+tip: Cùng bé xem ảnh trang phục vài dân tộc, hỏi bé thích bộ nào, màu gì
+desc: Hộp quà gửi từ vùng núi có chiếc khăn rực rỡ sắc màu. Ai đã dệt khăn đẹp thế?
+age: B
+field: Văn hóa & quê hương
+look: party,default|flower,flag
+tags: #ThổCẩm #54DânTộc #VănHóaViệt
+mau: Hộp quà bí mật
+# hook|lop_hoc|🎁 🧣|||0
+V! Có hộp quà gửi từ vùng núi!
+T? Mở ra xem bên trong có gì nào!
+# problem|lop_hoc|🧣 🌈 ❓|||0
+T! Một chiếc khăn nhiều màu rực rỡ!
+V? Ai dệt khăn đẹp thế anh?
+# explore|lop_hoc|🧣 🧵 👚|||0
+T. Đó là khăn thổ cẩm, bà con dệt bằng tay.
+V. Mỗi dân tộc có hoa văn và áo riêng.
+# explore|lop_hoc|🇻🇳 👥 🤝|||0
+V! Nước mình có năm mươi bốn dân tộc anh em.
+T. Mọi người sống thương nhau như một nhà.
+# interact|lop_hoc|🧣 👚 🌈|||5
+V? Bé nhớ không, nước mình có bao nhiêu dân tộc?
+# end|lop_hoc|🇻🇳 👥 🌈|||0
+T. Nước mình có năm mươi bốn dân tộc.
+V! Mỗi dân tộc có áo rất đẹp.
+
+=== kham 97
+title: Bánh Tét Hay Bánh Chưng?
+cover: Bánh nào dài, bánh nào vuông?
+goal: Phân biệt bánh chưng hình vuông gói lá dong (miền Bắc hay gói) và bánh tét hình trụ dài gói lá chuối (miền Nam hay gói)
+tip: Cùng bé xem ảnh hai loại bánh và hỏi bé bánh nào dài, bánh nào vuông
+desc: Tôm nhầm bánh tét với bánh chưng rồi! Vani giúp anh phân biệt hai loại bánh nhé.
+age: B
+field: Văn hóa & quê hương
+look: chef,chef|flag,flower
+tags: #BánhTét #BánhChưng #MónNgonViệt
+mau: Tranh luận Tôm sai Vani sửa
+# hook|bep|🟩 🍃|||0
+T! Bánh tét này vuông như bánh chưng!
+V? Sai rồi anh, bánh tét dài mà!
+# problem|bep|🌯 🍃 ❓|||0
+V. Bánh tét hình trụ tròn và dài.
+T? Vậy bánh chưng hình gì nhỉ?
+# explore|bep|🟩 🍃|||0
+V. Bánh chưng vuông vức, gói bằng lá dong.
+T! Miền Bắc hay gói bánh chưng.
+# explore|bep|🌯 🍃|||0
+V. Bánh tét gói bằng lá chuối.
+T. Miền Nam hay gói bánh tét.
+# interact|bep|🟩 🌯 ❓|||5
+T? Bé chỉ xem, bánh nào dài và tròn?
+# end|bep|🌯 🟩|||0
+V. Bánh tét dài và tròn.
+T! Còn bánh chưng thì vuông vức.
+
+=== kham 98
+title: Ba Nước Bạn Ở Gần Nhà Mình
+cover: Nước láng giềng
+goal: Biết các nước láng giềng của Việt Nam: phía đông là biển Đông, phía tây có Lào và Campuchia, phía bắc có Trung Quốc
+tip: Cùng bé nhìn bản đồ hoặc quả địa cầu, chỉ Việt Nam rồi chỉ các nước ở gần
+desc: Hành trình bốn bước quanh nước mình, xem ai là hàng xóm của Việt Nam nhé!
+age: C
+field: Văn hóa & quê hương
+look: explorer,sport|flag,book
+tags: #NướcLángGiềng #BảnĐồ #KhámPháThếGiới
+mau: Hành trình bốn bước
+# hook|lop_hoc|🗺️ 🇻🇳|||0
+V? Nhà mình ở đâu trên bản đồ nhỉ?
+T! Mình đi bốn bước quanh nước mình!
+# problem|lop_hoc|🌊 🗺️ 🇻🇳|||0
+T. Bước một: phía đông là biển Đông.
+V. Sóng xanh trải dài tít tắp.
+# explore|lop_hoc|🇱🇦 🇰🇭 🗺️|||0
+V. Bước hai: phía tây có nước Lào.
+T. Phía tây nam có nước Campuchia.
+# explore|lop_hoc|🇨🇳 🤝 🇻🇳|||0
+T. Bước ba: phía bắc là nước Trung Quốc.
+V! Bước bốn: ai cũng là hàng xóm của mình.
+# interact|lop_hoc|🇱🇦 🇰🇭 🇨🇳|||5
+T? Bé nhớ không, phía đông nước mình là gì?
+# end|lop_hoc|🌊 🇻🇳|||0
+V. Phía đông nước mình là biển.
+T! Ba nước bạn ở phía tây và phía bắc.
+
+=== kham 99
+title: Cánh Bướm Vẽ Thiếu Một Nửa!
+cover: Hai cánh giống nhau
+goal: Biết hai cánh bướm giống hệt nhau, gập đôi thì khớp với nhau, hình như vậy gọi là đối xứng
+tip: Cùng bé gập đôi tờ giấy, vẽ nửa con bướm ở một bên rồi mở ra xem hai cánh
+desc: Tôm vẽ bướm mà chỉ có một cánh. Vani giúp anh vẽ cánh còn lại nhé!
+age: B
+field: Màu sắc & hình
+look: default,default|brush,flower
+tags: #ĐốiXứng #CánhBướm #MàuSắcVàHình
+mau: Tôm làm sai Vani sửa
+# hook|vuon|🦋 🖌️|||0
+T! Anh vẽ bướm xong rồi nè!
+V? Ơ, bướm chỉ có một cánh thôi!
+# problem|vuon|🦋 ❓|||0
+V. Bướm thật có hai cánh giống nhau.
+T? Giống nhau là sao em?
+# explore|vuon|📄 🦋|||0
+V. Gập đôi tờ giấy, hai bên khớp nhau.
+T. Vẽ một bên, bên kia phải y chang.
+# explore|vuon|🦋 🖌️ 🌸|||0
+T! Để anh vẽ nốt cánh bên kia.
+V. Giờ bướm có hai cánh đều nhau, đẹp quá!
+# interact|vuon|🦋 📄 ❓|||5
+T? Bé chỉ xem, hai cánh bướm giống hay khác nhau?
+# end|vuon|🦋 🌸|||0
+V. Hai cánh bướm giống hệt nhau.
+T! Hình như vậy gọi là đối xứng.
+
+=== kham 100
+title: Sơn Tinh Thủy Tinh Đánh Nhau Vì Ai?
+cover: Chuyện thần núi thần nước
+goal: Biết truyện Sơn Tinh Thủy Tinh thời Vua Hùng: Sơn Tinh là thần núi, Thủy Tinh là thần nước, truyện kể về nước lũ dâng
+tip: Kể bé nghe truyện Sơn Tinh Thủy Tinh, rồi hỏi bé vì sao mùa mưa nước sông dâng cao
+desc: Vì sao mùa mưa nước sông dâng cao? Truyện xưa kể về hai vị thần núi và nước.
+age: C
+field: Văn hóa & quê hương
+look: sport,default|flag,book
+tags: #SơnTinhThủyTinh #VuaHùng #TruyệnCổ
+mau: Kể chuyện từng bước
+# hook|dong_que|⛰️ 🌊 ❓|||0
+V? Sao mùa mưa nước sông dâng cao?
+T! Anh kể chuyện Sơn Tinh Thủy Tinh nhé.
+# problem|dong_que|👑 👸|||0
+T. Vua Hùng muốn chọn chồng cho công chúa Mị Nương.
+V. Có hai chàng đến xin cưới.
+# explore|dong_que|⛰️ 🌊 👸|||0
+T. Bước một: Sơn Tinh là thần núi, Thủy Tinh là thần nước.
+V. Sơn Tinh đến trước, đón công chúa về núi.
+# explore|dong_que|🌊 ⛰️ 🏘️|||0
+V! Bước hai: Thủy Tinh tức giận, dâng nước thật cao.
+T. Sơn Tinh nâng núi cao hơn nữa.
+# interact|dong_que|⛰️ 🌊 ❓|||5
+T? Bé nhớ không, ai là thần núi?
+# end|dong_que|⛰️ 👑|||0
+V. Sơn Tinh là thần núi.
+T! Truyện kể vì sao có nước lũ.
+
+=== kham 101
+title: Thử Thách Ôn Tập: Ba Nơi Đẹp Quê Mình
+cover: Hà Nội, Huế, Quảng Trị
+goal: Thử thách ôn tập: Hồ Gươm ở Hà Nội, sông Hương ở Huế, biển Cửa Tùng ở Quảng Trị
+tip: Cùng bé nhớ lại nơi nào bé thích nhất trong ba nơi và kể vì sao
+desc: Ba vòng đố vui về Hồ Gươm, sông Hương và biển Cửa Tùng. Bé nhớ được mấy nơi?
+age: C
+field: Văn hóa & quê hương
+look: sport,party|flag,flower
+tags: #ÔnTập #QuêHương #ĐịaDanhViệtNam
+mau: Đố vui ba vòng
+# hook|bien|🏞️ 🏯 🏖️ ❓|||0
+V? Ba nơi đẹp đang chờ đố vui!
+T! Mình qua ba vòng nhé!
+# problem|bien|🐢 ⚔️ 🏞️|||0
+T. Vòng một: rùa vàng đòi gươm ở hồ nào?
+V. Là Hồ Gươm ở Hà Nội.
+# explore|bien|🏯 ⛵ 🌊|||0
+V. Vòng hai: thuyền đi trên sông nào ở Huế?
+T. Là sông Hương thơ mộng.
+# explore|bien|🏖️ 🌊 🇻🇳|||0
+T. Vòng ba: bãi biển cát vàng ở Quảng Trị?
+V! Là biển Cửa Tùng quê mình.
+# interact|bien|🐢 🏯 🏖️|||5
+V? Bé nhớ không, Hồ Gươm ở thành phố nào?
+# end|bien|🏞️ 🇻🇳|||0
+T. Hồ Gươm ở thủ đô Hà Nội.
+V! Quê hương mình có nhiều nơi đẹp.

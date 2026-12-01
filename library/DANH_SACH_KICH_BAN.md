@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 422 bài, đã đăng 16, còn 406.**
+**Tổng: 442 bài, đã đăng 16, còn 426.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 110 bài, đã đăng 4, còn 106
@@ -236,7 +236,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 111 | ⏳ | Thư Của Bà Có Dấu Gì Lạ Thế? |  | Điện thoại, thư từ | Nhận biết dấu chấm hỏi ở cuối câu hỏi và đọc lên giọng hỏi | C |
 | 112 | ⏳ | Đố Vui Ba Vòng: Nghe, Ghế, Kéo |  | Đố vui ba vòng | Ôn ba luật viết ngh, gh, k qua nghe, ghế, kéo | C |
 
-## BÉ KHÁM PHÁ (`kham`): 81 bài, đã đăng 4, còn 77
+## BÉ KHÁM PHÁ (`kham`): 101 bài, đã đăng 4, còn 97
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -321,6 +321,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 79 | ⏳ | Hai Chị Em Cưỡi Voi Là Ai Thế? | Văn hóa & quê hương | Kể chuyện cổ tích ngắn | Biết chuyện Hai Bà Trưng, hai chị em Trưng Trắc và Trưng Nhị cưỡi voi đứng lên bảo vệ đất nước từ rất lâu rồi | C |
 | 80 | ⏳ | Ảnh Ai Treo Trên Tường Lớp Mình? | Văn hóa & quê hương | Vani hỏi tại sao Tôm trả lời | Biết Bác Hồ là vị lãnh tụ kính yêu của dân tộc, rất yêu thiếu nhi và dạy các cháu yêu Tổ quốc, yêu đồng bào, học tập tốt | C |
 | 81 | ⏳ | Thử Thách Ôn Tập: Ba Bạn Trên Trời | Trái Đất & thời tiết | Leo thang thử thách ba vòng | Thử thách ôn tập: Mặt Trời cho ánh sáng, Mặt Trăng sáng nhờ Mặt Trời, Trái Đất xoay tạo ra ngày và đêm | C |
+| 82 | ⏳ | Đất Dưới Chân Cũng Biết Rung? | Trái Đất & thời tiết | Vani hỏi tại sao Tôm trả lời | Biết vỏ Trái Đất gồm nhiều mảng lớn, khi các mảng xô vào nhau thì đất rung lên gọi là động đất | C |
+| 83 | ⏳ | Quả Địa Cầu Màu Xanh Là Gì? | Trái Đất & thời tiết | Hộp quà bí mật | Biết màu xanh dương trên quả địa cầu là biển và đại dương, nước nhiều hơn đất liền | B |
+| 84 | ⏳ | Kim Nhỏ Chỉ Hướng Nào? | Khoa học vui | Thám tử tìm manh mối | Biết kim la bàn luôn chỉ về hướng bắc vì Trái Đất giống một nam châm khổng lồ | C |
+| 85 | ⏳ | Muối Đi Đâu Mất Rồi? | Khoa học vui | Thí nghiệm dự đoán | Biết muối tan trong nước nên không còn thấy hạt muối nhưng vẫn ở trong nước, còn cát thì không tan | C |
+| 86 | ⏳ | Nơi Nào Khát Nước Nhất? | Trái Đất & thời tiết | Bản tin phóng viên | Biết sa mạc nắng nóng, rất ít mưa; xương rồng trữ nước trong thân, lạc đà có bướu chứa mỡ để đi xa | C |
+| 87 | ⏳ | Chim Nào Cũng Biết Bay? | Động vật | Đố vui ba vòng | Biết chim có lông vũ, có mỏ, đẻ trứng; phần lớn chim biết bay nhưng chim cánh cụt không bay được mà bơi giỏi | B |
+| 88 | ⏳ | Gấu Ngủ Một Giấc Dài? | Động vật | Kể chuyện đêm | Biết vì sao một số con vật như gấu, ếch, nhím ngủ dài trong mùa lạnh: vì khó tìm thức ăn | B |
+| 89 | ⏳ | Bóng Bay Hút Giấy Vụn! | Khoa học vui | Hai bé tranh luận rồi cùng thử | Biết bóng bay cọ vào len sẽ mang điện tĩnh và hút được những mảnh giấy vụn nhẹ | C |
+| 90 | ⏳ | Cuộn Len To Hay Sỏi Nhỏ Nặng? | Khoa học vui | Tranh luận Tôm sai Vani sửa | Biết vật to chưa chắc đã nặng, muốn biết nặng nhẹ phải dùng cân | B |
+| 91 | ⏳ | Thử Thách Ôn Tập: Phép Màu Khoa Học | Khoa học vui | Leo thang thử thách ba vòng | Thử thách ôn tập: kim la bàn chỉ hướng bắc, muối tan trong nước, bóng bay cọ len hút giấy vụn | C |
+| 92 | ⏳ | Rùa Vàng Đòi Gươm Ở Hồ Nào? | Văn hóa & quê hương | Kể chuyện cổ tích ngắn | Biết Hồ Gươm (Hoàn Kiếm) nằm giữa thủ đô Hà Nội, gắn với truyền thuyết vua Lê Lợi trả gươm cho rùa vàng | C |
+| 93 | ⏳ | Đi Thuyền Trên Sông Hương | Văn hóa & quê hương | Chuyến đi nhập vai | Biết Huế ở miền Trung, có sông Hương, Kinh thành nơi các vua nhà Nguyễn từng ở, nón lá và bún bò Huế | C |
+| 94 | ⏳ | Quan Họ Hát Đối Có Vần | Văn hóa & quê hương | Câu chuyện có vần | Biết quan họ là dân ca Bắc Ninh, hai bên hát đối đáp với nhau, mặc áo tứ thân, là di sản văn hóa của thế giới | C |
+| 95 | ⏳ | Tiếng Cồng Chiêng Gọi Ai Thế? | Văn hóa & quê hương | Gọi điện thoại | Biết cồng chiêng là nhạc cụ bằng đồng của các dân tộc Tây Nguyên, vang lên trong lễ hội, là di sản của thế giới | C |
+| 96 | ⏳ | Bản Làng Nào Áo Nhiều Màu? | Văn hóa & quê hương | Hộp quà bí mật | Biết nước Việt Nam có năm mươi bốn dân tộc anh em, mỗi dân tộc có trang phục và hoa văn thổ cẩm riêng | B |
+| 97 | ⏳ | Bánh Tét Hay Bánh Chưng? | Văn hóa & quê hương | Tranh luận Tôm sai Vani sửa | Phân biệt bánh chưng hình vuông gói lá dong (miền Bắc hay gói) và bánh tét hình trụ dài gói lá chuối (miền Nam hay gói) | B |
+| 98 | ⏳ | Ba Nước Bạn Ở Gần Nhà Mình | Văn hóa & quê hương | Hành trình bốn bước | Biết các nước láng giềng của Việt Nam: phía đông là biển Đông, phía tây có Lào và Campuchia, phía bắc có Trung Quốc | C |
+| 99 | ⏳ | Cánh Bướm Vẽ Thiếu Một Nửa! | Màu sắc & hình | Tôm làm sai Vani sửa | Biết hai cánh bướm giống hệt nhau, gập đôi thì khớp với nhau, hình như vậy gọi là đối xứng | B |
+| 100 | ⏳ | Sơn Tinh Thủy Tinh Đánh Nhau Vì Ai? | Văn hóa & quê hương | Kể chuyện từng bước | Biết truyện Sơn Tinh Thủy Tinh thời Vua Hùng: Sơn Tinh là thần núi, Thủy Tinh là thần nước, truyện kể về nước lũ dâng | C |
+| 101 | ⏳ | Thử Thách Ôn Tập: Ba Nơi Đẹp Quê Mình | Văn hóa & quê hương | Đố vui ba vòng | Thử thách ôn tập: Hồ Gươm ở Hà Nội, sông Hương ở Huế, biển Cửa Tùng ở Quảng Trị | C |
 
 ## BÉ HỌC KỸ NĂNG (`ky`): 119 bài, đã đăng 7, còn 112
 
