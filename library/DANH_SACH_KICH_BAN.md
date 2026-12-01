@@ -1,17 +1,17 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 382 bài, đã đăng 13, còn 369.**
+**Tổng: 422 bài, đã đăng 16, còn 406.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 90 bài, đã đăng 3, còn 87
+## BÉ TẬP ĐẾM (`dem`): 110 bài, đã đăng 4, còn 106
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
 | 1 | ✅ | Vịt Con Đi Đâu Rồi? |  |  | Nhận biết số 1 và số 2, đếm một và hai | A |
 | 2 | ✅ | Ba Chú Gà Con Chạy Đua |  |  | Nhận biết số 3, đếm 1-2-3 | A |
 | 3 | ✅ | Bánh Quy Của Ai Nhiều Hơn? |  |  | Đếm 1-3 và hiểu số cuối cùng là tổng số | A |
-| 4 | ⏳ | Bốn Cái Chân Của Chú Chó |  |  | Nhận biết số 4, đếm đến bốn | A |
+| 4 | ✅ | Bốn Cái Chân Của Chú Chó |  |  | Nhận biết số 4, đếm đến bốn | A |
 | 5 | ⏳ | Bàn Tay Có Năm Ngón |  |  | Nhận biết số 5, đếm bằng ngón tay | A |
 | 6 | ⏳ | Đồ Chơi Chạy Mất Rồi |  |  | Đếm đến năm bằng đồ chơi, mỗi món đếm một lần | A |
 | 7 | ⏳ | Hồ Cá Trống Không |  |  | Nhận biết số 0 là không còn gì | A |
@@ -98,12 +98,32 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 88 | ⏳ | Bốn Bước Của Hộp Bi Xanh |  |  | Bài toán hai bước: có năm viên bi, được thêm ba, cho bạn hai, còn sáu | C |
 | 89 | ⏳ | Rùa Leo Núi, Ba Bước Mỗi Ngày |  |  | Quy luật dãy số cộng thêm ba: ba, sáu, chín, mười hai | C |
 | 90 | ⏳ | Thi Đố Vui Bốn Vòng, Ai Đứng Cuối? |  |  | Ôn tập cấp ba và trò chơi logic: nhóm đều, chia đều, một nửa, thứ tự trong hàng | C |
+| 91 | ⏳ | Thám Tử Đếm Bút Chì Trong Hộp |  | Thám tử tìm manh mối | Đọc số hai chữ số: bảy chục và hai đơn vị là bảy mươi hai | C |
+| 92 | ⏳ | Vòng Đấu Số Lớn: Bốn Mươi Bảy Hay Năm Mươi Hai? |  | Đố vui ba vòng | So sánh hai số hai chữ số: so chục trước, cùng chục thì so đơn vị | C |
+| 93 | ⏳ | Tên Lửa Chờ Đếm Ngược Từ Một Trăm |  | Chuyến đi nhập vai | Đếm ngược theo chục từ một trăm về không | C |
+| 94 | ⏳ | Nhà Hàng Trái Cây Gọi Ba Chục Cam |  | Nhà hàng gọi món | Cộng các số chục tròn: ba mươi cộng hai mươi bằng năm mươi | C |
+| 95 | ⏳ | Bản Tin Chợ: Bán Đi Ba Chục Quả Dưa |  | Bản tin phóng viên | Trừ các số chục tròn: tám mươi trừ ba mươi bằng năm mươi | C |
+| 96 | ⏳ | Ba Bậc Thang Số Lớn Đến Một Trăm |  | Đố vui ba vòng | Ôn số đến một trăm qua ba vòng: đọc số, so sánh, cộng chục tròn | C |
+| 97 | ⏳ | Hộp Quà Thần Kỳ Gấp Đôi Mọi Thứ |  | Hộp quà bí mật | Gấp đôi một số bằng cách cộng số đó với chính nó: ba gấp đôi là sáu | C |
+| 98 | ⏳ | Năm Đôi Giày Mà Tôm Đếm Ra Chín Chiếc |  | Tranh luận Tôm sai Vani sửa | Đếm theo đôi: năm đôi giày là mười chiếc, đếm cách hai | B |
+| 99 | ⏳ | Đố Vui Xe Ba Bánh Có Mấy Bánh? |  | Đố vui ba vòng | Nhóm ba: bốn xe ba bánh, mỗi xe ba bánh, tất cả mười hai bánh | C |
+| 100 | ⏳ | Chín Mươi Chín Viên Bi Và Một Viên Cuối |  | Kể chuyện từng bước | Số liền sau của chín mươi chín là một trăm, mười chục là một trăm | C |
+| 101 | ⏳ | Bảy Viên Kẹo, Hai Bạn, Dư Một Viên |  | Tranh luận Tôm sai Vani sửa | Chia đều có dư: bảy viên kẹo chia hai bạn, mỗi bạn ba viên, dư một viên | C |
+| 102 | ⏳ | Một Cái Bánh Chia Ba, Ai Cũng Bằng Nhau |  | Câu chuyện có vần | Một phần ba: chia một vật thành ba phần bằng nhau, lấy một phần | C |
+| 103 | ⏳ | Bác Bán Hàng Hết Tiền Lẻ |  | Nhà hàng gọi món | Đổi tiền: một tờ năm nghìn đồng đổi được năm tờ một nghìn đồng | C |
+| 104 | ⏳ | Vani Đủ Tiền Mua Bút Và Vở Không? |  | Máy móc trục trặc cần sửa | Cộng giá tiền hai món rồi so với số tiền có: sáu cộng năm bằng mười một, lớn hơn mười | C |
+| 105 | ⏳ | Cây Bút Chì Dài Bao Nhiêu Xăng-ti-mét? |  | Thám tử tìm manh mối | Đo độ dài bằng thước kẻ: đặt số không ở đầu, đọc số ở đầu kia | C |
+| 106 | ⏳ | Mẹ Hẹn Ba Giờ Rưỡi Đi Công Viên |  | Thư từ điện thoại | Đọc giờ rưỡi: kim ngắn giữa ba và bốn, kim dài chỉ sáu, là ba giờ rưỡi | C |
+| 107 | ⏳ | Hai Tuần Nữa Ông Bà Mới Về Quê |  | Vani hỏi tại sao Tôm trả lời | Hai tuần là mười bốn ngày: bảy cộng bảy | C |
+| 108 | ⏳ | Mười Hai Bạn Đến, Năm Bạn Nữa, Bảy Bạn Về |  | Bản tin phóng viên | Bài toán hai bước: mười hai bạn, thêm năm bạn, bảy bạn ra về, còn mười bạn | C |
+| 109 | ⏳ | Ếch Nhảy Lùi Từ Hai Mươi, Mỗi Lần Hai Bước |  | Trò chơi nhập vai | Dãy số giảm hai: hai mươi, mười tám, mười sáu, mười bốn | C |
+| 110 | ⏳ | Ổ Khóa Số Bí Mật Hỏi Ba Câu Đố |  | Thám tử tìm manh mối | Suy luận tìm số bí mật: lớn hơn bảy, nhỏ hơn mười, là số chẵn thì là tám | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 92 bài, đã đăng 0, còn 92
+## BÉ HỌC CHỮ CÁI (`chu`): 112 bài, đã đăng 1, còn 111
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
-| 1 | ⏳ | Chữ Gì Trốn Mất Trong Chiếc Áo? |  |  | Nhận biết chữ a, âm a, từ có chữ a | A |
+| 1 | ✅ | Chữ Gì Trốn Mất Trong Chiếc Áo? |  |  | Nhận biết chữ a, âm a, từ có chữ a | A |
 | 2 | ⏳ | Tôm Nhầm Chữ A Với Chữ O |  |  | Phân biệt chữ a và chữ o, nhận biết chữ o | A |
 | 3 | ⏳ | Chữ Ô Đội Mũ Đi Chơi Ô Tô |  |  | Nhận biết chữ ô (o đội mũ), âm ô | A |
 | 4 | ⏳ | Chữ Ơ Và Quả Ớt Cay Xè |  |  | Nhận biết chữ ơ (o có râu), âm ơ | A |
@@ -195,6 +215,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 90 | ⏳ | Mẹ Dặn Đi Chợ Mà Tôm Quên Mất |  | Nhiệm vụ nhớ lời dặn | Đọc câu bốn chữ "Mẹ mua quả cam" từng chữ một | C |
 | 91 | ⏳ | Cô Giáo Tôm Dạy Đọc Câu Năm Chữ |  | Nhập vai cô giáo | Đọc câu năm chữ "Bà có giỏ cá to" từng chữ một | C |
 | 92 | ⏳ | Che Mưa Hay Tre Mưa? Tôm Nghe Nhầm |  | Thám tử tìm manh mối | Phân biệt phụ âm ch (chờ) và tr (trờ) qua che và tre | C |
+| 93 | ⏳ | Tôm Xách Sách Hay Sách Xách? Nhầm Rồi |  | Tôm làm sai Vani sửa | Phân biệt phụ âm s (sờ) và x (xờ) qua sách và xách | C |
+| 94 | ⏳ | Thẻ Chữ Rơi Lộn Xộn, Xếp Lại Thành Câu |  | Ngược đời cố tình sai | Đọc câu sáu chữ "Bé Lan hái hoa cho mẹ" bằng cách xếp thẻ chữ đúng thứ tự | C |
+| 95 | ⏳ | Bản Tin Nóng: Con Dế Hay Cái Rế? |  | Bản tin phóng viên | Phân biệt phụ âm d (dờ) và r (rờ) qua dế và rế | C |
+| 96 | ⏳ | Hai Hộp Quà: Hộp Nào To, Hộp Nào Nhỏ? |  | Hộp quà bí mật | Hiểu và đọc hai từ trái nghĩa to và nhỏ | B |
+| 97 | ⏳ | Ăn No Rồi Sao Anh Nói Lo? |  | Nhà hàng gọi món | Phân biệt phụ âm n (nờ) và l (lờ) qua no và lo | C |
+| 98 | ⏳ | Nhà Bà Có Gà, Gà Đẻ Trứng |  | Kể chuyện từng bước | Đọc đoạn hai câu "Bà có gà. Gà đẻ trứng." từng chữ, dừng ở dấu chấm | C |
+| 99 | ⏳ | Bình Nước Bị Dán Sai Nhãn Nóng Lạnh |  | Máy móc trục trặc | Hiểu và đọc hai từ trái nghĩa nóng và lạnh | B |
+| 100 | ⏳ | Tại Sao Nghe Lại Viết Là Ngh? |  | Vani hỏi tại sao | Nhớ ngh đi với e, ê, i (nghe, nghé, nghỉ), ng đi với a, o, ô, u | C |
+| 101 | ⏳ | Anh Tôm Đọc Một Hơi, Không Nghỉ! |  | Tôm làm sai Vani sửa | Biết cuối câu có dấu chấm, đọc đến dấu chấm thì dừng; chữ đầu câu viết hoa | C |
+| 102 | ⏳ | Thử Thách Ba Vòng: Sách, Dế, No |  | Thách đố leo thang ba vòng | Ôn ba cặp chữ dễ nhầm s–x, d–r, n–l qua sách, dế, no | C |
+| 103 | ⏳ | Ba, Bố, Cha Có Giống Nhau Không? |  | Điện thoại, thư từ | Hiểu ba, bố, cha là các từ cùng nghĩa (cách gọi người cha) và đọc ba từ | C |
+| 104 | ⏳ | Gà Viết G, Sao Ghế Viết Gh? |  | Hành trình bốn bước | Nhớ g đi với a, o, ô, u (gà, gỗ) và gh đi với e, ê, i (ghế) | C |
+| 105 | ⏳ | Phỏng Vấn Em Vani: Vì Sao Em Vui? |  | Phỏng vấn tại chỗ | Biết đặt một câu hoàn chỉnh có từ vui (ai vui, vì sao vui) | C |
+| 106 | ⏳ | Hai Câu Thơ Tặng Chú Chim Sáng Nay |  | Câu chuyện có vần | Đọc theo hai câu thơ và nhận ra xanh, nhanh cùng vần anh | C |
+| 107 | ⏳ | Dừa Cao Chạm Trời, Cây Con Thì Sao? |  | Tranh luận rồi cùng thử | Hiểu và đọc hai từ trái nghĩa cao và thấp | B |
+| 108 | ⏳ | Thám Tử Sửa Nhãn: Céo Hay Kéo? |  | Thám tử tìm manh mối | Nhớ k đi với e, ê, i (kéo, kẹo) và c đi với a, o, u | C |
+| 109 | ⏳ | Chuyện Nhỏ Của Mèo Con Đói Bụng |  | Kể chuyện cổ tích ngắn | Đọc truyện ngắn ba câu "Mèo con đói. Mèo tìm cá. Mèo ăn no." | C |
+| 110 | ⏳ | Thẻ Bí Mật: Bé Na Ở Đâu, Làm Gì? |  | Thám tử tìm manh mối | Đọc hiểu đoạn hai câu "Bé Na ở vườn. Bé Na tưới hoa." và trả lời ai, ở đâu, làm gì | C |
+| 111 | ⏳ | Thư Của Bà Có Dấu Gì Lạ Thế? |  | Điện thoại, thư từ | Nhận biết dấu chấm hỏi ở cuối câu hỏi và đọc lên giọng hỏi | C |
+| 112 | ⏳ | Đố Vui Ba Vòng: Nghe, Ghế, Kéo |  | Đố vui ba vòng | Ôn ba luật viết ngh, gh, k qua nghe, ghế, kéo | C |
 
 ## BÉ KHÁM PHÁ (`kham`): 81 bài, đã đăng 4, còn 77
 
@@ -282,7 +322,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 80 | ⏳ | Ảnh Ai Treo Trên Tường Lớp Mình? | Văn hóa & quê hương | Vani hỏi tại sao Tôm trả lời | Biết Bác Hồ là vị lãnh tụ kính yêu của dân tộc, rất yêu thiếu nhi và dạy các cháu yêu Tổ quốc, yêu đồng bào, học tập tốt | C |
 | 81 | ⏳ | Thử Thách Ôn Tập: Ba Bạn Trên Trời | Trái Đất & thời tiết | Leo thang thử thách ba vòng | Thử thách ôn tập: Mặt Trời cho ánh sáng, Mặt Trăng sáng nhờ Mặt Trời, Trái Đất xoay tạo ra ngày và đêm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 119 bài, đã đăng 6, còn 113
+## BÉ HỌC KỸ NĂNG (`ky`): 119 bài, đã đăng 7, còn 112
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -292,7 +332,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 4 | ✅ | Nhà Vệ Sinh Không Đáng Sợ | Tự phục vụ |  | Biết báo khi buồn đi vệ sinh, tự giữ vệ sinh | A |
 | 5 | ✅ | Tên Đầy Đủ Của Con Là Gì? | An toàn bản thân |  | Biết họ tên đầy đủ của bé và tên bố mẹ | B |
 | 6 | ✅ | Bàn Tay Tôm Lem Nhem | Tự phục vụ |  | Rửa tay bằng xà phòng trước khi ăn | A |
-| 7 | ⏳ | Một Chiếc Khăn, Một Chiếc Bàn Sạch | Việc nhà & trách nhiệm |  | Biết giúp việc nhà nhỏ: lau bàn, gấp khăn | B |
+| 7 | ✅ | Một Chiếc Khăn, Một Chiếc Bàn Sạch | Việc nhà & trách nhiệm |  | Biết giúp việc nhà nhỏ: lau bàn, gấp khăn | B |
 | 8 | ⏳ | Đồng Hồ Báo Giờ Đi Ngủ | Sức khỏe & nếp sống |  | Ngủ đúng giờ để cơ thể khỏe, buổi tối thư giãn | A |
 | 9 | ⏳ | Con Cần Giúp, Mẹ Ơi! | Giao tiếp & lễ phép |  | Biết nói con cần giúp khi gặp khó khăn | B |
 | 10 | ⏳ | Cục Giận Bốc Khói | Cảm xúc |  | Nhận biết cơn giận, hít thở sâu để bình tĩnh | B |
