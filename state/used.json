@@ -1,5 +1,5 @@
 {
- "n": 31,
+ "n": 32,
  "episodes": [
   {
    "code": "TV001",
@@ -396,12 +396,26 @@
    "topic": "BÉ TẬP ĐẾM — Bàn Tay Có Năm Ngón",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-01"
+  },
+  {
+   "code": "TV032",
+   "series": "chu",
+   "opening": "Em ơi, ong có chữ a đúng không?",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🐝",
+    "🐄"
+   ],
+   "title": "Tôm Nhầm Chữ A Với Chữ O",
+   "topic": "BÉ HỌC CHỮ CÁI — Tôm Nhầm Chữ A Với Chữ O",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-02"
   }
  ],
  "series": {
   "kham": 4,
   "ky": 7,
   "dem": 5,
-  "chu": 1
+  "chu": 2
  }
 }
