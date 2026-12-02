@@ -1,5 +1,5 @@
 {
- "n": 32,
+ "n": 33,
  "episodes": [
   {
    "code": "TV001",
@@ -410,11 +410,31 @@
    "topic": "BÉ HỌC CHỮ CÁI — Tôm Nhầm Chữ A Với Chữ O",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-02"
+  },
+  {
+   "code": "TV033",
+   "series": "ky",
+   "opening": "Reng reng! Đồng hồ kêu to quá!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "⏰",
+    "🛁",
+    "🪥",
+    "📖",
+    "💡",
+    "🌙",
+    "😴",
+    "⭐"
+   ],
+   "title": "Đồng Hồ Báo Giờ Đi Ngủ",
+   "topic": "BÉ HỌC KỸ NĂNG — Đồng Hồ Báo Giờ Đi Ngủ",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-02"
   }
  ],
  "series": {
   "kham": 4,
-  "ky": 7,
+  "ky": 8,
   "dem": 5,
   "chu": 2
  }
