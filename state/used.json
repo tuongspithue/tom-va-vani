@@ -1,5 +1,5 @@
 {
- "n": 33,
+ "n": 34,
  "episodes": [
   {
    "code": "TV001",
@@ -430,12 +430,29 @@
    "topic": "BÉ HỌC KỸ NĂNG — Đồng Hồ Báo Giờ Đi Ngủ",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-02"
+  },
+  {
+   "code": "TV034",
+   "series": "dem",
+   "opening": "Ôi chao! Phòng bừa bộn quá!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🧸",
+    "🚗",
+    "🪁",
+    "🎈",
+    "🧩"
+   ],
+   "title": "Đồ Chơi Chạy Mất Rồi",
+   "topic": "BÉ TẬP ĐẾM — Đồ Chơi Chạy Mất Rồi",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-02"
   }
  ],
  "series": {
   "kham": 4,
   "ky": 8,
-  "dem": 5,
+  "dem": 6,
   "chu": 2
  }
 }
