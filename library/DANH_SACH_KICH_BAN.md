@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 522 bài, đã đăng 19, còn 503.**
+**Tổng: 542 bài, đã đăng 19, còn 523.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 130 bài, đã đăng 5, còn 125
@@ -402,7 +402,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 120 | ⏳ | Thành Cổ Quảng Trị Nhớ Ơn Ai? | Văn hóa & quê hương | Kể chuyện từng bước | Biết Thành Cổ Quảng Trị là di tích lịch sử, nơi nhiều chiến sĩ đã hy sinh để bảo vệ đất nước, chúng ta nhớ ơn và giữ gìn hòa bình | C |
 | 121 | ⏳ | Thử Thách Ôn Tập: Ba Phép Màu Vui | Khoa học vui | Leo thang thử thách ba vòng | Thử thách ôn tập: vật tròn lăn nhanh, đẩy và kéo cần dùng sức, sô cô la gặp nóng thì chảy | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 139 bài, đã đăng 8, còn 131
+## BÉ HỌC KỸ NĂNG (`ky`): 159 bài, đã đăng 8, còn 151
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -545,3 +545,23 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 137 | ⏳ | Bạn Nói Không Chơi, Mình Làm Sao? | Bạn bè & xã hội | Ngược đời cố tình sai | Biết tôn trọng khi bạn không muốn chơi hoặc không muốn bị ôm, không ép bạn | C |
 | 138 | ⏳ | Việc Nhà Cuối Tuần Có Vần Có Điệu | Việc nhà & trách nhiệm | Câu chuyện có vần | Biết phối hợp chia việc nhà cuối tuần, mỗi người một việc, không ngại làm | C |
 | 139 | ⏳ | Thử Thách Ba Vòng Bình Tĩnh Và An Toàn | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập kỹ năng bình tĩnh khi buồn, nhờ người lớn khi gặp chuyện và gọi số khẩn cấp | C |
+| 140 | ⏳ | Trời Lạnh Run, Tôm Mặc Áo Mỏng | Tự phục vụ | Tôm làm sai Vani sửa | Nhìn thời tiết để chọn áo phù hợp: lạnh thì mặc ấm | A |
+| 141 | ⏳ | Bàn Học Như Cơn Bão Vừa Qua | Việc nhà & trách nhiệm | Thám tử tìm manh mối | Biết cất bút, sách, vở về đúng chỗ sau khi học xong | A |
+| 142 | ⏳ | Tinh Tinh! Đồng Hồ Gọi Tôm Dậy | Tự chủ & tư duy | Máy móc trục trặc cần sửa | Làm quen đồng hồ báo thức, nghe chuông thì tự dậy, không ngủ nướng | B |
+| 143 | ⏳ | Bữa Cơm Nhà Hàng Của Hai Anh Em | Sức khỏe & nếp sống | Nhà hàng gọi món | Biết bữa ăn cần đủ cơm, đạm, rau và trái cây, không chỉ ăn món thích | B |
+| 144 | ⏳ | Nhà Tắm Ướt, Tôm Trượt Chân | An toàn bản thân | Luyện tập tình huống | Biết sàn ướt rất trơn, đi chậm, lau khô, và gọi người lớn khi cần | A |
+| 145 | ⏳ | Hắt Hơi Nhiều, Có Nên Đeo Khẩu Trang? | Sức khỏe & nếp sống | Bản tin phóng viên | Biết đeo khẩu trang khi bị ho, cảm hoặc ở nơi nhiều bụi, và rửa tay sau đó | B |
+| 146 | ⏳ | Quên Túi Vải, Mẹ Nhận Cả Núi Túi Nilon | Việc nhà & trách nhiệm | Hành trình bốn bước | Biết mang túi vải đi chợ để bớt rác nhựa và bảo vệ môi trường | B |
+| 147 | ⏳ | Quạt Quay Mà Phòng Trống Không | Việc nhà & trách nhiệm | Thám tử tìm manh mối | Biết tắt đèn, quạt, ti vi khi ra khỏi phòng để tiết kiệm điện | B |
+| 148 | ⏳ | Chưa Biết Làm, Chứ Không Phải Không Biết | Cảm xúc | Tranh luận Tôm sai Vani sửa | Không sợ sai, dùng từ "chưa" thay cho "không", cố thử và học dần | C |
+| 149 | ⏳ | Bạn Thân Đi Chơi Với Bạn Khác | Bạn bè & xã hội | Câu chuyện nhập vai | Hiểu bạn thân vẫn có thể chơi với người khác, nói cảm xúc và rủ bạn cùng chơi | C |
+| 150 | ⏳ | Bạn Làm Em Buồn, Em Nói Thế Nào? | Giao tiếp & lễ phép | Tranh luận Tôm sai Vani sửa | Nói cảm xúc bằng câu "Mình buồn khi... vì..." thay vì hét hoặc im lặng | C |
+| 151 | ⏳ | Cổ Vũ Bạn Chạy Về Cuối | Bạn bè & xã hội | Bản tin phóng viên | Biết cổ vũ và động viên bạn, kể cả khi bạn không về nhất | C |
+| 152 | ⏳ | Cô Giảng Mà Con Chưa Hiểu Bài | Giao tiếp & lễ phép | Câu chuyện nhập vai | Dám giơ tay hỏi cô khi chưa hiểu, không ngại và không giả vờ đã hiểu | C |
+| 153 | ⏳ | Chú Hàng Xóm Muốn Ôm, Con Không Thích | An toàn bản thân | Luyện tập tình huống | Biết mình có quyền chọn cách chào như vẫy tay, nói không muốn ôm, và kể với người lớn tin cậy | C |
+| 154 | ⏳ | Tiền Lì Xì Chia Làm Ba Phần | Tự chủ & tư duy | Hộp bí mật | Biết chia tiền thành ba phần: để dành, tiêu dùng và giúp người khác | C |
+| 155 | ⏳ | Hai Mươi Nghìn Mua Được Những Gì? | Tự chủ & tư duy | Nhà hàng gọi món | Biết đếm tiền mình có, chọn món cần mua trước và không mua quá số tiền đang có | C |
+| 156 | ⏳ | Việc Này Làm Mất Bao Lâu? | Tự chủ & tư duy | Thí nghiệm dự đoán | Biết ước lượng thời gian một việc quen thuộc để sắp xếp và không bị muộn | C |
+| 157 | ⏳ | Chờ Một Chút, Có Hai Viên Kẹo | Tự chủ & tư duy | Thí nghiệm dự đoán | Tập kiềm chế, biết chờ đợi một lúc để được phần thưởng lớn hơn | B |
+| 158 | ⏳ | Chuẩn Bị Đi Biển, Tôm Quên Gì Rồi? | Tự chủ & tư duy | Hành trình bốn bước | Biết lập danh sách đồ mang theo và tự kiểm tra từng món trước khi ra khỏi nhà | C |
+| 159 | ⏳ | Thử Thách Ba Vòng Tiền, Giờ Và Giúp Bạn | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập kỹ năng chia tiền, ước lượng thời gian và biết cổ vũ giúp bạn | C |

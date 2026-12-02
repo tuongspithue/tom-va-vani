@@ -1,0 +1,581 @@
+// ky bài 140-159: tự lập, sức khỏe, việc nhà, cảm xúc, bạn bè, tiền, thời gian, ôn tập
+=== ky 140
+title: Trời Lạnh Run, Tôm Mặc Áo Mỏng
+cover: Trời lạnh phải mặc ấm
+goal: Nhìn thời tiết để chọn áo phù hợp: lạnh thì mặc ấm
+tip: Sáng cùng bé nhìn ra cửa sổ, hỏi trời nóng hay lạnh rồi cho bé tự chọn áo
+desc: Tôm mặc áo cộc giữa trời lạnh, Vani giúp anh chọn lại áo ấm.
+age: A
+field: Tự phục vụ
+look: pajama,default|umbrella,flower
+tags: #TựMặcÁo #ThờiTiết #BéHọcKỹNăng
+mau: Tôm làm sai Vani sửa
+# hook|phong_ngu|🥶 👕|||0
+T! Brừ brừ, lạnh quá đi mất!
+V? Sao anh mặc áo cộc vậy?
+# problem|phong_ngu|🌬️ 🥶 👕|||0
+T. Anh thấy áo này đẹp nên mặc.
+V~ Nhưng ngoài trời gió lạnh lắm.
+# explore|phong_ngu|🧥 👕 🧣 🧤||r|0
+V. Trời lạnh thì mặc áo ấm.
+T. Thêm khăn quàng và găng tay nữa.
+# explore|phong_ngu|☀️ 👕 🩳|||0
+T. Còn trời nắng thì mặc áo mỏng.
+V! Nhìn trời rồi mới chọn áo nhé.
+# interact|phong_ngu|🌬️ 🧥 👕 🙋|||5
+T? Trời lạnh, bé chọn áo nào?
+# end|phong_ngu|🧥 👕 😊|||0
+V. Trời lạnh thì mặc áo ấm.
+T! Anh ấm áp rồi, hết run luôn.
+
+=== ky 141
+title: Bàn Học Như Cơn Bão Vừa Qua
+cover: Dọn bàn học gọn gàng
+goal: Biết cất bút, sách, vở về đúng chỗ sau khi học xong
+tip: Làm cho bé một khay bút và một ngăn sách riêng, tập bé cất đồ trước khi đi chơi
+desc: Bàn học của Tôm bừa bộn, không tìm thấy bút. Hai bạn cùng dọn từng thứ.
+age: A
+field: Việc nhà & trách nhiệm
+look: default,default|book,flower
+tags: #DọnBàn #GọnGàng #BéHọcKỹNăng
+mau: Thám tử tìm manh mối
+# hook|lop_hoc|✏️ 📚 📒 🖍️|||0
+T? Cây bút của anh đâu rồi?
+V! Bàn học bừa như bão qua!
+# problem|lop_hoc|📚 📒 ✏️ 🖍️ ❓|||0
+V~ Sách, vở, bút nằm lẫn lộn hết.
+T. Nên anh tìm mãi không thấy.
+# explore|lop_hoc|📚 📒||r|0
+V. Sách và vở xếp gọn vào ngăn.
+T. Anh xếp từng cuốn thật ngay ngắn.
+V. Ngăn sách nhìn đẹp quá.
+# explore|lop_hoc|✏️ 🖍️ 🖇️||r|0
+T. Bút nằm gọn trong hộp bút.
+V! Thấy chưa, bút đây rồi!
+# interact|lop_hoc|📚 ✏️ 🧺 🙋|||5
+V? Học xong, bé cất bút ở đâu?
+# end|lop_hoc|✏️ 📚 😊|||0
+T. Học xong thì cất đồ gọn gàng.
+V! Lần sau tìm là thấy ngay.
+
+=== ky 142
+title: Tinh Tinh! Đồng Hồ Gọi Tôm Dậy
+cover: Tự dậy khi chuông reo
+goal: Làm quen đồng hồ báo thức, nghe chuông thì tự dậy, không ngủ nướng
+tip: Cho bé chọn tiếng chuông, cùng bé đặt giờ dậy và khen khi bé tự ngồi dậy
+desc: Chuông reo mà Tôm còn trùm chăn. Vani chỉ anh cách tự dậy buổi sáng.
+age: B
+field: Tự chủ & tư duy
+look: pajama,pajama|balloon,book
+tags: #TựDậy #ĐồngHồ #BéHọcKỹNăng
+mau: Máy móc trục trặc cần sửa
+# hook|phong_ngu|⏰ 🛏️ 😴|||0
+V! Reng reng! Chuông kêu rồi anh!
+T- Cho anh ngủ thêm một chút nữa.
+# problem|phong_ngu|⏰ 🛏️ 🏫|||0
+V~ Ngủ nướng là muộn học đó.
+T? Nhưng anh còn buồn ngủ lắm.
+# explore|phong_ngu|⏰ 👀 🙆||r|0
+V. Nghe chuông thì mở mắt ra.
+T. Rồi anh vươn vai thật to.
+# explore|phong_ngu|🛏️ 🪥 🌞||r|0
+V! Gấp chăn, đánh răng, chào ngày mới.
+T. Anh tỉnh như sáo luôn rồi.
+# interact|phong_ngu|⏰ 🛏️ 🌞 🙋|||5
+T? Chuông reo, bé làm gì đầu tiên?
+# end|phong_ngu|⏰ 🌞 😊|||0
+V. Chuông reo thì mở mắt, ngồi dậy.
+T! Tự dậy là bé giỏi lắm.
+
+=== ky 143
+title: Bữa Cơm Nhà Hàng Của Hai Anh Em
+cover: Ăn đủ bốn nhóm món
+goal: Biết bữa ăn cần đủ cơm, đạm, rau và trái cây, không chỉ ăn món thích
+tip: Cho bé xếp đĩa của mình có đủ màu: trắng, nâu, xanh và đỏ rồi cùng ăn thử
+desc: Nhà hàng nhí của Tôm và Vani: khách chọn thực đơn đủ cơm, thịt cá, rau và trái cây.
+age: B
+field: Sức khỏe & nếp sống
+look: chef,default|flower,book
+tags: #ĂnĐủChất #SứcKhỏe #BéHọcKỹNăng
+mau: Nhà hàng gọi món
+# hook|bep|🍽️ 🍟 🍟 🍟|||0
+V? Khách chỉ gọi khoai chiên thôi sao?
+T! Đầu bếp Tôm xin tư vấn ngay!
+# problem|bep|🍟 🤒 😩|||0
+T~ Ăn một món mãi thì thiếu chất.
+V. Người dễ mệt và khó lớn.
+# explore|bep|🍚 🍗 🐟||r|0
+V. Cơm cho sức khỏe, thịt cá cho cơ bắp.
+T. Anh bưng ra hai món liền.
+# explore|bep|🥦 🥕 🍊 🍌||r|0
+T! Thêm rau xanh và trái cây ngọt mát.
+V. Bữa ăn đủ màu, bé mau lớn.
+# interact|bep|🍚 🍗 🥦 🍊 🙋|||5
+V? Bé muốn thêm món nào cho đủ?
+# end|bep|🍚 🍗 🥦 🍊 😊|||0
+T. Ăn đủ cơm, đạm, rau, trái cây.
+V! Khỏe mạnh, lớn nhanh nhé bé.
+
+=== ky 144
+title: Nhà Tắm Ướt, Tôm Trượt Chân
+cover: Sàn ướt thì đi chậm
+goal: Biết sàn ướt rất trơn, đi chậm, lau khô, và gọi người lớn khi cần
+tip: Đặt thảm chống trượt trước cửa nhà tắm và dạy bé luôn đi chậm khi chân còn ướt
+desc: Tôm suýt trượt vì sàn ướt. Vani nhắc anh đi chậm và gọi người lớn lau sàn.
+age: A
+field: An toàn bản thân
+look: sport,default|umbrella,flower
+tags: #SànƯớt #AnToàn #BéHọcKỹNăng
+mau: Luyện tập tình huống
+# hook|bep|💦 🦶 😮|||0
+T? Ối! Anh suýt trượt rồi!
+V! Sàn ướt trơn lắm anh ơi!
+# problem|bep|💦 🚿 🦶|||0
+T. Nước chảy ra khắp sàn nhà.
+V~ Chạy nhảy sẽ dễ té đau lắm.
+# explore|bep|🐢 🦶 💦||r|0
+V. Sàn ướt thì đi thật chậm.
+T. Anh bước từng bước nhỏ thôi.
+# explore|bep|👩 🧽 🧹|||0
+T. Gọi mẹ ra lau sàn cho khô.
+V! Sàn khô rồi mình đi thoải mái.
+# interact|bep|💦 🦶 🐢 🙋|||5
+V? Thấy sàn ướt, bé đi thế nào?
+# end|bep|💦 🐢 😊|||0
+T. Sàn ướt thì đi chậm lại.
+V! Rồi nhờ người lớn lau khô nhé.
+
+=== ky 145
+title: Hắt Hơi Nhiều, Có Nên Đeo Khẩu Trang?
+cover: Khi nào đeo khẩu trang?
+goal: Biết đeo khẩu trang khi bị ho, cảm hoặc ở nơi nhiều bụi, và rửa tay sau đó
+tip: Cho bé tự đeo và tháo khẩu trang đúng cách, nhắc rửa tay sau khi tháo
+desc: Bản tin phóng viên Vani hỏi Tôm: khi nào nên đeo khẩu trang để giữ sức khỏe cho mình và bạn.
+age: B
+field: Sức khỏe & nếp sống
+look: doctor,default|magnifier,flower
+tags: #KhẩuTrang #SứcKhỏe #BéHọcKỹNăng
+mau: Bản tin phóng viên
+# hook|phong_khach|📺 🎤 😷|||0
+V? Anh Tôm ơi, ho hắt hơi có sao không?
+T! Khẩu trang sẽ giúp được đó.
+# problem|phong_khach|🤧 😷 🧒|||0
+V? Khi nào mình phải đeo khẩu trang?
+T~ Khi anh bị ho hay sổ mũi.
+# explore|phong_khach|🤧 😷 🧒||r|0
+T. Đeo khẩu trang để không lây bạn.
+V. Vì bạn khỏe sẽ không bị ốm theo.
+# explore|phong_khach|🌫️ 😷 🧼||r|0
+V! Nơi nhiều bụi cũng nên đeo.
+T. Tháo ra xong nhớ rửa tay sạch.
+# interact|phong_khach|🤧 😷 🧼 🙋|||5
+T? Bị ho, bé nên làm gì?
+# end|phong_khach|😷 🧼 😊|||0
+V. Ho thì đeo khẩu trang nhé.
+T! Rồi rửa tay để giữ sạch cho cả nhà.
+
+=== ky 146
+title: Quên Túi Vải, Mẹ Nhận Cả Núi Túi Nilon
+cover: Mang túi vải đi chợ
+goal: Biết mang túi vải đi chợ để bớt rác nhựa và bảo vệ môi trường
+tip: Chuẩn bị một túi vải nhỏ cho bé tự xách khi đi chợ cùng mẹ và khen bé
+desc: Đi chợ mà quên túi vải, rác nhựa thành đống. Hai bạn nghĩ cách đỡ rác cho Trái Đất.
+age: B
+field: Việc nhà & trách nhiệm
+look: default,sport|flag,balloon
+tags: #TúiVải #BảoVệMôiTrường #BéHọcKỹNăng
+mau: Hành trình bốn bước
+# hook|cho_que|🛍️ 🛍️ 🛍️ 🛍️ 🛍️|||0
+V! Mẹ ơi, sao nhiều túi nilon thế này?
+T? Mỗi thứ mua một túi sao?
+# problem|cho_que|🛍️ 🗑️ 🐢 🌊|||0
+T~ Túi nilon vứt đi thành rác nhựa.
+V. Rác nhựa làm hại cá và rùa.
+# explore|cho_que|👜 🥬 🍅 🥕||r|0
+V! Có túi vải thì bỏ rau vào đó.
+T. Một túi vải dùng được nhiều lần.
+# explore|cho_que|👜 🌍 💚||r|0
+T. Mình xách túi vải đi chợ cùng mẹ.
+V. Trái Đất sẽ xanh và sạch hơn.
+# interact|cho_que|👜 🛍️ 🌍 🙋|||5
+V? Đi chợ, bé mang túi gì?
+# end|cho_que|👜 🌍 😊|||0
+T. Đi chợ nhớ mang túi vải.
+V! Ít rác nhựa, Trái Đất vui.
+
+=== ky 147
+title: Quạt Quay Mà Phòng Trống Không
+cover: Ra khỏi phòng thì tắt quạt
+goal: Biết tắt đèn, quạt, ti vi khi ra khỏi phòng để tiết kiệm điện
+tip: Dán hình bóng đèn cạnh công tắc để bé nhớ tắt và cho bé làm người tắt điện của nhà
+desc: Thám tử Vani phát hiện đèn quạt mở mà không ai ở trong phòng. Bé tập tiết kiệm điện.
+age: B
+field: Việc nhà & trách nhiệm
+look: explorer,default|magnifier,flower
+tags: #TiếtKiệmĐiện #TráchNhiệm #BéHọcKỹNăng
+mau: Thám tử tìm manh mối
+# hook|phong_khach|🌀 💡 🚪|||0
+V? Quạt quay mà phòng trống không!
+T! Thám tử Vani vào cuộc ngay!
+# problem|phong_khach|🌀 💡 📺 💸|||0
+T. Đèn, quạt, ti vi đều đang mở.
+V~ Điện chạy hoài mà không ai dùng.
+# explore|phong_khach|🔌 💰 🌍||r|0
+V. Dùng điện nhiều thì tốn tiền nhà.
+T. Và tốn cả năng lượng của Trái Đất.
+# explore|phong_khach|🚪 💡 🌀||r|0
+T! Ra khỏi phòng nhớ tắt đèn quạt.
+V. Bé bấm công tắc, nhẹ như không.
+# interact|phong_khach|💡 🌀 🚪 🙋|||5
+V? Ra khỏi phòng, bé tắt gì?
+# end|phong_khach|💡 🌀 😊|||0
+T. Ra khỏi phòng thì tắt đèn, tắt quạt.
+V! Nhà mình tiết kiệm điện rồi.
+
+=== ky 148
+title: Chưa Biết Làm, Chứ Không Phải Không Biết
+cover: Chưa làm được thì thử
+goal: Không sợ sai, dùng từ "chưa" thay cho "không", cố thử và học dần
+tip: Khi bé nói con không biết làm, hãy cùng bé nói "con chưa biết, con sẽ thử" và khen sự cố gắng
+desc: Tôm sợ sai nên không dám thử buộc dây giày. Vani dạy anh nói từ "chưa" và thử từng chút.
+age: C
+field: Cảm xúc
+look: sport,party|flag,balloon
+tags: #KhôngSợSai #ThửLại #BéHọcKỹNăng
+mau: Tranh luận Tôm sai Vani sửa
+# hook|san_choi|👟 😟 🙅|||0
+T- Anh không làm được đâu, đừng bắt anh.
+V? Anh đã thử lần nào chưa?
+# problem|san_choi|👟 🧵 😟|||0
+T~ Anh sợ buộc sai, các bạn cười anh.
+V. Sợ sai nên anh không dám thử.
+# explore|san_choi|👟 🧵 💪||r|0
+V! Mình nói là chưa làm được thôi.
+T. Chưa thì mình tập cho tới khi được.
+# explore|san_choi|👟 🎀 🏆||r|0
+V. Anh thử một lần, sai thì thử nữa.
+T! Mỗi lần thử, tay anh khéo hơn.
+# interact|san_choi|👟 🎀 💪 🙋|||5
+V? Chưa làm được, bé nói gì nhỉ?
+# end|san_choi|👟 🎀 😊|||0
+T. Con chưa làm được, nhưng con sẽ thử.
+V! Thử mãi rồi sẽ giỏi thôi.
+
+=== ky 149
+title: Bạn Thân Đi Chơi Với Bạn Khác
+cover: Bạn chơi bạn khác, buồn quá
+goal: Hiểu bạn thân vẫn có thể chơi với người khác, nói cảm xúc và rủ bạn cùng chơi
+tip: Hỏi bé khi thấy bạn chơi với người khác bé cảm thấy thế nào và tập bé nói rủ bạn chơi cùng
+desc: Vani buồn vì bạn thân chơi với bạn khác. Tôm giúp em nói ra và mở rộng vòng bạn.
+age: C
+field: Bạn bè & xã hội
+look: default,default|flower,book
+tags: #BạnBè #CảmXúc #BéHọcKỹNăng
+mau: Câu chuyện nhập vai
+# hook|san_choi|🧒 🧒 🧒 😢|||0
+V- Bạn thân chơi với bạn khác rồi.
+T? Em đang thấy thế nào?
+# problem|san_choi|🧒 🧒 💔|||0
+V. Em thấy buồn và hơi ghen tị.
+T~ Ai cũng có lúc buồn như vậy.
+# explore|san_choi|💬 🙋 🧒||r|0
+T. Em có thể nói: cho mình chơi cùng.
+V. Bạn thân vẫn là bạn thân của em.
+# explore|san_choi|🧒 🧒 🧒 🎈||r|0
+V! Rồi ba bạn chơi chung thật vui.
+T. Bạn mới cũng thành bạn của em.
+# interact|san_choi|🧒 🧒 😢 🙋|||5
+T? Bạn chơi với người khác, bé nói gì?
+# end|san_choi|🧒 🧒 🧒 😊|||0
+V. Mình nói: cho mình chơi cùng nhé.
+T! Bạn bè càng đông càng vui.
+
+=== ky 150
+title: Bạn Làm Em Buồn, Em Nói Thế Nào?
+cover: Nói bằng câu: Mình buồn khi
+goal: Nói cảm xúc bằng câu "Mình buồn khi... vì..." thay vì hét hoặc im lặng
+tip: Tập bé dùng câu "Con buồn khi... vì..." ở nhà trước, rồi nhắc bé dùng khi ở lớp
+desc: Bạn lấy mất đồ chơi của Vani. Tôm dạy em nói ra cảm xúc bằng lời thật bình tĩnh.
+age: C
+field: Giao tiếp & lễ phép
+look: sport,default|flag,flower
+tags: #NóiCảmXúc #GiaoTiếp #BéHọcKỹNăng
+mau: Tranh luận Tôm sai Vani sửa
+# hook|lop_hoc|🧸 🧒 😠|||0
+V! Bạn giật gấu bông của em!
+T? Em định hét lên hả?
+# problem|lop_hoc|🧸 🗣️ 😠|||0
+V~ Em giận lắm, em muốn hét to.
+T. Hét lên thì bạn cũng sợ đó.
+# explore|lop_hoc|💬 😢 🧸||r|0
+T. Em nói: mình buồn khi bạn giật gấu.
+V. Vì đó là gấu bông của mình.
+# explore|lop_hoc|🧒 🤝 🧸||r|0
+V! Bạn nghe xong, bạn xin lỗi em.
+T. Hai bạn chơi chung vui vẻ rồi.
+# interact|lop_hoc|🧸 😢 💬 🙋|||5
+T? Bạn làm bé buồn, bé nói gì?
+# end|lop_hoc|💬 🧸 😊|||0
+V. Mình nói: mình buồn khi bạn giật đồ.
+T! Nói bình tĩnh, bạn sẽ hiểu.
+
+=== ky 151
+title: Cổ Vũ Bạn Chạy Về Cuối
+cover: Cổ vũ bạn, dù bạn thua
+goal: Biết cổ vũ và động viên bạn, kể cả khi bạn không về nhất
+tip: Sau trận chơi hãy hỏi bé điều bé khen bạn và tập bé nói câu cổ vũ như: cố lên bạn nhé
+desc: Bản tin thể thao: bạn về cuối nên buồn, Tôm và Vani cổ vũ để bạn vui lại.
+age: C
+field: Bạn bè & xã hội
+look: sport,sport|flag,balloon
+tags: #CổVũ #TinhThầnThểThao #BéHọcKỹNăng
+mau: Bản tin phóng viên
+# hook|san_choi|📺 🎤 🏃 🏁|||0
+V! Bản tin thể thao! Bạn Nam về cuối rồi!
+T? Sao bạn Nam cúi đầu thế?
+# problem|san_choi|🏃 😢 🏁|||0
+V. Bạn buồn vì không được nhất.
+T~ Nếu cả lớp cười thì bạn càng buồn.
+# explore|san_choi|📣 👏 🏃||r|0
+T! Mình vỗ tay và nói: cố lên bạn!
+V. Bạn đã chạy hết quãng đường rồi.
+# explore|san_choi|🏃 🤝 😊||r|0
+V. Mình khen bạn chạy rất cố gắng.
+T. Bạn Nam cười tươi trở lại ngay.
+# interact|san_choi|🏃 🏁 👏 🙋|||5
+T? Bạn về cuối, bé nói gì?
+# end|san_choi|🏃 👏 😊|||0
+V. Bạn về cuối, mình vẫn cổ vũ.
+T! Cố lên bạn, bạn giỏi lắm.
+
+=== ky 152
+title: Cô Giảng Mà Con Chưa Hiểu Bài
+cover: Chưa hiểu thì hỏi lại cô
+goal: Dám giơ tay hỏi cô khi chưa hiểu, không ngại và không giả vờ đã hiểu
+tip: Tập bé nói câu: cô ơi, con chưa hiểu, cô giảng lại giúp con và khen bé khi dám hỏi
+desc: Tôm chưa hiểu bài nhưng sợ hỏi. Vani cùng anh tập giơ tay hỏi cô thật lễ phép.
+age: C
+field: Giao tiếp & lễ phép
+look: default,party|book,flower
+tags: #DámHỏi #HọcTập #BéHọcKỹNăng
+mau: Câu chuyện nhập vai
+# hook|lop_hoc|📖 ❓ 😟|||0
+T- Anh chưa hiểu bài toán này.
+V? Sao anh không hỏi cô?
+# problem|lop_hoc|👩 📖 😟|||0
+T. Anh sợ các bạn bảo anh ngốc.
+V~ Giả vờ hiểu thì anh sẽ sai mãi.
+# explore|lop_hoc|🙋 👩 📖||r|0
+V! Mình giơ tay thật cao và nói.
+T. Cô ơi, con chưa hiểu, cô giảng lại ạ.
+# explore|lop_hoc|👩 📖 💡||r|0
+V. Cô giảng lại thật chậm rãi.
+T! Anh hiểu bài rồi, vui quá.
+# interact|lop_hoc|👩 📖 🙋 ❓|||5
+V? Chưa hiểu bài, bé nói gì với cô?
+# end|lop_hoc|🙋 👩 💡|||0
+T. Chưa hiểu thì giơ tay hỏi cô.
+V! Hỏi là cách để học giỏi.
+
+=== ky 153
+title: Chú Hàng Xóm Muốn Ôm, Con Không Thích
+cover: Con được quyền chọn cách chào
+goal: Biết mình có quyền chọn cách chào như vẫy tay, nói không muốn ôm, và kể với người lớn tin cậy
+tip: Cho bé biết bé có quyền chọn vẫy tay, cúi chào hay bắt tay; nếu bé không thoải mái hãy lắng nghe và tin bé
+desc: Có chú đến chơi muốn ôm mà Vani không thích. Tôm nhắc em nói không muốn và kể với mẹ.
+age: C
+field: An toàn bản thân
+look: default,default|book,flower
+tags: #CơThểCủaEm #CáchChào #BéHọcKỹNăng
+mau: Luyện tập tình huống
+# hook|phong_khach|🏠 👨 🤗 😟|||0
+V~ Chú muốn ôm mà em không thích.
+T? Em cảm thấy thế nào?
+# problem|phong_khach|👨 🤗 😟|||0
+V. Em thấy hơi ngại, không thoải mái.
+T. Cơ thể em là của em, em được chọn.
+# explore|phong_khach|👋 🙇 🤝||r|0
+T! Em có thể vẫy tay chào chú.
+V. Hoặc cúi chào, hoặc bắt tay.
+# explore|phong_khach|🙅 👩 💬||r|0
+V. Em nói: con không muốn ôm ạ.
+T. Rồi kể với mẹ, mẹ sẽ nghe em.
+# interact|phong_khach|👋 🙇 🤝 🙋|||5
+T? Bé không muốn ôm, bé chọn cách nào?
+# end|phong_khach|👋 🙅 👩 😊|||0
+V. Con được chọn cách chào của mình.
+T! Không thích thì nói và kể mẹ.
+
+=== ky 154
+title: Tiền Lì Xì Chia Làm Ba Phần
+cover: Ba phần: để dành, tiêu, cho
+goal: Biết chia tiền thành ba phần: để dành, tiêu dùng và giúp người khác
+tip: Cho bé ba hộp nhỏ ghi để dành, để tiêu, để cho; mỗi lần có tiền bé tự chia vào ba hộp
+desc: Tôm nhận được tiền lì xì và định tiêu hết. Vani mở ba hộp bí mật để chia tiền khôn ngoan.
+age: C
+field: Tự chủ & tư duy
+look: party,default|balloon,flower
+tags: #TiềnLìXì #TiếtKiệm #BéHọcKỹNăng
+mau: Hộp bí mật
+# hook|phong_khach|🧧 💰 🎁|||0
+T! Anh có bao lì xì! Mua hết thôi!
+V? Anh tiêu hết một lần sao?
+# problem|phong_khach|🧧 💰 😢|||0
+V~ Tiêu hết rồi, tiền sẽ không còn.
+T. Anh không còn tiền mua đồ cần.
+# explore|phong_khach|📦 🐷 💰||r|0
+V! Em có ba hộp bí mật đây.
+T. Hộp thứ nhất để dành cho sau này.
+# explore|phong_khach|📦 🛒 ❤️||r|0
+V. Hộp hai để tiêu, hộp ba để cho.
+T! Cho người cần giúp là vui lắm.
+# interact|phong_khach|📦 💰 🐷 🙋|||5
+V? Bé muốn bỏ tiền vào hộp nào trước?
+# end|phong_khach|📦 💰 😊|||0
+T. Chia tiền: để dành, để tiêu, để cho.
+V! Tiền khôn ngoan, bé vui nhiều.
+
+=== ky 155
+title: Hai Mươi Nghìn Mua Được Những Gì?
+cover: Mua sắm có kế hoạch
+goal: Biết đếm tiền mình có, chọn món cần mua trước và không mua quá số tiền đang có
+tip: Cho bé một ít tiền thật khi đi chợ, để bé chọn món cần trong khả năng và trả tiền
+desc: Nhà hàng chợ nhí: Tôm có hai mươi nghìn đồng, Vani giúp anh lập kế hoạch mua đồ vừa đủ.
+age: C
+field: Tự chủ & tư duy
+look: chef,chef|book,flower
+tags: #MuaSắm #KếHoạch #BéHọcKỹNăng
+mau: Nhà hàng gọi món
+# hook|cho_que|💵 🛒 🍎 🍞 🧸|||0
+T? Anh có hai mươi nghìn mua gì đây?
+V! Anh muốn mua cả ba thứ luôn!
+# problem|cho_que|💵 🍎 🍞 🧸 ❌|||0
+V~ Cả ba cộng lại hơn tiền anh có.
+T. Anh phải chọn món cần nhất.
+# explore|cho_que|🍎 🍞 💵||r|0
+V. Anh cần ăn sáng, nên mua bánh mì.
+T. Rồi mua thêm một quả táo.
+# explore|cho_que|🧸 💵 🏠||r|0
+T. Gấu bông muốn mua, để dành sau.
+V! Mình mua đủ cần trước, thích sau.
+# interact|cho_que|💵 🍎 🍞 🧸 🙋|||5
+V? Tiền có ít, bé mua món nào trước?
+# end|cho_que|💵 🍞 🍎 😊|||0
+T. Có bao nhiêu tiền, mua vừa bấy nhiêu.
+V! Mua món cần trước, món thích sau.
+
+=== ky 156
+title: Việc Này Làm Mất Bao Lâu?
+cover: Đoán thời gian làm việc
+goal: Biết ước lượng thời gian một việc quen thuộc để sắp xếp và không bị muộn
+tip: Cùng bé đoán rồi bấm giờ thử các việc quen: đánh răng, mặc áo, dọn đồ chơi và so sánh
+desc: Thí nghiệm dự đoán: Tôm và Vani đoán rồi đo xem đánh răng, dọn đồ chơi mất bao lâu.
+age: C
+field: Tự chủ & tư duy
+look: sport,sport|flag,balloon
+tags: #ThờiGian #ƯớcLượng #BéHọcKỹNăng
+mau: Thí nghiệm dự đoán
+# hook|phong_khach|⏱️ 🪥 🧸|||0
+V? Dọn đồ chơi mất bao lâu nhỉ?
+T! Mình thử đoán rồi đo nhé!
+# problem|phong_khach|⏱️ 🧸 ❓|||0
+T~ Anh đoán mất hai phút thôi.
+V. Em đoán lâu hơn, để thử xem.
+# explore|phong_khach|⏱️ 🪥 🦷||r|0
+V. Đánh răng mất khoảng hai phút.
+T. Hết một đoạn nhạc ngắn là xong.
+# explore|phong_khach|⏱️ 🧸 🧺||r|0
+T! Dọn đồ chơi mất năm phút đó.
+V. Biết thời gian, mình không bị muộn.
+# interact|phong_khach|⏱️ 🪥 🧸 🙋|||5
+V? Việc nào mất ít thời gian hơn?
+# end|phong_khach|⏱️ 🪥 😊|||0
+T. Đánh răng ít phút, dọn đồ nhiều hơn.
+V! Biết giờ làm việc thì không muộn.
+
+=== ky 157
+title: Chờ Một Chút, Có Hai Viên Kẹo
+cover: Biết chờ sẽ được nhiều hơn
+goal: Tập kiềm chế, biết chờ đợi một lúc để được phần thưởng lớn hơn
+tip: Thử cùng bé: chờ năm phút được hai quả thay vì một quả ngay; khen khi bé biết chờ
+desc: Thí nghiệm: một viên kẹo ăn ngay hay chờ để được hai viên. Vani dạy anh cách chờ.
+age: B
+field: Tự chủ & tư duy
+look: default,chef|flower,book
+tags: #BiếtChờ #KiềmChế #BéHọcKỹNăng
+mau: Thí nghiệm dự đoán
+# hook|bep|🍬 ⏳ 😋|||0
+T! Có một viên kẹo, ăn liền nhé!
+V? Anh chờ một chút thì sao?
+# problem|bep|🍬 🍬 ⏳|||0
+V. Nếu chờ, anh sẽ có hai viên.
+T~ Nhưng anh thèm lắm rồi.
+# explore|bep|⏳ 🎵 🙈||r|0
+V. Khi chờ, mình hát một bài.
+T. Hoặc nhìn đi chỗ khác cho đỡ thèm.
+# explore|bep|🍬 🍬 😊||r|0
+T! Chờ xong, anh có hai viên kẹo.
+V. Biết chờ là biết kiên nhẫn đó.
+# interact|bep|🍬 ⏳ 🍬 🙋|||5
+T? Bé chọn một viên ngay hay hai viên sau?
+# end|bep|⏳ 🍬 🍬 😊|||0
+V. Biết chờ thì được phần lớn hơn.
+T! Chờ đợi cũng là một sức mạnh.
+
+=== ky 158
+title: Chuẩn Bị Đi Biển, Tôm Quên Gì Rồi?
+cover: Lập danh sách trước khi đi
+goal: Biết lập danh sách đồ mang theo và tự kiểm tra từng món trước khi ra khỏi nhà
+tip: Cùng bé vẽ hoặc viết danh sách đồ mang theo, để bé tự đánh dấu từng món đã bỏ vào ba lô
+desc: Chuyến đi biển sắp tới, Tôm quên đồ. Vani dạy anh lập danh sách và kiểm tra từng bước.
+age: C
+field: Tự chủ & tư duy
+look: explorer,explorer|flag,umbrella
+tags: #ChuẩnBị #DanhSách #BéHọcKỹNăng
+mau: Hành trình bốn bước
+# hook|bien|🏖️ 🎒 ❓|||0
+V? Mai đi biển, anh chuẩn bị gì chưa?
+T! Anh mang mỗi cái xẻng thôi!
+# problem|bien|🏖️ ☀️ 🥵 🥤|||0
+V~ Nắng to, không có mũ và nước thì sao?
+T. Ôi, anh quên nhiều thứ quá.
+# explore|bien|📝 ✏️ ✅||r|0
+V. Bước một, mình viết danh sách đồ.
+T. Bước hai, mình bỏ từng món vào ba lô.
+# explore|bien|👒 🧴 🥤 🪣||r|0
+T! Mũ, kem chống nắng, nước, xẻng.
+V. Bước ba, bước bốn: đánh dấu từng món.
+# interact|bien|📝 🎒 ✅ 🙋|||5
+V? Trước khi đi, bé làm gì với danh sách?
+# end|bien|📝 🎒 ✅ 😊|||0
+T. Viết danh sách rồi kiểm từng món.
+V! Chuẩn bị kỹ, chuyến đi thật vui.
+
+=== ky 159
+title: Thử Thách Ba Vòng Tiền, Giờ Và Giúp Bạn
+cover: Ôn tiền, thời gian, giúp bạn
+goal: Ôn tập kỹ năng chia tiền, ước lượng thời gian và biết cổ vũ giúp bạn
+tip: Chơi trò ba vòng với bé: chia tiền vào ba hộp, đoán thời gian một việc, nói câu cổ vũ bạn
+desc: Thử thách ba vòng: chia tiền lì xì, đoán thời gian dọn đồ và cổ vũ bạn đang buồn.
+age: C
+field: Tự chủ & tư duy
+look: party,sport|flag,balloon
+tags: #ÔnTập #TiềnVàThờiGian #BéHọcKỹNăng
+mau: Thử thách ba vòng
+# hook|lop_hoc|🏁 🏆 🎯|||0
+V! Thử thách ba vòng bắt đầu rồi!
+T. Ai thắng sẽ nhận cúp vàng!
+# problem|lop_hoc|🧧 💰 📦|||0
+V. Vòng một, anh chia tiền thế nào?
+T. Để dành, để tiêu và để cho.
+# explore|lop_hoc|⏱️ 🧸 🧺|||0
+T? Vòng hai, dọn đồ chơi mất bao lâu?
+V. Em đoán năm phút, rồi bấm giờ.
+# explore|lop_hoc|🏃 👏 😊|||0
+V. Vòng ba, bạn chạy về cuối buồn bã.
+T! Mình vỗ tay và nói: cố lên bạn!
+# interact|lop_hoc|💰 ⏱️ 👏 🙋|||5
+T? Bé thích chọn vòng nào nhất?
+# end|lop_hoc|🏆 💰 ⏱️ 👏|||0
+V. Chia tiền khôn, biết giờ, biết cổ vũ.
+T! Bé thắng cả ba vòng rồi.
