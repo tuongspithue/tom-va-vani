@@ -1,0 +1,541 @@
+// BÉ HỌC CHỮ CÁI, bài 113-132: câu, dấu câu, chính tả, từ, thơ, truyện (cấp 3)
+=== chu 113
+title: Bản Tin Nóng: Ôi, Có Dấu Gì Thế?
+cover: Dấu chấm than
+goal: Nhận biết dấu chấm than cuối câu cảm và đọc lên giọng ngạc nhiên
+tip: Cho bé tìm dấu chấm than trong truyện tranh và đọc to câu đó bằng giọng ngạc nhiên.
+desc: Phóng viên Tôm đọc bản tin có dấu lạ cuối câu. Bé học dấu chấm than.
+age: C
+look: default,party|magnifier,wand
+tags: #DấuChấmThan #BảnTin
+mau: Bản tin phóng viên
+# hook|phong_khach|📺 🐱 🪑|||
+V! Bản tin nóng! Con mèo nhảy lên ghế!
+T? Sao cuối câu có dấu lạ vậy?
+# problem|phong_khach|📺 ❗ 🐱|||
+T~ Phóng viên đọc: Mèo nhảy lên ghế!
+V~ Cuối câu là dấu chấm than đó.
+# explore|phong_khach|❗ 🎤 🐱||r|
+T! Câu ngạc nhiên thì có dấu chấm than.
+V! Mình đọc to và vui lên một chút.
+T. Bé đọc theo: Mèo nhảy lên ghế!
+# answer|phong_khach|🐱 🪑 😲|||
+V. Câu kể bình thường thì có dấu chấm.
+T. Mèo ngồi yên. Chấm ở cuối câu thôi.
+# interact|phong_khach|❗ 🐱||r|5
+V? Câu ngạc nhiên có dấu gì? Bé nói nhé!
+# end|phong_khach|❗ 🎤 🎉|!||
+T! Dấu chấm than! Phóng viên giỏi quá!
+=== chu 114
+title: Tôm Viết Tên Bạn, Sao Vani Chê?
+cover: Viết hoa tên riêng
+goal: Biết viết hoa chữ cái đầu tên người như Tôm, Vani, Na và chữ đầu câu
+tip: Cho bé viết tên mình, chữ đầu viết hoa, các chữ sau viết thường.
+desc: Tôm viết tên các bạn toàn chữ nhỏ. Vani sửa giúp, bé học viết hoa tên riêng.
+age: C
+look: default,default|book,flower
+tags: #ViếtHoa #TênRiêng
+mau: Tôm làm sai Vani sửa
+# hook|lop_hoc|📝 👦 👧|||
+T. Tôm viết tên các bạn lên bảng.
+V? Ơ! Chữ đầu tên viết nhỏ hết rồi!
+# problem|lop_hoc|📝 ❓|||
+V~ Tên người phải viết hoa chữ đầu.
+T~ Viết hoa là viết to và đẹp hả?
+# explore|lop_hoc|📝 👧|Vani|r|
+V! Đúng rồi! Tôm, Vani, Na, đều viết hoa.
+T! Chữ đầu câu cũng viết hoa nữa.
+V. Bé đọc theo: Vani, Vani, Vani!
+# answer|lop_hoc|📝 👦 👧|||
+T. Em sửa rồi: Tôm, Vani, Na.
+V. Chữ đầu viết hoa, trông đẹp quá!
+# interact|lop_hoc|📝 👧||r|5
+V? Tên bạn Na, viết hoa chữ nào? Bé chỉ nhé!
+# end|lop_hoc|📝 👧 🎉|Na||
+T! Chữ nờ viết hoa! Giỏi lắm!
+=== chu 115
+title: Nhà Hàng Chợ Quê: Chuối Hay Truối?
+cover: Phân biệt ch và tr
+goal: Phân biệt viết ch (chợ, chuối, chổi) và tr (trứng, trâu, trống) qua từ quen thuộc
+tip: Cho bé tìm đồ vật trong nhà bắt đầu bằng chờ hoặc trờ rồi viết lên giấy.
+desc: Thực đơn của Tôm viết sai chữ. Khách Vani gọi món, bé phân biệt ch và tr.
+age: C
+look: chef,party|flower,balloon
+tags: #ChTr #ChínhTả
+mau: Nhà hàng gọi món
+# hook|cho_que|🍌 🥚 📋|||
+V? Thực đơn viết truối và chứng à?
+T! Em viết nhầm rồi, khách ơi!
+# problem|cho_que|🍌 🥚 ❓|||
+V~ Chuối bắt đầu bằng chờ hay trờ?
+T~ Trứng thì bắt đầu bằng chữ nào?
+# explore|cho_que|🍌 🥚||r|
+T! Chuối là chờ, viết ch. Chợ cũng ch.
+V! Trứng là trờ, viết tr. Trâu cũng tr.
+T. Bé đọc theo: chuối, trứng!
+# answer|cho_que|🍌 🥚 📋|||
+V. Thực đơn đúng rồi: chuối và trứng.
+T. Em mời khách một đĩa chuối nhé!
+# interact|cho_que|🍌 🥚||r|5
+V? Trứng viết ch hay tr? Bé chọn nhé!
+# end|cho_que|🥚 🍌 🎉|tr||
+T! Là tr! Trứng, trứng, trứng!
+=== chu 116
+title: Thám Tử Hồ Sen: Sóc Hay Xóc?
+cover: Phân biệt s và x
+goal: Phân biệt viết s (sóc, sen, sao) và x (xe, xoài, xôi) qua từ quen thuộc
+tip: Cho bé kể hai món ăn bắt đầu bằng xờ và hai con vật bắt đầu bằng sờ.
+desc: Thám tử nhí đi tìm manh mối để sửa tên chú sóc bị viết sai chữ.
+age: C
+look: explorer,explorer|magnifier,flag
+tags: #SX #ThámTử
+mau: Thám tử tìm manh mối
+# hook|vuon|🐿️ 🪷 🔍|||
+T? Bảng ghi: xóc ăn hạt dẻ à?
+V! Chú sóc bị viết sai tên rồi!
+# problem|vuon|🐿️ ❓|||
+V~ Sóc bắt đầu bằng sờ hay xờ?
+T~ Thám tử phải tìm manh mối nhé.
+# explore|vuon|🐿️ 🪷 🚗||r|
+T! Sóc, sen, sao đều bắt đầu bằng sờ.
+V! Xe, xoài, xôi thì bắt đầu bằng xờ.
+T. Bé đọc theo: sóc, sen, xe, xoài!
+# answer|vuon|🐿️ 🪷|||
+V. Vậy chú sóc viết bằng s mới đúng.
+T. Thám tử đã sửa bảng xong rồi!
+# interact|vuon|🪷 🚗||r|5
+V? Xe viết bằng s hay x? Bé chọn nhé!
+# end|vuon|🚗 🔍 🎉|x||
+T! Là x! Xe, xe, xe! Giỏi lắm!
+=== chu 117
+title: Hộp Quà Kêu Be Be: Dê Hay Rê?
+cover: Phân biệt d, gi, r
+goal: Phân biệt viết d (dê), gi (giày) và r (rổ) qua đồ vật trong hộp quà
+tip: Cho bé nhắm mắt sờ đồ vật rồi đoán tên và nói bắt đầu bằng dờ, di hay rờ.
+desc: Hộp quà kêu be be, trong hộp có gì? Bé tập phân biệt d, gi và r.
+age: C
+look: party,party|wand,balloon
+tags: #DGiR #HộpQuà
+mau: Hộp quà bí mật
+# hook|phong_khach|🎁 🐐|||
+V? Hộp quà kêu be be! Con gì vậy?
+T! Đoán xem trong hộp có gì!
+# problem|phong_khach|🎁 🐐 👟 ❓|||
+T~ Là dê, giày hay rổ nhỉ?
+V~ Ba chữ này mở đầu khác nhau đó.
+# explore|phong_khach|🐐 👟 🧺||r|
+V! Dê bắt đầu bằng dờ, viết d.
+T! Giày bắt đầu bằng gi, đọc là di.
+V! Rổ bắt đầu bằng rờ, viết r.
+# answer|phong_khach|🐐 🎁|||
+T. Be be là tiếng dê kêu mà!
+V. Mở hộp ra, dê bông thật xinh!
+# interact|phong_khach|🐐 👟 🧺||r|5
+V? Rổ viết d, gi hay r? Bé chọn nhé!
+# end|phong_khach|🧺 🎁 🎉|r||
+T! Là r! Rổ, rổ, rổ! Giỏi lắm!
+=== chu 118
+title: Máy Đọc Chữ Nhầm: Nón Hay Lón?
+cover: Phân biệt l và n
+goal: Phân biệt viết l (lá, lúa, lược) và n (nón, nồi, na) qua từ quen thuộc
+tip: Cho bé đọc chậm hai tiếng nón lá và hỏi bé nón bắt đầu bằng lờ hay nờ.
+desc: Chiếc máy đọc chữ đọc nhầm nón thành lón. Bé giúp sửa bằng l và n.
+age: C
+look: default,sport|book,brush
+tags: #LN #MáyĐọcChữ
+mau: Máy móc trục trặc cần sửa
+# hook|lop_hoc|🤖 👒|||
+V? Máy đọc: lón lá đội trên đầu!
+T! Máy bị trục trặc rồi, nói sai!
+# problem|lop_hoc|🤖 👒 ❓|||
+T~ Đội trên đầu là nón lá chứ!
+V~ Nón bắt đầu bằng lờ hay nờ?
+# explore|lop_hoc|👒 🍃||r|
+T! Nón, nồi, na bắt đầu bằng nờ, viết n.
+V! Lá, lúa, lược bắt đầu bằng lờ, viết l.
+T. Bé đọc theo: nón lá, nón lá!
+# answer|lop_hoc|🤖 👒 🍃|||
+V. Máy đọc lại rồi: nón lá đội đầu.
+T. Máy hết hỏng, vui quá đi!
+# interact|lop_hoc|👒 🍃||r|5
+V? Nón viết l hay n? Bé chọn nhé!
+# end|lop_hoc|👒 🤖 🎉|n||
+T! Là n! Nón, nón, nón! Giỏi lắm!
+=== chu 119
+title: Ngược Đời: Mặt Trời Tối Om Giữa Ngày?
+cover: Từ trái nghĩa
+goal: Biết các cặp từ trái nghĩa sáng và tối, vui và buồn
+tip: Cho bé nói ngược lại các từ như nóng, to, cao và khen bé bắt đúng lỗi.
+desc: Tôm cố tình nói ngược, bé bắt lỗi và học cặp từ trái nghĩa sáng tối, vui buồn.
+age: C
+look: pajama,default|book,balloon
+tags: #TráiNghĩa #NgượcĐời
+mau: Ngược đời
+# hook|phong_ngu|🌞 🌙|||
+T! Giữa trưa mặt trời tối om luôn!
+V? Hả? Anh nói gì mà lạ vậy?
+# problem|phong_ngu|🌞 🌙 ❓|||
+V~ Ban ngày thì trời sáng chứ anh!
+T~ Ừ nhỉ, sáng và tối nghĩa ngược nhau.
+# explore|phong_ngu|😄 😢||r|
+V! Vui và buồn cũng là hai từ ngược nghĩa.
+T! Bé vui thì cười, bé buồn thì khóc.
+V. Bé đọc theo: sáng, tối, vui, buồn!
+# answer|phong_ngu|🌞 🌙|||
+T. Giữa trưa trời sáng, ban đêm trời tối.
+V. Anh nói đúng rồi, em khen nhé!
+# interact|phong_ngu|🌞 🌙||r|5
+V? Ngược nghĩa với sáng là gì? Bé trả lời nhé!
+# end|phong_ngu|🌙 🎉|tối||
+T! Là tối! Sáng và tối, ngược nghĩa nhau!
+=== chu 120
+title: Hoa Xinh Hay Hoa Đẹp? Hai Anh Em Cãi
+cover: Từ cùng nghĩa
+goal: Biết các cặp từ cùng nghĩa đẹp và xinh, to và lớn
+tip: Cho bé nói một câu khen bạn bằng hai từ khác nhau như xinh và đẹp.
+desc: Tôm bảo hoa đẹp, Vani bảo hoa xinh. Bé giúp hai anh em hiểu hai từ cùng nghĩa.
+age: C
+look: explorer,party|flower,flower
+tags: #TừCùngNghĩa #XinhĐẹp
+mau: Tranh luận rồi cùng thử
+# hook|vuon|🌺 🌷|||
+T! Hoa này đẹp quá đi!
+V? Không đúng! Hoa này xinh chứ!
+# problem|vuon|🌺 ❓|||
+T~ Đẹp hay xinh, ai nói đúng nhỉ?
+V~ Mình cùng nghĩ xem nào.
+# explore|vuon|🌺 🌷||r|
+V! Đẹp và xinh nghĩa giống nhau đó.
+T! To và lớn cũng giống nhau luôn.
+V. Bé đọc theo: hoa đẹp, hoa xinh!
+# answer|vuon|🌺 🌷 😊|||
+T. Hai anh em đều nói đúng rồi.
+V. Hoa to hay hoa lớn đều được nhé!
+# interact|vuon|🌺 🌷||r|5
+V? Từ nào cùng nghĩa với đẹp? Bé chọn nhé!
+# end|vuon|🌺 🎉|xinh||
+T! Là xinh! Đẹp và xinh, giống nhau!
+=== chu 121
+title: Thủ Thư Nhí Xếp Thẻ Vào Ba Ngăn
+cover: Từ chỉ vật, việc
+goal: Phân loại từ chỉ con vật, đồ vật và hoạt động qua mèo, bút, chạy
+tip: Cho bé kể thêm một con vật, một đồ vật, một việc làm quanh nhà.
+desc: Thủ thư Tôm cần xếp thẻ chữ vào ba ngăn. Bé giúp phân loại con vật, đồ vật, việc làm.
+age: C
+look: default,doctor|book,magnifier
+tags: #PhânLoạiTừ #ThủThư
+mau: Trò chơi nhập vai
+# hook|lop_hoc|📚 🗂️ 🐱|||
+T! Thẻ chữ rơi đầy sàn thư viện!
+V? Thủ thư ơi, xếp vào đâu bây giờ?
+# problem|lop_hoc|🐱 ✏️ 🏃|||
+V~ Có ba ngăn: con vật, đồ vật, việc làm.
+T~ Mèo, bút, chạy, mỗi thẻ vào một ngăn.
+# explore|lop_hoc|🐱 ✏️ 🏃||r|
+T! Mèo là con vật. Bút là đồ vật.
+V! Chạy là việc làm, ta đang chạy mà.
+T. Bé đọc theo: mèo, bút, chạy!
+# answer|lop_hoc|📚 🗂️ 😊|||
+V. Ba thẻ vào ba ngăn gọn gàng.
+T. Thư viện hết lộn xộn rồi!
+# interact|lop_hoc|🐱 ✏️ 🏃||r|5
+V? Chạy là con vật hay việc làm? Bé chọn nhé!
+# end|lop_hoc|🏃 🎉|chạy||
+T! Việc làm! Chạy là việc làm! Giỏi lắm!
+=== chu 122
+title: Thử Thách Đặt Câu: Hoa Đỏ Dài Dần Ra
+cover: Đặt câu dài dần
+goal: Biết mở rộng câu từ hai chữ lên bốn chữ rồi sáu chữ với từ hoa
+tip: Cho bé chọn một từ và thêm dần một từ cho câu dài hơn mỗi lượt.
+desc: Ba vòng đặt câu với từ hoa, câu dài dần ra. Bé nói thêm một từ mỗi vòng.
+age: C
+look: sport,sport|flag,flower
+tags: #ĐặtCâu #ThửThách
+mau: Leo thang thử thách ba vòng
+# hook|san_choi|🌹 🏆|||
+T! Thử thách đặt câu có từ hoa nhé!
+V? Câu phải dài dần mỗi vòng à?
+# problem|san_choi|🌹 ❓|||
+V~ Vòng một: Hoa đỏ.
+T~ Vòng hai: Bé ngắm hoa đỏ.
+# explore|san_choi|🌹 👧|đỏ|r|
+V! Vòng ba: Bé ngắm hoa đỏ trong vườn.
+T! Mỗi vòng thêm một chút là câu dài ra.
+V. Bé đọc theo: Hoa đỏ. Bé ngắm hoa đỏ.
+# answer|san_choi|🌹 🌳 🏆|||
+T. Câu dài đọc chậm và rõ cho dễ nghe.
+V. Hai anh em qua ba vòng rồi!
+# interact|san_choi|🌹 👧||r|5
+V? Bé nói câu có từ hoa nhé!
+# end|san_choi|🌹 🏆 🎉|hoa||
+T! Hoa! Câu của bé hay quá!
+=== chu 123
+title: Thám Tử Hỏi Vì Sao Bé Không Ướt?
+cover: Đọc hiểu: vì sao
+goal: Đọc đoạn ba câu Trời mưa. Bé mang ô. Bé không ướt. và trả lời câu hỏi vì sao
+tip: Sau khi đọc đoạn, hỏi bé vì sao bé không bị ướt để bé tự trả lời.
+desc: Thám tử nhí đọc đoạn ba câu rồi tìm lý do vì sao bé không bị ướt.
+age: C
+look: rain,explorer|umbrella,magnifier
+tags: #ĐọcHiểu #VìSao
+mau: Thám tử tìm manh mối
+# hook|troi_mua|🌧️ 👧 ☂️|||
+V? Mưa to mà bé không ướt, vì sao?
+T! Thám tử đọc đoạn này xem!
+# problem|troi_mua|📝 ❓|||
+T~ Thẻ viết: Trời mưa. Bé mang ô.
+V~ Còn một câu nữa: Bé không ướt.
+# explore|troi_mua|☂️ 🌧️|ô|r|
+T! Trời mưa, nhưng bé mang ô.
+V! Ô che mưa, nên bé không bị ướt.
+T. Bé đọc theo ba câu nhé!
+# answer|troi_mua|☂️ 👧 😊|||
+V. Vì sao không ướt? Vì có ô che.
+T. Thám tử tìm ra lý do rồi!
+# interact|troi_mua|☂️ 🌧️||r|5
+V? Vì sao bé không ướt? Bé trả lời nhé!
+# end|troi_mua|☂️ 🎉|ô||
+T! Vì bé mang ô! Giỏi lắm!
+=== chu 124
+title: Đồng Dao Bốn Câu: Anh, Anh, Anh, Anh
+cover: Thơ vần anh
+goal: Đọc thơ bốn câu và nhận ra các tiếng cuối câu cùng vần anh
+tip: Đọc cho bé nghe bài thơ, dừng ở cuối câu để bé đọc tiếp tiếng có vần anh.
+desc: Bài thơ bốn câu có các tiếng cuối cùng vần. Bé đọc theo và tìm tiếng cùng vần anh.
+age: C
+look: default,default|book,flower
+tags: #ThơCóVần #VầnAnh
+mau: Câu chuyện có vần
+# hook|dong_que|🐦 🐟|||
+T! Chim hót trên cành, cá bơi quanh quanh.
+V? Anh nghe có gì giống nhau không?
+# problem|dong_que|🐦 🌳 🐟|||
+V~ Cành và quanh nghe giống quá nhỉ.
+T~ Em đọc cả bài thơ cho anh nghe.
+# explore|dong_que|🐦 🐟 📖|anh|r|
+V! Chim hót trên cành. Cá bơi quanh quanh.
+T! Bé đọc thơ nhanh. Mẹ cười rất lành.
+V. Cành, quanh, nhanh, lành cùng vần anh!
+# answer|dong_que|🐦 🐟 😊|||
+T. Cuối mỗi câu thơ đều vần anh.
+V. Đọc có vần nghe vui tai ghê!
+# interact|dong_que|🐦 🐟||r|5
+V? Tiếng nào cùng vần với cành? Bé nói nhé!
+# end|dong_que|🐦 🎉|anh||
+T! Quanh, nhanh, lành! Cùng vần anh!
+=== chu 125
+title: Vịt Con Lạc Mẹ Rồi Tìm Thấy Mẹ
+cover: Đọc truyện bốn câu
+goal: Đọc truyện bốn câu và kể lại đúng thứ tự đầu, giữa, cuối
+tip: Cho bé chỉ từng chữ và đọc bốn câu, rồi hỏi bé ai đã chỉ đường cho vịt con.
+desc: Chuyện ngắn bốn câu về vịt con lạc mẹ. Bé đọc theo và trả lời ai chỉ đường.
+age: C
+look: pajama,pajama|book,wand
+tags: #ĐọcTruyện #VịtCon
+mau: Kể chuyện cổ tích ngắn
+# hook|vuon|🐥 😢|||
+T! Kể chuyện nhé: Vịt con lạc mẹ.
+V? Vịt con khóc oà lên vì sao thế?
+# problem|vuon|🐥 😢 ❓|||
+V~ Vịt con không thấy mẹ đâu hết.
+T~ Ai sẽ giúp vịt con đây nhỉ?
+# explore|vuon|🐥 🐟 🦆|vịt|r|
+T! Vịt con lạc mẹ. Vịt con khóc oà.
+V! Cá nhỏ chỉ đường. Vịt tìm thấy mẹ.
+T. Bé đọc theo bốn câu nhé!
+# answer|vuon|🐥 🦆 😊|||
+V. Vịt con gặp mẹ rồi, vui quá!
+T. Chuyện có đầu, có giữa, có cuối.
+# interact|vuon|🐥 🐟 🦆||r|5
+V? Ai chỉ đường cho vịt con? Bé trả lời nhé!
+# end|vuon|🐟 🐥 🎉|cá||
+T! Là cá nhỏ! Cá nhỏ chỉ đường!
+=== chu 126
+title: Mẹ Nhắn Tin Dặn Mua Gì? Dấu Phẩy Đâu?
+cover: Dấu phẩy
+goal: Nhận biết dấu phẩy ngăn các từ trong câu và ngắt nghỉ khi đọc
+tip: Cho bé đọc tin nhắn mua đồ có dấu phẩy, nghỉ một nhịp ở mỗi dấu.
+desc: Tin nhắn của mẹ dặn mua nhiều thứ. Bé học dấu phẩy và ngắt nghỉ khi đọc.
+age: C
+look: rain,default|flag,flower
+tags: #DấuPhẩy #TinNhắn
+mau: Điện thoại, thư từ
+# hook|cho_que|📱 🍊 🍌 🥭|||
+V? Mẹ nhắn tin dặn mua đồ nè!
+T! Tin này có nhiều dấu bé xíu!
+# problem|cho_que|📱 🍊 🍌 🥭|||
+T~ Mẹ viết: Mua cam, chuối, xoài.
+V~ Giữa mỗi từ là dấu phẩy đó.
+# explore|cho_que|🍊 🍌 🥭||r|
+V! Gặp dấu phẩy thì nghỉ một nhịp.
+T! Cam, nghỉ. Chuối, nghỉ. Xoài, hết.
+V. Bé đọc theo: cam, chuối, xoài!
+# answer|cho_que|🍊 🍌 🥭 🧺|||
+T. Mình mua đủ ba thứ cho mẹ rồi.
+V. Nhờ dấu phẩy mà em đọc không vấp.
+# interact|cho_que|🍊 🍌 🥭||r|5
+V? Mua cam, chuối, xoài. Mua mấy thứ? Bé nói nhé!
+# end|cho_que|🍊 🍌 🥭 🎉|||
+T! Ba thứ! Dấu phẩy ngăn các thứ ra!
+=== chu 127
+title: Đầu Bếp Nhí Đọc Công Thức Xáo Trộn
+cover: Sắp câu thành đoạn
+goal: Đọc ba câu Rửa tay. Đập trứng. Rán trứng. và sắp đúng thứ tự thành đoạn
+tip: Cho bé xếp ba tờ giấy ghi từng việc theo đúng thứ tự trước sau.
+desc: Công thức rán trứng bị xáo trộn thứ tự. Bé giúp đầu bếp nhí sắp lại đúng.
+age: C
+look: chef,chef|wand,flag
+tags: #SắpXếpCâu #ĐầuBếpNhí
+mau: Chuyến đi nhập vai
+# hook|bep|🍳 🥚 🧼|||
+V? Ôi! Em rán trứng trước khi rửa tay!
+T! Công thức bị xáo trộn thứ tự rồi!
+# problem|bep|🧼 🥚 🍳|||
+T~ Ba việc: rửa tay, đập trứng, rán trứng.
+V~ Việc nào làm trước, việc nào sau?
+# explore|bep|🧼 🥚 🍳||r|
+V! Đầu tiên: Rửa tay. Sau đó: Đập trứng.
+T! Cuối cùng: Rán trứng. Có thứ tự mới đúng.
+V. Bé đọc theo ba câu nhé!
+# answer|bep|🧼 🥚 🍳 😋|||
+T. Rửa tay xong, ta mới đập trứng.
+V. Trứng rán vàng ươm thơm quá!
+# interact|bep|🧼 🥚 🍳||r|5
+V? Việc nào làm đầu tiên? Bé chọn nhé!
+# end|bep|🧼 🎉|||
+T! Rửa tay trước! Giỏi lắm!
+=== chu 128
+title: Vani Hỏi: Chữ Và Làm Nhiệm Vụ Gì?
+cover: Từ nối và
+goal: Biết từ và nối hai người hoặc hai vật trong câu Tôm và Vani chơi cầu trượt
+tip: Cho bé đặt câu có chữ và nối hai bạn hoặc hai đồ chơi mà bé thích.
+desc: Vani hỏi tại sao câu nào cũng có chữ và. Tôm giải thích và bé đọc theo.
+age: C
+look: sport,sport|balloon,flag
+tags: #TừVà #CâuĐơn
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|san_choi|🛝 👦 👧|||
+V? Tại sao câu nào cũng có chữ và?
+T! Anh sẽ giải thích cho em nghe.
+# problem|san_choi|🛝 👦 👧 ❓|||
+V~ Tôm và Vani chơi cầu trượt.
+T~ Chữ và nằm giữa hai bạn đó.
+# explore|san_choi|👦 👧||r|
+T! Và nối hai người lại với nhau.
+V! Cũng nối được hai đồ vật nữa.
+T. Bé đọc theo: Tôm và Vani!
+# answer|san_choi|🛝 🪁 ⚽|||
+V. Em hiểu rồi! Bóng và diều cũng thế.
+T. Chữ và giúp câu nói tròn đầy.
+# interact|san_choi|👦 👧||r|5
+V? Tôm và Vani. Chữ nào nối hai bạn? Bé nói nhé!
+# end|san_choi|👦 👧 🎉|và||
+T! Là chữ và! Giỏi lắm!
+=== chu 129
+title: Cô Giáo Tôm Đọc, Học Trò Vani Viết
+cover: Nghe đọc, viết câu
+goal: Nghe đọc và viết câu ngắn Ba đi chợ. đúng chữ hoa đầu câu và dấu chấm cuối câu
+tip: Đọc chậm một câu ngắn cho bé viết, nhắc bé viết hoa đầu câu và chấm cuối câu.
+desc: Tôm làm cô giáo đọc chính tả, Vani là học trò chăm chỉ. Bé cùng nghe và viết câu ngắn.
+age: C
+look: doctor,default|book,brush
+tags: #ChínhTả #NgheViết
+mau: Trò chơi nhập vai
+# hook|lop_hoc|📝 ✏️ 📖|||
+V? Ôi! Bút của em viết nhòe hết rồi!
+T! Chép chính tả mà không nghe cô đọc!
+# problem|lop_hoc|📝 ✏️ ❓|||
+T~ Cô đọc chậm: Ba đi chợ.
+V~ Em viết chữ gì trước, chữ gì sau?
+# explore|lop_hoc|📝 ✏️||r|
+T! Chữ đầu câu viết hoa: Ba.
+V! Rồi đi, rồi chợ, cuối câu có dấu chấm.
+T. Bé đọc theo: Ba đi chợ!
+# answer|lop_hoc|📝 😊|||
+V. Em viết xong rồi, chữ đẹp chưa cô?
+T. Đẹp lắm! Viết hoa và có dấu chấm.
+# interact|lop_hoc|📝 ✏️||r|5
+V? Cuối câu Ba đi chợ có dấu gì? Bé nói nhé!
+# end|lop_hoc|📝 🎉|||
+T! Dấu chấm! Học trò giỏi quá!
+=== chu 130
+title: Bản Tin Gió Lộng: Diều Cùng Vần Iêu
+cover: Vần iêu
+goal: Đọc và nhận biết vần iêu qua các tiếng diều, chiều, nhiều
+tip: Cho bé đánh vần chậm: dờ iêu diều huyền diều, rồi tìm thêm tiếng vần iêu.
+desc: Phóng viên Tôm đưa tin chiều nay có nhiều diều bay. Bé tập vần iêu.
+age: C
+look: explorer,default|flag,balloon
+tags: #VầnIêu #ChiếcDiều
+mau: Bản tin phóng viên
+# hook|san_choi|🪁 📺 🎤|||
+T! Bản tin nóng! Diều bay đầy trời!
+V? Sao bản tin có nhiều tiếng giống nhau?
+# problem|san_choi|🪁 🌤️ ❓|||
+V~ Diều, chiều, nhiều nghe giống nhau quá.
+T~ Chúng cùng có vần iêu đó em.
+# explore|san_choi|🪁 🌤️||r|
+T! Dờ iêu diều, huyền diều. Chiều cũng thế.
+V! Nhờ gió, chiều nay có nhiều diều lắm.
+T. Bé đọc theo: diều, chiều, nhiều!
+# answer|san_choi|🪁 🌤️ 😊|||
+V. Ba tiếng cùng vần iêu nghe vui tai.
+T. Phóng viên đưa tin xong rồi!
+# interact|san_choi|🪁 🌤️||r|5
+V? Diều, chiều có cùng vần gì? Bé nói nhé!
+# end|san_choi|🪁 🎤 🎉|iêu||
+T! Vần iêu! Diều, chiều, nhiều!
+=== chu 131
+title: Phỏng Vấn Bác Trâu Hiền Ở Cánh Đồng
+cover: Hiểu bài đọc: trâu
+goal: Đọc đoạn bốn câu về trâu và trả lời câu hỏi trâu giúp bác nông dân làm gì
+tip: Đọc đoạn văn ngắn rồi hỏi bé trâu giúp bác nông dân làm gì, bé trả lời bằng lời.
+desc: Phóng viên Tôm phỏng vấn bác trâu ngoài đồng. Bé đọc đoạn bốn câu và trả lời câu hỏi.
+age: C
+look: default,rain|magnifier,umbrella
+tags: #ĐọcHiểu #BácTrâu
+mau: Phỏng vấn phóng viên
+# hook|dong_que|🐃 🎤 🌾|||
+T! Phóng viên xin hỏi bác trâu nhé!
+V? Bác trâu ơi, bác làm gì ngoài đồng?
+# problem|dong_que|🐃 📝 ❓|||
+V~ Tin nhắn viết bốn câu về bác trâu.
+T~ Mình đọc từng câu để trả lời nhé.
+# explore|dong_que|🐃 🌾 🌱|trâu|r|
+T! Trâu ở trên đồng. Trâu cày ruộng giúp bác nông dân.
+V! Trâu ăn cỏ. Trâu rất hiền.
+T. Bé đọc theo bốn câu nhé!
+# answer|dong_que|🐃 🌱 😊|||
+V. Bác trâu cày ruộng, lúa mới lên xanh.
+T. Bác nông dân rất cảm ơn bác trâu.
+# interact|dong_que|🐃 🌾||r|5
+V? Trâu giúp bác nông dân làm gì? Bé trả lời nhé!
+# end|dong_que|🐃 🌾 🎉|cày||
+T! Trâu cày ruộng! Giỏi lắm!
+=== chu 132
+title: Thử Thách Ba Vòng: Chợ, Sóc, Nón
+cover: Ôn ch, s, n
+goal: Ôn chính tả ch, s, n qua ba từ chợ, sóc, nón
+tip: Chơi đố: đưa một tiếng, hỏi bé viết ch hay tr, s hay x, l hay n.
+desc: Ba vòng đố vui ôn ch, s, n. Bé trả lời cùng Tôm và Vani để nhận huy hiệu.
+age: C
+look: sport,party|flag,wand
+tags: #ThửThách #ÔnChínhTả
+mau: Thử thách ba vòng
+# hook|phong_khach|🏅 🛒 🐿️ 👒|||
+T! Thử thách ba vòng, ôn chính tả!
+V! Ai thắng sẽ nhận huy hiệu nhé!
+# problem|phong_khach|🛒 ❓|||
+V. Vòng một: Chợ, viết ch hay tr?
+T. Vòng hai: Sóc, viết s hay x?
+# explore|phong_khach|👒|nón|r|
+V. Vòng ba: Nón, viết l hay n?
+T! Chợ, sóc, nón! Ba tiếng nè!
+V. Bé đọc theo ba tiếng nhé!
+# answer|phong_khach|🛒 🐿️ 👒|||
+T. Chợ viết ch, sóc viết s.
+V. Nón viết n, vì nờ nón, nón!
+# interact|phong_khach|🛒 🐿️ 👒||r|5
+V? Chợ bắt đầu bằng ch hay tr? Bé chọn nhé!
+# end|phong_khach|🛒 🏅|ch||
+T! Là ch! Hai anh em nhận huy hiệu!

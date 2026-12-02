@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 482 bài, đã đăng 19, còn 463.**
+**Tổng: 502 bài, đã đăng 19, còn 483.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 130 bài, đã đăng 5, còn 125
@@ -139,7 +139,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 129 | ⏳ | Tôm Viết Dấu Cộng Cho Chim Bay Đi |  | Ngược đời cố tình sai để bé bắt lỗi | Chọn đúng phép tính theo lời bài toán: bay đi thì trừ, bay đến thêm thì cộng | C |
 | 130 | ⏳ | Phi Hành Gia Nhí Vượt Ba Cửa Số |  | Trò chơi nhập vai | Ôn tập tổng hợp: cộng chục tròn, trừ trong phạm vi hai mươi, số liền trước | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 112 bài, đã đăng 2, còn 110
+## BÉ HỌC CHỮ CÁI (`chu`): 132 bài, đã đăng 2, còn 130
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -255,6 +255,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 110 | ⏳ | Thẻ Bí Mật: Bé Na Ở Đâu, Làm Gì? |  | Thám tử tìm manh mối | Đọc hiểu đoạn hai câu "Bé Na ở vườn. Bé Na tưới hoa." và trả lời ai, ở đâu, làm gì | C |
 | 111 | ⏳ | Thư Của Bà Có Dấu Gì Lạ Thế? |  | Điện thoại, thư từ | Nhận biết dấu chấm hỏi ở cuối câu hỏi và đọc lên giọng hỏi | C |
 | 112 | ⏳ | Đố Vui Ba Vòng: Nghe, Ghế, Kéo |  | Đố vui ba vòng | Ôn ba luật viết ngh, gh, k qua nghe, ghế, kéo | C |
+| 113 | ⏳ | Bản Tin Nóng: Ôi, Có Dấu Gì Thế? |  | Bản tin phóng viên | Nhận biết dấu chấm than cuối câu cảm và đọc lên giọng ngạc nhiên | C |
+| 114 | ⏳ | Tôm Viết Tên Bạn, Sao Vani Chê? |  | Tôm làm sai Vani sửa | Biết viết hoa chữ cái đầu tên người như Tôm, Vani, Na và chữ đầu câu | C |
+| 115 | ⏳ | Nhà Hàng Chợ Quê: Chuối Hay Truối? |  | Nhà hàng gọi món | Phân biệt viết ch (chợ, chuối, chổi) và tr (trứng, trâu, trống) qua từ quen thuộc | C |
+| 116 | ⏳ | Thám Tử Hồ Sen: Sóc Hay Xóc? |  | Thám tử tìm manh mối | Phân biệt viết s (sóc, sen, sao) và x (xe, xoài, xôi) qua từ quen thuộc | C |
+| 117 | ⏳ | Hộp Quà Kêu Be Be: Dê Hay Rê? |  | Hộp quà bí mật | Phân biệt viết d (dê), gi (giày) và r (rổ) qua đồ vật trong hộp quà | C |
+| 118 | ⏳ | Máy Đọc Chữ Nhầm: Nón Hay Lón? |  | Máy móc trục trặc cần sửa | Phân biệt viết l (lá, lúa, lược) và n (nón, nồi, na) qua từ quen thuộc | C |
+| 119 | ⏳ | Ngược Đời: Mặt Trời Tối Om Giữa Ngày? |  | Ngược đời | Biết các cặp từ trái nghĩa sáng và tối, vui và buồn | C |
+| 120 | ⏳ | Hoa Xinh Hay Hoa Đẹp? Hai Anh Em Cãi |  | Tranh luận rồi cùng thử | Biết các cặp từ cùng nghĩa đẹp và xinh, to và lớn | C |
+| 121 | ⏳ | Thủ Thư Nhí Xếp Thẻ Vào Ba Ngăn |  | Trò chơi nhập vai | Phân loại từ chỉ con vật, đồ vật và hoạt động qua mèo, bút, chạy | C |
+| 122 | ⏳ | Thử Thách Đặt Câu: Hoa Đỏ Dài Dần Ra |  | Leo thang thử thách ba vòng | Biết mở rộng câu từ hai chữ lên bốn chữ rồi sáu chữ với từ hoa | C |
+| 123 | ⏳ | Thám Tử Hỏi Vì Sao Bé Không Ướt? |  | Thám tử tìm manh mối | Đọc đoạn ba câu Trời mưa. Bé mang ô. Bé không ướt. và trả lời câu hỏi vì sao | C |
+| 124 | ⏳ | Đồng Dao Bốn Câu: Anh, Anh, Anh, Anh |  | Câu chuyện có vần | Đọc thơ bốn câu và nhận ra các tiếng cuối câu cùng vần anh | C |
+| 125 | ⏳ | Vịt Con Lạc Mẹ Rồi Tìm Thấy Mẹ |  | Kể chuyện cổ tích ngắn | Đọc truyện bốn câu và kể lại đúng thứ tự đầu, giữa, cuối | C |
+| 126 | ⏳ | Mẹ Nhắn Tin Dặn Mua Gì? Dấu Phẩy Đâu? |  | Điện thoại, thư từ | Nhận biết dấu phẩy ngăn các từ trong câu và ngắt nghỉ khi đọc | C |
+| 127 | ⏳ | Đầu Bếp Nhí Đọc Công Thức Xáo Trộn |  | Chuyến đi nhập vai | Đọc ba câu Rửa tay. Đập trứng. Rán trứng. và sắp đúng thứ tự thành đoạn | C |
+| 128 | ⏳ | Vani Hỏi: Chữ Và Làm Nhiệm Vụ Gì? |  | Vani hỏi tại sao Tôm trả lời | Biết từ và nối hai người hoặc hai vật trong câu Tôm và Vani chơi cầu trượt | C |
+| 129 | ⏳ | Cô Giáo Tôm Đọc, Học Trò Vani Viết |  | Trò chơi nhập vai | Nghe đọc và viết câu ngắn Ba đi chợ. đúng chữ hoa đầu câu và dấu chấm cuối câu | C |
+| 130 | ⏳ | Bản Tin Gió Lộng: Diều Cùng Vần Iêu |  | Bản tin phóng viên | Đọc và nhận biết vần iêu qua các tiếng diều, chiều, nhiều | C |
+| 131 | ⏳ | Phỏng Vấn Bác Trâu Hiền Ở Cánh Đồng |  | Phỏng vấn phóng viên | Đọc đoạn bốn câu về trâu và trả lời câu hỏi trâu giúp bác nông dân làm gì | C |
+| 132 | ⏳ | Thử Thách Ba Vòng: Chợ, Sóc, Nón |  | Thử thách ba vòng | Ôn chính tả ch, s, n qua ba từ chợ, sóc, nón | C |
 
 ## BÉ KHÁM PHÁ (`kham`): 101 bài, đã đăng 4, còn 97
 
