@@ -1,0 +1,581 @@
+// 20 kịch bản BÉ KHÁM PHÁ, bài 102-121, viết ngày 03/12/2026.
+
+=== kham 102
+title: Lớp Áo Vô Hình Của Bé Là Gì?
+cover: Da của bé
+goal: Biết da bao bọc cả cơ thể, giúp cảm nhận nóng, lạnh, mềm, cứng và bảo vệ cơ thể
+tip: Cho bé chạm vào lông mềm, nước mát, cốc ấm và nói cảm giác bé thấy ở tay
+desc: Có một lớp áo vô hình đang mặc trên người bé. Tôm và Vani đi tìm xem đó là gì.
+age: B
+field: Cơ thể
+look: doctor,default|magnifier,flower
+tags: #DaCủaBé #CơThể #KhámPháCơThể
+mau: Thám tử tìm manh mối
+# hook|phong_khach|🧥 🔍 ❓|||0
+V? Có lớp áo vô hình trên người mình!
+T! Thám tử Tôm đi tìm ngay!
+# problem|phong_khach|🧍 🔍 🧥|||0
+T. Áo này bọc từ đầu đến chân.
+V? Nó không có khuy, cũng không có túi.
+# explore|phong_khach|🧶 🧊 ☕|||0
+V. Em chạm lông mềm, thấy mềm mềm.
+T. Anh chạm đá lạnh, thấy tê tê.
+# explore|phong_khach|🖐️ 🌵 🛡️|||0
+T. Chạm cốc nóng, tay rụt lại liền.
+V! Lớp áo này giúp mình biết nóng, lạnh và bảo vệ cơ thể.
+# interact|phong_khach|🖐️ 🧶 🧊|||5
+V? Bé chạm vào tay mình xem, mềm hay cứng?
+# end|phong_khach|🧥 🖐️|||0
+T. Lớp áo vô hình ấy là da.
+V! Da giúp mình cảm nhận mọi thứ.
+
+=== kham 103
+title: Bé Ngủ Rồi, Cơ Thể Làm Gì?
+cover: Bé ngủ, bé lớn
+goal: Biết khi ngủ cơ thể được nghỉ ngơi, bé lớn lên và sáng dậy khỏe hơn
+tip: Cùng bé nhìn ảnh bé lúc nhỏ và nói bé đã lớn thêm nhờ ăn ngon, ngủ đủ
+desc: Vani hỏi vì sao ngủ lại làm bé lớn. Tôm giải thích thật dễ hiểu.
+age: B
+field: Cơ thể
+look: pajama,pajama|book,flower
+tags: #GiấcNgủ #BéLớnLên #KhámPháCơThể
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|phong_ngu|😴 🌙 ❓|||0
+V? Anh ơi, ngủ thì được gì?
+T! Ngủ được nhiều điều hay lắm!
+# problem|phong_ngu|🛏️ 🌙 😴|||0
+V? Bé ngủ say, cơ thể có ngủ không?
+T. Không, có việc vẫn chạy ngầm đấy.
+# explore|phong_ngu|❤️ 🌬️ 😴|||0
+T. Tim vẫn đập, phổi vẫn thở nhẹ nhàng.
+V. Thế là cơ thể vừa nghỉ vừa làm việc.
+# explore|phong_ngu|📏 🌱 ☀️|||0
+T! Ngủ đủ giấc, bé lớn lên từng ngày.
+V. Sáng dậy, em thấy khỏe và vui hơn.
+# interact|phong_ngu|😴 🌙 ☀️|||5
+V? Bé nhớ không, ngủ đủ thì sáng dậy thế nào?
+# end|phong_ngu|☀️ 😊|||0
+T. Ngủ đủ thì sáng dậy khỏe khoắn.
+V! Bé ngủ ngon để lớn thật nhanh.
+
+=== kham 104
+title: Con Vật Nào Đẻ Trứng, Con Nào Đẻ Con?
+cover: Đẻ trứng hay đẻ con
+goal: Biết gà, vịt, cá, rùa đẻ trứng; chó, mèo, bò đẻ con
+tip: Cùng bé xem ảnh gà mái ấp trứng và chó mẹ nuôi con, hỏi bé điểm khác nhau
+desc: Ba vòng đố vui: con nào đẻ trứng, con nào đẻ con? Bé thử đoán cùng hai anh em nhé.
+age: B
+field: Động vật
+look: explorer,explorer|flag,magnifier
+tags: #ĐộngVật #ĐẻTrứng #ĐốVui
+mau: Đố vui ba vòng
+# hook|dong_que|🥚 🐾 ❓|||0
+T? Trứng này của con vật nào nhỉ?
+V! Mình chơi đố vui ba vòng nhé!
+# problem|dong_que|🐔 🦆 🥚|||0
+V. Vòng một: gà mái và vịt đẻ gì?
+T. Gà và vịt đẻ trứng.
+# explore|dong_que|🐟 🐢 🥚|||0
+T. Vòng hai: cá và rùa thì sao?
+V. Cá và rùa cũng đẻ trứng.
+# explore|dong_que|🐶 🐱 🐄|||0
+V! Vòng ba: chó, mèo, bò mẹ thì khác.
+T. Các bạn ấy đẻ con rồi cho bú sữa.
+# interact|dong_que|🐔 🥚 🐶 🐱|||5
+V? Bé chọn xem, con gà đẻ trứng hay đẻ con?
+# end|dong_que|🐔 🥚 🐱|||0
+T. Gà đẻ trứng, mèo đẻ con.
+V! Mỗi con vật có cách riêng.
+
+=== kham 105
+title: Củ Cà Rốt Mọc Ở Đâu Nhỉ?
+cover: Rau củ trong vườn
+goal: Biết cà rốt là củ mọc dưới đất, rau cải ăn lá, cà chua là quả mọc trên cây
+tip: Dẫn bé ra chợ hoặc vườn, chỉ cho bé phần ăn được của từng loại rau
+desc: Đi chợ xem rau củ ở đâu mà ra. Củ ở dưới đất, lá ở trên cao, quả treo trên cành.
+age: B
+field: Thực vật
+look: default,party|flower,flag
+tags: #RauCủ #CàRốt #KhámPháThựcVật
+mau: Đi chợ gọi món
+# hook|cho_que|🥕 🥬 🍅|||0
+V? Cô bán rau hỏi, cà rốt mọc đâu?
+T! Mình đi chợ tìm câu trả lời!
+# problem|cho_que|🥕 🥬 🍅 ❓|||0
+T. Rổ này có cà rốt, cải và cà chua.
+V? Anh nhìn xem chúng mọc ở đâu thế?
+# explore|cho_que|🥕 ⛏️ 🌱|||0
+V. Cà rốt là củ, mọc dưới đất.
+T. Phải nhổ lên mới thấy củ cam.
+# explore|cho_que|🥬 🍅 🌿|||0
+T. Cải ta ăn lá, lá xanh trên mặt đất.
+V! Cà chua là quả, treo trên cành cây.
+# interact|cho_que|🥕 🥬 🍅|||5
+T? Bé chỉ xem, củ nào mọc dưới đất?
+# end|cho_que|🥕 🌱|||0
+V. Cà rốt mọc dưới đất.
+T! Rau củ trong vườn thật thú vị.
+
+=== kham 106
+title: Hình Nào Xếp Tiếp Theo Đây?
+cover: Quy luật xếp hình
+goal: Nhận ra quy luật lặp lại của các hình và đoán hình xếp tiếp theo
+tip: Cùng bé xếp nút áo hoặc hạt đậu theo quy luật hai màu rồi để bé đoán hạt kế tiếp
+desc: Hai bạn thi đoán hình tiếp theo trong dãy xếp. Bé giúp Vani giành chiến thắng nhé!
+age: B
+field: Màu sắc & hình
+look: party,party|balloon,wand
+tags: #QuyLuật #XếpHình #TưDuy
+mau: Thi đấu đố vui
+# hook|lop_hoc|🔴 🔵 🔴 🔵|||0
+T! Thi đấu xếp hình nào, Vani!
+V? Hình nào xếp tiếp theo đây?
+# problem|lop_hoc|🔴 🔵 🔴 🔵 ❓|||0
+V. Đỏ, xanh, đỏ, xanh, rồi gì nữa?
+T. Anh đoán là hình đỏ.
+# explore|lop_hoc|🔴 🔵 🔴 🔵 🔴|||0
+V! Đúng rồi, quy luật là lặp lại.
+T. Màu cứ đổi phiên nhau mãi.
+# explore|lop_hoc|⭐ 🌙 ⭐ 🌙 ❓|||0
+T. Vòng hai: sao, trăng, sao, trăng.
+V. Hình tiếp theo là ngôi sao.
+# interact|lop_hoc|🟩 🟨 🟩 🟨 ❓|||5
+V? Bé đoán xem, xanh, vàng, xanh, vàng, rồi gì?
+# end|lop_hoc|🟩 🟨 🟩|||0
+T. Sau màu vàng là màu xanh.
+V! Tìm ra quy luật là đoán được.
+
+=== kham 107
+title: Bút Chì Nào Dài Hơn Thế?
+cover: Dài hay ngắn
+goal: Biết so sánh dài ngắn phải đặt hai vật thẳng hàng, cùng một đầu
+tip: Cho bé so sánh hai chiếc đũa hoặc hai chiếc bút, nhớ đặt cùng một đầu cho bằng nhau
+desc: Tôm so sánh hai bút chì mà quên xếp thẳng. Vani sửa giúp anh nhé.
+age: B
+field: Màu sắc & hình
+look: default,default|brush,flower
+tags: #DàiNgắn #SoSánh #MàuSắcVàHình
+mau: Tôm làm sai Vani sửa
+# hook|lop_hoc|✏️ 🖍️ ❓|||0
+T! Bút này dài hơn bút kia nè!
+V? Ơ, anh so sánh đúng chưa?
+# problem|lop_hoc|✏️ 🖍️ 📏|||0
+V. Anh để hai bút lệch nhau rồi.
+T? Nhưng bút của anh nhô ra mà.
+# explore|lop_hoc|✏️ 🖍️ 📏|||0
+V. Phải đặt hai bút cùng một đầu.
+T. À, để hai đầu thẳng hàng nhé.
+# explore|lop_hoc|✏️ 🖍️ ✅|||0
+T! Giờ thì thấy rõ rồi.
+V. Bút chì xanh dài hơn bút màu đỏ.
+# interact|lop_hoc|✏️ 🖍️ ❓|||5
+T? Bé nhìn xem, bút nào ngắn hơn?
+# end|lop_hoc|✏️ 📏|||0
+V. So sánh phải xếp cùng một đầu.
+T! Anh nhớ rồi, cảm ơn em.
+
+=== kham 108
+title: Sô Cô La Chảy Trong Túi Rồi!
+cover: Nóng làm chảy
+goal: Biết một số vật như sô cô la, bơ mềm và chảy ra khi nóng, cứng lại khi mát
+tip: Cho bé xem miếng bơ để ngoài nắng và để trong tủ lạnh, rồi so sánh
+desc: Sô cô la để ngoài nắng thì sao? Hai bạn thử đoán rồi cùng xem nhé.
+age: B
+field: Khoa học vui
+look: chef,explorer|magnifier,flag
+tags: #NóngChảy #SôCôLa #ThíNghiệmVui
+mau: Thí nghiệm dự đoán
+# hook|san_choi|🍫 ☀️ 😢|||0
+T! Ôi, sô cô la chảy mất rồi!
+V? Sao nó lại mềm nhũn thế?
+# problem|san_choi|🍫 ☀️ ❓|||0
+V. Em để nó ngoài nắng một lúc.
+T? Vậy nắng làm sô cô la chảy à?
+# explore|san_choi|🍫 ☀️ 💧|||0
+T. Mình đoán nhé: nóng thì chảy.
+V. Em thử, miếng sô cô la mềm ra thật.
+# explore|san_choi|🍫 🧊 ❄️|||0
+V! Cho vào chỗ mát, nó cứng lại liền.
+T. Mát thì cứng, nóng thì chảy.
+# interact|san_choi|🍫 ☀️ 🧊|||5
+V? Bé đoán xem, ở chỗ nóng sô cô la thế nào?
+# end|san_choi|🍫 ☀️|||0
+T. Ở chỗ nóng thì sô cô la chảy.
+V! Giữ chỗ mát nó sẽ cứng.
+
+=== kham 109
+title: Xe Lăn Hay Hộp Trượt Nhanh Hơn?
+cover: Lăn hay trượt
+goal: Biết vật tròn như bóng, bánh xe dễ lăn, vật có mặt phẳng thường trượt chậm hơn
+tip: Cho bé thả quả bóng và cái hộp xuống tấm ván nghiêng, xem vật nào đi nhanh
+desc: Bóng và hộp cùng xuống dốc, ai đến đích trước? Hai bạn tranh luận rồi thử thật.
+age: B
+field: Khoa học vui
+look: sport,sport|flag,balloon
+tags: #LănVàTrượt #ThíNghiệm #KhoaHọcVui
+mau: Hai bé tranh luận rồi cùng thử
+# hook|san_choi|⚽ 📦 ⛰️|||0
+T? Bóng hay hộp xuống dốc nhanh hơn?
+V! Em nghĩ là quả bóng.
+# problem|san_choi|⚽ 📦 ❓|||0
+T. Anh nghĩ là cái hộp cơ.
+V. Cãi nhau không biết, mình thử thôi.
+# explore|san_choi|⚽ 🛝|||0
+V! Em thả bóng, bóng lăn vù vù.
+T. Bóng tròn nên lăn rất dễ.
+# explore|san_choi|📦 🛝 🐢|||0
+T. Anh thả hộp, hộp trượt chậm rì.
+V. Hộp có mặt phẳng nên không lăn được.
+# interact|san_choi|⚽ 📦 🛝|||5
+T? Bé thấy không, vật nào đi nhanh hơn?
+# end|san_choi|⚽ 🛝|||0
+V. Quả bóng tròn lăn nhanh hơn.
+T! Anh chịu thua, em đoán đúng rồi.
+
+=== kham 110
+title: Cửa Này Đẩy Hay Kéo Đây?
+cover: Đẩy và kéo
+goal: Biết đẩy và kéo là hai cách dùng sức làm vật chuyển động, như đẩy xe và kéo cửa
+tip: Cho bé đẩy xe đồ chơi rồi kéo xe bằng dây, nói bé đang đẩy hay kéo
+desc: Đi siêu thị, hai bạn gặp cánh cửa đẩy, cái xe đẩy và chiếc ngăn kéo. Đẩy hay kéo nhỉ?
+age: B
+field: Khoa học vui
+look: explorer,party|flag,flower
+tags: #ĐẩyVàKéo #Lực #KhoaHọcVui
+mau: Chuyến đi nhập vai
+# hook|cho_que|🚪 🛒 ❓|||0
+V? Cửa siêu thị mở kiểu nào nhỉ?
+T! Mình vào thử xem!
+# problem|cho_que|🚪 🙋 ❓|||0
+T. Anh kéo mãi mà cửa không mở.
+V. Cửa này phải đẩy mới ra.
+# explore|cho_que|🛒 🍎 🍞|||0
+V! Em lấy xe đẩy, đẩy đi phía trước.
+T. Xe chuyển động nhờ có người đẩy.
+# explore|cho_que|🗄️ 🧃 🥛|||0
+T. Anh kéo ngăn tủ, ngăn trượt ra ngoài.
+V. Đẩy và kéo đều là dùng sức.
+# interact|cho_que|🚪 🛒 🗄️|||5
+V? Bé chỉ xem, cái xe đẩy cần đẩy hay kéo?
+# end|cho_que|🛒 🚪|||0
+T. Xe thì đẩy, ngăn tủ thì kéo.
+V! Dùng sức đúng cách là mở được.
+
+=== kham 111
+title: Đồ Chơi Của Bé Làm Từ Gì?
+cover: Đồ chơi làm từ gì
+goal: Biết đồ chơi được làm từ nhiều chất liệu: gỗ, vải, nhựa, kim loại
+tip: Cho bé sờ từng món đồ chơi và nói món đó cứng hay mềm, làm từ gỗ, vải hay nhựa
+desc: Mở hộp quà bí mật, mỗi món đồ chơi được làm từ một chất liệu khác nhau.
+age: B
+field: Thế giới quanh bé
+look: default,party|wand,flower
+tags: #ĐồChơi #ChấtLiệu #KhámPháThếGiớiQuanhBé
+mau: Hộp quà bí mật
+# hook|phong_khach|🎁 🧸 🧱|||0
+V! Hộp quà bí mật mở ra nào!
+T? Trong đó có đồ chơi gì thế?
+# problem|phong_khach|🧸 🧱 🚗|||0
+T. Gấu bông, khối gỗ và xe nhựa.
+V? Mỗi món làm từ chất liệu gì nhỉ?
+# explore|phong_khach|🧸 🧵|||0
+V. Gấu bông làm từ vải, mềm mại.
+T. Chạm vào thấy êm như bông.
+# explore|phong_khach|🧱 🚗 ⚽|||0
+T! Khối xếp bằng gỗ, cứng và nhẹ.
+V. Xe và quả bóng làm bằng nhựa nhé.
+# interact|phong_khach|🧸 🧱 🚗|||5
+V? Bé chỉ xem, món nào làm từ vải?
+# end|phong_khach|🧸 🧵|||0
+T. Gấu bông làm từ vải mềm.
+V! Mỗi đồ chơi một chất liệu riêng.
+
+=== kham 112
+title: Tủ Lạnh Hỏng, Sữa Chua Sao Rồi?
+cover: Tủ lạnh làm gì
+goal: Biết tủ lạnh giữ thức ăn mát và lạnh để lâu không bị hỏng, cần có điện mới chạy
+tip: Cùng bé xem trong tủ lạnh nhà mình có những gì và nói vì sao cần đóng cửa tủ
+desc: Tủ lạnh ngừng chạy, thức ăn sắp hỏng. Hai anh em cùng tìm hiểu tủ lạnh làm gì.
+age: B
+field: Thế giới quanh bé
+look: chef,default|magnifier,flower
+tags: #TủLạnh #ĐồĐiện #ThếGiớiQuanhBé
+mau: Máy móc trục trặc cần sửa
+# hook|bep|🧊 🥛 ❓|||0
+V? Ơ, tủ lạnh sao không lạnh nữa?
+T! Sữa chua ấm lên rồi này!
+# problem|bep|🥛 🍖 🥬|||0
+T. Tủ lạnh giữ thức ăn luôn mát.
+V. Không lạnh thì thức ăn dễ hỏng.
+# explore|bep|🔌 🧊|||0
+V! Anh nhìn, dây điện rút ra mất rồi.
+T. Tủ lạnh cần có điện mới chạy.
+# explore|bep|🔌 ✅ ❄️|||0
+T. Anh cắm dây điện vào lại nè.
+V. Tủ chạy, bên trong lạnh dần.
+# interact|bep|🧊 🥛 🔌|||5
+V? Bé nhớ không, tủ lạnh cần gì để chạy?
+# end|bep|🧊 🔌|||0
+T. Tủ lạnh cần có điện.
+V! Nó giữ thức ăn mát và tươi lâu.
+
+=== kham 113
+title: Ai Trả Lời Tôi Trong Hang Núi?
+cover: Tiếng vang
+goal: Biết tiếng vang là âm thanh dội lại khi gặp vách núi hoặc hang rộng, nên nghe thấy lời mình nói lại
+tip: Cùng bé nói to một tiếng trong phòng trống hoặc hành lang rồi lắng nghe tiếng dội
+desc: Tôm gọi trong hang mà nghe có ai trả lời. Vani giải thích ai đã nói lại nhé.
+age: C
+field: Khoa học vui
+look: explorer,explorer|magnifier,flag
+tags: #TiếngVang #ÂmThanh #KhoaHọcVui
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|dong_que|⛰️ 🗣️ ❓|||0
+T? Ai trả lời mình trong núi thế?
+V! Em cũng nghe thấy rồi!
+# problem|dong_que|⛰️ 🗣️ 👂|||0
+V. Anh gọi một tiếng, núi gọi lại.
+T? Có người ẩn trong núi sao?
+# explore|dong_que|🔊 ⛰️ ↩️|||0
+V. Không, tiếng nói đập vào vách núi.
+T. Rồi âm thanh dội ngược lại chỗ mình.
+# explore|dong_que|⛰️ 👂 🔊|||0
+T! Gọi to thì tiếng vang rõ hơn.
+V. Gọi nhẹ thì tiếng vang nhỏ lắm.
+# interact|dong_que|⛰️ 🗣️ 👂|||5
+V? Bé nhớ không, ai nói lại tiếng của mình?
+# end|dong_que|⛰️ 🔊|||0
+T. Chính là tiếng vang dội lại.
+V! Tiếng nói gặp núi thì quay về.
+
+=== kham 114
+title: Nước Đục Lọc Thành Nước Trong?
+cover: Lọc nước
+goal: Biết nước đục có thể lọc qua bông, cát, sỏi cho trong hơn nhưng chưa uống được, nước uống phải đun sôi hoặc đã xử lý
+tip: Cùng bé làm thử lọc nước bùn bằng chai cắt đáy, bông, cát, nhưng không uống nước đó
+desc: Bản tin lọc nước: nước đục qua ba lớp thì trong hơn. Nhưng nước ấy vẫn chưa uống được đâu!
+age: C
+field: Trái Đất & thời tiết
+look: explorer,party|magnifier,flag
+tags: #LọcNước #NướcSạch #KhoaHọcVui
+mau: Bản tin phóng viên
+# hook|bien|📺 🌊 💧|||0
+V! Bản tin đây: nước đục thành nước trong!
+T? Nước bẩn lọc sao cho sạch được?
+# problem|bien|🥤 🟫 💧|||0
+T. Cốc này nước đục màu nâu bùn.
+V. Mình cho nước chảy qua ba lớp.
+# explore|bien|🧶 🏖️ 🪨|||0
+V! Lớp một là bông, lớp hai là cát.
+T. Lớp ba là sỏi, giữ lại bùn đất.
+# explore|bien|🥛 ✨ 🚫|||0
+T. Nước chảy ra trong hơn nhiều rồi.
+V. Nhưng chưa uống được đâu nhé.
+# interact|bien|🥤 🥛 🚰|||5
+V? Bé nhớ không, nước vừa lọc có uống ngay được không?
+# end|bien|🥛 🚫|||0
+T. Chưa uống ngay được đâu bé.
+V! Nước uống phải đun sôi hoặc đã xử lý.
+
+=== kham 115
+title: Máy Bay Bay Lên Trời Thế Nào?
+cover: Máy bay lên trời
+goal: Biết máy bay có cánh và động cơ, cất cánh từ sân bay, phi công lái máy bay chở người đi xa
+tip: Cùng bé gấp máy bay giấy, thả nhẹ và xem máy bay lượn trong không khí
+desc: Hành trình bốn bước của một chuyến bay: đến sân bay, lên máy bay, cất cánh và hạ cánh.
+age: C
+field: Thế giới quanh bé
+look: explorer,sport|flag,balloon
+tags: #MáyBay #PhiCông #ThếGiớiQuanhBé
+mau: Hành trình bốn bước
+# hook|san_choi|✈️ 🧳 ❓|||0
+V? Máy bay bay lên trời thế nào?
+T! Mình đi bốn bước nhé!
+# problem|san_choi|🏢 🧳 ✈️|||0
+T. Bước một: đến sân bay, mang theo vali.
+V. Chúng mình lên máy bay thôi.
+# explore|san_choi|🧑 ✈️|||0
+V. Bước hai: phi công ngồi phía trước.
+T. Bác ấy lái máy bay đi xa.
+# explore|san_choi|✈️ ☁️ 🛬|||0
+T! Bước ba: động cơ chạy, máy bay cất cánh.
+V. Bước bốn: bay xong thì hạ cánh.
+# interact|san_choi|✈️ 🛫 🛬|||5
+T? Bé nhớ không, ai lái máy bay?
+# end|san_choi|✈️ ☁️|||0
+V. Phi công lái máy bay.
+T! Máy bay có cánh và động cơ.
+
+=== kham 116
+title: Trâu Giúp Bác Nông Dân Việc Gì?
+cover: Chú trâu ngoan
+goal: Biết ở nông thôn Việt Nam, trâu giúp bác nông dân kéo cày, làm đất cho lúa
+tip: Cho bé xem ảnh con trâu cày ruộng và hát hoặc đọc ca dao về con trâu
+desc: Câu chuyện có vần về chú trâu chăm chỉ trên đồng, giúp bác nông dân làm ruộng.
+age: B
+field: Động vật
+look: rain,default|flower,flag
+tags: #ConTrâu #ĐồngQuê #CâuChuyệnCóVần
+mau: Câu chuyện có vần
+# hook|dong_que|🐃 🌾 ❓|||0
+V? Chú trâu ơi, chú đi đâu?
+T. Trâu ra đồng giúp bác nông dân.
+# problem|dong_que|🌾 🧑 🪨|||0
+V. Đất khô cứng, lúa chẳng lớn lên.
+T. Cần cày đất cho mềm xốp ngay.
+# explore|dong_que|🐃 🌾 ⛏️|||0
+T. Trâu kéo cày, bước đều từng bước.
+V. Đất mềm ra, hạt lúa nảy mầm.
+# explore|dong_que|🌱 🌾 ☀️|||0
+V! Lúa xanh non lớn lên dưới nắng.
+T. Trâu ngoan giúp đồng lúa xanh tươi.
+# interact|dong_que|🐃 🌾 ❓|||5
+T? Bé nhớ không, trâu kéo cái gì ở ruộng?
+# end|dong_que|🐃 🌾|||0
+V. Trâu kéo cày làm đất.
+T! Trâu là bạn của nhà nông.
+
+=== kham 117
+title: Nón Lá Che Nắng Làm Từ Gì?
+cover: Chiếc nón lá
+goal: Biết nón lá là đồ dùng truyền thống của người Việt, làm từ lá, che nắng che mưa, nổi tiếng ở Huế
+tip: Cho bé đội thử nón lá hoặc xem ảnh và nói nón lá được dùng khi nào
+desc: Tôm đội nón lá mà không biết nó làm từ đâu. Vani kể ngay cho anh nghe.
+age: C
+field: Văn hóa & quê hương
+look: explorer,default|flag,flower
+tags: #NónLá #VănHóaViệt #QuêHương
+mau: Tranh luận Tôm sai Vani sửa
+# hook|dong_que|👒 ☀️ ❓|||0
+T! Anh đội mũ nhựa che nắng nè!
+V? Đó là nón lá mà anh.
+# problem|dong_que|👒 🍃 ❓|||0
+T? Nón này làm từ nhựa đúng không?
+V. Không đâu, nón lá làm từ lá.
+# explore|dong_que|🍃 🧵 🎋|||0
+V. Người ta xếp lá lên khung tre.
+T. Rồi khâu từng mũi chỉ thật đều.
+# explore|dong_que|🌧️ ☀️ 👒|||0
+V! Nón che nắng, che cả mưa nữa.
+T. Nón lá Huế nổi tiếng lắm đấy.
+# interact|dong_que|👒 🍃 ☀️|||5
+V? Bé nhớ không, nón lá làm từ gì?
+# end|dong_que|👒 🍃|||0
+T. Nón lá làm từ lá.
+V! Đó là nét đẹp của Việt Nam.
+
+=== kham 118
+title: Hạt Cà Phê Thơm Ở Khe Sanh
+cover: Cà phê Khe Sanh
+goal: Biết Khe Sanh ở vùng núi Quảng Trị trồng nhiều cà phê, cây cà phê cho quả chín đỏ, hạt được rang lên mới thơm
+tip: Cho bé ngửi mùi hạt cà phê rang và nói hạt này lớn lên từ cây ở vùng núi
+desc: Thám tử Tôm và Vani lần theo mùi thơm để tìm ra quê của hạt cà phê ở Quảng Trị.
+age: C
+field: Văn hóa & quê hương
+look: explorer,explorer|magnifier,flower
+tags: #CàPhêKheSanh #QuảngTrị #QuêHương
+mau: Thám tử tìm manh mối
+# hook|vuon|☕ 👃 🔍|||0
+V? Mùi gì thơm thơm quanh đây nhỉ?
+T! Thám tử Tôm đi tìm ngay!
+# problem|vuon|☕ ☕ ❓|||0
+T. Đó là mùi hạt cà phê rang.
+V? Hạt này lớn lên ở đâu thế?
+# explore|vuon|⛰️ 🌳 🍒|||0
+V. Ở vùng núi Khe Sanh, Quảng Trị.
+T. Cây cà phê có quả chín đỏ.
+# explore|vuon|☕ 🔥 ☕|||0
+T. Người ta lấy hạt, phơi rồi rang lên.
+V. Hạt rang xong mới thơm như vậy.
+# interact|vuon|⛰️ 🍒 ☕|||5
+V? Bé nhớ không, cà phê trồng ở vùng nào?
+# end|vuon|⛰️ ☕|||0
+T. Cà phê trồng ở Khe Sanh, Quảng Trị.
+V! Quê mình có đặc sản thơm lừng.
+
+=== kham 119
+title: Đảo Xanh Giữa Biển Quê Mình
+cover: Đảo Cồn Cỏ
+goal: Biết Cồn Cỏ là hòn đảo xanh ngoài biển của Quảng Trị, có cây xanh, nước biển trong, cần giữ gìn môi trường
+tip: Cùng bé nhìn bản đồ, chỉ biển ở phía đông và hòn đảo nhỏ xanh ngoài khơi
+desc: Vani gọi điện kể cho Tôm nghe về hòn đảo xanh nằm giữa biển ở quê hương Quảng Trị.
+age: C
+field: Văn hóa & quê hương
+look: explorer,default|flag,flower
+tags: #ĐảoCồnCỏ #QuảngTrị #QuêHương
+mau: Gọi điện thoại
+# hook|bien|📞 🏝️ ❓|||0
+V? A lô anh Tôm, anh nghe rõ không?
+T! Rõ lắm, em đang ở đâu thế?
+# problem|bien|📞 🌊 🏝️|||0
+V. Em đang ở đảo giữa biển quê mình.
+T? Đảo đó tên gọi là gì thế?
+# explore|bien|🏝️ 🌳 🌊|||0
+V. Đảo Cồn Cỏ ở ngoài biển Quảng Trị.
+T. Chắc là đảo có nhiều cây xanh nhỉ.
+# explore|bien|🏝️ 🐚 🧹|||0
+V! Nước biển trong, cát và vỏ sò đẹp lắm.
+T. Mình nhặt rác để đảo luôn sạch.
+# interact|bien|🏝️ 🌊 🌳|||5
+V? Bé nhớ không, đảo nằm ở đâu?
+# end|bien|🏝️ 🌊|||0
+T. Đảo nằm giữa biển.
+V! Mình giữ đảo xanh và sạch nhé.
+
+=== kham 120
+title: Thành Cổ Quảng Trị Nhớ Ơn Ai?
+cover: Thành Cổ Quảng Trị
+goal: Biết Thành Cổ Quảng Trị là di tích lịch sử, nơi nhiều chiến sĩ đã hy sinh để bảo vệ đất nước, chúng ta nhớ ơn và giữ gìn hòa bình
+tip: Cùng bé nói lời biết ơn các chú bộ đội và các anh hùng, nếu có dịp thì dẫn bé đến thăm di tích
+desc: Kể từng bước về Thành Cổ Quảng Trị, nơi cả nước nhớ ơn những người đã hy sinh vì hòa bình.
+age: C
+field: Văn hóa & quê hương
+look: default,default|flag,flower
+tags: #ThànhCổQuảngTrị #BiếtƠn #QuêHương
+mau: Kể chuyện từng bước
+# hook|dong_que|🏯 🌹 ❓|||0
+V? Nơi này tên là gì hả anh?
+T. Đây là Thành Cổ Quảng Trị.
+# problem|dong_que|🏯 🇻🇳 🧱|||0
+T. Bước một: đây là di tích lịch sử.
+V. Cả nước đều biết đến nơi này.
+# explore|dong_que|🎖️ 🇻🇳 🌹|||0
+V. Bước hai: nhiều chú bộ đội đã hy sinh ở đây.
+T. Các chú bảo vệ đất nước mình.
+# explore|dong_que|🕊️ 🌹 🙏|||0
+T! Bước ba: ta thắp hương, đặt hoa nhớ ơn.
+V. Nhờ các chú, bé được sống bình yên.
+# interact|dong_que|🌹 🕊️ 🇻🇳|||5
+V? Bé nhớ không, ta nên làm gì để nhớ ơn các chú?
+# end|dong_que|🌹 🕊️|||0
+T. Ta nhớ ơn và giữ hòa bình.
+V! Bé hãy yêu quê hương nhé.
+
+=== kham 121
+title: Thử Thách Ôn Tập: Ba Phép Màu Vui
+cover: Lăn, đẩy, chảy
+goal: Thử thách ôn tập: vật tròn lăn nhanh, đẩy và kéo cần dùng sức, sô cô la gặp nóng thì chảy
+tip: Cùng bé thử lại một trò trong ba trò: lăn bóng, đẩy kéo hộp hoặc để bơ nơi mát và nơi nóng
+desc: Ba vòng leo thang thử thách ôn lại các phép màu khoa học vui. Bé trả lời đúng cả ba không?
+age: C
+field: Khoa học vui
+look: party,sport|wand,flag
+tags: #ÔnTập #KhoaHọcVui #ThửThách
+mau: Leo thang thử thách ba vòng
+# hook|lop_hoc|⚽ 🛒 🍫 ❓|||0
+T! Thử thách ba vòng bắt đầu nào!
+V? Bé giúp Vani trả lời nhé.
+# problem|lop_hoc|⚽ 📦 ⛰️|||0
+V. Vòng một: bóng và hộp xuống dốc.
+T. Quả bóng tròn lăn nhanh hơn.
+# explore|lop_hoc|🛒 🚪 🗄️|||0
+T. Vòng hai: xe đẩy cần đẩy.
+V. Còn ngăn kéo thì phải kéo ra.
+# explore|lop_hoc|🍫 ☀️ 💧|||0
+V! Vòng ba: sô cô la ngoài nắng thì sao?
+T. Nóng làm sô cô la chảy ra.
+# interact|lop_hoc|⚽ 🛒 🍫|||5
+V? Bé chọn xem, vật tròn lăn hay trượt?
+# end|lop_hoc|⚽ ✅|||0
+T. Vật tròn thì lăn nhanh.
+V! Bé giỏi quá, qua cả ba vòng.

@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 502 bài, đã đăng 19, còn 483.**
+**Tổng: 522 bài, đã đăng 19, còn 503.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 130 bài, đã đăng 5, còn 125
@@ -276,7 +276,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 131 | ⏳ | Phỏng Vấn Bác Trâu Hiền Ở Cánh Đồng |  | Phỏng vấn phóng viên | Đọc đoạn bốn câu về trâu và trả lời câu hỏi trâu giúp bác nông dân làm gì | C |
 | 132 | ⏳ | Thử Thách Ba Vòng: Chợ, Sóc, Nón |  | Thử thách ba vòng | Ôn chính tả ch, s, n qua ba từ chợ, sóc, nón | C |
 
-## BÉ KHÁM PHÁ (`kham`): 101 bài, đã đăng 4, còn 97
+## BÉ KHÁM PHÁ (`kham`): 121 bài, đã đăng 4, còn 117
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -381,6 +381,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 99 | ⏳ | Cánh Bướm Vẽ Thiếu Một Nửa! | Màu sắc & hình | Tôm làm sai Vani sửa | Biết hai cánh bướm giống hệt nhau, gập đôi thì khớp với nhau, hình như vậy gọi là đối xứng | B |
 | 100 | ⏳ | Sơn Tinh Thủy Tinh Đánh Nhau Vì Ai? | Văn hóa & quê hương | Kể chuyện từng bước | Biết truyện Sơn Tinh Thủy Tinh thời Vua Hùng: Sơn Tinh là thần núi, Thủy Tinh là thần nước, truyện kể về nước lũ dâng | C |
 | 101 | ⏳ | Thử Thách Ôn Tập: Ba Nơi Đẹp Quê Mình | Văn hóa & quê hương | Đố vui ba vòng | Thử thách ôn tập: Hồ Gươm ở Hà Nội, sông Hương ở Huế, biển Cửa Tùng ở Quảng Trị | C |
+| 102 | ⏳ | Lớp Áo Vô Hình Của Bé Là Gì? | Cơ thể | Thám tử tìm manh mối | Biết da bao bọc cả cơ thể, giúp cảm nhận nóng, lạnh, mềm, cứng và bảo vệ cơ thể | B |
+| 103 | ⏳ | Bé Ngủ Rồi, Cơ Thể Làm Gì? | Cơ thể | Vani hỏi tại sao Tôm trả lời | Biết khi ngủ cơ thể được nghỉ ngơi, bé lớn lên và sáng dậy khỏe hơn | B |
+| 104 | ⏳ | Con Vật Nào Đẻ Trứng, Con Nào Đẻ Con? | Động vật | Đố vui ba vòng | Biết gà, vịt, cá, rùa đẻ trứng; chó, mèo, bò đẻ con | B |
+| 105 | ⏳ | Củ Cà Rốt Mọc Ở Đâu Nhỉ? | Thực vật | Đi chợ gọi món | Biết cà rốt là củ mọc dưới đất, rau cải ăn lá, cà chua là quả mọc trên cây | B |
+| 106 | ⏳ | Hình Nào Xếp Tiếp Theo Đây? | Màu sắc & hình | Thi đấu đố vui | Nhận ra quy luật lặp lại của các hình và đoán hình xếp tiếp theo | B |
+| 107 | ⏳ | Bút Chì Nào Dài Hơn Thế? | Màu sắc & hình | Tôm làm sai Vani sửa | Biết so sánh dài ngắn phải đặt hai vật thẳng hàng, cùng một đầu | B |
+| 108 | ⏳ | Sô Cô La Chảy Trong Túi Rồi! | Khoa học vui | Thí nghiệm dự đoán | Biết một số vật như sô cô la, bơ mềm và chảy ra khi nóng, cứng lại khi mát | B |
+| 109 | ⏳ | Xe Lăn Hay Hộp Trượt Nhanh Hơn? | Khoa học vui | Hai bé tranh luận rồi cùng thử | Biết vật tròn như bóng, bánh xe dễ lăn, vật có mặt phẳng thường trượt chậm hơn | B |
+| 110 | ⏳ | Cửa Này Đẩy Hay Kéo Đây? | Khoa học vui | Chuyến đi nhập vai | Biết đẩy và kéo là hai cách dùng sức làm vật chuyển động, như đẩy xe và kéo cửa | B |
+| 111 | ⏳ | Đồ Chơi Của Bé Làm Từ Gì? | Thế giới quanh bé | Hộp quà bí mật | Biết đồ chơi được làm từ nhiều chất liệu: gỗ, vải, nhựa, kim loại | B |
+| 112 | ⏳ | Tủ Lạnh Hỏng, Sữa Chua Sao Rồi? | Thế giới quanh bé | Máy móc trục trặc cần sửa | Biết tủ lạnh giữ thức ăn mát và lạnh để lâu không bị hỏng, cần có điện mới chạy | B |
+| 113 | ⏳ | Ai Trả Lời Tôi Trong Hang Núi? | Khoa học vui | Vani hỏi tại sao Tôm trả lời | Biết tiếng vang là âm thanh dội lại khi gặp vách núi hoặc hang rộng, nên nghe thấy lời mình nói lại | C |
+| 114 | ⏳ | Nước Đục Lọc Thành Nước Trong? | Trái Đất & thời tiết | Bản tin phóng viên | Biết nước đục có thể lọc qua bông, cát, sỏi cho trong hơn nhưng chưa uống được, nước uống phải đun sôi hoặc đã xử lý | C |
+| 115 | ⏳ | Máy Bay Bay Lên Trời Thế Nào? | Thế giới quanh bé | Hành trình bốn bước | Biết máy bay có cánh và động cơ, cất cánh từ sân bay, phi công lái máy bay chở người đi xa | C |
+| 116 | ⏳ | Trâu Giúp Bác Nông Dân Việc Gì? | Động vật | Câu chuyện có vần | Biết ở nông thôn Việt Nam, trâu giúp bác nông dân kéo cày, làm đất cho lúa | B |
+| 117 | ⏳ | Nón Lá Che Nắng Làm Từ Gì? | Văn hóa & quê hương | Tranh luận Tôm sai Vani sửa | Biết nón lá là đồ dùng truyền thống của người Việt, làm từ lá, che nắng che mưa, nổi tiếng ở Huế | C |
+| 118 | ⏳ | Hạt Cà Phê Thơm Ở Khe Sanh | Văn hóa & quê hương | Thám tử tìm manh mối | Biết Khe Sanh ở vùng núi Quảng Trị trồng nhiều cà phê, cây cà phê cho quả chín đỏ, hạt được rang lên mới thơm | C |
+| 119 | ⏳ | Đảo Xanh Giữa Biển Quê Mình | Văn hóa & quê hương | Gọi điện thoại | Biết Cồn Cỏ là hòn đảo xanh ngoài biển của Quảng Trị, có cây xanh, nước biển trong, cần giữ gìn môi trường | C |
+| 120 | ⏳ | Thành Cổ Quảng Trị Nhớ Ơn Ai? | Văn hóa & quê hương | Kể chuyện từng bước | Biết Thành Cổ Quảng Trị là di tích lịch sử, nơi nhiều chiến sĩ đã hy sinh để bảo vệ đất nước, chúng ta nhớ ơn và giữ gìn hòa bình | C |
+| 121 | ⏳ | Thử Thách Ôn Tập: Ba Phép Màu Vui | Khoa học vui | Leo thang thử thách ba vòng | Thử thách ôn tập: vật tròn lăn nhanh, đẩy và kéo cần dùng sức, sô cô la gặp nóng thì chảy | C |
 
 ## BÉ HỌC KỸ NĂNG (`ky`): 139 bài, đã đăng 8, còn 131
 
