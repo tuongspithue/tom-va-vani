@@ -1,5 +1,5 @@
 {
- "n": 35,
+ "n": 36,
  "episodes": [
   {
    "code": "TV001",
@@ -461,11 +461,30 @@
    "topic": "BÉ HỌC CHỮ CÁI — Chữ Ô Đội Mũ Đi Chơi Ô Tô",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-03"
+  },
+  {
+   "code": "TV036",
+   "series": "ky",
+   "opening": "Hự! Cái nắp lọ chặt quá!",
+   "bg": "bep",
+   "emoji": [
+    "🍯",
+    "😤",
+    "🙋",
+    "👩",
+    "😊",
+    "🤗",
+    "💖"
+   ],
+   "title": "Con Cần Giúp, Mẹ Ơi!",
+   "topic": "BÉ HỌC KỸ NĂNG — Con Cần Giúp, Mẹ Ơi!",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-03"
   }
  ],
  "series": {
   "kham": 4,
-  "ky": 8,
+  "ky": 9,
   "dem": 6,
   "chu": 3
  }
