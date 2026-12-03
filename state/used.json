@@ -1,5 +1,5 @@
 {
- "n": 34,
+ "n": 35,
  "episodes": [
   {
    "code": "TV001",
@@ -447,12 +447,26 @@
    "topic": "BÉ TẬP ĐẾM — Đồ Chơi Chạy Mất Rồi",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-02"
+  },
+  {
+   "code": "TV035",
+   "series": "chu",
+   "opening": "Xe ô tô không cho chữ o lên!",
+   "bg": "dong_que",
+   "emoji": [
+    "🚗",
+    "🐌"
+   ],
+   "title": "Chữ Ô Đội Mũ Đi Chơi Ô Tô",
+   "topic": "BÉ HỌC CHỮ CÁI — Chữ Ô Đội Mũ Đi Chơi Ô Tô",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-03"
   }
  ],
  "series": {
   "kham": 4,
   "ky": 8,
   "dem": 6,
-  "chu": 2
+  "chu": 3
  }
 }
