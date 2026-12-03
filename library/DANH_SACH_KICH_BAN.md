@@ -1,10 +1,10 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 542 bài, đã đăng 19, còn 523.**
+**Tổng: 562 bài, đã đăng 23, còn 539.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 130 bài, đã đăng 5, còn 125
+## BÉ TẬP ĐẾM (`dem`): 150 bài, đã đăng 6, còn 144
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 3 | ✅ | Bánh Quy Của Ai Nhiều Hơn? |  |  | Đếm 1-3 và hiểu số cuối cùng là tổng số | A |
 | 4 | ✅ | Bốn Cái Chân Của Chú Chó |  |  | Nhận biết số 4, đếm đến bốn | A |
 | 5 | ✅ | Bàn Tay Có Năm Ngón |  |  | Nhận biết số 5, đếm bằng ngón tay | A |
-| 6 | ⏳ | Đồ Chơi Chạy Mất Rồi |  |  | Đếm đến năm bằng đồ chơi, mỗi món đếm một lần | A |
+| 6 | ✅ | Đồ Chơi Chạy Mất Rồi |  |  | Đếm đến năm bằng đồ chơi, mỗi món đếm một lần | A |
 | 7 | ⏳ | Hồ Cá Trống Không |  |  | Nhận biết số 0 là không còn gì | A |
 | 8 | ⏳ | Sáu Quả Trứng Của Gà Mẹ |  |  | Nhận biết số 6, đếm sáu | B |
 | 9 | ⏳ | Bảy Sắc Cầu Vồng Biến Mất |  |  | Nhận biết số 7, đếm bảy màu và bảy ngày | B |
@@ -138,14 +138,34 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 128 | ⏳ | Ba Chú Ếch Thi Chạy, Ai Số Áo Bé Nhất? |  | Đố vui ba vòng | Xếp ba số hai chữ số từ bé đến lớn bằng cách so sánh chữ số hàng chục: hai mươi bảy, bốn mươi lăm, năm mươi hai | C |
 | 129 | ⏳ | Tôm Viết Dấu Cộng Cho Chim Bay Đi |  | Ngược đời cố tình sai để bé bắt lỗi | Chọn đúng phép tính theo lời bài toán: bay đi thì trừ, bay đến thêm thì cộng | C |
 | 130 | ⏳ | Phi Hành Gia Nhí Vượt Ba Cửa Số |  | Trò chơi nhập vai | Ôn tập tổng hợp: cộng chục tròn, trừ trong phạm vi hai mươi, số liền trước | C |
+| 131 | ⏳ | Khay Bánh Bớt Mười, Còn Mấy Cái? |  | Nhà hàng gọi món | Trừ mười khỏi số hai chữ số: chữ số hàng chục giảm một, hàng đơn vị giữ nguyên | C |
+| 132 | ⏳ | Hai Mươi Mười Ba Quả Cam Là Sao? |  | Tranh luận Tôm sai Vani sửa | Cộng qua chục: hai mươi tám cộng năm, tám cộng năm bằng mười ba nên lên ba mươi ba | C |
+| 133 | ⏳ | Máy Gấp Ba Làm Sai, Sửa Sao Đây? |  | Máy móc trục trặc cần sửa | Gấp ba một số bằng cách cộng số đó ba lần: hai gấp ba là sáu, bốn gấp ba là mười hai | C |
+| 134 | ⏳ | Ai Hái Nhiều Hoa Hơn Mai Hai Bông? |  | Thám tử tìm manh mối | Bài toán nhiều hơn tìm số lớn: Mai có sáu bông, Lan nhiều hơn Mai hai bông thì Lan có tám bông | C |
+| 135 | ⏳ | Đua Xe Đạp Qua Bốn Trạm Đố Vui |  | Chuyến đi nhập vai | Ôn tập: trừ mười, cộng qua chục, gấp ba, bài toán nhiều hơn | C |
+| 136 | ⏳ | Mười Hai Bút Chì Cất Vào Mấy Hộp? |  | Kể chuyện từng bước | Chia vật thành các nhóm có số lượng cho trước: mười hai bút chia ba bút mỗi hộp được bốn hộp | C |
+| 137 | ⏳ | Thư Bí Mật: Bốn Mươi Cộng Bảy |  | Thư từ điện thoại | Ghép số hai chữ số từ chục và đơn vị bằng phép cộng: bốn mươi cộng bảy bằng bốn mươi bảy | C |
+| 138 | ⏳ | Ếch Con Nên Nhảy Về Sen Nào? |  | Leo thang thử thách ba vòng | Biết số gần chục nào hơn: số cuối nhỏ thì gần chục dưới, số cuối lớn thì gần chục trên | C |
+| 139 | ⏳ | Hộp Quà Vuông Cần Mấy Tờ Giấy? |  | Thí nghiệm dự đoán | Đếm các mặt của khối lập phương như xúc xắc: sáu mặt, rồi cộng sáu cộng sáu bằng mười hai | B |
+| 140 | ⏳ | Ba Hộp Quà Bí Mật Chờ Câu Đố |  | Hộp quà bí mật | Ôn tập: chia nhóm, ghép chục và đơn vị, gần chục nào hơn, sáu mặt của khối vuông | C |
+| 141 | ⏳ | Đá Bóng Từ Hai Giờ Đến Năm Giờ |  | Bản tin phóng viên | Đếm số giờ đã trôi qua trên đồng hồ: từ hai giờ đến năm giờ là ba tiếng | C |
+| 142 | ⏳ | Ba Tờ Hai Nghìn Có Đủ Mua Bánh Mì? |  | Đi chợ | Cộng lặp tiền: ba tờ hai nghìn đồng là sáu nghìn đồng, đếm cách hai để biết có đủ tiền mua hàng | B |
+| 143 | ⏳ | Năm Chú Chó Có Mấy Cái Chân? |  | Vani hỏi tại sao Tôm trả lời | Đếm cách bốn theo chân chó: bốn, tám, mười hai, mười sáu, hai mươi | C |
+| 144 | ⏳ | Số Bí Mật Mở Tủ Sách Là Số Nào? |  | Thi đấu đố vui | Suy luận số hai chữ số từ gợi ý: có bốn chục, lớn hơn bốn mươi hai, bé hơn bốn mươi bốn thì là bốn mươi ba | C |
+| 145 | ⏳ | Thi Đố Vui Ba Vòng Giành Cúp Vàng |  | Đố vui ba vòng | Ôn tập: số giờ trôi qua, cộng lặp tiền, đếm cách bốn, số liền sau | C |
+| 146 | ⏳ | Tôm Quên Một Bước, Bóng Bay Còn Mấy? |  | Ngược đời cố tình sai để bé bắt lỗi | Trừ liên tiếp từng bước: hai mươi trừ năm trừ ba còn mười hai | C |
+| 147 | ⏳ | Vỏ Sò Của Ai Nhiều Hơn? |  | Hai bé tranh luận rồi cùng thử | So sánh hai phép tính bằng cách tính từng phép trước rồi so kết quả: ba cộng bốn bé hơn chín trừ một | C |
+| 148 | ⏳ | Hộp Trứng Hai Hàng Giống Hệt Nhau |  | Câu chuyện có vần | Cộng hai số bằng nhau: sáu cộng sáu bằng mười hai, bốn cộng bốn bằng tám, năm cộng năm bằng mười | C |
+| 149 | ⏳ | Mười Bốn Quả Đào Chia Đôi Cho Hai Anh Em |  | Kể chuyện cổ tích ngắn | Một nửa của số chẵn lớn hơn: một nửa của mười bốn là bảy vì bảy cộng bảy bằng mười bốn | C |
+| 150 | ⏳ | Tiệc Sinh Nhật Có Ba Món Đố Vui |  | Trò chơi nhập vai | Ôn tập: trừ hai bước, một nửa, cộng hai số giống nhau, so sánh hai phép tính | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 132 bài, đã đăng 2, còn 130
+## BÉ HỌC CHỮ CÁI (`chu`): 132 bài, đã đăng 3, còn 129
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
 | 1 | ✅ | Chữ Gì Trốn Mất Trong Chiếc Áo? |  |  | Nhận biết chữ a, âm a, từ có chữ a | A |
 | 2 | ✅ | Tôm Nhầm Chữ A Với Chữ O |  |  | Phân biệt chữ a và chữ o, nhận biết chữ o | A |
-| 3 | ⏳ | Chữ Ô Đội Mũ Đi Chơi Ô Tô |  |  | Nhận biết chữ ô (o đội mũ), âm ô | A |
+| 3 | ✅ | Chữ Ô Đội Mũ Đi Chơi Ô Tô |  |  | Nhận biết chữ ô (o đội mũ), âm ô | A |
 | 4 | ⏳ | Chữ Ơ Và Quả Ớt Cay Xè |  |  | Nhận biết chữ ơ (o có râu), âm ơ | A |
 | 5 | ⏳ | Cá, Cam Và Chữ C Tròn Tròn |  |  | Nhận biết chữ c, âm cờ | A |
 | 6 | ⏳ | Ôn Tập: Bảng Chữ Cái Bị Xáo Trộn |  |  | Ôn các chữ a, o, ô, ơ, c với âm đọc và từ quen | B |
@@ -402,7 +422,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 120 | ⏳ | Thành Cổ Quảng Trị Nhớ Ơn Ai? | Văn hóa & quê hương | Kể chuyện từng bước | Biết Thành Cổ Quảng Trị là di tích lịch sử, nơi nhiều chiến sĩ đã hy sinh để bảo vệ đất nước, chúng ta nhớ ơn và giữ gìn hòa bình | C |
 | 121 | ⏳ | Thử Thách Ôn Tập: Ba Phép Màu Vui | Khoa học vui | Leo thang thử thách ba vòng | Thử thách ôn tập: vật tròn lăn nhanh, đẩy và kéo cần dùng sức, sô cô la gặp nóng thì chảy | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 159 bài, đã đăng 8, còn 151
+## BÉ HỌC KỸ NĂNG (`ky`): 159 bài, đã đăng 10, còn 149
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -414,8 +434,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 6 | ✅ | Bàn Tay Tôm Lem Nhem | Tự phục vụ |  | Rửa tay bằng xà phòng trước khi ăn | A |
 | 7 | ✅ | Một Chiếc Khăn, Một Chiếc Bàn Sạch | Việc nhà & trách nhiệm |  | Biết giúp việc nhà nhỏ: lau bàn, gấp khăn | B |
 | 8 | ✅ | Đồng Hồ Báo Giờ Đi Ngủ | Sức khỏe & nếp sống |  | Ngủ đúng giờ để cơ thể khỏe, buổi tối thư giãn | A |
-| 9 | ⏳ | Con Cần Giúp, Mẹ Ơi! | Giao tiếp & lễ phép |  | Biết nói con cần giúp khi gặp khó khăn | B |
-| 10 | ⏳ | Cục Giận Bốc Khói | Cảm xúc |  | Nhận biết cơn giận, hít thở sâu để bình tĩnh | B |
+| 9 | ✅ | Con Cần Giúp, Mẹ Ơi! | Giao tiếp & lễ phép |  | Biết nói con cần giúp khi gặp khó khăn | B |
+| 10 | ✅ | Cục Giận Bốc Khói | Cảm xúc |  | Nhận biết cơn giận, hít thở sâu để bình tĩnh | B |
 | 11 | ⏳ | Ai Chờ Đến Lượt Mình? | Bạn bè & xã hội |  | Biết xếp hàng và chờ đến lượt | B |
 | 12 | ⏳ | Cầu Trượt Không Phải Chỗ Chạy | An toàn bản thân |  | Chơi cầu trượt an toàn: ngồi trượt, chờ bạn xong mới lên | B |
 | 13 | ⏳ | Ai Dọn Bàn Ăn Sau Bữa Cơm? | Việc nhà & trách nhiệm |  | Biết tự dọn chén, thìa sau khi ăn | B |
