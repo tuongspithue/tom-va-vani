@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 582 bài, đã đăng 23, còn 559.**
+**Tổng: 602 bài, đã đăng 23, còn 579.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 150 bài, đã đăng 6, còn 144
@@ -316,7 +316,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 151 | ⏳ | Chú Ong Nhỏ Đi Tìm Mật |  | Kể chuyện từng bước | Đọc đoạn ba câu về ong và trả lời ong đậu trên gì | C |
 | 152 | ⏳ | Thử Thách Leo Thang: Chân, Sách, Bông |  | Leo thang thử thách | Ôn ba vần ân, ach, ông qua các tiếng chân, sách, bông | C |
 
-## BÉ KHÁM PHÁ (`kham`): 121 bài, đã đăng 4, còn 117
+## BÉ KHÁM PHÁ (`kham`): 141 bài, đã đăng 4, còn 137
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -441,6 +441,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 119 | ⏳ | Đảo Xanh Giữa Biển Quê Mình | Văn hóa & quê hương | Gọi điện thoại | Biết Cồn Cỏ là hòn đảo xanh ngoài biển của Quảng Trị, có cây xanh, nước biển trong, cần giữ gìn môi trường | C |
 | 120 | ⏳ | Thành Cổ Quảng Trị Nhớ Ơn Ai? | Văn hóa & quê hương | Kể chuyện từng bước | Biết Thành Cổ Quảng Trị là di tích lịch sử, nơi nhiều chiến sĩ đã hy sinh để bảo vệ đất nước, chúng ta nhớ ơn và giữ gìn hòa bình | C |
 | 121 | ⏳ | Thử Thách Ôn Tập: Ba Phép Màu Vui | Khoa học vui | Leo thang thử thách ba vòng | Thử thách ôn tập: vật tròn lăn nhanh, đẩy và kéo cần dùng sức, sô cô la gặp nóng thì chảy | C |
+| 122 | ⏳ | Gà Con Mọc Ra Từ Hạt Gì Thế? | Động vật | Tôm làm sai Vani sửa | Biết gà con nở ra từ quả trứng do gà mẹ ấp ấm, không mọc từ hạt | B |
+| 123 | ⏳ | Tắt Đèn Rồi, Sao Chẳng Thấy Gì? | Cơ thể | Thí nghiệm dự đoán | Biết mắt nhìn thấy đồ vật nhờ có ánh sáng, tối đen thì không nhìn rõ | B |
+| 124 | ⏳ | Hộp Sữa Này Từ Đâu Mà Ra? | Thế giới quanh bé | Thám tử tìm manh mối | Biết sữa tươi lấy từ bò sữa, rồi được đưa đến nhà máy đóng hộp mang ra cửa hàng | B |
+| 125 | ⏳ | Hoa Hướng Dương Nhìn Về Đâu? | Thực vật | Bản tin phóng viên | Biết hoa hướng dương non xoay về phía Mặt Trời để đón nhiều ánh sáng | B |
+| 126 | ⏳ | Thử Thách Ôn Tập: Ba Vòng Đời Sống | Động vật | Leo thang thử thách ba vòng | Thử thách ôn tập: gà con nở ra từ trứng, sữa lấy từ bò sữa, hoa hướng dương non quay về Mặt Trời | C |
+| 127 | ⏳ | Con Nhện Có Phải Côn Trùng Không? | Động vật | Tranh luận Tôm sai Vani sửa | Biết côn trùng có sáu chân, nhện có tám chân nên nhện không phải côn trùng | C |
+| 128 | ⏳ | Soi Gương, Tay Nào Giơ Lên? | Khoa học vui | Hai bé tranh luận rồi cùng thử | Biết hình trong gương giống mình nhưng trái và phải bị đổi chỗ | C |
+| 129 | ⏳ | Bản Đồ Kho Báu Chỉ Lối Nào? | Thế giới quanh bé | Chuyến đi nhập vai | Biết bản đồ vẽ nhà, hồ, cây thu nhỏ và giúp ta tìm đường theo hướng đi thẳng, rẽ phải | C |
+| 130 | ⏳ | Ly Nước Nào Kêu Cao, Ly Nào Trầm? | Khoa học vui | Câu chuyện có vần | Biết gõ vào ly ít nước tiếng kêu cao, ly nhiều nước tiếng kêu trầm | C |
+| 131 | ⏳ | Cá Voi Có Phải Là Cá Không? | Động vật | Vani hỏi tại sao Tôm trả lời | Biết cá voi thở bằng phổi nên phải nổi lên mặt nước để thở, và cá voi mẹ nuôi con bằng sữa | C |
+| 132 | ⏳ | Gấu Trắng Với Chim Cánh Cụt Có Gặp Nhau? | Trái Đất & thời tiết | Gọi điện thoại | Biết gấu trắng sống ở vùng Bắc Cực, chim cánh cụt sống ở vùng lạnh phía nam như Nam Cực, hai nơi ở hai đầu Trái Đất | C |
+| 133 | ⏳ | Túi Trống Không Sao Phồng Lên Được? | Khoa học vui | Hộp quà bí mật | Biết không khí không nhìn thấy nhưng có thật, ở khắp nơi, làm phồng bóng bay và tạo ra gió khi chuyển động | B |
+| 134 | ⏳ | Bác Sĩ Tôm Khám Bắp Tay Cứng | Cơ thể | Bác sĩ nhập vai | Biết trong cơ thể có cơ bắp, cơ co lại kéo xương giúp ta cử động, nâng đồ và chạy nhảy | B |
+| 135 | ⏳ | Hũ Muối Hết Rồi, Muối Từ Đâu Ra? | Thế giới quanh bé | Kể chuyện từng bước | Biết muối được làm từ nước biển: nắng làm nước bốc hơi, muối kết thành hạt ở lại trên ruộng muối | C |
+| 136 | ⏳ | Thi Đố Vui: Biển, Gió Và Muối | Trái Đất & thời tiết | Thi đấu đố vui | Ôn tập: cá voi thở bằng phổi, không khí không nhìn thấy nhưng có thật, nắng làm nước biển thành muối | C |
+| 137 | ⏳ | Ngôi Chùa Nở Như Hoa Sen Ở Đâu? | Văn hóa & quê hương | Hộp quà bí mật | Biết Chùa Một Cột ở Hà Nội, dựng trên một cột đá giữa hồ, hình dáng giống bông sen và đã có từ rất lâu | C |
+| 138 | ⏳ | Ai Làm Rồng Nổi Trên Mặt Nước? | Văn hóa & quê hương | Thám tử tìm manh mối | Biết múa rối nước là nghệ thuật truyền thống của Việt Nam: rối bằng gỗ biểu diễn trên mặt nước, nghệ nhân đứng sau tấm mành điều khiển | C |
+| 139 | ⏳ | Dòng Sông Nào Chảy Qua Nhiều Nước? | Văn hóa & quê hương | Hành trình bốn bước | Biết sông Mê Công bắt nguồn từ núi cao, chảy qua nhiều nước, đến Việt Nam chia thành nhiều nhánh và mang phù sa làm đồng lúa tươi tốt | C |
+| 140 | ⏳ | Ngôi Làng Nằm Sâu Dưới Lòng Đất | Văn hóa & quê hương | Kể chuyện từng bước | Biết địa đạo Vịnh Mốc ở Quảng Trị là nơi bà con đào hầm sâu tránh bom đạn thời chiến tranh, nay là di tích để nhớ ơn và giữ hòa bình | C |
+| 141 | ⏳ | Đố Vui Ôn Tập: Sen, Rối Và Dòng Sông | Văn hóa & quê hương | Đố vui ba vòng | Thử thách ôn tập: Chùa Một Cột giống bông sen ở Hà Nội, múa rối nước diễn trên mặt nước, sông Mê Công chảy qua nhiều nước | C |
 
 ## BÉ HỌC KỸ NĂNG (`ky`): 159 bài, đã đăng 10, còn 149
 
