@@ -1,5 +1,5 @@
 {
- "n": 36,
+ "n": 37,
  "episodes": [
   {
    "code": "TV001",
@@ -480,11 +480,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Con Cần Giúp, Mẹ Ơi!",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-03"
+  },
+  {
+   "code": "TV037",
+   "series": "ky",
+   "opening": "Á! Tháp đổ rồi! Anh giận quá!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🧱",
+    "💥",
+    "😡",
+    "💢",
+    "🌸",
+    "🕯️",
+    "💨",
+    "😌"
+   ],
+   "title": "Cục Giận Bốc Khói",
+   "topic": "BÉ HỌC KỸ NĂNG — Cục Giận Bốc Khói",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-03"
   }
  ],
  "series": {
   "kham": 4,
-  "ky": 9,
+  "ky": 10,
   "dem": 6,
   "chu": 3
  }
