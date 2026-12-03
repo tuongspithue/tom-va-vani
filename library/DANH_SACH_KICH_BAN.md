@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 562 bài, đã đăng 23, còn 539.**
+**Tổng: 582 bài, đã đăng 23, còn 559.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 150 bài, đã đăng 6, còn 144
@@ -159,7 +159,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 149 | ⏳ | Mười Bốn Quả Đào Chia Đôi Cho Hai Anh Em |  | Kể chuyện cổ tích ngắn | Một nửa của số chẵn lớn hơn: một nửa của mười bốn là bảy vì bảy cộng bảy bằng mười bốn | C |
 | 150 | ⏳ | Tiệc Sinh Nhật Có Ba Món Đố Vui |  | Trò chơi nhập vai | Ôn tập: trừ hai bước, một nửa, cộng hai số giống nhau, so sánh hai phép tính | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 132 bài, đã đăng 3, còn 129
+## BÉ HỌC CHỮ CÁI (`chu`): 152 bài, đã đăng 3, còn 149
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -295,6 +295,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 130 | ⏳ | Bản Tin Gió Lộng: Diều Cùng Vần Iêu |  | Bản tin phóng viên | Đọc và nhận biết vần iêu qua các tiếng diều, chiều, nhiều | C |
 | 131 | ⏳ | Phỏng Vấn Bác Trâu Hiền Ở Cánh Đồng |  | Phỏng vấn phóng viên | Đọc đoạn bốn câu về trâu và trả lời câu hỏi trâu giúp bác nông dân làm gì | C |
 | 132 | ⏳ | Thử Thách Ba Vòng: Chợ, Sóc, Nón |  | Thử thách ba vòng | Ôn chính tả ch, s, n qua ba từ chợ, sóc, nón | C |
+| 133 | ⏳ | Thám Tử Nhí: Ai Lấy Mất Cái Bài? |  | Thám tử tìm manh mối | Nhận biết vần ai và đánh vần các tiếng cái, hai, bài | B |
+| 134 | ⏳ | Máy Bay Kìa! Tôm Vẫy Tay, Đọc Sai |  | Tôm làm sai Vani sửa | Nhận biết vần ay và đánh vần các tiếng tay, máy, bay | B |
+| 135 | ⏳ | Bản Tin Nóng: Cá Quẫy Trong Ao |  | Bản tin phóng viên | Nhận biết vần ao và đánh vần các tiếng ao, sao, cao | B |
+| 136 | ⏳ | Chị Bán Rau Ơi, Cho Em Mua Rau! |  | Nhà hàng gọi món | Nhận biết vần au và đánh vần các tiếng rau, sau, màu | B |
+| 137 | ⏳ | Hộp Quà Đang Kêu Meo Meo |  | Hộp quà bí mật | Nhận biết vần eo và đánh vần các tiếng mèo, heo, leo | A |
+| 138 | ⏳ | Đố Vui Ba Vòng: Hai, Tay, Sao |  | Đố vui ba vòng | Ôn ba vần ai, ay, ao qua các tiếng hai, tay, sao | B |
+| 139 | ⏳ | Dã Ngoại Trên Đồi, Quên Mang Xôi |  | Chuyến đi nhập vai | Nhận biết vần ôi và đánh vần các tiếng đồi, xôi, tôi | B |
+| 140 | ⏳ | Ra Biển Bơi, Áo Mới Phải Có Vần |  | Câu chuyện có vần | Nhận biết vần ơi và đánh vần các tiếng bơi, mới, chơi | A |
+| 141 | ⏳ | Máy Đọc Chữ Kêu Rè Rè, Đọc Sai Rồi! |  | Máy móc trục trặc cần sửa | Nhận biết vần ui và đánh vần các tiếng túi, múi, vui | B |
+| 142 | ⏳ | Cô Tiên Hỏi Chú Kiến Nhỏ Ở Biển |  | Kể chuyện cổ tích ngắn | Nhận biết vần iên và đánh vần các tiếng tiên, kiến, biển | B |
+| 143 | ⏳ | Vani Hỏi: Sao Vườn, Vươn, Mượn Giống Nhau? |  | Vani hỏi tại sao Tôm trả lời | Nhận biết vần ươn và đánh vần các tiếng vườn, vươn, mượn | C |
+| 144 | ⏳ | Chuông Reo Rồi, Bà Gọi Điện Dặn Gì? |  | Thư từ điện thoại | Nhận biết vần uông và đánh vần các tiếng chuông, muống, vuông | B |
+| 145 | ⏳ | Hành Trình Bốn Trạm: Biển, Vườn, Chuông |  | Hành trình bốn bước | Ôn ba vần iên, ươn, uông qua các tiếng biển, vườn, chuông | B |
+| 146 | ⏳ | Bác Sĩ Tôm Khám Chân Cho Vani |  | Bác sĩ nhập vai | Nhận biết vần ân và đánh vần các tiếng chân, cân, thân | B |
+| 147 | ⏳ | Bạn Tặng Bút, Sao Anh Không Nói Gì? |  | Tranh luận Tôm sai Vani sửa | Nhận biết vần ơn và đánh vần các tiếng ơn, sơn, cơn trong lời cảm ơn | B |
+| 148 | ⏳ | Nhiệm Vụ Khẩn: Cứu Quyển Sách Bị Bẩn |  | Nhiệm vụ khẩn | Nhận biết vần ach và đánh vần các tiếng sách, gạch, sạch | B |
+| 149 | ⏳ | Đồng Dao Bên Sông: Bông, Sông, Không |  | Bài hát vần điệu | Nhận biết vần ông và đánh vần các tiếng bông, sông, không | B |
+| 150 | ⏳ | Phóng Viên Tôm Hỏi Chú Cá Nhỏ |  | Phỏng vấn phóng viên | Đọc từng chữ trong câu năm chữ Cá nhỏ bơi ở ao | C |
+| 151 | ⏳ | Chú Ong Nhỏ Đi Tìm Mật |  | Kể chuyện từng bước | Đọc đoạn ba câu về ong và trả lời ong đậu trên gì | C |
+| 152 | ⏳ | Thử Thách Leo Thang: Chân, Sách, Bông |  | Leo thang thử thách | Ôn ba vần ân, ach, ông qua các tiếng chân, sách, bông | C |
 
 ## BÉ KHÁM PHÁ (`kham`): 121 bài, đã đăng 4, còn 117
 
