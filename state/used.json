@@ -1,5 +1,5 @@
 {
- "n": 37,
+ "n": 38,
  "episodes": [
   {
    "code": "TV001",
@@ -500,12 +500,25 @@
    "topic": "BÉ HỌC KỸ NĂNG — Cục Giận Bốc Khói",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-03"
+  },
+  {
+   "code": "TV038",
+   "series": "dem",
+   "opening": "Ơ! Cá đang biến mất kìa!",
+   "bg": "vuon",
+   "emoji": [
+    "🐟"
+   ],
+   "title": "Hồ Cá Trống Không",
+   "topic": "BÉ TẬP ĐẾM — Hồ Cá Trống Không",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-04"
   }
  ],
  "series": {
   "kham": 4,
   "ky": 10,
-  "dem": 6,
+  "dem": 7,
   "chu": 3
  }
 }
