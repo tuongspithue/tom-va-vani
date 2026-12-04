@@ -1,5 +1,5 @@
 {
- "n": 39,
+ "n": 40,
  "episodes": [
   {
    "code": "TV001",
@@ -528,12 +528,25 @@
    "topic": "BÉ HỌC CHỮ CÁI — Chữ Ơ Và Quả Ớt Cay Xè",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-04"
+  },
+  {
+   "code": "TV040",
+   "series": "dem",
+   "opening": "Ôi! Gà mẹ kêu cục tác khẩn cấp!",
+   "bg": "dong_que",
+   "emoji": [
+    "🥚"
+   ],
+   "title": "Sáu Quả Trứng Của Gà Mẹ",
+   "topic": "BÉ TẬP ĐẾM — Sáu Quả Trứng Của Gà Mẹ",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-04"
   }
  ],
  "series": {
   "kham": 4,
   "ky": 10,
-  "dem": 7,
+  "dem": 8,
   "chu": 4
  }
 }
