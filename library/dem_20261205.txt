@@ -1,0 +1,562 @@
+// BÉ TẬP ĐẾM, bài 151-170 (viết ngày 05/12/2026): cộng trừ có nhớ hai chữ số, phép nhân và chia đầu tiên, chu vi, số tròn trăm, tiền chục nghìn, đo lường, quy luật, suy luận.
+=== dem 151
+title: Tôm Cộng Hai Mươi Bảy Mà Ra Ba Mươi Hai
+cover: Cộng qua chục
+goal: Cộng hai số hai chữ số có nhớ: hai mươi bảy cộng mười lăm, bảy cộng năm bằng mười hai nên nhớ thêm một chục, được bốn mươi hai
+tip: Cho bé buộc que tính thành bó mười, đủ mười que lẻ thì buộc thành một bó mới.
+desc: Tôm quên nhớ một chục khi cộng, Vani giúp bạn sửa lại từng bước.
+age: C
+look: default,default|book,flower
+tags: #CộngCóNhớ #SửaLỗi
+field:
+mau: Tôm làm sai, Vani sửa
+# hook|cho_que|🥭x7 🥭x5||||
+V? Tôm ơi, sao cộng ra ít thế?
+T! Hai mươi bảy thêm mười lăm là ba mươi hai!
+# problem|cho_que|🥭x7 🥭x5||||
+V~ Bảy quả xoài thêm năm quả xoài là mấy quả?
+T~ Là mười hai. À, em quên mất một chục!
+# explore|cho_que|🧺x4 🥭x2|27+15|r|
+V! Mười hai quả là một rổ chục và hai quả lẻ.
+T! Hai chục, một chục, thêm một chục nữa là bốn chục!
+# answer|cho_que|🧺x4 🥭x2|42||
+V. Hai mươi bảy cộng mười lăm bằng bốn mươi hai.
+T. Nhớ thêm một chục, em sửa đúng rồi!
+# interact|cho_que|🧺x3 🥭x8 🧺 🥭x6|||5
+V? Ba mươi tám cộng mười sáu bằng bao nhiêu?
+# end|cho_que|🧺x5 🥭x4|54||
+T! Tám cộng sáu bằng mười bốn, nhớ một chục. Năm mươi tư!
+
+=== dem 152
+title: Máy Bán Bóng Bay Trừ Ra Ba Mươi Ba
+cover: Trừ phải mượn
+goal: Trừ hai số hai chữ số có nhớ: bốn mươi hai trừ mười lăm, hai không đủ trừ năm nên mượn một chục, mười hai trừ năm bằng bảy, còn hai mươi bảy
+tip: Cho bé bớt que tính, thiếu que lẻ thì mở một bó chục ra mượn.
+desc: Máy bán bóng bay trừ sai vì lấy số lớn trừ số bé, Tôm và Vani dạy máy mượn một chục.
+age: C
+look: sport,default|flag,flower
+tags: #TrừCóNhớ #MáyTrụcTrặc
+field:
+mau: Máy móc trục trặc cần sửa
+# hook|san_choi|🤖 🎈x5 🔧||||
+T? Máy bán bóng bay báo ba mươi ba!
+V? Bốn mươi hai trừ mười lăm sao lại thế?
+# problem|san_choi|🎈x2 🎈x5 🔧||||
+V~ Máy lấy năm trừ hai, vì hai nhỏ hơn năm.
+T~ Nhưng hai quả bóng đâu đủ bớt năm quả?
+# explore|san_choi|🧺x3 🎈x12|42-15|r|
+V! Mình mượn một chục, hai thành mười hai bóng.
+T! Mười hai trừ năm còn bảy bóng.
+V! Ba chục trừ một chục còn hai chục.
+# answer|san_choi|🤖 🧺x2 🎈x7|27||
+V. Bốn mươi hai trừ mười lăm bằng hai mươi bảy.
+T. Cạch! Máy bán bóng bay chạy lại rồi!
+# interact|san_choi|🧺x6 🎈 🧺 🎈x8|||5
+V? Sáu mươi mốt trừ mười tám bằng bao nhiêu?
+# end|san_choi|🧺x4 🎈x3|43||
+T! Mười một trừ tám còn ba, năm chục trừ một chục còn bốn chục. Bốn mươi ba!
+
+=== dem 153
+title: Ba Chú Thỏ, Sáu Cái Tai Dài
+cover: Thỏ nào cũng hai tai
+goal: Phép nhân với hai: mỗi chú thỏ có hai tai, ba chú thỏ thì ba lần hai bằng sáu tai, năm chú thỏ thì năm lần hai bằng mười tai
+tip: Cho bé đếm số tai, số tay, số chân của cả nhà, cả nhà đều có hai.
+desc: Thỏ nào cũng có hai tai, Tôm và Vani đếm nhanh số tai của cả đàn bằng cách đếm cách hai.
+age: B
+look: default,default|flower,book
+tags: #NhânHai #ĐànThỏ
+field:
+mau: Câu chuyện có vần
+# hook|dong_que|🐰x3||||
+V? Ơ! Nhiều tai quá, đếm sao đây?
+T! Thỏ nào cũng có hai tai dài.
+# problem|dong_que|🐰x3 👂||||
+V~ Ba chú thỏ đang chạy tới.
+T~ Chú nào cũng hai tai, tất cả mấy tai?
+# explore|dong_que|👂x6|3x2|c|
+T! Một, hai, ba, bốn, năm, sáu.
+V! Sáu cái tai dài, vẫy vẫy chào!
+# answer|dong_que|🐰x3 👂x6|6||
+V. Ba chú thỏ, ba lần hai bằng sáu tai.
+T. Một chú hai tai, hai chú bốn tai!
+# interact|dong_que|🐰x5|||5
+V? Năm chú thỏ, mỗi chú hai tai. Tất cả mấy tai?
+# end|dong_que|🐰x5 👂x10|10||
+T! Năm lần hai bằng mười tai. Thỏ vẫy tai, cả nhà vui thay!
+
+=== dem 154
+title: Nhà Hàng Gọi Bốn Đĩa Bánh Bao
+cover: Bốn lần năm
+goal: Phép nhân với năm: bốn đĩa, mỗi đĩa năm cái bánh bao, bốn lần năm bằng hai mươi, đếm cách năm cho nhanh
+tip: Cho bé xếp các nhóm năm đồ chơi rồi đếm năm, mười, mười lăm.
+desc: Khách gọi bốn đĩa bánh bao, bếp trưởng nhí đếm cách năm để biết tổng số cái.
+age: B
+look: chef,sport|wand,flag
+tags: #NhânNăm #NhàHàng
+field:
+mau: Nhà hàng gọi món
+# hook|bep|🥟x5 🥟x5||||
+T! Khách gọi bốn đĩa bánh bao!
+V? Mỗi đĩa năm cái, tất cả bao nhiêu?
+# problem|bep|🥟x5 📝||||
+V. Bếp trưởng ơi, đếm từng cái thì lâu lắm.
+T~ Mỗi đĩa năm cái, đếm cách năm cho nhanh!
+# explore|bep|🥟x5 🥟x5 🥟x5 🥟x5|4x5|r|
+T! Năm, mười, mười lăm, hai mươi!
+V! Bốn đĩa, mỗi đĩa năm cái.
+# answer|bep|🥟x20|20||
+V. Bốn lần năm bằng hai mươi cái bánh bao.
+T. Hai mươi cái, bếp trưởng bưng ra cho khách!
+# interact|bep|🥟x5 🥟x5 🥟x5|||5
+T? Khách gọi ba đĩa, mỗi đĩa năm cái. Tất cả mấy cái?
+# end|bep|🥟x15|15||
+V! Năm, mười, mười lăm. Ba lần năm bằng mười lăm!
+
+=== dem 155
+title: Hộp Sô-cô-la Ba Hàng Bốn Cột
+cover: Đếm theo hàng
+goal: Phép nhân qua hàng và cột: ba hàng, mỗi hàng bốn viên, ba lần bốn bằng mười hai, đổi chỗ bốn lần ba cũng bằng mười hai
+tip: Cho bé xếp khuy áo thành hàng và cột rồi xoay hộp để đếm theo hướng khác.
+desc: Hộp sô-cô-la xếp thành hàng, bé đếm nhanh bằng cách đếm theo hàng và theo cột.
+age: C
+look: default,party|wand,balloon
+tags: #HàngCột #HộpQuà
+field:
+mau: Hộp quà bí mật
+# hook|phong_khach|🎁||||
+V? Hộp quà này đựng bao nhiêu sô-cô-la?
+T! Mở nắp ra xem nào!
+# problem|phong_khach|🍫x12||||
+T. Ba hàng, mỗi hàng bốn viên.
+V~ Đếm từng viên thì lâu, có cách nhanh không?
+# explore|phong_khach|🍫x4 🍫x4 🍫x4|3x4|r|
+V! Hàng một bốn viên, hàng hai bốn viên, hàng ba bốn viên.
+T! Bốn, tám, mười hai. Ba lần bốn bằng mười hai!
+# answer|phong_khach|🍫x12|12||
+V. Xoay hộp lại thành bốn hàng, mỗi hàng ba viên.
+T. Bốn lần ba cũng bằng mười hai. Đổi chỗ vẫn đủ!
+# interact|phong_khach|🍫x5 🍫x5|||5
+T? Hai hàng, mỗi hàng năm viên. Tất cả mấy viên?
+# end|phong_khach|🍫x10|10||
+V! Hai lần năm bằng mười viên sô-cô-la!
+T. Năm lần hai cũng bằng mười!
+
+=== dem 156
+title: Mười Tám Cái Bánh Chia Ba, Sao Ra Sáu?
+cover: Chia là ngược của nhân
+goal: Phép chia liên hệ với phép nhân: mười tám chia ba bằng sáu vì sáu lần ba bằng mười tám
+tip: Cho bé chia đồ chơi vào các đĩa rồi nói: mấy lần ba thì bằng số đồ chơi.
+desc: Vani hỏi sao Tôm biết ngay kết quả chia, Tôm giải thích bằng cách nghĩ ngược phép nhân.
+age: C
+look: default,chef|book,flower
+tags: #PhépChia #NhânChia
+field:
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|bep|🍪x18||||
+V? Mười tám cái bánh chia ba đĩa!
+T! Mỗi đĩa được sáu cái nhé.
+# problem|bep|🍪x18||||
+V~ Sao Tôm biết mỗi đĩa sáu cái?
+T. Anh nghĩ ngược: mấy lần ba bằng mười tám?
+# explore|bep|🍪x6 🍪x6 🍪x6|18÷3|r|
+T! Sáu lần ba bằng mười tám.
+V! Vậy mười tám chia ba bằng sáu!
+# answer|bep|🍪x6|6||
+T. Nhân và chia là hai bạn thân, làm ngược nhau.
+V. Chia ba đĩa, mỗi đĩa sáu cái bánh!
+# interact|bep|🍪x12|||5
+V? Mười hai cái bánh chia ba đĩa, mỗi đĩa mấy cái?
+# end|bep|🍪x4 🍪x4 🍪x4|4||
+T! Bốn lần ba bằng mười hai nên mỗi đĩa bốn cái!
+
+=== dem 157
+title: Đố Vui Ba Vòng Cho Học Sinh Giỏi
+cover: Ôn ba vòng
+goal: Ôn tập: cộng có nhớ, trừ có nhớ, nhân với hai và nhân ba qua ba vòng đố
+tip: Cho bé tự ra một phép cộng hoặc trừ cho cả nhà giải, ai đúng được một ngôi sao.
+desc: Tôm và Vani thi đố ba vòng để giành cúp vàng, ôn lại cộng trừ có nhớ và phép nhân.
+age: C
+look: party,default|flag,magnifier
+tags: #ÔnTập #ĐốVui
+field:
+mau: Đố vui ba vòng
+# hook|lop_hoc|🏆 ❓||||
+V! Cúp vàng đang chờ người thắng!
+T? Phải qua đủ ba vòng đố mới được cúp!
+# problem|lop_hoc|🧺x3 🍎x7 🧺x2 🍎x5||||
+V. Vòng một: ba mươi bảy cộng hai mươi lăm.
+T! Bảy cộng năm mười hai, nhớ một. Sáu mươi hai!
+# explore|lop_hoc|🧺x5|50-18|r|
+V. Vòng hai: năm mươi trừ mười tám.
+T! Mượn một chục, mười trừ tám còn hai. Ba chục, hai chục, ba mươi hai!
+# answer|lop_hoc|🐰x5 👂x10|5x2||
+V. Vòng ba: năm chú thỏ, mỗi chú hai tai.
+T. Năm lần hai bằng mười tai.
+# interact|lop_hoc|🍬x3 🍬x3 🍬x3 🍬x3 🍬x3|||5
+V? Chung kết: năm túi kẹo, mỗi túi ba viên. Tất cả mấy viên?
+# end|lop_hoc|🏆 🍬x15|15||
+T! Ba, sáu, chín, mười hai, mười lăm. Cúp vàng về tay hai bạn!
+
+=== dem 158
+title: Bản Tin: Đi Một Vòng Vườn Rau Vuông
+cover: Chu vi hình vuông
+goal: Chu vi hình vuông: bốn cạnh bằng nhau, mỗi cạnh ba bước chân thì đi hết một vòng mười hai bước
+tip: Cho bé đi một vòng quanh tấm thảm vuông và đếm số bước ở mỗi cạnh.
+desc: Phóng viên Tôm đưa tin về vườn rau hình vuông, Vani cộng độ dài bốn cạnh.
+age: C
+look: sport,default|flag,umbrella
+tags: #ChuVi #HìnhVuông
+field:
+mau: Bản tin phóng viên
+# hook|vuon|📺 🎤 🥬||||
+T! Bản tin nóng: vườn rau hình vuông!
+V? Đi một vòng hết bao nhiêu bước?
+# problem|vuon|🔲 👣x3||||
+V. Mỗi cạnh vườn dài ba bước chân.
+T~ Hình vuông có bốn cạnh, cạnh nào cũng bằng nhau.
+# explore|vuon|👣x12|4x3|c|
+T! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười, mười một, mười hai!
+V! Bốn cạnh, mỗi cạnh ba bước.
+# answer|vuon|🔲 👣x12|12||
+V. Đi hết một vòng là mười hai bước.
+T. Cộng độ dài cả bốn cạnh gọi là chu vi.
+# interact|vuon|🔲 👣x2|||5
+T? Vườn vuông mỗi cạnh hai bước. Đi một vòng mấy bước?
+# end|vuon|👣x8|8||
+V! Hai cộng hai cộng hai cộng hai bằng tám bước!
+
+=== dem 159
+title: Bác Nông Dân Và Những Giỏ Cam Trăm Quả
+cover: Đếm theo trăm
+goal: Đếm theo trăm: một trăm, hai trăm, ba trăm; mười giỏ một trăm quả là một nghìn quả
+tip: Cho bé đếm theo chục rồi theo trăm: mười chục là một trăm.
+desc: Chuyện bác nông dân hái cam, mỗi giỏ một trăm quả, bé đếm theo từng trăm.
+age: C
+look: default,default|flag,flower
+tags: #ĐếmTheoTrăm #CổTích
+field:
+mau: Kể chuyện cổ tích ngắn
+# hook|dong_que|🧺x3 🍊||||
+V? Ba giỏ cam đầy ắp, đếm sao nổi?
+T. Ngày xưa, bác nông dân hái cam, mỗi giỏ một trăm quả.
+# problem|dong_que|🧺x3||||
+V~ Ba giỏ thì đếm từng quả mệt lắm.
+T! Đếm theo giỏ: một trăm, hai trăm, ba trăm.
+# explore|dong_que|🧺x3 🍊|100|r|
+T. Giỏ đầu tiên có một trăm quả cam.
+V! Thêm một giỏ nữa là hai trăm, thêm giỏ nữa là ba trăm!
+# answer|dong_que|🧺x5 🍊|500||
+V. Năm giỏ là năm trăm quả cam.
+T. Mười giỏ như vậy thành một nghìn quả!
+# interact|dong_que|🧺x4 🍊|||5
+T? Bốn giỏ, mỗi giỏ một trăm quả. Tất cả mấy trăm quả?
+# end|dong_que|🧺x4 🍊|400||
+V! Một trăm, hai trăm, ba trăm, bốn trăm. Bốn trăm quả cam!
+
+=== dem 160
+title: Năm Mươi Nghìn Mua Hai Món, Thối Bao Nhiêu?
+cover: Tiền chục nghìn
+goal: Tiền chục nghìn đồng: mua hai món mười nghìn và hai mươi nghìn hết ba mươi nghìn, trả tờ năm mươi nghìn thì thối lại hai mươi nghìn
+tip: Cho bé chơi bán hàng với tờ tiền giấy tự vẽ, tính tiền và thối lại.
+desc: Tôm và Vani đi chợ với tờ năm mươi nghìn, cộng giá hai món rồi tìm số tiền được thối lại.
+age: C
+look: default,sport|flower,flag
+tags: #TiềnViệt #ĐiChợ
+field:
+mau: Đi chợ
+# hook|cho_que|💵 🍅 🥬||||
+V? Mẹ cho tờ năm mươi nghìn đi chợ!
+T! Mình mua cà chua và rau nhé!
+# problem|cho_que|🍅 🥬 💵||||
+T. Cà chua mười nghìn đồng, rau hai mươi nghìn đồng.
+V~ Hai món hết bao nhiêu? Rồi thối lại bao nhiêu?
+# explore|cho_que|💵x3|10+20|r|
+T! Mười nghìn, thêm hai mươi nghìn, bằng ba mươi nghìn.
+V! Mười, hai mươi, ba mươi. Hai món hết ba mươi nghìn.
+# answer|cho_que|💵x3 💵x2|20||
+V. Trả tờ năm mươi nghìn, trừ ba mươi nghìn.
+T. Còn hai mươi nghìn, bác thối lại cho mình!
+# interact|cho_que|💵x5 🍉|||5
+T? Mua dưa ba mươi nghìn, trả năm mươi nghìn. Thối lại bao nhiêu?
+# end|cho_que|💵x2|20||
+V! Năm mươi trừ ba mươi còn hai mươi nghìn đồng!
+
+=== dem 161
+title: Miếng Nửa Hay Miếng Một Phần Tư To Hơn?
+cover: Nửa hay một phần tư
+goal: So sánh phân số đơn giản: một nửa to hơn một phần tư, chia thành ít phần hơn thì mỗi phần to hơn
+tip: Cho bé gấp hai tờ giấy giống nhau, một tờ gấp đôi, một tờ gấp tư rồi so sánh.
+desc: Hai chiếc bánh cắt khác nhau, Tôm và Vani dự đoán rồi so sánh phần nào to hơn.
+age: C
+look: explorer,sport|flag,umbrella
+tags: #PhânSố #SoSánh
+field:
+mau: Thí nghiệm dự đoán
+# hook|san_choi|🍕 🍕||||
+T? Hai chiếc bánh y hệt nhau!
+V! Bánh này cắt đôi, bánh kia cắt bốn.
+# problem|san_choi|🍕 🍕||||
+V~ Em muốn lấy miếng to hơn!
+T~ Em đoán miếng nào to hơn nhỉ?
+# explore|san_choi|🍕 🍕|1/2|r|
+T! Cắt đôi thành hai phần, mỗi phần là một nửa.
+V! Cắt bốn thành bốn phần, mỗi phần nhỏ hơn.
+# answer|san_choi|🍕|1/2||
+V. Một nửa to hơn một phần tư.
+T. Chia thành ít phần hơn thì mỗi phần to hơn!
+# interact|san_choi|🍕 🍕|||5
+T? Cắt bánh thành ba phần hay năm phần, phần nào to hơn?
+# end|san_choi|🍕 🍕|1/3||
+V! Chia ba phần thì to hơn chia năm phần!
+
+=== dem 162
+title: Mẹ Nhắn: Nửa Tiếng Nữa Mẹ Về
+cover: Nửa giờ là mấy phút
+goal: Nửa giờ là ba mươi phút: một giờ có sáu mươi phút, ba mươi cộng ba mươi bằng sáu mươi
+tip: Cho bé xem đồng hồ có kim phút, chỉ vị trí từ số mười hai đến số sáu là nửa giờ.
+desc: Mẹ nhắn tin nửa tiếng nữa về, hai bé tìm ra nửa giờ là ba mươi phút.
+age: C
+look: pajama,default|book,flower
+tags: #NửaGiờ #ĐồngHồ
+field:
+mau: Thư từ điện thoại
+# hook|phong_ngu|📱 💬||||
+V? Mẹ nhắn nửa tiếng nữa về!
+T? Nửa tiếng là bao lâu nhỉ?
+# problem|phong_ngu|⏰||||
+V~ Một giờ có sáu mươi phút.
+T~ Nửa tiếng là một nửa của sáu mươi!
+# explore|phong_ngu|⏰ ⏰|30|r|
+V! Một nửa của sáu mươi là ba mươi.
+T! Ba mươi cộng ba mươi bằng sáu mươi phút!
+# answer|phong_ngu|⏰|30||
+V. Nửa giờ bằng ba mươi phút.
+T. Hai lần nửa giờ là đủ một giờ!
+# interact|phong_ngu|📱 ⏰|||5
+T? Hai nửa giờ là bao nhiêu phút?
+# end|phong_ngu|⏰ ⏰|60||
+V! Ba mươi, thêm ba mươi, bằng sáu mươi phút!
+
+=== dem 163
+title: Hai Túi Gạo Nặng Mấy Ki-lô-gam?
+cover: Ki-lô-gam
+goal: Đơn vị ki-lô-gam: túi gạo hai ki-lô-gam và túi gạo ba ki-lô-gam cộng lại nặng năm ki-lô-gam
+tip: Cho bé xách thử hai túi đồ có cân nặng khác nhau và đoán túi nào nặng hơn.
+desc: Tôm và Vani đi siêu thị, cộng cân nặng hai túi gạo bằng đơn vị ki-lô-gam.
+age: C
+look: explorer,default|flag,flower
+tags: #KiLôGam #CânNặng
+field:
+mau: Chuyến đi nhập vai
+# hook|cho_que|🛒 🍚x2||||
+T! Hai túi gạo, em xách mệt quá!
+V? Trong xe đẩy nặng bao nhiêu nhỉ?
+# problem|cho_que|🍚 🍚||||
+T. Một túi gạo hai ki-lô-gam.
+V~ Túi kia ba ki-lô-gam. Tất cả nặng bao nhiêu?
+# explore|cho_que|🍚x2 🍚x3|2+3|r|
+T! Hai ki-lô-gam, thêm ba ki-lô-gam.
+V! Hai cộng ba bằng năm ki-lô-gam!
+# answer|cho_que|🛒 🍚x5|5||
+V. Xe đẩy nặng năm ki-lô-gam gạo.
+T. Ki-lô-gam là đơn vị để cân đồ nặng nhẹ.
+# interact|cho_que|🛒 🍚x4 🍚x2|||5
+T? Túi bốn ki-lô-gam và túi hai ki-lô-gam. Nặng mấy ki-lô-gam?
+# end|cho_que|🍚x6|6||
+V! Bốn cộng hai bằng sáu ki-lô-gam!
+
+=== dem 164
+title: Chai Cao Hay Bình Thấp Chứa Nhiều Nước?
+cover: Đong nước bằng lít
+goal: Đong nước bằng lít: chai cao chứa một lít, bình thấp chứa hai lít, hai lít nhiều hơn một lít dù bình thấp hơn
+tip: Cho bé rót nước giữa các chai khác hình dạng để thấy cao hơn chưa chắc chứa nhiều hơn.
+desc: Tôm tưởng chai cao chứa nhiều nước hơn, hai bé đong thử bằng ca một lít.
+age: C
+look: rain,default|umbrella,book
+tags: #Lít #ĐongNước
+field:
+mau: Hai bé tranh luận rồi cùng thử
+# hook|vuon|🍼 🏺||||
+T! Chai cao chứa nhiều nước hơn bình thấp!
+V? Sao Tôm chắc chắn thế?
+# problem|vuon|🍼 🏺||||
+T. Chai này cao hơn mà!
+V~ Cao hơn chưa chắc nhiều hơn. Mình đong thử!
+# explore|vuon|🍼 🥛 🏺 🥛x2|1|r|
+V! Rót chai cao vào ca một lít, vừa đầy một ca.
+T! Rót bình thấp vào, đầy hai ca!
+# answer|vuon|🏺 🥛x2|2||
+V. Bình thấp chứa hai lít, nhiều hơn một lít.
+T. Hóa ra thấp mà chứa nhiều, em nhận sai!
+# interact|vuon|🥛x3 🥛x2|||5
+V? Ba lít và hai lít, bên nào nhiều nước hơn?
+# end|vuon|🥛x3|3||
+T! Ba lít nhiều hơn hai lít!
+
+=== dem 165
+title: Trận Chung Kết Của Hai Nhà Thông Thái
+cover: Chung kết đố vui
+goal: Ôn tập: chu vi hình vuông, đếm theo trăm, nửa giờ, cộng cân nặng ki-lô-gam
+tip: Cho bé làm người dẫn chương trình, ra câu đố cho cả nhà trả lời.
+desc: Hai nhà thông thái nhí thi chung kết bốn câu đố về chu vi, trăm, nửa giờ và cân nặng.
+age: C
+look: party,party|wand,balloon
+tags: #ÔnTập #ChungKết
+field:
+mau: Thi đấu đố vui
+# hook|lop_hoc|🏆 🎤||||
+T! Trận chung kết bắt đầu rồi!
+V? Hai nhà thông thái, sẵn sàng chưa?
+# problem|lop_hoc|🔲 👣x8||||
+V. Câu một: vườn vuông mỗi cạnh hai bước.
+T! Hai cộng hai cộng hai cộng hai bằng tám bước!
+# explore|lop_hoc|🧺x2 🧺x3|500|r|
+T. Câu hai: hai giỏ cam trăm quả, thêm ba giỏ nữa.
+V! Hai trăm cộng ba trăm bằng năm trăm!
+# answer|lop_hoc|⏰|30||
+V. Câu ba: nửa giờ là mấy phút?
+T. Ba mươi phút, hai nửa giờ thành một giờ.
+# interact|lop_hoc|🍚x3 🍚x4|||5
+V? Câu cuối: ba ki-lô-gam và bốn ki-lô-gam, nặng mấy ki-lô-gam?
+# end|lop_hoc|🏆 🍚x7|7||
+T! Ba cộng bốn bằng bảy ki-lô-gam. Cúp vàng thuộc về cả hai!
+
+=== dem 166
+title: Xếp Tháp Gạch Ba Tầng, Mỗi Tầng Thêm Viên
+cover: Dãy số tháp gạch
+goal: Dãy số tăng dần không đều: tầng một một viên, tầng hai thêm hai viên, tầng ba thêm ba viên, tổng là một, ba, sáu, mười
+tip: Cho bé xếp tháp bằng khối gỗ, mỗi tầng dưới nhiều hơn tầng trên một khối.
+desc: Tháp gạch cát bị đổ, hai bé xếp lại từng tầng và tìm ra quy luật dãy số một, ba, sáu, mười.
+age: C
+look: sport,explorer|flag,magnifier
+tags: #QuyLuật #TháGạch
+field:
+mau: Leo thang thử thách ba vòng
+# hook|bien|🧱||||
+T? Tháp gạch cát đổ mất tầng ba!
+V! Mình xếp lại từng tầng một nhé.
+# problem|bien|🧱||||
+V. Tầng một có một viên gạch.
+T~ Tầng hai thêm hai viên, tất cả mấy viên?
+# explore|bien|🧱x3|1+2|c|
+T! Một, hai, ba. Có ba viên gạch.
+V. Vòng một xong rồi, lên tầng ba thôi!
+# answer|bien|🧱x6|6||
+V. Tầng ba thêm ba viên, ba cộng ba bằng sáu.
+T. Một, ba, sáu. Mỗi tầng thêm nhiều hơn một viên!
+# interact|bien|🧱x6 🧱x4|||5
+T? Tầng bốn thêm bốn viên. Sáu cộng bốn là mấy?
+# end|bien|🧱x10|10||
+V! Mười viên! Một, ba, sáu, mười, tháp cao dần!
+
+=== dem 167
+title: Hộp Kẹo Của Tôm Ban Đầu Có Mấy Viên?
+cover: Số ban đầu
+goal: Tìm số ban đầu bằng cách làm ngược: ăn bốn viên còn sáu viên thì ban đầu có sáu cộng bốn bằng mười viên
+tip: Cho bé giấu bớt vài món đồ chơi rồi hỏi: lúc đầu có tất cả bao nhiêu món?
+desc: Thám tử Vani tìm số kẹo ban đầu trong hộp bằng cách cộng lại số kẹo Tôm đã ăn.
+age: C
+look: explorer,explorer|magnifier,magnifier
+tags: #SốBanĐầu #ThámTử
+field:
+mau: Thám tử tìm manh mối
+# hook|phong_khach|🍬x6 🔍||||
+V? Hộp kẹo chỉ còn sáu viên!
+T! Anh chỉ lỡ ăn bốn viên thôi mà.
+# problem|phong_khach|🍬x6 🔍||||
+V~ Thám tử hỏi: hộp ban đầu có mấy viên?
+T~ Anh nhớ ăn bốn viên, giờ còn sáu viên.
+# explore|phong_khach|🍬x6 🍬x4|6+4|r|
+V! Làm ngược lại, kẹo đã ăn phải trả về hộp.
+T! Sáu viên còn, cộng bốn viên đã ăn.
+# answer|phong_khach|🍬x10|10||
+V. Sáu cộng bốn bằng mười viên.
+T. Ban đầu hộp có mười viên kẹo!
+# interact|phong_khach|🍬x3 🔍|||5
+T? Ăn hai viên, còn ba viên. Ban đầu có mấy viên?
+# end|phong_khach|🍬x5|5||
+V! Ba cộng hai bằng năm viên. Đã ăn rồi thì cộng lại!
+
+=== dem 168
+title: Bưu Tá Xếp Ba Thẻ Số Nhà Lớn Nhất
+cover: Ghép số lớn nhất
+goal: Ghép ba thẻ số thành số ba chữ số lớn nhất và bé nhất: thẻ ba, năm, tám cho tám trăm năm mươi ba và ba trăm năm mươi tám
+tip: Cho bé viết ba số lên ba mảnh giấy và xếp thành số lớn nhất, bé nhất.
+desc: Bưu tá nhí xếp ba thẻ số nhà, bé học cách chọn chữ số hàng trăm để được số lớn nhất.
+age: C
+look: default,sport|book,flag
+tags: #SốBaChữSố #XếpSố
+field:
+mau: Trò chơi nhập vai
+# hook|lop_hoc|📮 🔢||||
+T! Thẻ số nhà rơi lung tung rồi!
+V? Ba thẻ: ba, năm, tám. Xếp sao đây?
+# problem|lop_hoc|📮 🔢||||
+V~ Nhà to nhất phải có số lớn nhất.
+T~ Thẻ nào đặt ở hàng trăm thì số lớn hơn?
+# explore|lop_hoc|🏠|853|r|
+T! Đặt thẻ lớn nhất, tám, ở hàng trăm.
+V! Rồi năm, rồi ba: tám trăm năm mươi ba.
+# answer|lop_hoc|🏠|358||
+V. Số bé nhất thì đặt thẻ bé nhất lên đầu.
+T. Ba trăm năm mươi tám, nhà nhỏ nhất!
+# interact|lop_hoc|🔢 🏠|||5
+V? Ba thẻ: hai, sáu, bảy. Số lớn nhất là số nào?
+# end|lop_hoc|🏠|762||
+T! Bảy trăm sáu mươi hai! Thẻ lớn nhất đặt đầu tiên.
+
+=== dem 169
+title: Tôm Chắc Chắn Rút Được Viên Bi Xanh?
+cover: Chắc chắn hay có thể
+goal: Chắc chắn, có thể, không thể: túi chỉ có bi đỏ thì không thể rút ra bi xanh, túi có cả đỏ và xanh thì có thể
+tip: Cho bé bỏ vài viên bi hoặc hạt đậu vào túi và đoán xem rút ra được màu nào.
+desc: Tôm nói ngược rằng chắc chắn rút được bi xanh, bé bắt lỗi và học từ chắc chắn, có thể, không thể.
+age: C
+look: default,rain|flower,umbrella
+tags: #CóThể #KhôngThể
+field:
+mau: Ngược đời cố tình sai để bé bắt lỗi
+# hook|dong_que|👜 🔴x6||||
+T! Rút bi xanh, chắc chắn luôn!
+V? Túi này chỉ có bi đỏ mà?
+# problem|dong_que|🔴x6||||
+V~ Trong túi có sáu viên bi đỏ.
+T. Anh vẫn nghĩ sẽ ra bi xanh!
+# explore|dong_que|🔴x6||c|
+V! Mình đếm nhé: một, hai, ba, bốn, năm, sáu.
+T~ Ơ, toàn bi đỏ, không có viên xanh nào!
+# answer|dong_que|🔴x6||||
+V. Không có bi xanh thì không thể rút ra bi xanh.
+T. Chắc chắn chỉ rút được bi đỏ. Anh nói ngược rồi!
+# interact|dong_que|👜 🔴x3 🔵x2|||5
+V? Túi có bi đỏ và bi xanh. Rút ra bi xanh, có thể hay không thể?
+# end|dong_que|🔴x3 🔵x2||||
+T! Có thể! Vì trong túi có hai viên bi xanh!
+
+=== dem 170
+title: Hành Trình Bốn Bước Đến Kho Báu Số
+cover: Ôn bốn chặng
+goal: Ôn tập: cộng có nhớ, nhân với hai, chia đều, một nửa qua bốn chặng đường tìm kho báu
+tip: Cho bé giấu một món đồ chơi rồi ra bốn câu đố nhỏ dẫn đường đến chỗ giấu.
+desc: Tôm và Vani vượt bốn chặng đố số để tìm kho báu, ôn lại cộng, nhân, chia và một nửa.
+age: C
+look: explorer,party|flag,balloon
+tags: #ÔnTập #KhoBáu
+field:
+mau: Hành trình bốn bước
+# hook|vuon|💎 🚩||||
+V! Bản đồ kho báu có bốn chặng!
+T? Qua hết bốn chặng mới lấy được kho báu!
+# problem|vuon|🧺x4 🍎x6 🧺 🍎x7||||
+V. Chặng một: bốn mươi sáu cộng mười bảy.
+T! Sáu cộng bảy mười ba, nhớ một. Sáu mươi ba!
+# explore|vuon|🐰x6 👂x12|6x2|r|
+V. Chặng hai: sáu chú thỏ, mỗi chú hai tai.
+T! Sáu lần hai bằng mười hai tai!
+# answer|vuon|🍬x16|16÷4||
+V. Chặng ba: mười sáu viên kẹo chia cho bốn bạn.
+T! Bốn lần bốn bằng mười sáu, mỗi bạn bốn viên.
+# interact|vuon|🍓x9 🍓x9|||5
+V? Chặng cuối: một nửa của mười tám là mấy?
+# end|vuon|💎 🍓x9|9||
+T! Chín cộng chín bằng mười tám, một nửa là chín. Kho báu đây!

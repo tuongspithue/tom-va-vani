@@ -1,10 +1,10 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 602 bài, đã đăng 23, còn 579.**
+**Tổng: 642 bài, đã đăng 26, còn 616.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 150 bài, đã đăng 6, còn 144
+## BÉ TẬP ĐẾM (`dem`): 170 bài, đã đăng 8, còn 162
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -14,8 +14,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 4 | ✅ | Bốn Cái Chân Của Chú Chó |  |  | Nhận biết số 4, đếm đến bốn | A |
 | 5 | ✅ | Bàn Tay Có Năm Ngón |  |  | Nhận biết số 5, đếm bằng ngón tay | A |
 | 6 | ✅ | Đồ Chơi Chạy Mất Rồi |  |  | Đếm đến năm bằng đồ chơi, mỗi món đếm một lần | A |
-| 7 | ⏳ | Hồ Cá Trống Không |  |  | Nhận biết số 0 là không còn gì | A |
-| 8 | ⏳ | Sáu Quả Trứng Của Gà Mẹ |  |  | Nhận biết số 6, đếm sáu | B |
+| 7 | ✅ | Hồ Cá Trống Không |  |  | Nhận biết số 0 là không còn gì | A |
+| 8 | ✅ | Sáu Quả Trứng Của Gà Mẹ |  |  | Nhận biết số 6, đếm sáu | B |
 | 9 | ⏳ | Bảy Sắc Cầu Vồng Biến Mất |  |  | Nhận biết số 7, đếm bảy màu và bảy ngày | B |
 | 10 | ⏳ | Con Nhện Có Mấy Chân? |  |  | Nhận biết số 8, đếm tám bằng cách ghép đôi | B |
 | 11 | ⏳ | Sáu Hay Chín? Lật Ngược Thẻ |  |  | Nhận biết số 9, phân biệt 6 và 9 | B |
@@ -158,15 +158,35 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 148 | ⏳ | Hộp Trứng Hai Hàng Giống Hệt Nhau |  | Câu chuyện có vần | Cộng hai số bằng nhau: sáu cộng sáu bằng mười hai, bốn cộng bốn bằng tám, năm cộng năm bằng mười | C |
 | 149 | ⏳ | Mười Bốn Quả Đào Chia Đôi Cho Hai Anh Em |  | Kể chuyện cổ tích ngắn | Một nửa của số chẵn lớn hơn: một nửa của mười bốn là bảy vì bảy cộng bảy bằng mười bốn | C |
 | 150 | ⏳ | Tiệc Sinh Nhật Có Ba Món Đố Vui |  | Trò chơi nhập vai | Ôn tập: trừ hai bước, một nửa, cộng hai số giống nhau, so sánh hai phép tính | C |
+| 151 | ⏳ | Tôm Cộng Hai Mươi Bảy Mà Ra Ba Mươi Hai |  | Tôm làm sai, Vani sửa | Cộng hai số hai chữ số có nhớ: hai mươi bảy cộng mười lăm, bảy cộng năm bằng mười hai nên nhớ thêm một chục, được bốn mươi hai | C |
+| 152 | ⏳ | Máy Bán Bóng Bay Trừ Ra Ba Mươi Ba |  | Máy móc trục trặc cần sửa | Trừ hai số hai chữ số có nhớ: bốn mươi hai trừ mười lăm, hai không đủ trừ năm nên mượn một chục, mười hai trừ năm bằng bảy, còn hai mươi bảy | C |
+| 153 | ⏳ | Ba Chú Thỏ, Sáu Cái Tai Dài |  | Câu chuyện có vần | Phép nhân với hai: mỗi chú thỏ có hai tai, ba chú thỏ thì ba lần hai bằng sáu tai, năm chú thỏ thì năm lần hai bằng mười tai | B |
+| 154 | ⏳ | Nhà Hàng Gọi Bốn Đĩa Bánh Bao |  | Nhà hàng gọi món | Phép nhân với năm: bốn đĩa, mỗi đĩa năm cái bánh bao, bốn lần năm bằng hai mươi, đếm cách năm cho nhanh | B |
+| 155 | ⏳ | Hộp Sô-cô-la Ba Hàng Bốn Cột |  | Hộp quà bí mật | Phép nhân qua hàng và cột: ba hàng, mỗi hàng bốn viên, ba lần bốn bằng mười hai, đổi chỗ bốn lần ba cũng bằng mười hai | C |
+| 156 | ⏳ | Mười Tám Cái Bánh Chia Ba, Sao Ra Sáu? |  | Vani hỏi tại sao Tôm trả lời | Phép chia liên hệ với phép nhân: mười tám chia ba bằng sáu vì sáu lần ba bằng mười tám | C |
+| 157 | ⏳ | Đố Vui Ba Vòng Cho Học Sinh Giỏi |  | Đố vui ba vòng | Ôn tập: cộng có nhớ, trừ có nhớ, nhân với hai và nhân ba qua ba vòng đố | C |
+| 158 | ⏳ | Bản Tin: Đi Một Vòng Vườn Rau Vuông |  | Bản tin phóng viên | Chu vi hình vuông: bốn cạnh bằng nhau, mỗi cạnh ba bước chân thì đi hết một vòng mười hai bước | C |
+| 159 | ⏳ | Bác Nông Dân Và Những Giỏ Cam Trăm Quả |  | Kể chuyện cổ tích ngắn | Đếm theo trăm: một trăm, hai trăm, ba trăm; mười giỏ một trăm quả là một nghìn quả | C |
+| 160 | ⏳ | Năm Mươi Nghìn Mua Hai Món, Thối Bao Nhiêu? |  | Đi chợ | Tiền chục nghìn đồng: mua hai món mười nghìn và hai mươi nghìn hết ba mươi nghìn, trả tờ năm mươi nghìn thì thối lại hai mươi nghìn | C |
+| 161 | ⏳ | Miếng Nửa Hay Miếng Một Phần Tư To Hơn? |  | Thí nghiệm dự đoán | So sánh phân số đơn giản: một nửa to hơn một phần tư, chia thành ít phần hơn thì mỗi phần to hơn | C |
+| 162 | ⏳ | Mẹ Nhắn: Nửa Tiếng Nữa Mẹ Về |  | Thư từ điện thoại | Nửa giờ là ba mươi phút: một giờ có sáu mươi phút, ba mươi cộng ba mươi bằng sáu mươi | C |
+| 163 | ⏳ | Hai Túi Gạo Nặng Mấy Ki-lô-gam? |  | Chuyến đi nhập vai | Đơn vị ki-lô-gam: túi gạo hai ki-lô-gam và túi gạo ba ki-lô-gam cộng lại nặng năm ki-lô-gam | C |
+| 164 | ⏳ | Chai Cao Hay Bình Thấp Chứa Nhiều Nước? |  | Hai bé tranh luận rồi cùng thử | Đong nước bằng lít: chai cao chứa một lít, bình thấp chứa hai lít, hai lít nhiều hơn một lít dù bình thấp hơn | C |
+| 165 | ⏳ | Trận Chung Kết Của Hai Nhà Thông Thái |  | Thi đấu đố vui | Ôn tập: chu vi hình vuông, đếm theo trăm, nửa giờ, cộng cân nặng ki-lô-gam | C |
+| 166 | ⏳ | Xếp Tháp Gạch Ba Tầng, Mỗi Tầng Thêm Viên |  | Leo thang thử thách ba vòng | Dãy số tăng dần không đều: tầng một một viên, tầng hai thêm hai viên, tầng ba thêm ba viên, tổng là một, ba, sáu, mười | C |
+| 167 | ⏳ | Hộp Kẹo Của Tôm Ban Đầu Có Mấy Viên? |  | Thám tử tìm manh mối | Tìm số ban đầu bằng cách làm ngược: ăn bốn viên còn sáu viên thì ban đầu có sáu cộng bốn bằng mười viên | C |
+| 168 | ⏳ | Bưu Tá Xếp Ba Thẻ Số Nhà Lớn Nhất |  | Trò chơi nhập vai | Ghép ba thẻ số thành số ba chữ số lớn nhất và bé nhất: thẻ ba, năm, tám cho tám trăm năm mươi ba và ba trăm năm mươi tám | C |
+| 169 | ⏳ | Tôm Chắc Chắn Rút Được Viên Bi Xanh? |  | Ngược đời cố tình sai để bé bắt lỗi | Chắc chắn, có thể, không thể: túi chỉ có bi đỏ thì không thể rút ra bi xanh, túi có cả đỏ và xanh thì có thể | C |
+| 170 | ⏳ | Hành Trình Bốn Bước Đến Kho Báu Số |  | Hành trình bốn bước | Ôn tập: cộng có nhớ, nhân với hai, chia đều, một nửa qua bốn chặng đường tìm kho báu | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 152 bài, đã đăng 3, còn 149
+## BÉ HỌC CHỮ CÁI (`chu`): 152 bài, đã đăng 4, còn 148
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
 | 1 | ✅ | Chữ Gì Trốn Mất Trong Chiếc Áo? |  |  | Nhận biết chữ a, âm a, từ có chữ a | A |
 | 2 | ✅ | Tôm Nhầm Chữ A Với Chữ O |  |  | Phân biệt chữ a và chữ o, nhận biết chữ o | A |
 | 3 | ✅ | Chữ Ô Đội Mũ Đi Chơi Ô Tô |  |  | Nhận biết chữ ô (o đội mũ), âm ô | A |
-| 4 | ⏳ | Chữ Ơ Và Quả Ớt Cay Xè |  |  | Nhận biết chữ ơ (o có râu), âm ơ | A |
+| 4 | ✅ | Chữ Ơ Và Quả Ớt Cay Xè |  |  | Nhận biết chữ ơ (o có râu), âm ơ | A |
 | 5 | ⏳ | Cá, Cam Và Chữ C Tròn Tròn |  |  | Nhận biết chữ c, âm cờ | A |
 | 6 | ⏳ | Ôn Tập: Bảng Chữ Cái Bị Xáo Trộn |  |  | Ôn các chữ a, o, ô, ơ, c với âm đọc và từ quen | B |
 | 7 | ⏳ | Chữ Ă Đội Mũ Úp Ăn Trăng |  |  | Nhận biết chữ ă (a đội mũ cong), âm á | A |
@@ -462,7 +482,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 140 | ⏳ | Ngôi Làng Nằm Sâu Dưới Lòng Đất | Văn hóa & quê hương | Kể chuyện từng bước | Biết địa đạo Vịnh Mốc ở Quảng Trị là nơi bà con đào hầm sâu tránh bom đạn thời chiến tranh, nay là di tích để nhớ ơn và giữ hòa bình | C |
 | 141 | ⏳ | Đố Vui Ôn Tập: Sen, Rối Và Dòng Sông | Văn hóa & quê hương | Đố vui ba vòng | Thử thách ôn tập: Chùa Một Cột giống bông sen ở Hà Nội, múa rối nước diễn trên mặt nước, sông Mê Công chảy qua nhiều nước | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 159 bài, đã đăng 10, còn 149
+## BÉ HỌC KỸ NĂNG (`ky`): 179 bài, đã đăng 10, còn 169
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -625,3 +645,23 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 157 | ⏳ | Chờ Một Chút, Có Hai Viên Kẹo | Tự chủ & tư duy | Thí nghiệm dự đoán | Tập kiềm chế, biết chờ đợi một lúc để được phần thưởng lớn hơn | B |
 | 158 | ⏳ | Chuẩn Bị Đi Biển, Tôm Quên Gì Rồi? | Tự chủ & tư duy | Hành trình bốn bước | Biết lập danh sách đồ mang theo và tự kiểm tra từng món trước khi ra khỏi nhà | C |
 | 159 | ⏳ | Thử Thách Ba Vòng Tiền, Giờ Và Giúp Bạn | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập kỹ năng chia tiền, ước lượng thời gian và biết cổ vũ giúp bạn | C |
+| 160 | ⏳ | Mặt Lem Nhem Vì Rửa Một Nửa | Tự phục vụ | Tôm làm sai Vani sửa | Biết tự rửa mặt buổi sáng: vốc nước, rửa mắt, mũi, má, cằm rồi lau khô nhẹ nhàng | A |
+| 161 | ⏳ | Sợi Dây Giày Rối Như Tổ Chim | Tự phục vụ | Kể chuyện từng bước | Biết buộc dây giày thành chiếc nơ qua các bước: bắt chéo, luồn, kéo chặt, tạo vòng | C |
+| 162 | ⏳ | Nuốt Vội Hay Nhai Kỹ? | Sức khỏe & nếp sống | Thí nghiệm dự đoán | Biết ăn chậm, nhai kỹ để dễ tiêu và không bị nghẹn | B |
+| 163 | ⏳ | Cái Lưng Cong Như Con Tôm | Sức khỏe & nếp sống | Máy móc trục trặc cần sửa | Biết ngồi học đúng tư thế: lưng thẳng, chân chạm sàn, mắt cách sách một gang tay | B |
+| 164 | ⏳ | Kẹo Ngọt Có Vui Mãi Được Không? | Sức khỏe & nếp sống | Đố vui ba vòng | Biết ăn kẹo bánh ngọt vừa phải, ưu tiên cơm, rau, trái cây và nhớ súc miệng đánh răng | B |
+| 165 | ⏳ | Phòng Khám Ghé Chơi Nhẹ Nhàng | Cảm xúc | Bác sĩ nhập vai | Biết lo lắng khi đi khám bác sĩ là bình thường, hít thở chậm và hỏi bác sĩ điều mình thắc mắc | B |
+| 166 | ⏳ | Đêm Ở Nhà Bà, Nhớ Mẹ Quá | Cảm xúc | Thư từ điện thoại | Biết nhớ nhà là cảm xúc bình thường, nói ra, gọi điện cho mẹ và nghĩ điều vui để dễ ngủ | B |
+| 167 | ⏳ | Cục Giận Chạy Vào Chiếc Gối | Cảm xúc | Truyện cổ tích ngắn | Biết cách thoát cơn giận an toàn: ôm gối, vẽ tranh, nói ra, không đập phá hay làm đau ai | B |
+| 168 | ⏳ | Khách Đến Nhà, Tôm Làm Gì? | Giao tiếp & lễ phép | Nhà hàng gọi món | Biết chào khách đến nhà, mời nước, mời ngồi và nói lời lễ phép | B |
+| 169 | ⏳ | Luật Chơi Là Của Tất Cả Mọi Người | Bạn bè & xã hội | Tranh luận Tôm sai Vani sửa | Biết thống nhất luật chơi trước khi chơi, chia đội công bằng và cùng tuân theo | C |
+| 170 | ⏳ | Ly Nước Đổ Rồi, Ai Làm Đổ? | Bạn bè & xã hội | Thám tử tìm manh mối | Hiểu việc vô ý khác với cố ý, biết nghe bạn xin lỗi, tha thứ và cùng giúp lau dọn | B |
+| 171 | ⏳ | Nói Sau Lưng Bạn Có Đúng Không? | Bạn bè & xã hội | Ngược đời cố tình sai | Biết không nói xấu bạn sau lưng, nếu có điều chưa vui thì nói thẳng nhẹ nhàng với bạn hoặc kể với cô | C |
+| 172 | ⏳ | Cửa Sổ Cao Không Phải Chỗ Trèo | An toàn bản thân | Luyện tập tình huống | Biết không trèo lên ban công, cửa sổ, lan can; chơi ở nơi an toàn và nói với người lớn | B |
+| 173 | ⏳ | Hạt Nhỏ Không Bỏ Vào Mũi | An toàn bản thân | Hộp bí mật | Biết không bỏ hạt nhỏ, cúc áo, pin vào mũi, tai, miệng và báo người lớn khi lỡ làm | A |
+| 174 | ⏳ | Một Mình Ở Nhà, Có Tiếng Gõ Cửa | An toàn bản thân | Luyện tập tình huống | Biết khi ở nhà có người gõ cửa thì không mở, hỏi người lớn hoặc gọi bố mẹ | C |
+| 175 | ⏳ | Video Lạ Làm Con Sợ Quá | An toàn bản thân | Kể chuyện từng bước | Khi gặp video hoặc hình ảnh làm bé sợ hay khó chịu, biết tắt đi và kể ngay với bố mẹ | C |
+| 176 | ⏳ | Kim Dài Chỉ Số Sáu Là Giờ Rưỡi | Tự chủ & tư duy | Câu chuyện có vần | Biết đọc giờ rưỡi trên đồng hồ: kim dài chỉ số sáu, kim ngắn ở giữa hai số | C |
+| 177 | ⏳ | Một Bó Rau Giá Bao Nhiêu Ạ? | Tự chủ & tư duy | Đi chợ nhập vai | Biết hỏi giá trước khi mua, nói lịch sự và không đòi mua khi mẹ nói không | C |
+| 178 | ⏳ | Phụ Mẹ Nhặt Rau Từng Bước | Việc nhà & trách nhiệm | Kể chuyện từng bước | Biết phụ mẹ nhặt rau: bỏ lá úa, ngắt từng cọng, rửa sạch, rồi xếp vào rổ | B |
+| 179 | ⏳ | Thử Thách Ba Vòng Tự Lập Và An Toàn | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập các kỹ năng buộc dây giày, nói với mẹ khi sợ và tha thứ bạn vô ý | C |
