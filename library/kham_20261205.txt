@@ -1,0 +1,581 @@
+// BÉ KHÁM PHÁ: 20 bài kế tiếp (142-161), ngày 05/12/2026. Thực vật, động vật, cơ thể, khoa học vui, vũ trụ, văn hóa và quê hương Quảng Trị.
+
+=== kham 142
+title: Rễ Cây Trốn Dưới Đất Làm Gì?
+cover: Rễ cây làm gì
+goal: Biết rễ cây nằm dưới đất, giữ cho cây đứng vững và hút nước nuôi cây
+tip: Cùng bé nhổ nhẹ một cây cỏ nhỏ hoặc xem cây trồng trong cốc nước, chỉ cho bé xem rễ
+desc: Thám tử Tôm và Vani đi tìm lý do cây đứng vững khi gió thổi. Bé đoán rễ nằm ở đâu?
+age: B
+field: Thực vật
+look: explorer,default|magnifier,flower
+tags: #RễCây #KhámPhá #ThựcVật
+mau: Thám tử tìm manh mối
+# hook|vuon|🌱 🪴 ❓|||0
+V? Ơ! Cây sao đứng vững thế?
+T! Thám tử Tôm đi tìm manh mối nào!
+# problem|vuon|🌳 💨 🌱|||0
+T. Gió thổi mạnh mà cây không ngã.
+V~ Chắc có thứ gì giữ cây dưới đất.
+# explore|vuon|🌱 ⛏️ 🔍|||0
+V! Manh mối một: dưới đất có rễ cây.
+T. Rễ bám chặt vào đất như bàn tay.
+# explore|vuon|💧 🌱 🪴|||0
+T! Manh mối hai: rễ hút nước cho cây uống.
+V. Nước đi lên thân, lên lá xanh.
+# interact|vuon|🌳 🌱 ⛏️|||5
+V? Bé đoán xem, rễ cây nằm trên đất hay dưới đất?
+# end|vuon|🌱 💧 🌳|||0
+T. Rễ nằm dưới đất, giữ cây và hút nước.
+V! Thám tử Tôm phá án rồi nhé.
+
+=== kham 143
+title: Thư Gửi Đi Xa Đến Tay Ai?
+cover: Thư đi đâu
+goal: Biết thư đi qua bốn bước: bỏ vào hòm thư, bưu tá lấy thư, phân loại ở bưu điện, rồi đưa đến nhà người nhận
+tip: Cùng bé viết hoặc vẽ một tấm thiệp nhỏ rồi bỏ vào hòm thư hoặc nhờ bưu tá gửi cho ông bà
+desc: Thư của Tôm đi đâu rồi? Cùng đi theo bốn bước của một lá thư nhé.
+age: B
+field: Thế giới quanh bé
+look: default,party|book,flag
+tags: #BưuTá #LáThư #KhámPhá
+mau: Hành trình bốn bước
+# hook|phong_khach|✉️ 📭 ❓|||0
+T? Thư Tôm gửi đi đâu rồi?
+V. Anh bỏ vào hòm thư mà.
+# problem|cho_que|📮 ✉️ 🛵|||0
+V. Bước một: bỏ thư vào hòm thư đỏ.
+T. Bước hai: chú bưu tá đến lấy thư.
+# explore|cho_que|🏤 ✉️ 📦|||0
+V! Bước ba: ở bưu điện, thư xếp theo nơi nhận.
+T. Rồi xe chở thư đi thật xa.
+# explore|cho_que|🚚 ✉️ 🏤|||0
+T. Xe chở thư đến bưu điện gần nhà bạn nhận.
+V. Chỉ còn một bước nữa thôi.
+# interact|phong_khach|🛵 ✉️ 🏠|||5
+V? Bé nhớ không, ai đem thư đến tận nhà bạn nhận?
+# end|phong_khach|🛵 ✉️ 🏠|||0
+T. Chú bưu tá đưa thư đến tận nhà.
+V! Thư của anh đến tay bạn rồi.
+
+=== kham 144
+title: Ong Làm Mật Thế Nào?
+cover: Mật ong từ đâu
+goal: Biết ong hút mật ngọt từ hoa, mang về tổ và làm thành mật ong
+tip: Cùng bé nhìn con ong đậu trên hoa, hoặc nếm một chút mật ong cùng ba mẹ, rồi hỏi bé mật ngọt lấy từ đâu
+desc: Phóng viên Tôm đưa tin nóng về bầy ong bận rộn trong vườn hoa.
+age: B
+field: Động vật
+look: default,party|magnifier,flower
+tags: #MậtOng #ConOng #KhámPhá
+mau: Bản tin phóng viên
+# hook|dong_que|🐝 🌸 📺|||0
+V! Tin nóng! Ong bay đầy vườn hoa!
+T. Phóng viên Tôm đưa tin đây.
+# problem|dong_que|🐝 🌼 🍯|||0
+T~ Ong đang làm gì mà bận rộn thế?
+V. Ong đi tìm mật ngọt trong hoa.
+# explore|dong_que|🐝 🌸 🌼|||0
+T. Ong hút mật từ hoa, rồi bay về tổ.
+V. Mỗi ngày ong bay qua rất nhiều bông hoa.
+# explore|dong_que|🐝 🍯 🍞|||0
+V! Về tổ, ong làm mật để dành ăn.
+T. Người ta lấy bớt mật ong để ăn với bánh mì.
+# interact|dong_que|🐝 🌸 🍯|||5
+V? Bé đoán xem, ong lấy mật ngọt từ đâu?
+# end|dong_que|🌸 🐝 🍯|||0
+T. Ong lấy mật từ hoa.
+V! Bản tin hết rồi, chúc bé ngọt ngào.
+
+=== kham 145
+title: Tai Nhỏ Bắt Tiếng Thế Nào?
+cover: Tai nghe thế nào
+goal: Biết tai hứng tiếng động, tiếng làm màng mỏng trong tai rung, rồi báo cho não biết đó là tiếng gì
+tip: Cùng bé nhắm mắt nghe ba âm thanh quanh nhà rồi đoán tên, sau đó nhẹ nhàng đặt tay khum sau tai để nghe rõ hơn
+desc: Vani hỏi anh Tôm vì sao mình nghe được tiếng chuông. Tai làm việc thế nào nhỉ?
+age: B
+field: Cơ thể
+look: pajama,default|book,balloon
+tags: #ĐôiTai #ÂmThanh #KhámPhá
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|phong_khach|🔔 👂 ❓|||0
+V? Anh ơi, sao em nghe thấy chuông?
+T. Vì em có đôi tai đó.
+# problem|phong_khach|👂 🔔 🎵|||0
+V? Tai nghe tiếng bằng cách nào hả anh?
+T~ Tiếng chuông bay trong không khí đến tai em.
+# explore|phong_khach|🔔 🌬️ 👂|||0
+T. Tiếng bay vào tai, tai hứng như cái phễu.
+V! Thì ra tai biết hứng tiếng.
+# explore|phong_khach|👂 🥁 🧠|||0
+T! Trong tai có tấm màng mỏng, tiếng làm nó rung.
+V. Rồi báo cho đầu óc biết đó là tiếng chuông.
+# interact|phong_khach|👂 🔔 🎵|||5
+V? Bé nói xem, bé dùng gì để nghe tiếng chuông?
+# end|phong_khach|👂 🔔|||0
+T. Bé nghe tiếng bằng đôi tai.
+V! Tai nhỏ mà giỏi thật.
+
+=== kham 146
+title: Dầu Và Nước Sao Không Chịu Trộn?
+cover: Dầu nổi, nước chìm
+goal: Biết dầu ăn nhẹ hơn nước nên nổi lên trên và không hòa lẫn với nước
+tip: Cùng bé rót một chút dầu ăn vào cốc nước, quan sát dầu nổi thành vòng tròn, không dùng bếp và không nếm
+desc: Dầu ăn đổ vào nước thì sao nhỉ? Bé đoán trước rồi cùng làm thí nghiệm nhỏ với Tôm và Vani.
+age: C
+field: Khoa học vui
+look: chef,default|magnifier,flower
+tags: #DầuVàNước #ThíNghiệm #KhámPhá
+mau: Thí nghiệm dự đoán
+# hook|bep|🥛 💧 🫒|||0
+T! Tôm rót dầu ăn vào cốc nước nè!
+V? Ơ! Dầu với nước không chịu hòa nhau!
+# problem|bep|🥛 💧 🫒|||0
+V~ Dầu nổi lên trên, nước nằm bên dưới.
+T? Anh đoán dầu nặng hơn nước.
+# explore|bep|🥄 🫒 💧|||0
+V. Thử khuấy mạnh xem. Dầu vỡ thành hạt nhỏ.
+T! Để yên một lúc, dầu lại nổi lên trên.
+# explore|bep|🫒 💧 ⬆️|||0
+V! Dầu nhẹ hơn nước nên luôn nổi lên.
+T. Anh nhớ rồi, anh đoán sai mất.
+# interact|bep|🥛 💧 🫒|||5
+V? Bé đoán xem, dầu ăn nổi hay chìm trong nước?
+# end|bep|🫒 💧 ⬆️|||0
+T. Dầu nhẹ hơn nước nên nổi lên trên.
+V! Thí nghiệm thành công rồi.
+
+=== kham 147
+title: Xương Rồng Uống Nước Ở Sa Mạc
+cover: Xương rồng
+goal: Biết xương rồng sống ở nơi khô nóng nhờ thân mọng nước chứa nước dự trữ và gai thay cho lá
+tip: Cùng bé xem ảnh sa mạc và xương rồng, hỏi bé vì sao xương rồng không cần tưới nước mỗi ngày
+desc: Tôm và Vani thám hiểm sa mạc nóng bỏng và khám phá bí mật của cây xương rồng.
+age: C
+field: Trái Đất & thời tiết
+look: explorer,explorer|flag,magnifier
+tags: #XươngRồng #SaMạc #KhámPhá
+mau: Chuyến đi nhập vai
+# hook|san_choi|🏜️ 🌵 ☀️|||0
+V! Nóng quá! Sa mạc đây sao anh?
+T. Ta đi thám hiểm sa mạc nào!
+# problem|san_choi|🏜️ 💧 🌵|||0
+T? Sa mạc ít mưa, sao xương rồng vẫn sống?
+V~ Chắc nó có một bí mật.
+# explore|san_choi|🌵 💧 ☀️|||0
+V! Thân xương rồng mọng như cái bình nước.
+T. Mưa đến là nó uống thật nhiều.
+# explore|san_choi|🌵 🏜️ 🌱|||0
+T. Còn gai là lá biến thành, đỡ mất nước.
+V. Nên nó sống lâu mà không cần mưa.
+# interact|san_choi|🌵 💧 🏜️|||5
+V? Bé đoán xem, xương rồng chứa nước ở thân hay ở gai?
+# end|san_choi|🌵 💧 ✅|||0
+T. Xương rồng chứa nước trong thân.
+V! Thám hiểm sa mạc thành công rồi.
+
+=== kham 148
+title: Hành Tinh Nào Đỏ Như Lửa?
+cover: Hành tinh đỏ
+goal: Biết Sao Hỏa là hành tinh đỏ vì đất đá có nhiều sắt gỉ, và là hành tinh láng giềng của Trái Đất
+tip: Cùng bé tìm ảnh Sao Hỏa và Trái Đất, so sánh màu đỏ và màu xanh, hỏi bé thích hành tinh nào hơn
+desc: Một tin nhắn lạ từ phi hành gia gửi về. Hành tinh nào đỏ như lửa nhỉ?
+age: C
+field: Trái Đất & thời tiết
+look: explorer,pajama|flag,wand
+tags: #SaoHỏa #HànhTinh #KhámPhá
+mau: Thư từ điện thoại
+# hook|phong_ngu|📱 🔴 🪐|||0
+V! Anh Tôm ơi, có tin nhắn lạ!
+T? Của phi hành gia gửi từ vũ trụ à?
+# problem|phong_ngu|📱 🚀 🪐|||0
+T. Tin nhắn viết: mình đang ở hành tinh đỏ.
+V? Hành tinh nào đỏ như lửa nhỉ?
+# explore|phong_ngu|🔴 🪐 🪨|||0
+V~ Đó là Sao Hỏa đó anh.
+T. Phi hành gia viết: đất đá ở đây có sắt gỉ nên đỏ.
+# explore|phong_ngu|🪐 🌍 ☀️|||0
+V! Sao Hỏa là hàng xóm của Trái Đất.
+T. Cả hai cùng quay quanh Mặt Trời.
+# interact|phong_ngu|🔴 🪐 🚀|||5
+V? Bé gọi tên hành tinh đỏ này nhé.
+# end|phong_ngu|🔴 🪐 ✅|||0
+T. Đó là Sao Hỏa, hành tinh đỏ.
+V! Cảm ơn phi hành gia nhé.
+
+=== kham 149
+title: Sáo Trúc Thổi Sao Ra Nhiều Tiếng?
+cover: Sáo trúc hát
+goal: Biết sáo trúc làm từ ống trúc rỗng, bịt hay mở các lỗ thì tiếng sáo trầm hay cao khác nhau
+tip: Cùng bé thổi qua miệng chai rỗng, rót thêm nước vào rồi thổi lại để nghe tiếng thay đổi
+desc: Đoạn vần vui về cây sáo trúc nhỏ xinh. Bé nghe tiếng trầm tiếng cao nhé.
+age: B
+field: Văn hóa & quê hương
+look: default,party|flower,wand
+tags: #SáoTrúc #NhạcCụ #KhámPhá
+mau: Câu chuyện có vần
+# hook|dong_que|🎋 🎶 ❓|||0
+T? Ống trúc nhỏ xinh, sao kêu thành tiếng?
+V. Anh thổi vào đây, sáo hát vi vu.
+# problem|dong_que|🎋 🎶 🌬️|||0
+T. Ống trúc rỗng ruột, gió chạy bên trong.
+V. Gió chạy qua ống, tiếng sáo vang xa.
+# explore|dong_que|🎋 🖐️ 🎵|||0
+V! Bịt hết các lỗ, tiếng sáo trầm trầm.
+T. Mở bớt lỗ ra, tiếng sáo cao vút.
+# explore|dong_que|🎋 🌾 🎶|||0
+T. Sáo trúc vang vọng giữa đồng lúa xanh.
+V. Tiếng sáo ru bé ngủ ngon lành.
+# interact|dong_que|🎋 🎶|||5
+V? Bé đoán xem, cây sáo làm từ ống trúc hay ống sắt?
+# end|dong_que|🎋 🎶 ✅|||0
+T. Sáo làm từ ống trúc.
+V! Tiếng sáo nghe thật êm tai.
+
+=== kham 150
+title: Ba Miền Ba Món Ngon
+cover: Ba miền ba món
+goal: Biết mỗi miền có món đặc sản riêng: phở ở miền Bắc, bún bò Huế ở miền Trung, hủ tiếu ở miền Nam
+tip: Cùng bé nhớ lại món ngon của quê mình, hỏi bé món nào bé thích nhất và vì sao
+desc: Nhà hàng ba miền mở cửa. Bé gọi món nào của quê hương nhỉ?
+age: C
+field: Văn hóa & quê hương
+look: chef,party|flag,flower
+tags: #MónNgonBaMiền #ẨmThựcViệt #KhámPhá
+mau: Nhà hàng gọi món
+# hook|cho_que|🍜 🥢 🍽️|||0
+T! Nhà hàng ba miền mở cửa nào!
+V. Vani gọi món đặc sản nhé.
+# problem|cho_que|🍜 🗺️|||0
+V. Món phở nổi tiếng ở miền Bắc, Hà Nội.
+T. Miền Trung có bún bò Huế cay thơm.
+# explore|cho_que|🍜 🌶️ 🥢|||0
+T! Bún bò Huế thơm mùi sả, hơi cay một chút.
+V. Còn miền Nam có hủ tiếu nước ngọt thanh.
+# explore|cho_que|🍜 🗺️ 🍽️|||0
+V. Ba miền, mỗi miền một món riêng.
+T! Món nào cũng thơm ngon cả.
+# interact|cho_que|🍜 🌶️ 🗺️|||5
+V? Bé chọn xem, bún bò Huế ở miền Bắc, Trung hay Nam?
+# end|cho_que|🍜 🌶️ ✅|||0
+T. Bún bò Huế ở miền Trung.
+V! Ba miền, món nào cũng ngon.
+
+=== kham 151
+title: Thử Thách Ôn Tập: Rễ, Xương Rồng, Ong
+cover: Ba thử thách vui
+goal: Thử thách ôn tập: rễ cây giữ cây và hút nước, xương rồng chứa nước trong thân, ong lấy mật từ hoa
+tip: Cùng bé kể lại ba điều đã học và hỏi bé thích điều nào nhất
+desc: Leo thang ba vòng thử thách về rễ cây, xương rồng và ong. Bé qua được cả ba vòng không?
+age: C
+field: Thực vật
+look: party,sport|wand,flag
+tags: #ÔnTập #ThửThách #KhámPhá
+mau: Leo thang thử thách ba vòng
+# hook|lop_hoc|🌱 🌵 🐝 ❓|||0
+T! Ba vòng thử thách, sẵn sàng chưa?
+V? Bé cùng thi với Vani nhé.
+# problem|lop_hoc|🌱 💧 🌳|||0
+V. Vòng một: rễ cây làm gì?
+T. Giữ cây đứng vững và hút nước.
+# explore|lop_hoc|🌵 💧 🏜️|||0
+T. Vòng hai: xương rồng chứa nước ở đâu?
+V. Ở trong thân mọng nước.
+# explore|lop_hoc|🐝 🌸 🍯|||0
+V! Vòng ba: ong lấy mật từ đâu?
+T. Từ hoa thơm ngọt.
+# interact|lop_hoc|🐝 🌸 🍃|||5
+V? Bé chọn xem, ong lấy mật từ hoa hay từ lá?
+# end|lop_hoc|🐝 🌸 ✅|||0
+T. Ong lấy mật từ hoa.
+V! Bé qua cả ba vòng rồi.
+
+=== kham 152
+title: Giọt Nước Trượt Khỏi Lá Sen
+cover: Lá sen không ướt
+goal: Biết lá sen có lớp mịn như sáp nên nước đọng thành giọt tròn rồi lăn đi, lá không bị ướt
+tip: Cùng bé nhỏ vài giọt nước lên lá sen hoặc lá khoai nước, nghiêng nhẹ cho giọt nước lăn
+desc: Tôm tưởng lá sen khóc, Vani sửa lại cho đúng. Giọt nước làm gì trên lá sen?
+age: B
+field: Thực vật
+look: default,default|flower,umbrella
+tags: #LáSen #GiọtNước #KhámPhá
+mau: Tôm làm sai Vani sửa
+# hook|vuon|🪷 💧 😢|||0
+T! Vani ơi, lá sen khóc này!
+V? Anh ơi, đó là giọt nước mà.
+# problem|vuon|🌧️ 🪷 💧|||0
+T. Nước mưa rơi xuống, sao lá không ướt?
+V. Lá sen có lớp mịn như sáp.
+# explore|vuon|💧 🪷|||0
+V! Nên nước thành giọt tròn, lăn đi hết.
+T! Giọt nước chạy như viên bi.
+# explore|vuon|🌧️ ☂️ 🪷|||0
+T. Vậy lá sen giống cái ô nhỉ.
+V. Đúng rồi, lá sen che mưa được.
+# interact|vuon|🪷 💧|||5
+V? Bé đoán xem, nước đọng thành giọt hay ngấm vào lá sen?
+# end|vuon|💧 🪷 ✅|||0
+T. Nước thành giọt tròn rồi lăn đi.
+V! Anh sửa lại đúng rồi nhé.
+
+=== kham 153
+title: Cây Ăn Đất Hay Lá Làm Thức Ăn?
+cover: Lá làm thức ăn
+goal: Biết lá cây nhận ánh sáng Mặt Trời, cùng nước từ rễ và không khí để tự làm thức ăn cho cây
+tip: Cùng bé đặt một chậu cây cạnh cửa sổ có nắng, hỏi bé lá đang đón gì
+desc: Hai anh em cãi nhau cây ăn đất hay không, rồi cùng tìm ra cách cây tự làm thức ăn.
+age: C
+field: Thực vật
+look: default,sport|book,balloon
+tags: #LáCây #ÁnhSáng #KhámPhá
+mau: Hai bé tranh luận rồi cùng thử
+# hook|phong_khach|🪴 🍚 🌱|||0
+T! Cây ăn đất như mình ăn cơm!
+V? Em nghĩ không phải thế đâu.
+# problem|phong_khach|🌿 🪴 🍚|||0
+V~ Cây đâu có miệng để ăn cơm.
+T? Vậy cây lấy thức ăn từ đâu?
+# explore|phong_khach|🍃 ☀️ 💧 🌬️|||0
+V! Lá đón ánh sáng Mặt Trời, nước từ rễ và không khí.
+T. Rồi lá làm ra thức ăn cho cây.
+# explore|phong_khach|🪴 🌑 🍂|||0
+T. Để cây trong tối lâu, lá sẽ vàng và yếu.
+V. Vì thiếu ánh sáng để làm thức ăn.
+# interact|phong_khach|🍃 ☀️ 🍬|||5
+V? Bé đoán xem, lá cần ánh sáng hay cần kẹo?
+# end|phong_khach|☀️ 🍃 💧|||0
+T. Lá cần ánh sáng, nước và không khí.
+V! Cây tự làm thức ăn ở lá đó anh.
+
+=== kham 154
+title: Dơi Bay Đêm Là Chim Hay Thú?
+cover: Dơi là thú
+goal: Biết dơi là loài thú có lông, đẻ con và cho con bú, bay bằng cánh da mỏng và đi kiếm ăn ban đêm
+tip: Cùng bé so sánh cánh chim có lông vũ với cánh dơi là lớp da qua hình ảnh
+desc: Chuyện kể đêm về chú dơi bay vèo trên trời. Dơi có phải là chim không nhỉ?
+age: C
+field: Động vật
+look: pajama,pajama|flower,balloon
+tags: #ConDơi #BanĐêm #KhámPhá
+mau: Kể chuyện đêm
+# hook|dong_que|🦇 🌙 ❓|||0
+V! Cái gì bay vèo trên trời đêm?
+T. Là con dơi đó em.
+# problem|dong_que|🦇 🐦 🪶|||0
+V? Dơi là chim hả anh?
+T~ Chim có lông vũ, còn dơi thì không.
+# explore|dong_que|🦇 🍼 🐭|||0
+T! Dơi có lông mịn, đẻ con và cho con bú sữa.
+V. Cánh dơi là lớp da mỏng.
+# explore|dong_que|🦇 🌙 🦟|||0
+V. Ban đêm dơi bay đi bắt muỗi.
+T. Ban ngày dơi treo mình ngủ.
+# interact|dong_que|🦇 🐦 🌙|||5
+V? Bé nói xem, dơi là chim hay là thú?
+# end|dong_que|🦇 🌙 ✅|||0
+T. Dơi là loài thú biết bay.
+V! Chúc bé ngủ ngon nhé.
+
+=== kham 155
+title: Điện Về Nhà Mình Từ Đâu?
+cover: Điện từ đâu ra
+goal: Biết điện được làm ra ở nhà máy điện từ nước, gió, nắng rồi theo dây điện đến nhà
+tip: Cùng bé nhìn cột điện và dây điện ngoài đường, kể lại điện đi từ nhà máy đến bóng đèn
+desc: Thám tử Tôm lần theo dây điện để tìm xem điện đến bóng đèn nhà mình từ đâu.
+age: C
+field: Thế giới quanh bé
+look: sport,explorer|magnifier,flag
+tags: #Điện #NhàMáyĐiện #KhámPhá
+mau: Thám tử tìm manh mối
+# hook|phong_khach|💡 🏠 ❓|||0
+T? Ai gửi điện đến bóng đèn nhà mình?
+V! Thám tử Tôm lần theo dây điện nhé.
+# problem|phong_khach|💡 🏠 ⚡|||0
+V. Manh mối một: dây điện chạy vào nhà.
+T. Dây ấy nối ra tận cột điện ngoài đường.
+# explore|phong_khach|🏭 ⚡ 💧|||0
+V! Manh mối hai: nhà máy điện làm ra điện.
+T. Điện làm từ nước chảy, từ gió hoặc từ nắng.
+# explore|phong_khach|☀️ 🌬️ ⚡ 💡|||0
+T. Điện chạy theo dây thật xa về nhà mình.
+V. Nhờ vậy đèn trong nhà sáng lên.
+# interact|phong_khach|💡 🏭 ⚡|||5
+V? Bé đoán xem, điện được làm ra ở đâu?
+# end|phong_khach|🏭 ⚡ 💡|||0
+T. Điện làm ra ở nhà máy điện.
+V! Thám tử Tôm phá án rồi nhé.
+
+=== kham 156
+title: Ai Chỉ Huy Cả Cơ Thể Bé?
+cover: Bộ não chỉ huy
+goal: Biết bộ não nằm trong đầu, gửi tin cho tay chân cử động và nhận tin từ mắt, tai, mũi, lưỡi
+tip: Cùng bé chơi trò "Tôm nói": nói một động tác, bé làm theo, rồi hỏi bé ai ra lệnh cho tay chân
+desc: Bác sĩ Tôm khám xem ai ra lệnh cho tay chân cử động. Bé chỉ giúp nhé.
+age: C
+field: Cơ thể
+look: doctor,doctor|magnifier,flower
+tags: #BộNão #CơThể #KhámPhá
+mau: Bác sĩ nhập vai
+# hook|lop_hoc|🧠 🙋 ❓|||0
+V? Bác sĩ ơi, sao tay em biết giơ lên?
+T. Bác sĩ Tôm khám cho bé nhé.
+# problem|lop_hoc|🧠 🖐️ 🦶|||0
+T. Bé muốn giơ tay, ai ra lệnh cho tay?
+V~ Chắc có ai chỉ huy trong đầu.
+# explore|lop_hoc|🧠 ⚡ 🖐️ 🦶|||0
+T! Đó là bộ não nằm trong đầu.
+V. Não gửi tin cho tay chân, nên tay chân cử động.
+# explore|lop_hoc|🧠 👀 👂 👃 👅|||0
+V. Não còn nhận tin từ mắt, tai, mũi, lưỡi.
+T. Nên bé biết đẹp, thơm, ngon.
+# interact|lop_hoc|🧠 🙂 🦶|||5
+V? Bé chỉ xem, bộ não nằm ở đâu trong cơ thể?
+# end|lop_hoc|🧠 🙂 ✅|||0
+T. Não nằm trong đầu, chỉ huy cả cơ thể.
+V! Bác sĩ Tôm khám xong rồi.
+
+=== kham 157
+title: Hộp Quà Bí Mật Kêu Líu Lo
+cover: Chim én báo xuân
+goal: Biết chim én bay đến nơi ấm áp để tránh rét vào mùa lạnh, rồi bay về khi xuân đến
+tip: Cùng bé xem tranh chim én đuôi chẻ, hỏi bé vì sao chim bay đi khi trời lạnh
+desc: Hộp quà bí mật kêu líu lo. Bé đoán xem bên trong là chú chim nào và nó đi đâu mùa lạnh.
+age: B
+field: Động vật
+look: default,party|flag,wand
+tags: #ChimÉn #HộpQuàBíMật #KhámPhá
+mau: Hộp quà bí mật
+# hook|san_choi|🎁 🐦 ❓|||0
+V! Hộp quà bí mật kêu líu lo!
+T? Bên trong có con gì thế?
+# problem|san_choi|🎁 🐦 ❄️|||0
+T. Gợi ý một: chim này đuôi chẻ, bay rất nhanh.
+V~ Gợi ý hai: trời lạnh, chim bay đi nơi khác.
+# explore|san_choi|❄️ 🐦 ☀️|||0
+V. Chim bay tới nơi ấm áp để tránh rét.
+T. Đó là chim én đó.
+# explore|san_choi|🌸 🐦 🏠|||0
+T! Mùa xuân, én lại bay về.
+V. Người ta nói én về là báo tin xuân.
+# interact|san_choi|🎁 🐦 ❄️ ☀️|||5
+V? Bé đoán xem, trời lạnh chim én bay tới nơi ấm hay nơi lạnh?
+# end|san_choi|🐦 ☀️ ✅|||0
+T. Chim én bay tới nơi ấm áp.
+V! Mở hộp quà ra nào.
+
+=== kham 158
+title: Vòng Vuông Thổi Ra Bóng Gì?
+cover: Bóng xà phòng tròn
+goal: Biết bong bóng xà phòng luôn tròn dù thổi từ vòng hình gì
+tip: Cùng bé làm nước xà phòng loãng, thử thổi qua vòng hình vuông, hình tam giác rồi hỏi bé bóng ra hình gì
+desc: Tôm cố tình nói sai về bong bóng xà phòng. Bé giúp Vani bắt lỗi nhé.
+age: B
+field: Khoa học vui
+look: default,explorer|wand,balloon
+tags: #BongBóng #XàPhòng #KhámPhá
+mau: Ngược đời cố tình sai
+# hook|vuon|🫧 ⬜ ❓|||0
+T! Vòng vuông thổi ra bóng vuông nhé!
+V? Anh cố tình nói sai đúng không?
+# problem|vuon|🧼 ⬜ 🫧|||0
+V. Bé giúp Vani bắt lỗi nhé.
+T. Tôm nhúng vòng vuông vào nước xà phòng.
+# explore|vuon|🫧 ⭕ 🧼|||0
+T. Phù! Ra bóng... tròn xoe này?
+V! Dù vòng hình gì, bóng vẫn tròn.
+# explore|vuon|🫧 ⬜ ⭕|||0
+V. Màng xà phòng căng đều mọi phía nên bóng tròn.
+T. Anh nói sai rồi, xin lỗi bé nhé.
+# interact|vuon|🫧 ⬜ ⭕|||5
+V? Bé xem nào, bóng bay ra là vuông hay tròn?
+# end|vuon|🫧 ⭕ ✅|||0
+T. Bóng xà phòng luôn tròn.
+V! Bé bắt lỗi giỏi quá.
+
+=== kham 159
+title: Cây Cầu Từng Chia Đôi Đất Nước
+cover: Cầu Hiền Lương
+goal: Biết cầu Hiền Lương bắc qua sông Bến Hải ở Quảng Trị, từng chia hai miền, nay là di tích khi đất nước đã thống nhất
+tip: Cùng bé tìm ảnh cầu Hiền Lương và sông Bến Hải trên bản đồ, kể cho bé nghe đất nước ta nay là một nhà
+desc: Câu chuyện từng bước về cây cầu Hiền Lương bên sông Bến Hải ở Quảng Trị quê mình.
+age: C
+field: Văn hóa & quê hương
+look: default,explorer|flag,flower
+tags: #CầuHiềnLương #QuảngTrị #QuêHương
+mau: Kể chuyện từng bước
+# hook|dong_que|🌉 🏞️ ❓|||0
+V? Cây cầu này nổi tiếng chỗ nào?
+T. Cầu Hiền Lương ở Quảng Trị đó.
+# problem|dong_que|🌉 🗺️ 😢|||0
+T. Ngày xưa nước ta chia hai miền, cách nhau dòng sông.
+V. Người thân xa nhau, nhớ nhau lắm.
+# explore|dong_que|🇻🇳 🌉 🎉|||0
+V! Rồi đất nước thống nhất, hai miền về một nhà.
+T. Ai cũng vui mừng.
+# explore|dong_que|🏞️ 🌉 🚶|||0
+T. Giờ cầu là di tích, bé nào cũng đến thăm được.
+V. Sông Bến Hải hiền hòa chảy ra biển.
+# interact|dong_que|🌉 🏞️ 🇻🇳|||5
+V? Bé nói xem, cầu Hiền Lương ở tỉnh nào?
+# end|dong_que|🌉 🇻🇳 ✅|||0
+T. Cầu Hiền Lương ở Quảng Trị.
+V! Đất nước mình là một nhà.
+
+=== kham 160
+title: A Lô, Biển Cửa Tùng Đây!
+cover: Biển Cửa Tùng
+goal: Biết biển Cửa Tùng ở Quảng Trị là nơi sông Bến Hải chảy ra biển, có cát mịn và sóng nhẹ
+tip: Cùng bé xem ảnh biển Cửa Tùng, hỏi bé ở biển bé thích làm gì nhất
+desc: Vani gọi điện khoe đang ở biển Cửa Tùng, nơi sông gặp biển ở Quảng Trị.
+age: C
+field: Văn hóa & quê hương
+look: sport,default|flag,umbrella
+tags: #BiểnCửaTùng #QuảngTrị #QuêHương
+mau: Gọi điện thoại
+# hook|bien|📞 🏖️ 🌊|||0
+T. A lô, Vani nghe anh không?
+V! Em đang ở biển Cửa Tùng đó anh!
+# problem|bien|📞 🌊 🏖️|||0
+T? Cửa Tùng ở đâu hả em?
+V. Ở Quảng Trị, nơi sông gặp biển.
+# explore|bien|🏞️ 🌊 🤝|||0
+V! Sông Bến Hải chảy ra biển ở đây.
+T. Nước sông gặp nước biển, thích quá!
+# explore|bien|🏖️ 🐚 ☀️|||0
+V. Cát mịn, sóng nhẹ nhàng, em nhặt vỏ sò.
+T. Anh cũng muốn đi biển Quảng Trị.
+# interact|bien|🏞️ 🌊 🏖️|||5
+V? Bé nghe xem, sông Bến Hải chảy ra biển hay lên núi?
+# end|bien|🏞️ 🌊 ✅|||0
+T. Sông Bến Hải chảy ra biển.
+V! Bé nhớ đến chơi Cửa Tùng nhé.
+
+=== kham 161
+title: Thi Đố Vui: Sáo, Phở Và Cầu Quê Mình
+cover: Thi đố vui quê hương
+goal: Thử thách ôn tập: sáo trúc làm từ ống trúc, bún bò Huế ở miền Trung, cầu Hiền Lương bắc qua sông Bến Hải ở Quảng Trị
+tip: Cùng bé kể lại ba điều đã học và hỏi bé thích điều nào nhất, vì sao
+desc: Thi đấu đố vui ba câu về sáo trúc, bún bò Huế và cầu Hiền Lương. Bé thắng cuộc không?
+age: C
+field: Văn hóa & quê hương
+look: sport,party|flag,wand
+tags: #ĐốVui #ÔnTập #QuêHương
+mau: Thi đấu đố vui
+# hook|lop_hoc|🏆 ❓ 🎤|||0
+T! Thi đấu đố vui quê hương nào!
+V. Ba câu hỏi, bé thi cùng nhé.
+# problem|lop_hoc|🎋 🎶|||0
+V. Câu một: sáo trúc làm từ gì?
+T. Làm từ ống trúc rỗng, thổi nghe êm lắm.
+# explore|lop_hoc|🍜 🗺️ 🌶️|||0
+T. Câu hai: bún bò Huế ở miền nào?
+V. Miền Trung, nơi có thành phố Huế đó anh.
+# explore|lop_hoc|🌉 🏞️ 🇻🇳|||0
+V! Câu ba: cầu Hiền Lương ở tỉnh nào?
+T. Ở Quảng Trị quê mình, bên dòng sông hiền hòa.
+# interact|lop_hoc|🌉 🏞️|||5
+V? Bé nhớ không, cầu Hiền Lương bắc qua sông gì?
+# end|lop_hoc|🌉 🏞️ ✅|||0
+T. Cầu bắc qua sông Bến Hải.
+V! Bé thắng cuộc rồi.

@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 662 bài, đã đăng 26, còn 636.**
+**Tổng: 682 bài, đã đăng 26, còn 656.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 170 bài, đã đăng 8, còn 162
@@ -356,7 +356,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 171 | ⏳ | Sợi Dây Nào Dài, Sợi Nào Ngắn? |  | Hai bé tranh luận rồi cùng thử | Hiểu và đọc hai từ trái nghĩa dài và ngắn | B |
 | 172 | ⏳ | Hộp Quà Chữ: Cún Con Ăn Bún |  | Hộp quà bí mật | Đọc từng chữ trong câu bốn chữ Cún con ăn bún | C |
 
-## BÉ KHÁM PHÁ (`kham`): 141 bài, đã đăng 4, còn 137
+## BÉ KHÁM PHÁ (`kham`): 161 bài, đã đăng 4, còn 157
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -501,6 +501,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 139 | ⏳ | Dòng Sông Nào Chảy Qua Nhiều Nước? | Văn hóa & quê hương | Hành trình bốn bước | Biết sông Mê Công bắt nguồn từ núi cao, chảy qua nhiều nước, đến Việt Nam chia thành nhiều nhánh và mang phù sa làm đồng lúa tươi tốt | C |
 | 140 | ⏳ | Ngôi Làng Nằm Sâu Dưới Lòng Đất | Văn hóa & quê hương | Kể chuyện từng bước | Biết địa đạo Vịnh Mốc ở Quảng Trị là nơi bà con đào hầm sâu tránh bom đạn thời chiến tranh, nay là di tích để nhớ ơn và giữ hòa bình | C |
 | 141 | ⏳ | Đố Vui Ôn Tập: Sen, Rối Và Dòng Sông | Văn hóa & quê hương | Đố vui ba vòng | Thử thách ôn tập: Chùa Một Cột giống bông sen ở Hà Nội, múa rối nước diễn trên mặt nước, sông Mê Công chảy qua nhiều nước | C |
+| 142 | ⏳ | Rễ Cây Trốn Dưới Đất Làm Gì? | Thực vật | Thám tử tìm manh mối | Biết rễ cây nằm dưới đất, giữ cho cây đứng vững và hút nước nuôi cây | B |
+| 143 | ⏳ | Thư Gửi Đi Xa Đến Tay Ai? | Thế giới quanh bé | Hành trình bốn bước | Biết thư đi qua bốn bước: bỏ vào hòm thư, bưu tá lấy thư, phân loại ở bưu điện, rồi đưa đến nhà người nhận | B |
+| 144 | ⏳ | Ong Làm Mật Thế Nào? | Động vật | Bản tin phóng viên | Biết ong hút mật ngọt từ hoa, mang về tổ và làm thành mật ong | B |
+| 145 | ⏳ | Tai Nhỏ Bắt Tiếng Thế Nào? | Cơ thể | Vani hỏi tại sao Tôm trả lời | Biết tai hứng tiếng động, tiếng làm màng mỏng trong tai rung, rồi báo cho não biết đó là tiếng gì | B |
+| 146 | ⏳ | Dầu Và Nước Sao Không Chịu Trộn? | Khoa học vui | Thí nghiệm dự đoán | Biết dầu ăn nhẹ hơn nước nên nổi lên trên và không hòa lẫn với nước | C |
+| 147 | ⏳ | Xương Rồng Uống Nước Ở Sa Mạc | Trái Đất & thời tiết | Chuyến đi nhập vai | Biết xương rồng sống ở nơi khô nóng nhờ thân mọng nước chứa nước dự trữ và gai thay cho lá | C |
+| 148 | ⏳ | Hành Tinh Nào Đỏ Như Lửa? | Trái Đất & thời tiết | Thư từ điện thoại | Biết Sao Hỏa là hành tinh đỏ vì đất đá có nhiều sắt gỉ, và là hành tinh láng giềng của Trái Đất | C |
+| 149 | ⏳ | Sáo Trúc Thổi Sao Ra Nhiều Tiếng? | Văn hóa & quê hương | Câu chuyện có vần | Biết sáo trúc làm từ ống trúc rỗng, bịt hay mở các lỗ thì tiếng sáo trầm hay cao khác nhau | B |
+| 150 | ⏳ | Ba Miền Ba Món Ngon | Văn hóa & quê hương | Nhà hàng gọi món | Biết mỗi miền có món đặc sản riêng: phở ở miền Bắc, bún bò Huế ở miền Trung, hủ tiếu ở miền Nam | C |
+| 151 | ⏳ | Thử Thách Ôn Tập: Rễ, Xương Rồng, Ong | Thực vật | Leo thang thử thách ba vòng | Thử thách ôn tập: rễ cây giữ cây và hút nước, xương rồng chứa nước trong thân, ong lấy mật từ hoa | C |
+| 152 | ⏳ | Giọt Nước Trượt Khỏi Lá Sen | Thực vật | Tôm làm sai Vani sửa | Biết lá sen có lớp mịn như sáp nên nước đọng thành giọt tròn rồi lăn đi, lá không bị ướt | B |
+| 153 | ⏳ | Cây Ăn Đất Hay Lá Làm Thức Ăn? | Thực vật | Hai bé tranh luận rồi cùng thử | Biết lá cây nhận ánh sáng Mặt Trời, cùng nước từ rễ và không khí để tự làm thức ăn cho cây | C |
+| 154 | ⏳ | Dơi Bay Đêm Là Chim Hay Thú? | Động vật | Kể chuyện đêm | Biết dơi là loài thú có lông, đẻ con và cho con bú, bay bằng cánh da mỏng và đi kiếm ăn ban đêm | C |
+| 155 | ⏳ | Điện Về Nhà Mình Từ Đâu? | Thế giới quanh bé | Thám tử tìm manh mối | Biết điện được làm ra ở nhà máy điện từ nước, gió, nắng rồi theo dây điện đến nhà | C |
+| 156 | ⏳ | Ai Chỉ Huy Cả Cơ Thể Bé? | Cơ thể | Bác sĩ nhập vai | Biết bộ não nằm trong đầu, gửi tin cho tay chân cử động và nhận tin từ mắt, tai, mũi, lưỡi | C |
+| 157 | ⏳ | Hộp Quà Bí Mật Kêu Líu Lo | Động vật | Hộp quà bí mật | Biết chim én bay đến nơi ấm áp để tránh rét vào mùa lạnh, rồi bay về khi xuân đến | B |
+| 158 | ⏳ | Vòng Vuông Thổi Ra Bóng Gì? | Khoa học vui | Ngược đời cố tình sai | Biết bong bóng xà phòng luôn tròn dù thổi từ vòng hình gì | B |
+| 159 | ⏳ | Cây Cầu Từng Chia Đôi Đất Nước | Văn hóa & quê hương | Kể chuyện từng bước | Biết cầu Hiền Lương bắc qua sông Bến Hải ở Quảng Trị, từng chia hai miền, nay là di tích khi đất nước đã thống nhất | C |
+| 160 | ⏳ | A Lô, Biển Cửa Tùng Đây! | Văn hóa & quê hương | Gọi điện thoại | Biết biển Cửa Tùng ở Quảng Trị là nơi sông Bến Hải chảy ra biển, có cát mịn và sóng nhẹ | C |
+| 161 | ⏳ | Thi Đố Vui: Sáo, Phở Và Cầu Quê Mình | Văn hóa & quê hương | Thi đấu đố vui | Thử thách ôn tập: sáo trúc làm từ ống trúc, bún bò Huế ở miền Trung, cầu Hiền Lương bắc qua sông Bến Hải ở Quảng Trị | C |
 
 ## BÉ HỌC KỸ NĂNG (`ky`): 179 bài, đã đăng 10, còn 169
 
