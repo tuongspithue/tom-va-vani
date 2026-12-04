@@ -1,5 +1,5 @@
 {
- "n": 38,
+ "n": 39,
  "episodes": [
   {
    "code": "TV001",
@@ -513,12 +513,27 @@
    "topic": "BÉ TẬP ĐẾM — Hồ Cá Trống Không",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-04"
+  },
+  {
+   "code": "TV039",
+   "series": "chu",
+   "opening": "Ơ ơ! Cay quá, cay quá!",
+   "bg": "bep",
+   "emoji": [
+    "🌶️",
+    "🥑",
+    "🍚"
+   ],
+   "title": "Chữ Ơ Và Quả Ớt Cay Xè",
+   "topic": "BÉ HỌC CHỮ CÁI — Chữ Ơ Và Quả Ớt Cay Xè",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-04"
   }
  ],
  "series": {
   "kham": 4,
   "ky": 10,
   "dem": 7,
-  "chu": 3
+  "chu": 4
  }
 }
