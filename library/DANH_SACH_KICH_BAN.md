@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 682 bài, đã đăng 26, còn 656.**
+**Tổng: 702 bài, đã đăng 26, còn 676.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 170 bài, đã đăng 8, còn 162
@@ -522,7 +522,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 160 | ⏳ | A Lô, Biển Cửa Tùng Đây! | Văn hóa & quê hương | Gọi điện thoại | Biết biển Cửa Tùng ở Quảng Trị là nơi sông Bến Hải chảy ra biển, có cát mịn và sóng nhẹ | C |
 | 161 | ⏳ | Thi Đố Vui: Sáo, Phở Và Cầu Quê Mình | Văn hóa & quê hương | Thi đấu đố vui | Thử thách ôn tập: sáo trúc làm từ ống trúc, bún bò Huế ở miền Trung, cầu Hiền Lương bắc qua sông Bến Hải ở Quảng Trị | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 179 bài, đã đăng 10, còn 169
+## BÉ HỌC KỸ NĂNG (`ky`): 199 bài, đã đăng 10, còn 189
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -705,3 +705,23 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 177 | ⏳ | Một Bó Rau Giá Bao Nhiêu Ạ? | Tự chủ & tư duy | Đi chợ nhập vai | Biết hỏi giá trước khi mua, nói lịch sự và không đòi mua khi mẹ nói không | C |
 | 178 | ⏳ | Phụ Mẹ Nhặt Rau Từng Bước | Việc nhà & trách nhiệm | Kể chuyện từng bước | Biết phụ mẹ nhặt rau: bỏ lá úa, ngắt từng cọng, rửa sạch, rồi xếp vào rổ | B |
 | 179 | ⏳ | Thử Thách Ba Vòng Tự Lập Và An Toàn | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập các kỹ năng buộc dây giày, nói với mẹ khi sợ và tha thứ bạn vô ý | C |
+| 180 | ⏳ | Nước Tràn Ra Bàn Rồi, Ôi! | Tự phục vụ | Tôm làm sai Vani sửa | Biết tự rót nước vào ly: rót chậm, nhìn mực nước, dừng ở khoảng ngang lưng ly | A |
+| 181 | ⏳ | Dép Đi Đâu Mất Rồi? | Việc nhà & trách nhiệm | Thám tử tìm manh mối | Biết cất đồ dùng cá nhân về đúng chỗ: dép lên kệ giày, mũ lên móc treo | A |
+| 182 | ⏳ | Mũi Tôm Sụt Sịt Cả Buổi | Sức khỏe & nếp sống | Bác sĩ nhập vai | Biết tự lau mũi bằng khăn giấy, bỏ giấy vào thùng rác rồi rửa tay bằng xà phòng | A |
+| 183 | ⏳ | Tắm Gội Mà Quên Sau Tai | Tự phục vụ | Hành trình bốn bước | Biết tự tắm gội theo thứ tự: làm ướt, gội đầu nhắm mắt, xà phòng cổ tai nách tay chân, xả sạch, lau khô | B |
+| 184 | ⏳ | Móng Tay Dài Giấu Gì Bên Trong? | Sức khỏe & nếp sống | Thí nghiệm dự đoán | Hiểu móng tay dài dễ giấu bụi bẩn nên cần cắt gọn cùng người lớn và rửa tay sạch | B |
+| 185 | ⏳ | Mũ Bảo Hiểm Ôm Chặt Đầu Bé | An toàn bản thân | Luyện tập tình huống | Biết đội mũ bảo hiểm khi ngồi xe máy hoặc xe đạp điện: đội ngay ngắn, cài quai chắc, vừa khít đầu | B |
+| 186 | ⏳ | Cầu Thang Có Ba Bí Quyết | An toàn bản thân | Đố vui ba vòng | Biết đi cầu thang an toàn: đi chậm, nắm tay vịn, không chạy nhảy hay chơi đùa trên cầu thang | B |
+| 187 | ⏳ | Chiếc Kéo Nhỏ Của Lớp Thủ Công | An toàn bản thân | Câu chuyện nhập vai | Biết dùng kéo an toàn: kéo đầu tù, ngồi yên khi cắt, cầm lưỡi khép khi đưa người khác, chỉ dùng khi có người lớn | B |
+| 188 | ⏳ | Tim Đập Thình Thịch Trước Giờ Hát | Cảm xúc | Bản tin phóng viên | Nhận biết cảm giác hồi hộp khi sắp biểu diễn và biết thở sâu, tự nhủ để bình tĩnh bước lên | B |
+| 189 | ⏳ | Mưa Rơi Mất Chuyến Đi Chơi | Cảm xúc | Kể chuyện từng bước | Biết gọi tên cảm giác thất vọng khi kế hoạch bị hủy và tìm việc vui khác để làm ở nhà | B |
+| 190 | ⏳ | Chán Quá, Chẳng Biết Chơi Gì! | Tự chủ & tư duy | Hộp bí mật | Biết tự tìm việc vui khi thấy chán: đọc sách, vẽ, xếp hình, chơi cùng bạn thay vì đòi xem màn hình | B |
+| 191 | ⏳ | Cơm Còn Một Nửa Trong Bát | Sức khỏe & nếp sống | Câu chuyện có vần | Biết ăn vừa đủ phần của mình, ăn hết cơm trong bát và trân trọng thức ăn do người lớn nấu | B |
+| 192 | ⏳ | Gặp Cô Hàng Xóm, Tôm Đứng Im | Giao tiếp & lễ phép | Chuyến đi nhập vai | Biết chào hỏi người lớn quen biết bằng lời chào lễ phép, mắt nhìn và giọng rõ ràng | B |
+| 193 | ⏳ | Con Xin Phép Rời Bàn Ăn Ạ | Giao tiếp & lễ phép | Ngược đời cố tình sai | Biết ăn xong thì mời người lớn và xin phép trước khi rời bàn ăn, rồi dọn bát đũa của mình | B |
+| 194 | ⏳ | Bạn Nhờ Chép Bài Của Mình | Bạn bè & xã hội | Câu chuyện nhập vai | Biết từ chối lịch sự khi bạn nhờ chép bài, chỉ bạn cách tự làm và giữ trung thực | C |
+| 195 | ⏳ | Một Quả Bóng, Hai Bạn Cùng Muốn | Bạn bè & xã hội | Tranh luận Tôm sai Vani sửa | Biết thương lượng khi hai bạn cùng muốn một món đồ: nói ý mình, nghe bạn, chia lượt hoặc chơi chung | C |
+| 196 | ⏳ | Tôm Tự Làm Được Rồi, Tự Hào Quá! | Cảm xúc | Vani hỏi tại sao Tôm trả lời | Biết gọi tên cảm giác tự hào khi làm được việc khó nhờ cố gắng và nhớ ghi nhận công sức của mình | C |
+| 197 | ⏳ | Quà Không Hợp Ý, Mình Nói Sao? | Giao tiếp & lễ phép | Thư từ điện thoại | Biết cảm ơn lịch sự khi nhận quà chưa hợp ý, vì người tặng đã nghĩ đến mình | C |
+| 198 | ⏳ | Bảng Tiết Kiệm Dán Trên Tủ | Tự chủ & tư duy | Leo thang thử thách ba vòng | Biết đặt mục tiêu tiết kiệm tiền cho món đồ muốn mua và bỏ vào heo đất dần từng tuần | C |
+| 199 | ⏳ | Thử Thách Ba Vòng Lịch Sự, Vui Buồn, Tiền | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập chào hỏi người quen, thở sâu khi hồi hộp và tiết kiệm tiền theo từng tuần | C |

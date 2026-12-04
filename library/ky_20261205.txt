@@ -1,0 +1,584 @@
+// ky 180-199: đợt bổ sung ngày 05/12/2026 (tự lập, nếp sống, an toàn, cảm xúc, bạn bè, giao tiếp, tiền)
+
+=== ky 180
+title: Nước Tràn Ra Bàn Rồi, Ôi!
+cover: Rót nước vừa ly thôi
+goal: Biết tự rót nước vào ly: rót chậm, nhìn mực nước, dừng ở khoảng ngang lưng ly
+tip: Cho bé tập rót nước lạnh bằng bình nhỏ có quai, đặt khăn lau sẵn bên cạnh và khen khi bé rót vừa ly
+desc: Tôm rót nước đầy quá nên tràn ra bàn. Vani chỉ anh rót chậm và dừng đúng lúc.
+age: A
+field: Tự phục vụ
+look: chef,default|flower,book
+tags: #RótNước #TựLập #BéHọcKỹNăng
+mau: Tôm làm sai Vani sửa
+# hook|bep|🥛 💦 😲|||0
+V! Ôi! Nước tràn ra bàn rồi!
+T. Anh rót đầy ly cho chắc mà.
+# problem|bep|🥛 💦 🧻|||0
+V~ Ly đầy quá thì nước tràn ra.
+T? Vậy rót đến đâu thì vừa?
+# explore|bep|🚰 🥛 👀||r|0
+V! Rót chậm, mắt nhìn mực nước.
+T! Nước tới ngang lưng ly thì dừng.
+# answer|bep|🥛 🧻 😊|||0
+V. Lỡ tràn thì lấy khăn lau liền.
+T. Rót chậm, nước nằm yên trong ly.
+# interact|bep|🚰 🥛 👀 🙋|||5
+V? Bé rót nước, nhớ nhìn gì nhỉ?
+# end|bep|🥛 😊 ✨|||0
+T. Nhìn mực nước, rót chậm rồi dừng.
+V! Ly nước vừa vặn, bàn vẫn khô.
+
+=== ky 181
+title: Dép Đi Đâu Mất Rồi?
+cover: Dép về kệ, mũ về móc
+goal: Biết cất đồ dùng cá nhân về đúng chỗ: dép lên kệ giày, mũ lên móc treo
+tip: Dán hình dép và mũ ở đúng chỗ cất để bé tự tìm và cất, khen bé mỗi khi đồ về đúng nhà
+desc: Dép và mũ nằm lung tung nên sáng nào cũng tìm mãi. Hai anh em làm thám tử đưa đồ về chỗ của nó.
+age: A
+field: Việc nhà & trách nhiệm
+look: default,default|magnifier,flower
+tags: #CấtĐồ #GọnGàng #BéHọcKỹNăng
+mau: Thám tử tìm manh mối
+# hook|phong_khach|🩴 👒 ❓|||0
+T? Dép của anh đâu rồi nhỉ?
+V! Mũ của em cũng đi đâu mất!
+# problem|phong_khach|🔍 🩴 👒|||0
+V~ Mình làm thám tử đi tìm nào.
+T. Dép nằm dưới ghế, mũ trên sàn.
+# explore|phong_khach|🩴 🗄️ 👟||r|0
+V! Dép phải về kệ giày nhé anh.
+T! Kệ giày là nhà của đôi dép.
+# explore|phong_khach|👒 🧥 🪝||r|0
+T. Mũ thì treo lên móc cạnh cửa.
+V. Mai dậy là thấy ngay luôn.
+# interact|phong_khach|🩴 👒 🗄️ 🙋|||5
+V? Bé cất dép ở đâu nào?
+# end|phong_khach|🩴 🗄️ 👒 😊|||0
+T. Dép về kệ, mũ về móc.
+V! Đồ gọn gàng, tìm là thấy liền.
+
+=== ky 182
+title: Mũi Tôm Sụt Sịt Cả Buổi
+cover: Lau mũi bằng khăn giấy
+goal: Biết tự lau mũi bằng khăn giấy, bỏ giấy vào thùng rác rồi rửa tay bằng xà phòng
+tip: Để hộp khăn giấy và thùng rác nhỏ trong tầm tay bé, nhắc bé rửa tay ngay sau khi lau mũi
+desc: Tôm bị sụt sịt cả buổi. Bác sĩ Vani hướng dẫn anh lau mũi, bỏ giấy và rửa tay.
+age: A
+field: Sức khỏe & nếp sống
+look: default,doctor|flower,wand
+tags: #LauMũi #VệSinh #BéHọcKỹNăng
+mau: Bác sĩ nhập vai
+# hook|phong_ngu|👃 🤧 😞|||0
+V? Anh Tôm ơi, sao mũi sụt sịt thế?
+T- Mũi anh ướt, khó chịu quá.
+# problem|phong_ngu|🧻 👃 💧|||0
+V. Bác sĩ Vani có cách đây.
+T? Cách gì vậy bác sĩ?
+# explore|phong_ngu|🧻 👃 ✋||r|0
+V! Lấy khăn giấy, xì mũi nhẹ nhàng.
+T. Xong rồi bỏ khăn vào thùng rác.
+# answer|phong_ngu|🗑️ 🧼 🚰|||0
+V. Nhớ rửa tay với xà phòng nữa.
+T! Mũi khô ráo, tay thơm phức.
+# interact|phong_ngu|🧻 🗑️ 🧼 🙋|||5
+V? Lau mũi xong, bé bỏ giấy ở đâu?
+# end|phong_ngu|🧻 🗑️ 🧼 😊|||0
+T. Lau mũi, bỏ giấy, rửa tay.
+V! Bé giữ mình sạch sẽ rồi.
+
+=== ky 183
+title: Tắm Gội Mà Quên Sau Tai
+cover: Tắm gội không sót chỗ
+goal: Biết tự tắm gội theo thứ tự: làm ướt, gội đầu nhắm mắt, xà phòng cổ tai nách tay chân, xả sạch, lau khô
+tip: Đứng cạnh bé khi tắm, cùng bé nói thứ tự tóc, tai, cổ, nách, tay, chân, bụng; luôn có người lớn gần bên
+desc: Tôm tắm xong mà sau tai vẫn còn bọt. Vani kể bốn bước tắm gội để sạch mọi chỗ.
+age: B
+field: Tự phục vụ
+look: pajama,pajama|brush,flower
+tags: #TựTắm #TựLập #BéHọcKỹNăng
+mau: Hành trình bốn bước
+# hook|phong_ngu|🛁 🫧 👂|||0
+V? Ơ! Sau tai anh còn bọt xà phòng!
+T. Anh tắm xong rồi mà.
+# problem|phong_ngu|🚿 🫧 😅|||0
+T~ Chắc anh bỏ sót vài chỗ.
+V! Em kể bốn bước tắm cho anh nhé.
+# explore|phong_ngu|🚿 🧴 😌||r|0
+V. Bước một, làm ướt người, gội đầu.
+T. Nhớ nhắm mắt cho bọt khỏi cay.
+# explore|phong_ngu|🧼 👂 💪 🦶||r|0
+V! Bước hai, xoa xà phòng tai, cổ, nách.
+T! Bước ba, tay, bụng, chân, rồi xả sạch.
+# answer|phong_ngu|🧺 😊 ✨|||0
+V. Bước bốn, lau khô rồi mặc áo.
+T! Người thơm tho, sạch bong luôn.
+# interact|phong_ngu|🚿 🧼 👂 🙋|||5
+V? Bé chỉ xem, xà phòng xoa chỗ nào?
+# end|phong_ngu|🛁 🧼 👂 😊|||0
+T. Ướt, xoa, xả, lau khô.
+V! Tắm đủ bốn bước là sạch hết.
+
+=== ky 184
+title: Móng Tay Dài Giấu Gì Bên Trong?
+cover: Móng tay dài chứa gì?
+goal: Hiểu móng tay dài dễ giấu bụi bẩn nên cần cắt gọn cùng người lớn và rửa tay sạch
+tip: Cắt móng tay cho bé mỗi tuần sau khi tắm, để bé xem móng sạch và tự soi bàn tay mình
+desc: Vani soi móng tay Tôm và thấy bụi đất bên trong. Hai anh em làm thí nghiệm nhỏ để biết vì sao cần cắt móng.
+age: B
+field: Sức khỏe & nếp sống
+look: explorer,default|magnifier,flower
+tags: #MóngTay #SạchSẽ #BéHọcKỹNăng
+mau: Thí nghiệm dự đoán
+# hook|phong_khach|✋ 🔍 🟤|||0
+V! Móng tay anh có đất kìa!
+T? Đâu? Anh rửa tay rồi mà.
+# problem|phong_khach|🔍 ✋ 🦠|||0
+V~ Móng dài thì bụi dễ chui vào.
+T? Bụi đó đi đâu khi anh ăn cơm?
+# explore|phong_khach|✋ 🟤 🍚||r|0
+V. Em đoán bụi dính vào cơm luôn.
+T- Ôi, ăn vào bụng thì không tốt.
+# answer|phong_khach|✂️ 👩 ✋|||0
+V! Nhờ mẹ cắt móng ngắn gọn nhé.
+T. Rồi rửa tay với xà phòng nữa.
+# interact|phong_khach|✋ ✂️ 🧼 🙋|||5
+V? Móng dài hay móng ngắn thì sạch hơn?
+# end|phong_khach|✂️ ✋ 🧼 😊|||0
+T. Móng ngắn, tay sạch, ăn ngon.
+V! Mẹ cắt móng, bé giữ sạch nhé.
+
+=== ky 185
+title: Mũ Bảo Hiểm Ôm Chặt Đầu Bé
+cover: Đội mũ bảo hiểm đúng
+goal: Biết đội mũ bảo hiểm khi ngồi xe máy hoặc xe đạp điện: đội ngay ngắn, cài quai chắc, vừa khít đầu
+tip: Chọn mũ đúng cỡ đầu bé, tập cài quai mỗi lần ra khỏi nhà và bố mẹ cũng đội mũ làm gương
+desc: Tôm đội mũ lệch, quai thì lỏng lẻo. Vani tập anh đội mũ bảo hiểm đúng cách trước khi lên xe.
+age: B
+field: An toàn bản thân
+look: sport,sport|flag,balloon
+tags: #MũBảoHiểm #AnToàn #BéHọcKỹNăng
+mau: Luyện tập tình huống
+# hook|san_choi|🪖 🏍️ 😬|||0
+V! Mũ anh Tôm đội lệch rồi!
+T. Quai mũ buông lủng lẳng nè.
+# problem|san_choi|🪖 🏍️ ⚠️|||0
+V~ Mũ lỏng thì ngã dễ đau đầu.
+T? Vậy phải đội thế nào cho đúng?
+# explore|san_choi|🪖 👆 ✅||r|0
+V! Đội ngay ngắn, che trán và tóc.
+T. Cài quai chắc, vừa một ngón tay.
+# answer|san_choi|🪖 👩 🏍️|||0
+V. Mẹ kiểm tra lại cho chắc nhé.
+T! Xong rồi, mình lên xe an toàn.
+# interact|san_choi|🪖 🏍️ ✅ 🙋|||4
+V? Trước khi lên xe, bé nhớ làm gì?
+# end|san_choi|🪖 ✅ 🏍️ 😊|||0
+T. Đội mũ ngay ngắn, cài quai chắc.
+V! Đầu bé được bảo vệ rồi.
+
+=== ky 186
+title: Cầu Thang Có Ba Bí Quyết
+cover: Đi cầu thang cho an toàn
+goal: Biết đi cầu thang an toàn: đi chậm, nắm tay vịn, không chạy nhảy hay chơi đùa trên cầu thang
+tip: Tập cùng bé lên xuống vài bậc có tay vịn, nhắc bé đi từng bước và không vừa đi vừa nhìn màn hình
+desc: Tôm chạy ào xuống cầu thang suýt trượt chân. Ba vòng đố vui giúp bé nhớ cách đi cầu thang an toàn.
+age: B
+field: An toàn bản thân
+look: default,sport|flag,flower
+tags: #CầuThang #AnToàn #BéHọcKỹNăng
+mau: Đố vui ba vòng
+# hook|phong_khach|🪜 😱 👟|||0
+V! Anh Tôm chạy xuống cầu thang kìa!
+T? Úi, suýt trượt chân rồi!
+# problem|phong_khach|🪜 ⚠️ 🤕|||0
+V~ Chạy trên cầu thang dễ té lắm.
+T. Vậy mình đố vui ba vòng nhé.
+# explore|phong_khach|🐢 🪜 ✋||r|0
+V! Vòng một, đi nhanh hay đi chậm?
+T. Đi chậm, từng bậc một thôi.
+# explore|phong_khach|🤚 🪜 🎒||r|0
+V. Vòng hai, tay nắm vào đâu?
+T! Tay nắm tay vịn thật chắc.
+# interact|phong_khach|🪜 🤚 🐢 🙋|||5
+V? Vòng ba, trên cầu thang bé có nhảy không?
+# end|phong_khach|🪜 🐢 🤚 😊|||0
+T. Không nhảy, đi chậm, nắm tay vịn.
+V! Bé đi cầu thang thật an toàn.
+
+=== ky 187
+title: Chiếc Kéo Nhỏ Của Lớp Thủ Công
+cover: Dùng kéo an toàn
+goal: Biết dùng kéo an toàn: kéo đầu tù, ngồi yên khi cắt, cầm lưỡi khép khi đưa người khác, chỉ dùng khi có người lớn
+tip: Dùng kéo đầu tròn dành cho trẻ, cho bé tập cắt giấy màu dưới sự giám sát và cất kéo vào hộp sau khi dùng
+desc: Giờ thủ công Tôm cầm kéo vung vẩy. Vani nhập vai cô giáo hướng dẫn cách dùng kéo cho an toàn.
+age: B
+field: An toàn bản thân
+look: party,default|flower,brush
+tags: #DùngKéo #ThủCông #BéHọcKỹNăng
+mau: Câu chuyện nhập vai
+# hook|lop_hoc|✂️ 😬 📄|||0
+V! Anh Tôm đừng vung kéo thế!
+T. Anh cắt giấy cho nhanh mà.
+# problem|lop_hoc|✂️ ⚠️ 🧒|||0
+V~ Vung kéo thì dễ làm đau bạn.
+T? Vậy cô giáo Vani dạy anh nhé.
+# explore|lop_hoc|🪑 ✂️ 📄||r|0
+V. Ngồi yên, kéo đầu tù cắt giấy.
+T! Mắt nhìn giấy, tay giữ giấy chắc.
+# explore|lop_hoc|✂️ 🤝 📦||r|0
+V! Đưa kéo cho bạn thì khép lưỡi lại.
+T. Dùng xong cất vào hộp bút nhé.
+# interact|lop_hoc|✂️ 🪑 📄 🙋|||5
+V? Cắt giấy, bé ngồi yên hay chạy nhảy?
+# end|lop_hoc|✂️ 🪑 📄 😊|||0
+T. Ngồi yên, cầm chắc, cất cẩn thận.
+V! Dùng kéo đúng cách thật tuyệt.
+
+=== ky 188
+title: Tim Đập Thình Thịch Trước Giờ Hát
+cover: Hồi hộp trước khi biểu diễn
+goal: Nhận biết cảm giác hồi hộp khi sắp biểu diễn và biết thở sâu, tự nhủ để bình tĩnh bước lên
+tip: Cho bé tập thở bằng cách ngửi hoa thổi nến ba lần trước khi nói hoặc hát, khen bé vì đã dám thử
+desc: Sắp đến lượt hát trên sân khấu, Tôm hồi hộp. Bản tin Vani chỉ anh cách thở sâu cho bình tĩnh.
+age: B
+field: Cảm xúc
+look: party,party|flag,flower
+tags: #HồiHộp #CảmXúc #BéHọcKỹNăng
+mau: Bản tin phóng viên
+# hook|lop_hoc|🎤 💓 😰|||0
+V! Tin nóng, Tôm sắp lên hát rồi!
+T- Tim anh đập thình thịch nè.
+# problem|lop_hoc|🎤 💓 🥁|||0
+V? Anh hồi hộp phải không?
+T. Ừ, tay anh run run nữa.
+# explore|lop_hoc|🌸 😮 🕯️||r|0
+V! Ngửi hoa thật sâu, thổi nến thật chậm.
+T! Anh hít vào, thở ra ba lần.
+# answer|lop_hoc|🎤 😊 👏|||0
+V. Rồi tự nhủ, mình làm được mà.
+T. Tim anh nhẹ như bay luôn.
+# interact|lop_hoc|🌸 🕯️ 💓 🙋|||5
+V? Bé thử hít vào ngửi hoa nào?
+# end|lop_hoc|🎤 👏 😊|||0
+T. Thở sâu, bình tĩnh rồi bước lên.
+V! Hồi hộp cũng không đáng sợ.
+
+=== ky 189
+title: Mưa Rơi Mất Chuyến Đi Chơi
+cover: Thất vọng thì làm sao?
+goal: Biết gọi tên cảm giác thất vọng khi kế hoạch bị hủy và tìm việc vui khác để làm ở nhà
+tip: Khi kế hoạch thay đổi, cùng bé nói cảm giác thất vọng rồi chọn một trò vui trong nhà để thay thế
+desc: Trời mưa nên chuyến đi công viên bị hủy, Tôm buồn thiu. Vani kể từng bước để anh vui lại.
+age: B
+field: Cảm xúc
+look: rain,rain|umbrella,flower
+tags: #ThấtVọng #CảmXúc #BéHọcKỹNăng
+mau: Kể chuyện từng bước
+# hook|troi_mua|🌧️ ☔ 😞|||0
+T- Mưa rồi, hết đi công viên rồi.
+V? Anh Tôm buồn lắm hả?
+# problem|troi_mua|🌳 🌧️ 😢|||0
+T. Anh thất vọng vì mong từ sáng.
+V~ Em hiểu, em cũng tiếc mà.
+# explore|troi_mua|😞 💬 🤗||r|0
+V! Bước một, nói ra cảm giác của mình.
+T. Anh thất vọng, nhưng anh ổn.
+# explore|troi_mua|🏠 🧩 🎨||r|0
+V. Bước hai, tìm trò vui ở nhà.
+T! Mình xếp hình rồi vẽ công viên nhé.
+# interact|troi_mua|🧩 🎨 🎈 🙋|||5
+V? Bé chọn trò gì chơi ở nhà?
+# end|troi_mua|🏠 🧩 🎨 😊|||0
+T. Buồn một chút, rồi lại vui.
+V! Mưa tạnh mình đi công viên sau.
+
+=== ky 190
+title: Chán Quá, Chẳng Biết Chơi Gì!
+cover: Chán thì tự tìm trò vui
+goal: Biết tự tìm việc vui khi thấy chán: đọc sách, vẽ, xếp hình, chơi cùng bạn thay vì đòi xem màn hình
+tip: Cùng bé làm hộp ý tưởng với các mẩu giấy ghi hoặc vẽ trò chơi, khi chán bé tự bốc một mẩu
+desc: Tôm chán nên cứ than hoài. Hai anh em mở hộp bí mật chứa nhiều ý tưởng trò chơi.
+age: B
+field: Tự chủ & tư duy
+look: pajama,default|book,wand
+tags: #TựTìmTròChơi #KhiChán #BéHọcKỹNăng
+mau: Hộp bí mật
+# hook|phong_ngu|🥱 😒 🧸|||0
+T- Chán quá, chẳng biết chơi gì!
+V? Anh than nãy giờ rồi đó.
+# problem|phong_ngu|📦 💡 ❓|||0
+V! Em có hộp ý tưởng bí mật nè.
+T? Trong hộp có gì vậy em?
+# explore|phong_ngu|📦 📚 🎨 🧩||r|0
+V. Có đọc sách, vẽ tranh, xếp hình.
+T! Anh bốc được tờ vẽ tranh này.
+# answer|phong_ngu|🎨 🖍️ 😊|||0
+V. Anh vẽ con tôm to nhé.
+T! Chán biến mất đâu rồi ta?
+# interact|phong_ngu|📦 📚 🧩 🙋|||5
+V? Khi chán, bé chọn trò nào?
+# end|phong_ngu|📦 🎨 😊|||0
+T. Chán thì bốc ý tưởng vui.
+V! Tự tìm trò vui, bé giỏi quá.
+
+=== ky 191
+title: Cơm Còn Một Nửa Trong Bát
+cover: Ăn hết cơm, không bỏ phí
+goal: Biết ăn vừa đủ phần của mình, ăn hết cơm trong bát và trân trọng thức ăn do người lớn nấu
+tip: Xúc cho bé phần cơm vừa sức ăn, nếu bé no thì nói với mẹ chứ không bỏ thừa ngẫu nhiên
+desc: Tôm ăn vài thìa rồi bỏ cơm thừa. Một bài thơ vui nhắc bé ăn hết phần của mình.
+age: B
+field: Sức khỏe & nếp sống
+look: chef,default|flower,book
+tags: #ĂnHếtCơm #TrânTrọng #BéHọcKỹNăng
+mau: Câu chuyện có vần
+# hook|bep|🍚 🥣 😕|||0
+V? Sao anh bỏ cơm thừa thế?
+T. Anh chán ăn rồi em ơi.
+# problem|bep|🌾 🍚 🧑|||0
+V~ Hạt cơm từ lúa mà ra đó.
+T? Lúa phải trồng lâu mới có sao?
+# explore|bep|🌾 🍚 🥕 🐟||r|0
+V! Cơm này, rau này, cá này.
+T. Mẹ nấu tình thương trong đó.
+# answer|bep|🥣 😋 🍚|||0
+V. Ăn từng thìa, hết cơm là giỏi.
+T! Bát sạch, bụng no, vui vui.
+# interact|bep|🍚 🥣 😋 🙋|||5
+V? Cơm còn thừa, bé ăn hết không?
+# end|bep|🥣 😋 ✨|||0
+T. Cơm ngon, ăn hết bát này.
+V! Bụng no, bé khỏe mỗi ngày.
+
+=== ky 192
+title: Gặp Cô Hàng Xóm, Tôm Đứng Im
+cover: Chào hỏi người quen
+goal: Biết chào hỏi người lớn quen biết bằng lời chào lễ phép, mắt nhìn và giọng rõ ràng
+tip: Tập chào cùng bé trước khi ra ngoài: "Con chào cô ạ", khen bé khi chào dù nhỏ tiếng
+desc: Gặp cô hàng xóm ở chợ quê, Tôm đứng im không chào. Vani nhập vai tập anh chào cô thật lễ phép.
+age: B
+field: Giao tiếp & lễ phép
+look: default,party|flower,umbrella
+tags: #ChàoHỏi #LễPhép #BéHọcKỹNăng
+mau: Chuyến đi nhập vai
+# hook|cho_que|🛒 👩 🤐|||0
+V! Cô hàng xóm kìa anh Tôm!
+T. Anh ngại, anh đứng im thôi.
+# problem|cho_que|👩 🙇 ❓|||0
+V~ Gặp cô mà không chào thì buồn lắm.
+T? Vậy mình chào cô thế nào?
+# explore|cho_que|👀 🙇 👩||r|0
+V! Nhìn cô, cúi đầu một chút.
+T! Con chào cô ạ, nói rõ ràng.
+# answer|cho_que|👩 😊 🥭|||0
+V. Cô cười rồi, cô khen anh ngoan.
+T. Chào cô xong anh thấy vui ghê.
+# interact|cho_que|👩 🙇 😊 🙋|||5
+V? Bé thử chào cô nào, nói sao nhỉ?
+# end|cho_que|👩 🙇 😊|||0
+T. Gặp người quen, con chào ạ.
+V! Lời chào lễ phép làm ai cũng vui.
+
+=== ky 193
+title: Con Xin Phép Rời Bàn Ăn Ạ
+cover: Xin phép khi ăn xong
+goal: Biết ăn xong thì mời người lớn và xin phép trước khi rời bàn ăn, rồi dọn bát đũa của mình
+tip: Ở bữa cơm gia đình tập bé nói "Con ăn xong rồi ạ, con xin phép" và cùng bé mang bát vào bồn rửa
+desc: Tôm ăn xong rồi bỏ chạy đi chơi không nói. Vani nhắc anh ngược lại để bé bắt lỗi và nói đúng.
+age: B
+field: Giao tiếp & lễ phép
+look: chef,chef|book,flower
+tags: #XinPhép #BữaCơm #BéHọcKỹNăng
+mau: Ngược đời cố tình sai
+# hook|phong_khach|🍚 🏃 🧸|||0
+T. Anh ăn xong, anh đi chơi đây!
+V? Khoan! Anh quên gì không?
+# problem|phong_khach|🍽️ 👨 👩 ❓|||0
+T~ Quên rồi, anh quên nói gì nhỉ?
+V! Bố mẹ còn đang ăn mà anh.
+# explore|phong_khach|🙇 👨 👩||r|0
+V. Anh nói con ăn xong rồi ạ.
+T. Rồi xin phép bố mẹ cho con đi.
+# answer|phong_khach|🍽️ 🥢 🚰|||0
+V! Xong thì đem bát vào bồn rửa.
+T. Nhớ xếp đũa gọn gàng nữa.
+# interact|phong_khach|🍽️ 🙇 👨 🙋|||5
+V? Ăn xong, bé nói gì với bố mẹ?
+# end|phong_khach|🍽️ 🙇 😊|||0
+T. Con ăn xong rồi, xin phép ạ.
+V! Bé lễ phép, bố mẹ vui lắm.
+
+=== ky 194
+title: Bạn Nhờ Chép Bài Của Mình
+cover: Giúp bạn bằng cách nào?
+goal: Biết từ chối lịch sự khi bạn nhờ chép bài, chỉ bạn cách tự làm và giữ trung thực
+tip: Dạy bé nói "Mình không cho chép được, nhưng mình chỉ bạn làm" và khen bé vì vừa trung thực vừa tốt bụng
+desc: Bạn nhờ Tôm cho chép bài tập. Hai anh em nhập vai tìm cách giúp bạn mà vẫn trung thực.
+age: C
+field: Bạn bè & xã hội
+look: default,default|book,flag
+tags: #TrungThực #GiúpBạn #BéHọcKỹNăng
+mau: Câu chuyện nhập vai
+# hook|lop_hoc|📓 😰 🧒|||0
+V! Bạn Nam xin chép bài của anh kìa!
+T? Anh phải làm sao đây?
+# problem|lop_hoc|📓 ✏️ ❓|||0
+V~ Chép bài thì bạn không học được.
+T. Mà anh cũng không muốn bạn buồn.
+# explore|lop_hoc|🙅 📓 😊||r|0
+V. Anh nói, mình không cho chép được.
+T! Nhưng mình chỉ bạn cách làm nhé.
+# explore|lop_hoc|🧒 ✏️ 💡||r|0
+T. Anh giảng từng bước cho bạn nghe.
+V! Bạn tự viết, bạn nhớ bài lâu hơn.
+# interact|lop_hoc|📓 🙅 🤝 🙋|||5
+V? Bạn nhờ chép bài, bé chỉ bạn hay cho chép?
+# end|lop_hoc|📓 🧒 🤝 😊|||0
+T. Không cho chép, nhưng giúp bạn làm.
+V! Vừa trung thực, vừa tốt bụng.
+
+=== ky 195
+title: Một Quả Bóng, Hai Bạn Cùng Muốn
+cover: Thương lượng khi cùng muốn
+goal: Biết thương lượng khi hai bạn cùng muốn một món đồ: nói ý mình, nghe bạn, chia lượt hoặc chơi chung
+tip: Khi bé tranh đồ chơi, nhắc bé hỏi "Mình chơi lần lượt nhé?" và cùng bé dùng đồng hồ cát chia lượt
+desc: Tôm và Vani cùng giành một quả bóng. Hai anh em tranh luận rồi nghĩ ra cách chia lượt vui vẻ.
+age: C
+field: Bạn bè & xã hội
+look: sport,sport|balloon,flag
+tags: #ThươngLượng #ChiaLượt #BéHọcKỹNăng
+mau: Tranh luận Tôm sai Vani sửa
+# hook|san_choi|⚽ 😠 😠|||0
+T! Quả bóng này của anh!
+V! Không, em cầm trước mà!
+# problem|san_choi|⚽ 😤 🤝|||0
+T~ Giành nhau thì bóng chẳng ai chơi.
+V? Mình có cách nào hay hơn không?
+# explore|san_choi|🗣️ 👂 ⚽||r|0
+T. Anh nói điều anh muốn, em nghe.
+V. Em nói điều em muốn, anh nghe.
+# explore|san_choi|⏳ ⚽ 🤝||r|0
+V! Mình chơi lần lượt, mỗi người ba phút.
+T! Hoặc đá chung với nhau luôn.
+# interact|san_choi|⚽ ⏳ 🤝 🙋|||5
+V? Hai bạn cùng muốn bóng, bé chọn cách nào?
+# end|san_choi|⚽ ⏳ 🤝 😊|||0
+T. Nói ý mình, nghe bạn, chia lượt.
+V! Chơi chung thì càng vui hơn.
+
+=== ky 196
+title: Tôm Tự Làm Được Rồi, Tự Hào Quá!
+cover: Tự hào vì cố gắng
+goal: Biết gọi tên cảm giác tự hào khi làm được việc khó nhờ cố gắng và nhớ ghi nhận công sức của mình
+tip: Cùng bé nhìn lại việc bé vừa làm được, nói "Con đã cố gắng rất nhiều" và dán hình ngôi sao ở góc thành tích
+desc: Tôm tự buộc được dây giày nên thấy lòng ấm áp. Vani hỏi tại sao và Tôm trả lời về cảm giác tự hào.
+age: C
+field: Cảm xúc
+look: sport,default|flower,flag
+tags: #TựHào #CốGắng #BéHọcKỹNăng
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|vuon|👟 🎀 🌟|||0
+T! Em ơi, anh tự buộc được dây giày!
+V? Sao anh cười tươi vậy?
+# problem|vuon|😊 💖 ❓|||0
+T. Trong bụng anh ấm ấm, vui vui.
+V~ Cảm giác đó tên là gì nhỉ?
+# explore|vuon|😊 💪 🌟||r|0
+T! Đó là tự hào, vì anh đã cố gắng.
+V. Hôm qua anh còn làm rối dây mà.
+# explore|vuon|🔁 👟 🏆||r|0
+T. Anh tập đi tập lại nhiều lần.
+V! Cố gắng thì việc khó cũng thành.
+# interact|vuon|🌟 💪 😊 🙋|||5
+V? Bé tự làm được gì, kể em nghe nào?
+# end|vuon|🏆 🌟 😊|||0
+T. Cố gắng làm được, mình tự hào.
+V! Bé cũng giỏi như anh Tôm vậy.
+
+=== ky 197
+title: Quà Không Hợp Ý, Mình Nói Sao?
+cover: Cảm ơn khi quà không thích
+goal: Biết cảm ơn lịch sự khi nhận quà chưa hợp ý, vì người tặng đã nghĩ đến mình
+tip: Tập bé nói "Con cảm ơn ạ, con thích lắm vì cô nghĩ đến con", sau đó nói riêng với bố mẹ nếu bé không thích
+desc: Bà gửi quà là chiếc mũ len mà Tôm không thích lắm. Vani chỉ anh nói lời cảm ơn qua điện thoại.
+age: C
+field: Giao tiếp & lễ phép
+look: pajama,default|flower,book
+tags: #LờiCảmƠn #QuàTặng #BéHọcKỹNăng
+mau: Thư từ điện thoại
+# hook|phong_khach|🎁 🧶 😕|||0
+T. Quà của bà là chiếc mũ len này.
+V? Anh Tôm không thích hả?
+# problem|phong_khach|📞 👵 💝|||0
+T~ Mũ hơi chật, mà bà lại đang nhớ anh.
+V! Bà tự đan mũ cho anh mà.
+# explore|phong_khach|📞 🙂 💖||r|0
+V. Nhấc máy gọi bà cảm ơn nhé.
+T! Cháu cảm ơn bà, cháu nhớ bà lắm.
+# answer|phong_khach|👵 😊 🧶|||0
+V. Bà vui vì cháu nhận quà của bà.
+T. Có gì chưa vừa, anh nói riêng với mẹ.
+# interact|phong_khach|🎁 📞 👵 🙋|||5
+V? Nhận quà, bé nói gì với người tặng?
+# end|phong_khach|🎁 💝 😊|||0
+T. Cảm ơn vì đã nghĩ đến con.
+V! Lời cảm ơn làm ấm lòng bà.
+
+=== ky 198
+title: Bảng Tiết Kiệm Dán Trên Tủ
+cover: Tiết kiệm từng tuần
+goal: Biết đặt mục tiêu tiết kiệm tiền cho món đồ muốn mua và bỏ vào heo đất dần từng tuần
+tip: Cùng bé vẽ bảng tiết kiệm bốn ô tuần, mỗi tuần bé bỏ vào heo đất một ít và tô màu một ô
+desc: Tôm muốn mua một hộp bút màu mà chưa đủ tiền. Vani chỉ anh lập bảng tiết kiệm bốn tuần.
+age: C
+field: Tự chủ & tư duy
+look: default,pajama|brush,flower
+tags: #TiếtKiệm #TiềnBạc #BéHọcKỹNăng
+mau: Leo thang thử thách ba vòng
+# hook|phong_ngu|🖍️ 🐷 💰|||0
+T. Anh muốn mua hộp bút màu mới!
+V? Heo đất của anh đủ tiền chưa?
+# problem|phong_ngu|🐷 💰 ❓|||0
+T- Chưa đủ, mới có một nửa thôi.
+V~ Mình lập bảng tiết kiệm nhé.
+# explore|phong_ngu|📅 ⭐ 💰||r|0
+V! Bốn tuần, bốn ô, mỗi tuần một ô.
+T. Mỗi tuần anh bỏ vào heo một ít.
+# explore|phong_ngu|🐷 💰 ⭐||r|0
+V. Hết tuần thứ nhất, tô sao một.
+T! Cứ thế đến tuần bốn là đủ tiền.
+# interact|phong_ngu|📅 🐷 🖍️ 🙋|||5
+V? Bé muốn mua gì, tiết kiệm bao nhiêu tuần?
+# end|phong_ngu|🐷 📅 🖍️ 😊|||0
+T. Tiết kiệm từng tuần sẽ đủ tiền.
+V! Kiên nhẫn chờ, bé sẽ có món đồ.
+
+=== ky 199
+title: Thử Thách Ba Vòng Lịch Sự, Vui Buồn, Tiền
+cover: Ôn chào hỏi, thở sâu, tiết kiệm
+goal: Ôn tập chào hỏi người quen, thở sâu khi hồi hộp và tiết kiệm tiền theo từng tuần
+tip: Chơi ba vòng cùng bé: bé chào cô chú, hít thở sâu ba lần, rồi tô một ô tuần trong bảng tiết kiệm
+desc: Thử thách ba vòng ôn chào hỏi lễ phép, thở sâu cho bình tĩnh và tiết kiệm tiền bỏ heo đất.
+age: C
+field: Tự chủ & tư duy
+look: party,sport|flag,balloon
+tags: #ÔnTập #ThửThách #BéHọcKỹNăng
+mau: Thử thách ba vòng
+# hook|dong_que|🏆 🎯 🌟|||0
+V! Thử thách ba vòng bắt đầu rồi!
+T. Anh sẵn sàng giành cúp vàng!
+# problem|dong_que|👩 🙇 😊|||0
+V. Vòng một, gặp cô quen, anh chào sao?
+T! Con chào cô ạ, nói thật rõ ràng.
+# explore|dong_que|🌸 🕯️ 💓||r|0
+V? Vòng hai, hồi hộp thì làm gì nhỉ?
+T. Ngửi hoa, thổi nến, thở thật chậm.
+# explore|dong_que|🐷 💰 📅||r|0
+V! Vòng ba, muốn mua đồ thì sao?
+T! Bỏ heo đất mỗi tuần, tô một sao.
+# interact|dong_que|🙇 💓 🐷 🙋|||5
+T? Bé thích vòng nào nhất, một, hai hay ba?
+# end|dong_que|🏆 🙇 💓 🐷|||0
+V. Chào lễ phép, thở sâu, tiết kiệm.
+T! Bé thắng cả ba vòng rồi.
