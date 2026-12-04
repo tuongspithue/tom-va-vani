@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 642 bài, đã đăng 26, còn 616.**
+**Tổng: 662 bài, đã đăng 26, còn 636.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 170 bài, đã đăng 8, còn 162
@@ -179,7 +179,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 169 | ⏳ | Tôm Chắc Chắn Rút Được Viên Bi Xanh? |  | Ngược đời cố tình sai để bé bắt lỗi | Chắc chắn, có thể, không thể: túi chỉ có bi đỏ thì không thể rút ra bi xanh, túi có cả đỏ và xanh thì có thể | C |
 | 170 | ⏳ | Hành Trình Bốn Bước Đến Kho Báu Số |  | Hành trình bốn bước | Ôn tập: cộng có nhớ, nhân với hai, chia đều, một nửa qua bốn chặng đường tìm kho báu | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 152 bài, đã đăng 4, còn 148
+## BÉ HỌC CHỮ CÁI (`chu`): 172 bài, đã đăng 4, còn 168
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -335,6 +335,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 150 | ⏳ | Phóng Viên Tôm Hỏi Chú Cá Nhỏ |  | Phỏng vấn phóng viên | Đọc từng chữ trong câu năm chữ Cá nhỏ bơi ở ao | C |
 | 151 | ⏳ | Chú Ong Nhỏ Đi Tìm Mật |  | Kể chuyện từng bước | Đọc đoạn ba câu về ong và trả lời ong đậu trên gì | C |
 | 152 | ⏳ | Thử Thách Leo Thang: Chân, Sách, Bông |  | Leo thang thử thách | Ôn ba vần ân, ach, ông qua các tiếng chân, sách, bông | C |
+| 153 | ⏳ | Quả Bóng Lăn Mất, Khăn Ở Đâu? |  | Thám tử tìm manh mối | Nhận biết vần ăn và đánh vần các tiếng ăn, lăn, khăn | B |
+| 154 | ⏳ | Bản Tin Sinh Nhật: Nến Bên Bánh |  | Bản tin phóng viên | Nhận biết vần ên và đánh vần các tiếng nến, bên, lên | B |
+| 155 | ⏳ | Tin Nhắn Của Mẹ Bị Nhòe Chữ |  | Thư từ điện thoại | Nhận biết vần in và đánh vần các tiếng xin, chín, tin | B |
+| 156 | ⏳ | Quán Bún Của Tôm Có Khách Lạ |  | Nhà hàng gọi món | Nhận biết vần un và đánh vần các tiếng bún, cún, phùn | B |
+| 157 | ⏳ | Đố Vui Ba Vòng: Khăn, Nến, Chín |  | Đố vui ba vòng | Ôn ba vần ăn, ên, in qua các tiếng khăn, nến, chín | C |
+| 158 | ⏳ | Nước Cam Mát Lạnh: Mắt, Cắt, Vắt |  | Trò chơi nhập vai | Nhận biết vần ăt và đánh vần các tiếng mắt, cắt, vắt | B |
+| 159 | ⏳ | Sao Hạt Nhỏ Mọc Được Từ Đất? |  | Vani hỏi tại sao Tôm trả lời | Nhận biết vần ât và đánh vần các tiếng đất, thật, nhất | C |
+| 160 | ⏳ | Vịt Con Kêu To, Tôm Bịt Tai |  | Kể chuyện cổ tích ngắn | Nhận biết vần it và đánh vần các tiếng vịt, bịt, thịt | B |
+| 161 | ⏳ | Sút Bóng Ghi Bàn, Bút Ghi Điểm |  | Thi đấu đố vui | Nhận biết vần ut và đánh vần các tiếng sút, bút, rút | B |
+| 162 | ⏳ | Đi Tìm Kho Báu: Mắt, Vịt, Bút |  | Hành trình bốn bước | Ôn ba vần ăt, it, ut qua các tiếng mắt, vịt, bút | C |
+| 163 | ⏳ | Tiếng Lạ Trong Lớp, Ai Đang Nói? |  | Thám tử tìm manh mối | Nhận biết vần iêng và đánh vần các tiếng tiếng, miệng, siêng | C |
+| 164 | ⏳ | Nhiệm Vụ Khẩn: Đến Trường Trong Sương |  | Nhiệm vụ khẩn | Nhận biết vần ương và đánh vần các tiếng đường, trường, sương | C |
+| 165 | ⏳ | Anh Muốn Đọc, Sao Lại Buồn? |  | Tranh luận Tôm sai Vani sửa | Nhận biết vần uôn và đánh vần các tiếng muốn, buồn, cuốn | C |
+| 166 | ⏳ | Mười Bông Hoa Nở Thật Tươi |  | Câu chuyện có vần | Nhận biết vần ươi và đánh vần các tiếng cười, tươi, mười qua hai câu thơ có vần | C |
+| 167 | ⏳ | Khỉ Ăn Chuối Bằng Đuôi? Ngược Đời! |  | Ngược đời cố tình sai để bé bắt lỗi | Nhận biết vần uôi và đánh vần các tiếng chuối, đuôi, buổi | C |
+| 168 | ⏳ | Thử Thách Leo Thang: Đường, Buồn, Đuôi |  | Leo thang thử thách | Ôn ba vần ương, uôn, uôi qua các tiếng đường, buồn, đuôi | C |
+| 169 | ⏳ | Tôm Đọc Biển Trước Sân: Bé An Và Cún |  | Trò chơi nhập vai | Đọc từng chữ trong câu sáu chữ Bé An chơi với cún con | C |
+| 170 | ⏳ | Phóng Viên Hỏi: Ai Rửa Rau Giúp Mẹ? |  | Phỏng vấn phóng viên | Đọc đoạn ba câu Mẹ nấu cơm. Bé rửa rau. Cả nhà ăn ngon. và trả lời ai rửa rau | C |
+| 171 | ⏳ | Sợi Dây Nào Dài, Sợi Nào Ngắn? |  | Hai bé tranh luận rồi cùng thử | Hiểu và đọc hai từ trái nghĩa dài và ngắn | B |
+| 172 | ⏳ | Hộp Quà Chữ: Cún Con Ăn Bún |  | Hộp quà bí mật | Đọc từng chữ trong câu bốn chữ Cún con ăn bún | C |
 
 ## BÉ KHÁM PHÁ (`kham`): 141 bài, đã đăng 4, còn 137
 

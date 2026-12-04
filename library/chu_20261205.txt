@@ -1,0 +1,541 @@
+// BÉ HỌC CHỮ CÁI, bài 153-172: vần ăn ên in un ăt ât it ut iêng ương uôn ươi uôi, đọc câu, đọc đoạn, từ trái nghĩa (cấp 3)
+=== chu 153
+title: Quả Bóng Lăn Mất, Khăn Ở Đâu?
+cover: Vần ăn
+goal: Nhận biết vần ăn và đánh vần các tiếng ăn, lăn, khăn
+tip: Cho bé lăn một quả bóng và đọc: lờ ăn lăn. Rồi chỉ cái khăn và đọc tiếng khăn.
+desc: Thám tử Tôm tìm quả bóng lăn mất, manh mối là ba tiếng cùng vần ăn.
+age: B
+look: explorer,default|magnifier,flower
+tags: #VầnĂn #ThámTửNhí
+mau: Thám tử tìm manh mối
+# hook|phong_khach|⚽ 🧣 ❓|||
+V? Ôi! Quả bóng lăn đâu mất rồi?
+T! Thám tử Tôm sẽ đi tìm ngay!
+# problem|phong_khach|🔍 ⚽ 🧣|||
+T~ Manh mối có ba tiếng: ăn, lăn, khăn.
+V~ Ba tiếng này nghe giống nhau quá.
+# explore|phong_khach|🍚 ⚽ 🧣|ăn|r|
+T! Ăn. Lờ ăn lăn. Khờ ăn khăn.
+V! Ba tiếng này cùng vần ăn đấy!
+T. Bé đọc theo: ăn, lăn, khăn!
+# answer|phong_khach|⚽ 🧣 😊|||
+V. Đây rồi! Bóng lăn vào dưới khăn.
+T. Thám tử phá án nhờ vần ăn!
+# interact|phong_khach|⚽ 🧣 🍚||r|5
+V? Ăn, lăn, khăn cùng vần gì? Bé nói nhé!
+# end|phong_khach|⚽ 🔍 🎉|ăn||
+T! Vần ăn! Giỏi lắm!
+=== chu 154
+title: Bản Tin Sinh Nhật: Nến Bên Bánh
+cover: Vần ên
+goal: Nhận biết vần ên và đánh vần các tiếng nến, bên, lên
+tip: Cho bé chỉ cây nến bên cạnh chiếc bánh và đọc: nờ ên nên, sắc nến. Rồi đọc thêm: bên, lên.
+desc: Phóng viên Tôm đưa tin tiệc sinh nhật, ba tiếng nến, bên, lên cùng vần ên.
+age: B
+look: party,chef|balloon,flower
+tags: #VầnÊn #BảnTinSinhNhật
+mau: Bản tin phóng viên
+# hook|san_choi|🎂 🕯️ 🎤|||
+T! Bản tin nóng! Tiệc sinh nhật bắt đầu!
+V! Bánh to quá! Có cả cây nến nữa!
+# problem|san_choi|📺 🎂 ❓|||
+T~ Phóng viên cần đọc ba tiếng trên bảng tin.
+V~ Là nến, bên, lên. Đọc sao đây?
+# explore|san_choi|🎂 🕯️ 🎈|ên|r|
+T! Nờ ên nên, sắc nến. Bờ ên bên.
+V! Lờ ên lên. Ba tiếng cùng vần ên!
+T. Bé đọc theo: nến, bên, lên!
+# answer|san_choi|🎂 🕯️ 😊|||
+V. Cây nến để bên cạnh chiếc bánh.
+T. Phóng viên đưa tin xong nhờ vần ên!
+# interact|san_choi|🎂 🕯️ 🎈||r|5
+V? Nến, bên, lên cùng vần gì? Bé nói nhé!
+# end|san_choi|🎂 🕯️ 🎉|ên||
+T! Vần ên! Giỏi quá!
+=== chu 155
+title: Tin Nhắn Của Mẹ Bị Nhòe Chữ
+cover: Vần in
+goal: Nhận biết vần in và đánh vần các tiếng xin, chín, tin
+tip: Cho bé đọc: xờ in xin, chờ in chin sắc chín. Rồi nhờ bé chỉ ngón tay đếm chín quả cam.
+desc: Mẹ nhắn tin cho hai anh em nhưng chữ bị nhòe, ba tiếng xin, chín, tin cùng vần in.
+age: B
+look: pajama,default|book,brush
+tags: #VầnIn #TinNhắnCủaMẹ
+mau: Thư từ điện thoại
+# hook|phong_ngu|📱 ✉️ 👩|||
+V! Điện thoại reo! Có tin nhắn của mẹ!
+T? Mẹ nhắn gì thế em?
+# problem|phong_ngu|📱 🍊 ❓|||
+V~ Tin nhắn nhòe còn ba tiếng: xin, chín, tin.
+T~ Anh chưa biết đọc tiếng nào cả.
+# explore|phong_ngu|📱 🍊 ✉️|in|r|
+V! Xờ in xin. Chờ in chin, sắc chín.
+T! Tờ in tin. Cùng vần in!
+V. Bé đọc theo: xin, chín, tin!
+# answer|phong_ngu|📱 🍊x9 😊|||
+V. Mẹ nhắn con mua chín quả cam.
+T. Hai anh em đọc được tin nhờ vần in!
+# interact|phong_ngu|📱 🍊 ✉️||r|5
+V? Xin, chín, tin cùng vần gì? Bé nói nhé!
+# end|phong_ngu|📱 🍊 🎉|in||
+T! Vần in! Giỏi lắm!
+=== chu 156
+title: Quán Bún Của Tôm Có Khách Lạ
+cover: Vần un
+goal: Nhận biết vần un và đánh vần các tiếng bún, cún, phùn
+tip: Cho bé đọc: bờ un bun, sắc bún. Rồi chỉ con cún hoặc bát bún và đọc to tiếng đó.
+desc: Tôm làm chủ quán bún, có chú cún ghé thăm. Bé đọc ba tiếng bún, cún, phùn cùng vần un.
+age: B
+look: chef,rain|brush,umbrella
+tags: #VầnUn #QuánBún
+mau: Nhà hàng gọi món
+# hook|cho_que|🍜 🐶 ❓|||
+V? Chủ quán ơi, bát bún đâu rồi?
+T! Ơ! Có chú cún chạy ngang quán!
+# problem|cho_que|📋 🍜 🐶|||
+T~ Thực đơn hôm nay viết ba tiếng.
+V~ Là bún, cún, phùn. Mình đánh vần nhé.
+# explore|cho_que|🍜 🐶 🌧️|un|r|
+T! Bờ un bun, sắc bún. Cờ un cun, sắc cún.
+V! Phờ un phun, huyền phùn. Cùng vần un!
+T. Bé đọc theo: bún, cún, phùn!
+# answer|cho_que|🍜 🐶 😊|||
+T. Bát bún để trên bàn đây rồi!
+V. Chú cún ngồi chờ ngoan ghê!
+# interact|cho_que|🍜 🐶 🌧️||r|5
+V? Bún, cún, phùn cùng vần gì? Bé nói nhé!
+# end|cho_que|🍜 🐶 🎉|un||
+T! Vần un! Quán đông vui quá!
+=== chu 157
+title: Đố Vui Ba Vòng: Khăn, Nến, Chín
+cover: Ôn ăn, ên, in
+goal: Ôn ba vần ăn, ên, in qua các tiếng khăn, nến, chín
+tip: Chơi đố bé: đọc một tiếng, bé nói vần, ví dụ lăn, bên, xin.
+desc: Ba vòng đố vui ôn vần ăn, ên, in. Bé trả lời đúng để cùng Tôm và Vani nhận cúp.
+age: C
+look: party,explorer|wand,flag
+tags: #ĐốVui #ÔnVần
+mau: Đố vui ba vòng
+# hook|lop_hoc|🏆 ❓ 🎤|||
+T! Đố vui ba vòng bắt đầu!
+V! Ai thắng sẽ nhận cúp vàng!
+# problem|lop_hoc|🧣 🏆|||
+V. Vòng một: Khăn, vần gì?
+T. Khờ ăn khăn. Là vần ăn!
+# explore|lop_hoc|🕯️ 🍊|ên|r|
+V. Vòng hai: Nến, vần ên.
+T. Vòng ba: Chín, vần in.
+V. Bé đọc theo: khăn, nến, chín!
+# answer|lop_hoc|🧣 🕯️ 🍊|||
+T. Khăn vần ăn, nến vần ên.
+V. Chín vần in. Ba vần khác nhau!
+# interact|lop_hoc|🧣 🕯️ 🍊||r|5
+V? Nến có vần gì? Ăn, ên hay in? Bé chọn nhé!
+# end|lop_hoc|🕯️ 🏆 🎉|ên||
+T! Là vần ên! Hai anh em nhận cúp!
+=== chu 158
+title: Nước Cam Mát Lạnh: Mắt, Cắt, Vắt
+cover: Vần ăt
+goal: Nhận biết vần ăt và đánh vần các tiếng mắt, cắt, vắt
+tip: Cho bé chỉ vào mắt và đọc: mờ ăt mat, sắc mắt. Rồi cùng làm nước cam với người lớn và đọc tiếng vắt.
+desc: Tôm và Vani làm nước cam, ba tiếng mắt, cắt, vắt cùng vần ăt.
+age: B
+look: chef,default|flower,brush
+tags: #VầnĂt #NướcCam
+mau: Trò chơi nhập vai
+# hook|bep|🍊 👀 ❓|||
+V! Ôi, nước cam tươi thơm quá!
+T? Quả cam to thế, làm sao đây?
+# problem|bep|🍊 ✂️ ❓|||
+V~ Công thức có ba tiếng: mắt, cắt, vắt.
+T~ Mình đánh vần rồi làm theo nhé.
+# explore|bep|👀 ✂️ 🍊|ăt|r|
+V! Mờ ăt mat, sắc mắt. Cờ ăt cat, sắc cắt.
+T! Vờ ăt vat, sắc vắt. Cùng vần ăt!
+V. Bé đọc theo: mắt, cắt, vắt!
+# answer|bep|🍊 🥤 👀|||
+T. Mẹ cắt đôi quả cam giúp con.
+V. Vani vắt nước, Tôm mở to mắt xem.
+# interact|bep|👀 ✂️ 🍊||r|5
+V? Mắt, cắt, vắt cùng vần gì? Bé nói nhé!
+# end|bep|🥤 🍊 🎉|ăt||
+T! Vần ăt! Nước cam xong rồi!
+=== chu 159
+title: Sao Hạt Nhỏ Mọc Được Từ Đất?
+cover: Vần ât
+goal: Nhận biết vần ât và đánh vần các tiếng đất, thật, nhất
+tip: Cho bé sờ chậu đất và đọc: đờ ât đât, sắc đất. Rồi đọc thêm: thật, nhất.
+desc: Vani hỏi vì sao hạt mọc từ đất, Tôm trả lời và dạy bé ba tiếng đất, thật, nhất cùng vần ât.
+age: C
+look: explorer,rain|flower,umbrella
+tags: #VầnÂt #HạtNảyMầm
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|vuon|🌱 🪴 ❓|||
+V? Anh Tôm ơi, sao hạt mọc từ đất?
+T! Câu hỏi hay nhất hôm nay đấy!
+# problem|vuon|🌰 🌱 ❓|||
+V~ Hạt nhỏ xíu mà mọc thành cây.
+T~ Trả lời cần ba tiếng: đất, thật, nhất.
+# explore|vuon|🪴 ✅ 🥇|ât|r|
+T! Đờ ât đât, sắc đất. Thờ ât thât, nặng thật.
+V! Nhờ ât nhât, sắc nhất. Cùng vần ât!
+T. Bé đọc theo: đất, thật, nhất!
+# answer|vuon|🌱 💧 ☀️|||
+T. Đất giữ nước, nắng sưởi ấm cho hạt.
+V. Thật kỳ diệu! Hạt nảy mầm xanh.
+# interact|vuon|🪴 ✅ 🥇||r|5
+V? Đất, thật, nhất cùng vần gì? Bé nói nhé!
+# end|vuon|🌱 🪴 🎉|ât||
+T! Vần ât! Giỏi nhất luôn!
+=== chu 160
+title: Vịt Con Kêu To, Tôm Bịt Tai
+cover: Vần it
+goal: Nhận biết vần it và đánh vần các tiếng vịt, bịt, thịt
+tip: Cho bé bịt hai tai và đọc: bờ it bit, nặng bịt. Rồi chỉ con vịt và đọc tiếng vịt.
+desc: Chuyện ngắn về chú vịt con kêu to và Tôm bịt tai. Bé đọc ba tiếng vịt, bịt, thịt cùng vần it.
+age: B
+look: default,pajama|book,flower
+tags: #VầnIt #VịtCon
+mau: Kể chuyện cổ tích ngắn
+# hook|dong_que|🦆 🙉 ❓|||
+T! Ôi, vịt con kêu to quá!
+V? Anh Tôm bịt tai rồi à?
+# problem|dong_que|🦆 🙉 📖|||
+V~ Truyện có ba tiếng: vịt, bịt, thịt.
+T~ Ba tiếng nghe giống nhau nhỉ.
+# explore|dong_que|🦆 🙉 🍖|it|r|
+T! Vờ it vit, nặng vịt. Bờ it bit, nặng bịt.
+V! Thờ it thit, nặng thịt. Cùng vần it!
+T. Bé đọc theo: vịt, bịt, thịt!
+# answer|dong_que|🦆 🍚 🍖|||
+V. Vịt con thôi kêu rồi.
+T. Mẹ gọi ăn cơm có thịt kìa!
+# interact|dong_que|🦆 🙉 🍖||r|5
+V? Vịt, bịt, thịt cùng vần gì? Bé nói nhé!
+# end|dong_que|🦆 🍖 🎉|it||
+T! Vần it! Giỏi lắm!
+=== chu 161
+title: Sút Bóng Ghi Bàn, Bút Ghi Điểm
+cover: Vần ut
+goal: Nhận biết vần ut và đánh vần các tiếng sút, bút, rút
+tip: Cho bé giả vờ sút bóng và đọc: sờ ut sut, sắc sút. Rồi cầm bút lên đọc tiếng bút.
+desc: Trận bóng nhỏ cần ghi điểm, Tôm và Vani đọc ba tiếng sút, bút, rút cùng vần ut.
+age: B
+look: sport,sport|flag,balloon
+tags: #VầnUt #TrậnBóngNhí
+mau: Thi đấu đố vui
+# hook|san_choi|⚽ 🥅 🏅|||
+V! Tôm sút bóng vào lưới rồi!
+T! Bàn thắng! Phải ghi điểm ngay!
+# problem|san_choi|📝 ✏️ ❓|||
+V~ Bảng điểm có ba tiếng thử tài.
+T~ Là sút, bút, rút. Mình đánh vần nhé.
+# explore|san_choi|⚽ ✏️ 🎴|ut|r|
+V! Sờ ut sut, sắc sút. Bờ ut but, sắc bút.
+T! Rờ ut rut, sắc rút. Cùng vần ut!
+V. Bé đọc theo: sút, bút, rút!
+# answer|san_choi|⚽ ✏️ 🎁|||
+T. Tôm sút bóng ghi bàn.
+V. Vani cầm bút ghi điểm, rút thăm nhận quà!
+# interact|san_choi|⚽ ✏️ 🎴||r|5
+V? Sút, bút, rút cùng vần gì? Bé nói nhé!
+# end|san_choi|⚽ ✏️ 🎉|ut||
+T! Vần ut! Cả đội thắng rồi!
+=== chu 162
+title: Đi Tìm Kho Báu: Mắt, Vịt, Bút
+cover: Ôn ăt, it, ut
+goal: Ôn ba vần ăt, it, ut qua các tiếng mắt, vịt, bút
+tip: Chơi đố bé: đọc một tiếng, bé nói vần, ví dụ cắt, thịt, sút.
+desc: Hai anh em đi tìm kho báu qua ba trạm vần. Bé trả lời để mở kho báu.
+age: C
+look: explorer,explorer|magnifier,flag
+tags: #KhoBáu #ÔnVần
+mau: Hành trình bốn bước
+# hook|dong_que|🗺️ 💎 ❓|||
+T! Hai anh em đi tìm kho báu!
+V! Phải qua ba trạm vần mới tới nơi!
+# problem|dong_que|👀 🦆|||
+V. Trạm một: Mắt, vần ăt.
+T. Trạm hai: Vịt, vần it.
+# explore|dong_que|✏️ 🗺️ 🦆|ut|r|
+V. Trạm ba: Bút, vần ut.
+T. Còn trạm cuối là câu đố!
+V. Bé đọc theo: mắt, vịt, bút!
+# answer|dong_que|👀 🦆 ✏️|||
+T. Mắt vần ăt, vịt vần it.
+V. Bút vần ut. Ba vần khác nhau!
+# interact|dong_que|👀 🦆 ✏️||r|5
+V? Vịt có vần gì? Ăt, it hay ut? Bé chọn nhé!
+# end|dong_que|🦆 💎 🎉|it||
+T! Là vần it! Kho báu đây rồi!
+=== chu 163
+title: Tiếng Lạ Trong Lớp, Ai Đang Nói?
+cover: Vần iêng
+goal: Nhận biết vần iêng và đánh vần các tiếng tiếng, miệng, siêng
+tip: Cho bé chỉ vào miệng và đọc: mờ iêng miêng, nặng miệng. Rồi nghe tiếng bố mẹ nói và đọc tiếng tiếng.
+desc: Thám tử Vani đi tìm nguồn của một tiếng lạ trong lớp, manh mối là ba tiếng cùng vần iêng.
+age: C
+look: default,explorer|book,magnifier
+tags: #VầnIêng #ThámTửVani
+mau: Thám tử tìm manh mối
+# hook|lop_hoc|👂 🔊 ❓|||
+T? Ơ! Tiếng gì lạ thế nhỉ?
+V! Thám tử Vani sẽ đi tìm ngay!
+# problem|lop_hoc|🔍 📖 ❓|||
+V~ Manh mối ghi ba tiếng: tiếng, miệng, siêng.
+T~ Mình đánh vần rồi tìm nhé.
+# explore|lop_hoc|🔊 👄 💪|iêng|r|
+V! Tờ iêng tiêng, sắc tiếng. Mờ iêng miêng, nặng miệng.
+T! Sờ iêng siêng. Cùng vần iêng!
+V. Bé đọc theo: tiếng, miệng, siêng!
+# answer|lop_hoc|📖 🔊 👄|||
+V. Đây rồi! Bạn Na siêng đọc bài.
+T. Tiếng đọc vang ra từ miệng bạn!
+# interact|lop_hoc|🔊 👄 💪||r|5
+V? Tiếng, miệng, siêng cùng vần gì? Bé nói nhé!
+# end|lop_hoc|🔍 🔊 🎉|iêng||
+T! Vần iêng! Thám tử giỏi quá!
+=== chu 164
+title: Nhiệm Vụ Khẩn: Đến Trường Trong Sương
+cover: Vần ương
+goal: Nhận biết vần ương và đánh vần các tiếng đường, trường, sương
+tip: Cho bé chỉ đường đi và đọc: đờ ương đương, huyền đường. Rồi đọc thêm: trường, sương.
+desc: Sương mù dày, hai anh em phải tìm đường đến trường. Bé đọc ba tiếng đường, trường, sương cùng vần ương.
+age: C
+look: rain,rain|umbrella,flag
+tags: #VầnƯơng #NhiệmVụKhẩn
+mau: Nhiệm vụ khẩn
+# hook|vuon|🌫️ 🏫 ⏰|||
+V! Sương mù dày quá! Sắp muộn học rồi!
+T! Nhiệm vụ khẩn: đi đến trường!
+# problem|vuon|🌫️ 🛣️ ❓|||
+V~ Biển chỉ lối viết ba tiếng đây.
+T~ Là đường, trường, sương. Đọc sao đây?
+# explore|vuon|🛣️ 🏫 🌫️|ương|r|
+T! Đờ ương đương, huyền đường. Trờ ương trương, huyền trường.
+V! Sờ ương sương. Cùng vần ương!
+T. Bé đọc theo: đường, trường, sương!
+# answer|vuon|👩 🛣️ 🏫|||
+T. Đi theo mẹ trên đường này là tới trường.
+V. Sương tan rồi, mình kịp giờ học!
+# interact|vuon|🛣️ 🏫 🌫️||r|5
+V? Đường, trường, sương cùng vần gì? Bé nói nhé!
+# end|vuon|🏫 🛣️ 🎉|ương||
+T! Vần ương! Tới trường rồi!
+=== chu 165
+title: Anh Muốn Đọc, Sao Lại Buồn?
+cover: Vần uôn
+goal: Nhận biết vần uôn và đánh vần các tiếng muốn, buồn, cuốn
+tip: Cho bé đọc: mờ uôn muôn, sắc muốn. Rồi hỏi bé: con muốn đọc cuốn truyện nào?
+desc: Tôm nói nhầm muốn thành buồn, Vani sửa giúp. Bé đọc ba tiếng muốn, buồn, cuốn cùng vần uôn.
+age: C
+look: default,default|book,book
+tags: #VầnUôn #TômNóiNhầm
+mau: Tranh luận Tôm sai Vani sửa
+# hook|phong_khach|📖 😄 ❓|||
+T. Anh buồn đọc cuốn truyện này!
+V? Anh buồn thật à? Sao cười thế?
+# problem|phong_khach|📖 😢 ❓|||
+T~ Anh muốn đọc, chứ có buồn đâu.
+V~ Thế là anh nhầm hai tiếng rồi. Mình đánh vần nhé.
+# explore|phong_khach|📖 😢 🙏|uôn|r|
+V! Mờ uôn muôn, sắc muốn. Bờ uôn buôn, huyền buồn.
+T! Cờ uôn cuôn, sắc cuốn. Cùng vần uôn!
+V. Bé đọc theo: muốn, buồn, cuốn!
+# answer|phong_khach|📖 🙏 😊|||
+T. Anh muốn đọc cuốn truyện, không buồn đâu!
+V. Anh nói đúng rồi. Hai anh em cùng đọc nhé!
+# interact|phong_khach|📖 😢 🙏||r|5
+V? Muốn, buồn, cuốn cùng vần gì? Bé nói nhé!
+# end|phong_khach|📖 😊 🎉|uôn||
+T! Vần uôn! Giỏi lắm!
+=== chu 166
+title: Mười Bông Hoa Nở Thật Tươi
+cover: Vần ươi
+goal: Nhận biết vần ươi và đánh vần các tiếng cười, tươi, mười qua hai câu thơ có vần
+tip: Cho bé đọc theo hai câu thơ rồi chỉ từng bông hoa đếm đến mười.
+desc: Hai câu thơ có vần về vườn hoa. Bé đọc ba tiếng cười, tươi, mười cùng vần ươi.
+age: C
+look: party,pajama|flower,wand
+tags: #VầnƯơi #ThơCóVần
+mau: Câu chuyện có vần
+# hook|vuon|🌼 😄 🌸|||
+V! Vườn hoa nở rồi, đẹp quá!
+T! Mười bông hoa tươi cười với mình!
+# problem|vuon|🌼 📖 ❓|||
+V~ Bài thơ có ba tiếng: cười, tươi, mười.
+T~ Mình đánh vần rồi đọc thơ nhé.
+# explore|vuon|🌼 😄 📖|ươi|r|
+V! Cờ ươi cươi, huyền cười. Tờ ươi tươi.
+T! Mờ ươi mươi, huyền mười. Cùng vần ươi!
+V. Bé đọc theo: cười, tươi, mười!
+# answer|vuon|🌼x10 🌸 😊|||
+V. Mười bông hoa nở thật tươi.
+T. Bé nhìn hoa, bé mỉm cười.
+# interact|vuon|🌼 😄 📖||r|5
+V? Cười, tươi, mười cùng vần gì? Bé nói nhé!
+# end|vuon|🌼 😄 🎉|ươi||
+T! Vần ươi! Giỏi lắm!
+=== chu 167
+title: Khỉ Ăn Chuối Bằng Đuôi? Ngược Đời!
+cover: Vần uôi
+goal: Nhận biết vần uôi và đánh vần các tiếng chuối, đuôi, buổi
+tip: Hỏi bé: khỉ ăn chuối bằng gì? Rồi cho bé đọc: chờ uôi chuôi, sắc chuối.
+desc: Tôm cố tình nói ngược đời về chú khỉ, bé bắt lỗi giúp Vani và đọc ba tiếng chuối, đuôi, buổi cùng vần uôi.
+age: C
+look: sport,explorer|brush,magnifier
+tags: #VầnUôi #NgượcĐời
+mau: Ngược đời cố tình sai để bé bắt lỗi
+# hook|san_choi|🐒 🍌 ❓|||
+T! Buổi sáng, khỉ ăn chuối bằng đuôi!
+V? Hả? Anh nói ngược đời rồi!
+# problem|san_choi|🐒 🍌 ❓|||
+V~ Khỉ ăn chuối bằng miệng chứ.
+T~ Anh nhầm rồi. Mình đọc ba tiếng nhé.
+# explore|san_choi|🍌 🐒 🌅|uôi|r|
+V! Chờ uôi chuôi, sắc chuối. Đờ uôi đuôi.
+T! Bờ uôi buôi, hỏi buổi. Cùng vần uôi!
+V. Bé đọc theo: chuối, đuôi, buổi!
+# answer|san_choi|🐒 🍌 🌅|||
+T. Khỉ ăn chuối bằng miệng. Đuôi dài để đu cành.
+V. Buổi sáng khỉ ăn chuối ngon lành.
+# interact|san_choi|🍌 🐒 🌅||r|5
+V? Chuối, đuôi, buổi cùng vần gì? Bé nói nhé!
+# end|san_choi|🐒 🍌 🎉|uôi||
+T! Vần uôi! Bé bắt lỗi giỏi lắm!
+=== chu 168
+title: Thử Thách Leo Thang: Đường, Buồn, Đuôi
+cover: Ôn ương, uôn, uôi
+goal: Ôn ba vần ương, uôn, uôi qua các tiếng đường, buồn, đuôi
+tip: Chơi đố bé: đọc một tiếng, bé nói vần, ví dụ sương, muốn, chuối.
+desc: Ba vòng thử thách ôn vần ương, uôn, uôi. Bé trả lời để nhận huy hiệu cùng hai anh em.
+age: C
+look: sport,party|wand,balloon
+tags: #ThửThách #ÔnVần
+mau: Leo thang thử thách
+# hook|bien|🏅 🛣️ 😢 🐒|||
+T! Leo thang ba vòng ôn vần!
+V! Qua cả ba vòng nhận huy hiệu!
+# problem|bien|🛣️ 🏅|||
+V. Vòng một: Đường, vần gì?
+T. Đờ ương đương, huyền đường. Là vần ương!
+# explore|bien|😢 🐒|uôn|r|
+V. Vòng hai: Buồn, vần uôn.
+T. Vòng ba: Đuôi, vần uôi.
+V. Bé đọc theo: đường, buồn, đuôi!
+# answer|bien|🛣️ 😢 🐒|||
+T. Đường vần ương, buồn vần uôn.
+V. Đuôi vần uôi. Ba vần khác nhau!
+# interact|bien|🛣️ 😢 🐒||r|5
+V? Buồn có vần gì? Ương, uôn hay uôi? Bé chọn nhé!
+# end|bien|😢 🏅 🎉|uôn||
+T! Là vần uôn! Hai anh em nhận huy hiệu!
+=== chu 169
+title: Tôm Đọc Biển Trước Sân: Bé An Và Cún
+cover: Đọc câu sáu chữ
+goal: Đọc từng chữ trong câu sáu chữ Bé An chơi với cún con
+tip: Chỉ từng chữ trên giấy và đọc chậm, mỗi chữ một nhịp. Rồi cho bé tự đọc cả câu.
+desc: Tôm đóng vai người đọc biển trước sân. Bé đọc theo câu sáu chữ về bé An và chú cún.
+age: C
+look: explorer,default|flag,book
+tags: #ĐọcCâu #BéAnVàCún
+mau: Trò chơi nhập vai
+# hook|san_choi|🐶 👧 🪧|||
+V! Biển trước sân viết gì kìa?
+T! Để Tôm đọc từng chữ cho!
+# problem|san_choi|🪧 ❓|||
+T~ Biển có sáu chữ liền nhau.
+V~ Chữ nào trước, chữ nào sau nhỉ?
+# explore|san_choi|🪧 👧 🐶||r|
+T! Bé. An. Chơi. Với. Cún. Con.
+V! Bé An chơi với cún con.
+T. Bé đọc theo sáu chữ nhé!
+# answer|san_choi|👧 🐶 😊|||
+V. Bé An chơi với cún con.
+T. Hai anh em đọc xong cả câu rồi!
+# interact|san_choi|👧 🐶||r|5
+V? Bé An chơi với ai? Bé trả lời nhé!
+# end|san_choi|👧 🐶 🎉|cún||
+T! Bé An chơi với cún con! Giỏi lắm!
+=== chu 170
+title: Phóng Viên Hỏi: Ai Rửa Rau Giúp Mẹ?
+cover: Đọc đoạn ba câu
+goal: Đọc đoạn ba câu Mẹ nấu cơm. Bé rửa rau. Cả nhà ăn ngon. và trả lời ai rửa rau
+tip: Đọc đoạn ngắn rồi hỏi bé: ai rửa rau giúp mẹ? Cho bé trả lời bằng lời.
+desc: Phóng viên Tôm đến bếp nhà bé Na. Bé đọc ba câu ngắn và trả lời câu hỏi về bài đọc.
+age: C
+look: chef,chef|brush,flower
+tags: #ĐọcĐoạn #PhỏngVấn
+mau: Phỏng vấn phóng viên
+# hook|bep|🍚 🥬 🎤|||
+T! Phóng viên Tôm đến bếp nhà bé Na!
+V? Mẹ đang nấu gì thế ạ?
+# problem|bep|📝 🍚 ❓|||
+V~ Bé Na viết ba câu ngắn thế này.
+T~ Ta đọc từng câu rồi hỏi nhé.
+# explore|bep|👩 🍚 🥬||r|
+T! Mẹ nấu cơm. Bé rửa rau.
+V! Cả nhà ăn ngon.
+T. Bé đọc theo ba câu nhé!
+# answer|bep|👩 🥬 💧|||
+V. Mẹ nấu cơm. Bé rửa rau.
+T. Cả nhà ăn bữa cơm ngon.
+# interact|bep|👩 🍚 🥬||r|5
+V? Ai rửa rau giúp mẹ? Bé trả lời nhé!
+# end|bep|🥬 🎤 🎉|bé||
+T! Bé rửa rau! Giỏi lắm!
+=== chu 171
+title: Sợi Dây Nào Dài, Sợi Nào Ngắn?
+cover: Dài và ngắn
+goal: Hiểu và đọc hai từ trái nghĩa dài và ngắn
+tip: Cho bé so sánh hai đồ vật trong nhà, chỉ cái dài và cái ngắn rồi đọc to hai tiếng.
+desc: Hai anh em cãi nhau sợi dây nào dài rồi đặt cạnh nhau để thử. Bé đọc hai từ dài và ngắn.
+age: B
+look: default,doctor|book,magnifier
+tags: #DàiNgắn #TrảiNghĩa
+mau: Hai bé tranh luận rồi cùng thử
+# hook|lop_hoc|🧵 🔴 🔵|||
+T! Sợi dây đỏ này dài nhất!
+V? Không! Sợi dây xanh mới dài!
+# problem|lop_hoc|🔴 🔵 ❓|||
+T~ Anh bảo dây đỏ dài. Em bảo dây xanh dài.
+V~ Mình đặt hai sợi cạnh nhau thử!
+# explore|lop_hoc|🔴 🔵 📏|dài|r|
+T! Đặt hai đầu bằng nhau nhé.
+V! Dây xanh dài hơn. Dây đỏ ngắn hơn.
+T. Bé đọc theo: dài, ngắn!
+# answer|lop_hoc|🔴 🔵 😊|||
+T. Anh nhầm rồi. Dây xanh dài.
+V. Dây đỏ ngắn hơn dây xanh.
+# interact|lop_hoc|🔴 🔵 📏||r|5
+V? Dây nào ngắn? Dây xanh hay dây đỏ? Bé chọn nhé!
+# end|lop_hoc|🔴 📏 🎉|ngắn||
+T! Dây đỏ ngắn! Giỏi lắm!
+=== chu 172
+title: Hộp Quà Chữ: Cún Con Ăn Bún
+cover: Đọc câu bốn chữ
+goal: Đọc từng chữ trong câu bốn chữ Cún con ăn bún
+tip: Viết bốn thẻ chữ Cún, con, ăn, bún rồi xáo trộn. Cho bé xếp lại và đọc thành câu.
+desc: Hộp quà có bốn thẻ chữ lộn xộn. Bé giúp Tôm và Vani xếp lại và đọc câu Cún con ăn bún.
+age: C
+look: pajama,party|book,wand
+tags: #ĐọcCâu #HộpQuàChữ
+mau: Hộp quà bí mật
+# hook|phong_ngu|🎁 🔤 ❓|||
+V! Hộp quà có bốn thẻ chữ lạ lắm!
+T! Mở ra xem bên trong có gì nào!
+# problem|phong_ngu|🎁 🔤|||
+V~ Ôi, thẻ chữ rơi lộn xộn hết rồi.
+T~ Mình đọc từng thẻ rồi sắp lại thành câu nhé.
+# explore|phong_ngu|🐶 🍜 🔤||r|
+T! Cún. Con. Ăn. Bún.
+V! Cún con ăn bún.
+T. Bé đọc theo bốn chữ nhé!
+# answer|phong_ngu|🐶 🍜 😊|||
+V. Cún con ăn bún. Nghe vui quá!
+T. Câu đọc xuôi tai, ai cũng hiểu ngay!
+# interact|phong_ngu|🐶 🍜||r|5
+V? Cún con ăn gì? Bé đọc to cả câu nhé!
+# end|phong_ngu|🐶 🍜 🎉|bún||
+T! Cún con ăn bún! Giỏi lắm!
