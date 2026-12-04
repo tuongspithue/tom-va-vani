@@ -1,5 +1,5 @@
 {
- "n": 40,
+ "n": 41,
  "episodes": [
   {
    "code": "TV001",
@@ -541,12 +541,32 @@
    "topic": "BÉ TẬP ĐẾM — Sáu Quả Trứng Của Gà Mẹ",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-04"
+  },
+  {
+   "code": "TV041",
+   "series": "dem",
+   "opening": "Ơ! Cầu vồng lạ quá!",
+   "bg": "troi_mua",
+   "emoji": [
+    "🌈",
+    "🔴",
+    "🟠",
+    "🟡",
+    "🟢",
+    "🔵",
+    "🟣",
+    "🟦"
+   ],
+   "title": "Bảy Sắc Cầu Vồng Biến Mất",
+   "topic": "BÉ TẬP ĐẾM — Bảy Sắc Cầu Vồng Biến Mất",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-04"
   }
  ],
  "series": {
   "kham": 4,
   "ky": 10,
-  "dem": 8,
+  "dem": 9,
   "chu": 4
  }
 }
