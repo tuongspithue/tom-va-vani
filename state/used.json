@@ -1,5 +1,5 @@
 {
- "n": 42,
+ "n": 43,
  "episodes": [
   {
    "code": "TV001",
@@ -579,11 +579,26 @@
    "topic": "BÉ KHÁM PHÁ — Đầu, Vai, Gối, Chân Đi Đâu?",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-05"
+  },
+  {
+   "code": "TV043",
+   "series": "ky",
+   "opening": "Cầu trượt kìa! Em lên trước!",
+   "bg": "san_choi",
+   "emoji": [
+    "🛝",
+    "🧒",
+    "😄"
+   ],
+   "title": "Ai Chờ Đến Lượt Mình?",
+   "topic": "BÉ HỌC KỸ NĂNG — Ai Chờ Đến Lượt Mình?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-05"
   }
  ],
  "series": {
   "kham": 5,
-  "ky": 10,
+  "ky": 11,
   "dem": 9,
   "chu": 4
  }
