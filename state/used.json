@@ -1,5 +1,5 @@
 {
- "n": 43,
+ "n": 44,
  "episodes": [
   {
    "code": "TV001",
@@ -594,12 +594,26 @@
    "topic": "BÉ HỌC KỸ NĂNG — Ai Chờ Đến Lượt Mình?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-05"
+  },
+  {
+   "code": "TV044",
+   "series": "dem",
+   "opening": "Á! Con nhện kìa! Nó có mấy chân?",
+   "bg": "vuon",
+   "emoji": [
+    "🕷️",
+    "🦶"
+   ],
+   "title": "Con Nhện Có Mấy Chân?",
+   "topic": "BÉ TẬP ĐẾM — Con Nhện Có Mấy Chân?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-05"
   }
  ],
  "series": {
   "kham": 5,
   "ky": 11,
-  "dem": 9,
+  "dem": 10,
   "chu": 4
  }
 }
