@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 762 bài, đã đăng 30, còn 732.**
+**Tổng: 782 bài, đã đăng 30, còn 752.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 190 bài, đã đăng 10, còn 180
@@ -582,7 +582,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 180 | ⏳ | Cây Nào Cũng Mọc Trên Đất Khô? | Thực vật | Ngược đời cố tình sai | Biết có những cây sống ở dưới nước hoặc nổi trên mặt nước như sen, bèo, rau muống, không phải cây nào cũng mọc trên đất khô | C |
 | 181 | ⏳ | Thử Thách Ôn Tập: Gió, Sọc Và Hang Đá | Thực vật | Leo thang thử thách ba vòng | Thử thách ôn tập: gió đưa hạt bồ công anh bay xa, mỗi chú ngựa vằn có bộ sọc riêng, hang Phong Nha ở Quảng Trị cần đèn pin khi vào | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 199 bài, đã đăng 11, còn 188
+## BÉ HỌC KỸ NĂNG (`ky`): 219 bài, đã đăng 11, còn 208
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -785,3 +785,23 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 197 | ⏳ | Quà Không Hợp Ý, Mình Nói Sao? | Giao tiếp & lễ phép | Thư từ điện thoại | Biết cảm ơn lịch sự khi nhận quà chưa hợp ý, vì người tặng đã nghĩ đến mình | C |
 | 198 | ⏳ | Bảng Tiết Kiệm Dán Trên Tủ | Tự chủ & tư duy | Leo thang thử thách ba vòng | Biết đặt mục tiêu tiết kiệm tiền cho món đồ muốn mua và bỏ vào heo đất dần từng tuần | C |
 | 199 | ⏳ | Thử Thách Ba Vòng Lịch Sự, Vui Buồn, Tiền | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập chào hỏi người quen, thở sâu khi hồi hộp và tiết kiệm tiền theo từng tuần | C |
+| 200 | ⏳ | Áo Bẩn Nằm Dưới Gầm Giường | Tự phục vụ | Tôm làm sai Vani sửa | Biết bỏ quần áo bẩn vào giỏ giặt thay vì vứt xuống sàn | A |
+| 201 | ⏳ | Bàn Ăn Còn Thiếu Đôi Đũa | Việc nhà & trách nhiệm | Nhà hàng gọi món | Biết bày bát đũa cho bữa cơm, mỗi người một bát một đôi đũa | B |
+| 202 | ⏳ | Tắm Xong Mà Áo Dính Chặt Người | Tự phục vụ | Kể chuyện từng bước | Biết lau khô người sau khi tắm rồi mới mặc quần áo, theo thứ tự đầu, mình, tay chân | B |
+| 203 | ⏳ | Muỗi Đốt Ngứa Quá, Đừng Gãi! | Sức khỏe & nếp sống | Bác sĩ nhập vai | Biết khi bị muỗi đốt thì không gãi mạnh, rửa nước sạch và nói với người lớn | B |
+| 204 | ⏳ | Rau Quả Có Bụi Bẩn Li Ti | Sức khỏe & nếp sống | Hành trình bốn bước | Biết rửa rau quả dưới vòi nước chảy trước khi ăn, theo bốn bước | B |
+| 205 | ⏳ | Sấm Rền Vang, Tôm Bịt Tai | Cảm xúc | Kể chuyện từng bước | Biết sợ tiếng sấm là bình thường, ôm bạn thân hoặc người thân và thở chậm cho bớt sợ | B |
+| 206 | ⏳ | Cài Dây An Toàn Kêu Tách Một Tiếng | An toàn bản thân | Luyện tập tình huống | Biết ngồi vào ghế của bé và cài dây an toàn ngay khi lên xe ô tô | B |
+| 207 | ⏳ | Vật Lạ Nằm Bên Lề Đường | An toàn bản thân | Thám tử tìm manh mối | Biết không nhặt vật lạ ngoài đường mà báo cho người lớn đến xem | B |
+| 208 | ⏳ | Mắt Tôm Cay Xè Vì Xem Màn Hình | Sức khỏe & nếp sống | Máy móc trục trặc cần sửa | Biết nghỉ mắt khi xem màn hình lâu bằng cách nhìn ra xa vào cây xanh | B |
+| 209 | ⏳ | Hôm Qua, Hôm Nay, Ngày Mai | Tự chủ & tư duy | Câu chuyện có vần | Phân biệt hôm qua, hôm nay và ngày mai | B |
+| 210 | ⏳ | Em Bé Mới Về, Bạn Na Buồn Thiu | Cảm xúc | Vani hỏi tại sao Tôm trả lời | Hiểu ghen tị khi nhà có em bé mới là bình thường, nói với mẹ để được ôm và yêu thương | B |
+| 211 | ⏳ | Mẹ Đang Gọi Điện, Con Cần Gì? | Giao tiếp & lễ phép | Câu chuyện nhập vai | Biết chờ khi người lớn đang gọi điện, chạm nhẹ vào tay và nói lời xin phép khi cần | C |
+| 212 | ⏳ | Bạn Thân Sắp Chuyển Nhà Xa | Bạn bè & xã hội | Thư từ điện thoại | Hiểu buồn khi chia tay bạn là bình thường, giữ tình bạn bằng thư, tranh vẽ hoặc cuộc gọi cùng người lớn | C |
+| 213 | ⏳ | Mỗi Bạn Một Ý, Chọn Trò Nào? | Bạn bè & xã hội | Tranh luận Tôm sai Vani sửa | Biết cùng bạn bỏ phiếu giơ tay để chọn trò chơi, số đông thắng và lần sau đến lượt trò khác | C |
+| 214 | ⏳ | Bức Tường Trắng Bị Vẽ Bậy | Việc nhà & trách nhiệm | Bản tin phóng viên | Biết giữ gìn nơi công cộng, không vẽ bậy lên tường, muốn vẽ thì vẽ lên giấy | C |
+| 215 | ⏳ | Áo Phao Ôm Người Khi Đi Thuyền | An toàn bản thân | Chuyến đi nhập vai | Biết mặc áo phao đúng cách trước khi lên thuyền và ngồi yên cùng người lớn | C |
+| 216 | ⏳ | Địa Chỉ Nhà Của Con Là Gì? | An toàn bản thân | Đố vui ba vòng | Biết nói địa chỉ nhà gồm số nhà, tên đường hoặc thôn xóm, xã hoặc phường | C |
+| 217 | ⏳ | Mua Xong Rồi Mà Chán Ngay | Tự chủ & tư duy | Thí nghiệm dự đoán | Biết chờ vài ngày để xem mình có còn thích món đồ không trước khi mua, tránh mua vội | C |
+| 218 | ⏳ | Hai Việc Cùng Gọi, Làm Việc Nào Trước? | Tự chủ & tư duy | Leo thang thử thách ba vòng | Biết sắp xếp thứ tự việc cần làm: việc gấp trước, việc cần làm trước việc chơi | C |
+| 219 | ⏳ | Thử Thách Ba Vòng An Toàn Và Nhớ Nhà | An toàn bản thân | Thử thách ba vòng | Ôn tập cài dây an toàn khi lên xe, không nhặt vật lạ và nhớ địa chỉ nhà | C |
