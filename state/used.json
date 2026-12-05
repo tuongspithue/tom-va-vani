@@ -1,5 +1,5 @@
 {
- "n": 41,
+ "n": 42,
  "episodes": [
   {
    "code": "TV001",
@@ -561,10 +561,28 @@
    "topic": "BÉ TẬP ĐẾM — Bảy Sắc Cầu Vồng Biến Mất",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-04"
+  },
+  {
+   "code": "TV042",
+   "series": "kham",
+   "opening": "Anh Tôm nhảy gì mà vui thế?",
+   "bg": "san_choi",
+   "emoji": [
+    "🕺",
+    "🧠",
+    "💪",
+    "🦵",
+    "🦶",
+    "💃"
+   ],
+   "title": "Đầu, Vai, Gối, Chân Đi Đâu?",
+   "topic": "BÉ KHÁM PHÁ — Đầu, Vai, Gối, Chân Đi Đâu?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-05"
   }
  ],
  "series": {
-  "kham": 4,
+  "kham": 5,
   "ky": 10,
   "dem": 9,
   "chu": 4
