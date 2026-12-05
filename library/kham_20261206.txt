@@ -1,0 +1,581 @@
+// BÉ KHÁM PHÁ: 20 bài kế tiếp (162-181), ngày 06/12/2026. Hạt bay theo gió, nghề cứu hỏa, móng tay, ngựa vằn, sấm chớp, bập bênh, tàu hỏa, tuyết, cây trinh nữ, trống đồng, trò chơi dân gian, Phong Nha, mồ hôi, voi, núi lửa mini, trăng đổi hình, chiếc áo, ruộng bậc thang, cây dưới nước, ôn tập.
+
+=== kham 162
+title: Bông Trắng Bay Đi Đâu Rồi?
+cover: Hạt bay theo gió
+goal: Biết hạt bồ công anh có túm lông trắng nhẹ, gió thổi đưa hạt bay xa rồi rơi xuống đất mọc thành cây mới
+tip: Cùng bé thổi nhẹ một bông bồ công anh hoặc một chiếc lông vũ ở ngoài trời, xem gió đưa nó bay đi đâu
+desc: Tôm thổi nhẹ một cái, bông trắng bay mất. Bé đoán gió đưa hạt đi đâu?
+age: B
+field: Thực vật
+look: default,party|balloon,flower
+tags: #BồCôngAnh #HạtBay #KhámPhá
+mau: Thí nghiệm dự đoán
+# hook|vuon|🌼 💨 ❓|||0
+V? Ơ! Bông trắng bay đi đâu rồi?
+T! Tôm chỉ thổi nhẹ một cái thôi mà.
+# problem|vuon|🌼 🌬️|||0
+T~ Mỗi hạt có một túm lông trắng nhẹ tênh.
+V? Anh đoán hạt sẽ rơi ngay dưới chân.
+# explore|vuon|🌬️ 🌼 🌤️|||0
+V! Gió thổi qua, hạt bay xa thật xa.
+T. Anh đoán sai rồi, hạt đi theo gió.
+# explore|vuon|🌼 🌱 🏞️|||0
+T! Hạt rơi xuống đất rồi nảy mầm.
+V. Một cây mới mọc lên ở nơi xa.
+# interact|vuon|🌼 🌬️ 🌱|||5
+V? Bé đoán xem, gió đưa hạt bay đi hay để đứng yên?
+# end|vuon|🌼 🌬️ 🌱|||0
+T. Gió đưa hạt bay đi xa, rồi mọc cây mới.
+V! Nhờ gió mà bồ công anh có nhà mới.
+
+=== kham 163
+title: Xe Nước Chạy Đến Dập Lửa
+cover: Xe cứu hỏa
+goal: Biết lính cứu hỏa lái xe chữa cháy chở nước và vòi phun đến dập lửa, người dân nhớ gọi điện báo cho người lớn
+tip: Cùng bé xem xe cứu hỏa ở xa hoặc xem tranh, nhắc bé khi thấy lửa phải báo ngay cho người lớn và không lại gần
+desc: Nhiệm vụ khẩn! Có đám cháy trong bếp đồ chơi, xe cứu hỏa lao đến. Bé biết xe chở gì không?
+age: B
+field: Thế giới quanh bé
+look: sport,rain|flag,umbrella
+tags: #CứuHỏa #NgheNghiep #KhámPhá
+mau: Nhiệm vụ khẩn
+# hook|san_choi|🚒 🔥 ❗|||0
+V! Nhiệm vụ khẩn! Có lửa trong bếp đồ chơi!
+T! Xe cứu hỏa ơi, mau chạy đến đây!
+# problem|san_choi|🚒 💨 🔥|||0
+T. Ò e ò e! Xe cứu hỏa chạy thật nhanh.
+V. Các chú lính cứu hỏa đến cứu mọi người.
+# explore|san_choi|🚒 💧 🧯|||0
+V! Trên xe có bình nước thật to và vòi dài.
+T. Vòi phun nước thật mạnh vào ngọn lửa.
+# explore|san_choi|💧 🔥 ✅|||0
+T. Nước dập tắt lửa, mọi người an toàn rồi.
+V~ Ai thấy lửa phải báo người lớn ngay nhé.
+# interact|san_choi|🚒 💧 🔥|||5
+V? Bé đoán xem, xe cứu hỏa chở nước để làm gì?
+# end|san_choi|🚒 💧 ✅|||0
+T. Xe chở nước để dập lửa.
+V! Cảm ơn các chú lính cứu hỏa.
+
+=== kham 164
+title: Cắt Móng Tay Có Đau Không?
+cover: Móng tay mọc
+goal: Biết móng tay mọc dài ra từ từ, phần móng dài ra không có cảm giác đau nên cắt tỉa gọn thì không đau, và nhờ người lớn cắt giúp
+tip: Cùng bé nhìn móng tay mình, hỏi bé móng có mọc dài ra không, và để người lớn cắt móng giúp bé
+desc: Thám tử Tôm và Vani phá bí ẩn móng tay cứ dài ra, cắt rồi lại mọc.
+age: B
+field: Cơ thể
+look: explorer,default|magnifier,flower
+tags: #MóngTay #CơThể #KhámPhá
+mau: Thám tử tìm manh mối
+# hook|phong_ngu|🖐️ 💅 ❓|||0
+T? Ơ! Móng tay anh dài ra rồi!
+V! Thám tử Vani đi tìm manh mối nào!
+# problem|phong_ngu|🔍 🖐️ 💅|||0
+V. Manh mối một: hôm trước móng còn ngắn.
+T~ Móng tay mọc dài ra từng chút một.
+# explore|phong_ngu|✂️ 🖐️ 💅|||0
+V! Manh mối hai: người lớn cắt phần móng dài.
+T. Cắt móng dài thì không đau đâu.
+# explore|phong_ngu|✂️ 🖐️ 🧼|||0
+V. Cắt xong tay gọn, rửa sạch hơn nhiều.
+T! Vài hôm sau, móng lại mọc dài ra nữa.
+# interact|phong_ngu|🖐️ 💅 ✂️|||5
+V? Bé đoán xem, móng tay cắt đi rồi có mọc lại không?
+# end|phong_ngu|🖐️ 💅 ✂️|||0
+T. Móng tay lại mọc dài ra.
+V! Thám tử phá án xong rồi.
+
+=== kham 165
+title: Ngựa Vằn Mặc Áo Sọc Gì Đây?
+cover: Ngựa vằn
+goal: Biết ngựa vằn sống ở thảo nguyên châu Phi, ăn cỏ, và mỗi con có bộ sọc đen trắng khác nhau
+tip: Cùng bé xem ảnh ngựa vằn, chỉ các sọc trên lưng và hỏi bé hai con có sọc giống hệt nhau không
+desc: Phóng viên Tôm đưa tin từ thảo nguyên: mỗi chú ngựa vằn có bộ sọc riêng.
+age: B
+field: Động vật
+look: explorer,default|magnifier,flower
+tags: #NgựaVằn #ĐộngVật #KhámPhá
+mau: Bản tin phóng viên
+# hook|dong_que|🦓 📺 🎤|||0
+T! Tin nóng từ thảo nguyên châu Phi!
+V? Ơ! Ai mặc áo sọc đen trắng kia?
+# problem|dong_que|🦓 🦓 ⚫ ⚪|||0
+T. Đó là ngựa vằn, họ hàng của ngựa.
+V~ Sọc của hai bạn ngựa vằn có giống nhau không?
+# explore|dong_que|🦓 🌾 🌤️|||0
+T! Ngựa vằn sống ở thảo nguyên rộng lớn.
+V. Các bạn ăn cỏ, đi thành đàn đông vui.
+# explore|dong_que|🦓 🔍 ⚫ ⚪|||0
+T. Phóng viên nhìn kỹ: sọc mỗi bạn một khác.
+V! Như mỗi bạn có một bộ áo riêng.
+# interact|dong_que|🦓 🦓 ⚫ ⚪|||5
+V? Bé đoán xem, hai chú ngựa vằn có sọc giống hệt nhau không?
+# end|dong_que|🦓 ⚫ ⚪|||0
+T. Mỗi chú ngựa vằn có một bộ sọc riêng.
+V! Bản tin hết rồi, hẹn gặp lại bé.
+
+=== kham 166
+title: Sấm Chớp Ai Đến Trước Ai?
+cover: Chớp và sấm
+goal: Biết ánh sáng chớp đến mắt ta trước, tiếng sấm đến tai sau vì ánh sáng đi nhanh hơn âm thanh, và khi có sấm chớp nên ở trong nhà
+tip: Cùng bé đứng trong nhà nhìn qua cửa sổ, nói thầm một, hai, ba giữa lúc thấy chớp và nghe sấm; chớp ở xa thì sấm đến chậm
+desc: Tôm bảo sấm nổ trước, Vani bảo chớp sáng trước. Ai nói đúng nhỉ?
+age: C
+field: Trái Đất & thời tiết
+look: rain,default|umbrella,book
+tags: #SấmChớp #ThờiTiết #KhámPhá
+mau: Tranh luận Tôm sai Vani sửa
+# hook|troi_mua|⛈️ ⚡ 🔊|||0
+T! Rầm! Sấm nổ trước, chớp sáng sau!
+V? Anh nói sai rồi, chớp sáng trước mà.
+# problem|phong_khach|⚡ 👀 🪟|||0
+V~ Em nhìn qua cửa sổ, thấy chớp trước.
+T? Vậy sao tiếng sấm đến sau?
+# explore|phong_khach|⚡ 💡 🏃|||0
+V. Ánh sáng đi nhanh hơn tiếng động rất nhiều.
+T! Nên mắt thấy chớp trước, tai nghe sấm sau.
+# explore|phong_khach|⛈️ 🏠 🪟|||0
+V. Khi có sấm chớp, mình ở yên trong nhà.
+T. Anh nhớ rồi, anh nói sai mất.
+# interact|phong_khach|⚡ 🔊 👀|||5
+V? Bé đoán xem, mình thấy chớp trước hay nghe sấm trước?
+# end|phong_khach|⚡ 👀 🔊|||0
+T. Mình thấy chớp trước, nghe sấm sau.
+V! Ánh sáng chạy nhanh hơn tiếng động.
+
+=== kham 167
+title: Bập Bênh Bên Nào Bổng Lên?
+cover: Bập bênh
+goal: Biết bên nặng hơn thì bập bênh chúc xuống, bên nhẹ hơn thì bổng lên, và bạn nhẹ ngồi xa giữa hơn thì có thể cân bằng
+tip: Cùng bé thử với một cây thước đặt trên bút chì, đặt hai vật nặng nhẹ khác nhau ở hai đầu xem đầu nào chúc xuống
+desc: Hai bạn nhỏ cùng chơi bập bênh, có bạn nặng, có bạn nhẹ. Bên nào sẽ bổng lên nhỉ?
+age: C
+field: Khoa học vui
+look: sport,party|flag,balloon
+tags: #BậpBênh #KhoaHọcVui #KhámPhá
+mau: Hai bé tranh luận rồi cùng thử
+# hook|san_choi|⚖️ 🧸 🪨|||0
+T? Ơ! Bên gấu bông bổng lên cao rồi!
+V. Vì bên kia đặt viên đá nặng đó.
+# problem|san_choi|⚖️ 🧸 🪨|||0
+T~ Anh nghĩ bên nào cũng bay lên.
+V! Mình thử xem, bên nặng hơn sẽ chúc xuống.
+# explore|san_choi|⚖️ 🪨 🧸|||0
+V. Đá nặng nên bên đó chúc xuống đất.
+T! Gấu bông nhẹ nên bên kia bổng lên.
+# explore|san_choi|⚖️ 🧸 🪨|||0
+T~ Muốn cân bằng thì làm sao nhỉ?
+V. Đặt gấu bông ra xa giữa hơn, hai bên sẽ ngang nhau.
+# interact|san_choi|⚖️ 🧸 🪨|||5
+V? Bé đoán xem, bên nặng hơn chúc xuống hay bổng lên?
+# end|san_choi|⚖️ 🪨 ⬇️|||0
+T. Bên nặng hơn thì chúc xuống.
+V! Bên nhẹ hơn thì bổng lên.
+
+=== kham 168
+title: Tàu Hỏa Đi Qua Những Ga Nào?
+cover: Đi tàu hỏa
+goal: Biết tàu hỏa chạy trên đường ray, đi qua nhiều ga, hành khách mua vé, lên tàu, ngồi toa và xuống ở ga mình cần đến
+tip: Cùng bé xếp vài chiếc ghế thành toa tàu, bé cầm vé giấy tự làm rồi cùng chơi đi tàu qua các ga
+desc: Hành trình bốn bước của một chuyến tàu hỏa: mua vé, lên tàu, ngồi toa, xuống ga.
+age: B
+field: Thế giới quanh bé
+look: explorer,party|flag,book
+tags: #TàuHỏa #GiaoThông #KhámPhá
+mau: Hành trình bốn bước
+# hook|cho_que|🚂 🎫 ❓|||0
+T? Vani ơi, mình đi tàu hỏa nhé?
+V! Ừ, nhưng phải đi đủ bốn bước nha.
+# problem|cho_que|🎫 🚉 💰|||0
+V. Bước một: mua vé ở ga tàu.
+T. Bước hai: lên tàu, tìm đúng chỗ ngồi.
+# explore|cho_que|🚃 🛤️ 🚂|||0
+V! Bước ba: tàu chạy trên đường ray dài.
+T. Tàu đi qua rất nhiều ga nhỏ.
+# explore|cho_que|🚉 🧳 👋|||0
+T. Bước bốn: đến ga của mình thì xuống tàu.
+V. Nhớ cầm đồ đạc và vẫy tay chào nhé.
+# interact|cho_que|🚂 🛤️ 🚉|||5
+V? Bé nhớ không, tàu hỏa chạy trên đường nào?
+# end|cho_que|🚂 🛤️ 🚉|||0
+T. Tàu hỏa chạy trên đường ray.
+V! Chuyến tàu của mình vui quá.
+
+=== kham 169
+title: Thư Từ Xứ Lạnh Có Gì Trắng Xóa?
+cover: Tuyết là gì
+goal: Biết tuyết là hơi nước trên cao gặp lạnh rơi xuống thành bông trắng, có ở nơi rất lạnh và tan thành nước khi ấm lên
+tip: Cùng bé xem ảnh hoặc video tuyết rơi, rồi thả một viên đá vào cốc để bé thấy lạnh làm nước đông và ấm làm đá tan
+desc: Một bức thư từ xứ lạnh kể về những bông trắng rơi từ trời. Bé biết đó là gì không?
+age: B
+field: Trái Đất & thời tiết
+look: default,pajama|book,umbrella
+tags: #Tuyết #ThờiTiết #KhámPhá
+mau: Thư từ
+# hook|phong_khach|✉️ ❄️ ❓|||0
+V! Có thư từ bạn ở xứ lạnh này!
+T? Sao trong thư toàn bông trắng thế?
+# problem|phong_khach|✉️ ☃️ 🧣|||0
+V. Bạn viết: Ở đây, trời rơi bông trắng.
+T~ Bạn mặc áo ấm, quàng khăn, đội mũ nữa.
+# explore|phong_khach|☁️ ❄️ 🥶|||0
+V! Đó là tuyết, rơi khi trời rất lạnh.
+T. Ở Việt Nam, tuyết rất hiếm, chỉ có trên núi cao.
+# explore|phong_khach|❄️ ☀️ 💧|||0
+V. Tuyết trắng và mềm, nhưng gặp nắng ấm thì tan.
+T! Tuyết tan thành nước đó.
+# interact|phong_khach|❄️ ☀️ 💧|||5
+V? Bé đoán xem, tuyết gặp nắng ấm sẽ thành gì?
+# end|phong_khach|❄️ ☀️ 💧|||0
+T. Tuyết gặp nắng ấm thì tan thành nước.
+V! Thư của bạn hay quá.
+
+=== kham 170
+title: Cây Gì Mà Hay Xấu Hổ?
+cover: Cây trinh nữ
+goal: Biết cây trinh nữ có lá khép lại khi được chạm nhẹ, một lúc sau lá lại xòe ra
+tip: Cùng bé tìm cây trinh nữ, nhẹ nhàng chạm một lá bằng ngón tay rồi chờ xem lá xòe ra lại, không bứt lá, cẩn thận có gai nhỏ
+desc: Chạm nhẹ vào lá, lá khép lại như xấu hổ. Cây trinh nữ có gì lạ nhỉ?
+age: B
+field: Thực vật
+look: default,party|flower,book
+tags: #CâyTrinhNữ #ThựcVật #KhámPhá
+mau: Câu chuyện có vần
+# hook|vuon|🌿 ✋ 😳|||0
+V? Chạm một cái, lá khép lại rồi!
+T. Cây này hay xấu hổ quá nhỉ.
+# problem|vuon|🌿 🍃 👆|||0
+T. Lá cây xòe ra xinh xinh.
+V. Ngón tay chạm nhẹ, lá liền khép lại.
+# explore|vuon|🍃 ✋ 🌿|||0
+V! Lá khép lại như bạn nhỏ e thẹn.
+T. Cây này tên là cây trinh nữ.
+# explore|vuon|🌿 ⏳ ☀️|||0
+T! Chờ một lúc thật lâu, lá xòe ra lại.
+V. Cây giống như đang chơi trò trốn tìm.
+# interact|vuon|🌿 ✋ 🍃|||5
+V? Bé đoán xem, chạm vào lá, lá sẽ khép lại hay xòe ra?
+# end|vuon|🌿 ✋ 🍃|||0
+T. Chạm nhẹ vào, lá khép lại.
+V! Lá lại xòe ra khi bé chờ một lúc.
+
+=== kham 171
+title: Hộp Quà Bí Mật Đúc Từ Đồng
+cover: Trống đồng
+goal: Biết trống đồng Đông Sơn là cổ vật của người Việt xưa, đúc bằng đồng, mặt trống có ngôi sao ở giữa và hình chim bay quanh
+tip: Cùng bé xem ảnh trống đồng, tìm ngôi sao ở giữa và những chú chim bay quanh mặt trống
+desc: Mở hộp quà bí mật có trống đồng của ông cha ta. Bé tìm được ngôi sao trên mặt trống không?
+age: C
+field: Văn hóa & quê hương
+look: party,default|book,flag
+tags: #TrốngĐồng #ĐôngSơn #QuêHương
+mau: Hộp quà bí mật
+# hook|lop_hoc|🎁 🥁 ❓|||0
+V! Có hộp quà bí mật trên bàn cô giáo!
+T? Bên trong là gì mà nặng thế nhỉ?
+# problem|lop_hoc|🥁 ⭐ 🔔|||0
+T! Là chiếc trống đồng thật cổ xưa.
+V. Ông cha ta đúc trống bằng đồng từ rất lâu rồi.
+# explore|lop_hoc|🥁 ⭐ 🔍|||0
+V~ Nhìn kỹ nhé, giữa mặt trống có gì?
+T. Có ngôi sao nhiều cánh tỏa sáng.
+# explore|lop_hoc|🥁 🕊️ 🦌|||0
+T! Xung quanh có những chú chim bay và hươu.
+V. Mặt trống kể chuyện cuộc sống xưa.
+# interact|lop_hoc|🥁 ⭐ 🕊️|||5
+V? Bé tìm xem, ở giữa mặt trống có hình gì?
+# end|lop_hoc|🥁 ⭐ 🕊️|||0
+T. Giữa mặt trống có ngôi sao nhiều cánh.
+V! Trống đồng là báu vật của người Việt.
+
+=== kham 172
+title: Ông Bà Xưa Chơi Gì Vui Nhất?
+cover: Trò chơi dân gian
+goal: Biết một số trò chơi dân gian của Việt Nam như kéo co, ô ăn quan, bịt mắt bắt dê, chơi cùng bạn bè không cần máy móc
+tip: Cùng bé chơi thử một trò dân gian như kéo co bằng sợi dây mềm hoặc ô ăn quan bằng sỏi, hỏi ông bà xưa chơi trò gì
+desc: Đố vui ba vòng về các trò chơi của ông bà ngày xưa. Bé đoán được mấy trò?
+age: C
+field: Văn hóa & quê hương
+look: sport,default|flag,balloon
+tags: #TròChơiDânGian #ÔĂnQuan #QuêHương
+mau: Đố vui ba vòng
+# hook|san_choi|🪢 🪨 🐐|||0
+V! Đố vui ba vòng về trò chơi xưa!
+T! Tôm sẵn sàng rồi, bắt đầu nào!
+# problem|san_choi|🪢 🧒 🧒|||0
+V. Vòng một: hai đội kéo một sợi dây.
+T! Đó là trò kéo co, vui và đông người.
+# explore|san_choi|🪨 🪨 ⚪|||0
+V. Vòng hai: bốc sỏi trên ô vẽ dưới đất.
+T! Đó là ô ăn quan của ông bà xưa.
+# explore|san_choi|🙈 🐐 🧒|||0
+V. Vòng ba: một bạn bịt mắt đi tìm bạn khác.
+T! Đó là bịt mắt bắt dê.
+# interact|san_choi|🪢 🪨 🙈|||5
+V? Bé thích chơi trò nào nhất, kéo co hay ô ăn quan?
+# end|san_choi|🪢 🪨 🙈|||0
+T. Ba trò xưa đều chơi cùng bạn bè.
+V! Chơi chung với bạn vui nhất.
+
+=== kham 173
+title: Vào Hang Đá Lớn Ở Quảng Trị
+cover: Hang động Phong Nha
+goal: Biết Quảng Trị có vùng Phong Nha với những hang động lớn trong núi đá, bên trong tối, có cột đá do nước nhỏ giọt rất lâu tạo thành
+tip: Cùng bé xem ảnh hang Phong Nha, hỏi bé trong hang tối cần mang theo gì, rồi tìm cột đá hình cây nến
+desc: Tôm và Vani ngồi thuyền vào hang động Phong Nha ở Quảng Trị. Trong hang có gì lạ?
+age: C
+field: Văn hóa & quê hương
+look: explorer,explorer|magnifier,flag
+tags: #PhongNha #QuảngTrị #QuêHương
+mau: Chuyến đi nhập vai
+# hook|dong_que|⛰️ 🛶 🔦|||0
+T! Ơ! Thuyền chui vào núi đá rồi!
+V! Đây là hang Phong Nha ở Quảng Trị đó anh.
+# problem|dong_que|🛶 ⛰️ 🔦|||0
+V. Mình ngồi thuyền vào trong núi đá.
+T~ Bên trong tối quá, anh cần đèn pin.
+# explore|dong_que|🔦 ⛰️ 💧|||0
+V! Nhìn kìa, trên trần có giọt nước nhỏ xuống.
+T. Nước nhỏ rất lâu thành cột đá như cây nến.
+# explore|dong_que|⛰️ 🔦 🕯️|||0
+T. Hang này rộng lớn, đi xem phải đi chậm.
+V. Phong Nha là nơi đẹp của quê mình.
+# interact|dong_que|⛰️ 🔦 🛶|||5
+V? Bé đoán xem, vào hang tối cần mang theo gì?
+# end|dong_que|⛰️ 🔦 🛶|||0
+T. Vào hang tối cần đèn pin.
+V! Phong Nha thật kỳ diệu.
+
+=== kham 174
+title: Chạy Xong Sao Người Ướt Nhẹp?
+cover: Mồ hôi là gì
+goal: Biết khi chạy nhảy hoặc trời nóng cơ thể ra mồ hôi để làm mát người, và nên uống nước và lau khô sau khi chơi
+tip: Cùng bé chạy nhảy vài phút rồi sờ trán xem có ẩm không, sau đó uống nước và lau khô người cho bé
+desc: Tôm chạy xong thấy ướt cả người và tưởng mình hỏng. Vani giải thích vì sao có mồ hôi.
+age: B
+field: Cơ thể
+look: sport,pajama|flag,balloon
+tags: #MồHôi #CơThể #KhámPhá
+mau: Tôm làm sai Vani sửa
+# hook|vuon|🏃 💦 😅|||0
+T! Ôi! Anh chạy xong ướt nhẹp rồi!
+V? Anh sao thế, ai làm anh ướt?
+# problem|vuon|🏃 💦 🥵|||0
+T. Chắc anh bị hỏng, nước chảy ra ngoài.
+V~ Không hỏng đâu, đó là mồ hôi.
+# explore|vuon|💦 🌡️ ☀️|||0
+V! Khi nóng, người ra mồ hôi để mát hơn.
+T. Thì ra người biết tự làm mát.
+# explore|vuon|🥤 🧻 😊|||0
+V. Chơi xong mình uống nước và lau khô nhé.
+T! Nghe hay đó, anh làm ngay.
+# interact|vuon|🏃 💦 🥵|||5
+V? Bé đoán xem, khi nóng người ra mồ hôi để mát hay để bẩn?
+# end|vuon|💦 🌡️ 😊|||0
+T. Ra mồ hôi để người mát hơn.
+V! Cơ thể thật thông minh.
+
+=== kham 175
+title: Voi Dùng Vòi Để Làm Gì?
+cover: Vòi voi
+goal: Biết voi dùng vòi để hút nước uống, ngửi mùi, nhặt thức ăn và chào bạn
+tip: Cùng bé xem ảnh voi uống nước, rồi cùng bé dùng cánh tay giả làm vòi voi nhặt đồ chơi nhẹ
+desc: Vani hỏi anh Tôm vì sao voi có cái vòi dài. Vòi voi làm được những gì nhỉ?
+age: B
+field: Động vật
+look: pajama,default|book,balloon
+tags: #Voi #VòiVoi #KhámPhá
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|phong_ngu|🐘 ❓ 📖|||0
+V? Anh ơi, voi có cái vòi để làm gì?
+T. Vòi voi làm được nhiều việc lắm đó.
+# problem|phong_ngu|🐘 💧 🌳|||0
+V? Voi khát nước thì uống thế nào hả anh?
+T~ Voi hút nước vào vòi rồi phun vào miệng.
+# explore|phong_ngu|🐘 🍌 🥜|||0
+T! Voi dùng vòi nhặt chuối và bẻ cành lá.
+V. Vòi khéo như bàn tay em vậy.
+# explore|phong_ngu|🐘 👃 🤝|||0
+T. Voi còn dùng vòi để ngửi mùi.
+V! Voi còn quấn vòi chào nhau nữa.
+# interact|phong_ngu|🐘 💧 🍌|||5
+V? Bé đoán xem, voi dùng vòi để uống nước hay để ngủ?
+# end|phong_ngu|🐘 💧 🍌|||0
+T. Voi dùng vòi uống nước, ngửi và nhặt đồ.
+V! Cái vòi thật là hữu ích.
+
+=== kham 176
+title: Núi Lửa Nhỏ Trong Bếp Nhà Tôm
+cover: Núi lửa mini
+goal: Biết bột nở trộn với giấm sẽ sủi bọt khí, bọt trào lên như núi lửa mini, và thí nghiệm cần người lớn đi cùng, không được nếm
+tip: Cùng bé làm thí nghiệm trong khay nhỏ với một thìa bột nở và chút giấm, người lớn rót giúp, không nếm và không đưa gần mắt
+desc: Đầu bếp Tôm biến bếp thành phòng thí nghiệm, làm một ngọn núi lửa mini sủi bọt.
+age: C
+field: Khoa học vui
+look: chef,doctor|magnifier,wand
+tags: #NúiLửaMini #ThíNghiệm #KhoaHọcVui
+mau: Trò chơi nhập vai đầu bếp
+# hook|bep|🌋 🧪 ❓|||0
+T! Đầu bếp Tôm làm núi lửa nhỏ nè!
+V? Núi lửa trong bếp nghe lạ quá nhỉ?
+# problem|bep|🥄 🧴 🌋|||0
+T. Đầu tiên, cho một thìa bột nở vào khay.
+V. Rồi nhờ người lớn rót ít giấm vào.
+# explore|bep|🌋 🧪 💦|||0
+T! Xì xì! Giấm gặp bột nở sủi bọt lên.
+V. Bọt khí tạo ra, tràn xuống như núi lửa.
+# explore|bep|🌋 🧪 🙅|||0
+V~ Nhớ nhé, thí nghiệm này chỉ để nhìn thôi.
+T. Mình không nếm, và luôn có người lớn bên cạnh.
+# interact|bep|🌋 🧪 🥄|||5
+V? Bé đoán xem, giấm gặp bột nở thì có sủi bọt không?
+# end|bep|🌋 🧪 💦|||0
+T. Giấm gặp bột nở thì sủi bọt.
+V! Thí nghiệm của đầu bếp thành công rồi.
+
+=== kham 177
+title: Trăng Bị Ai Cắn Mất Một Miếng?
+cover: Trăng đổi hình
+goal: Biết Mặt Trăng không bị cắn mất mà ta thấy các phần sáng khác nhau, nên trăng khi tròn khi khuyết và sau khoảng một tháng lại tròn
+tip: Cùng bé nhìn trăng vài đêm liên tiếp nếu có thể, hoặc xem ảnh các hình trăng rồi cùng bé vẽ trăng tròn và trăng lưỡi liềm
+desc: Chuyện đêm khuya: tối qua trăng tròn, hôm nay chỉ còn lưỡi liềm. Trăng đi đâu mất rồi?
+age: C
+field: Trái Đất & thời tiết
+look: pajama,pajama|book,wand
+tags: #MặtTrăng #TrăngTròn #KhámPhá
+mau: Kể chuyện đêm
+# hook|phong_ngu|🌕 🌙 ❓|||0
+T? Ơ! Trăng bị ai cắn mất rồi?
+V. Tối qua trăng còn tròn vành vạnh.
+# problem|phong_ngu|🌕 🌗 🌘|||0
+V~ Em nghĩ mãi: trăng đâu bị cắn bao giờ.
+T. Mỗi đêm, trăng nhìn lại khác đi một chút.
+# explore|phong_ngu|🌑 🌒 🌓|||0
+V! Ta thấy phần sáng của trăng mỗi đêm một khác.
+T. Lúc thì tròn, lúc thì cong như lưỡi liềm.
+# explore|phong_ngu|🌔 🌕 🌙|||0
+T. Sau khoảng một tháng, trăng lại tròn như cũ.
+V! Trăng không mất, chỉ đổi hình thôi.
+# interact|phong_ngu|🌕 🌗 🌙|||5
+V? Bé đoán xem, trăng có bị ai cắn mất không?
+# end|phong_ngu|🌕 🌗 🌙|||0
+T. Trăng không bị cắn, chỉ đổi hình thôi.
+V! Ngủ ngon nhé, hẹn gặp trăng tròn.
+
+=== kham 178
+title: Chiếc Áo Của Bé Từ Đâu Ra?
+cover: Chiếc áo từ đâu
+goal: Biết áo bằng vải bông đi qua các bước: quả bông trắng của cây bông, kéo thành sợi, dệt thành vải, rồi may thành áo
+tip: Cùng bé sờ một cái áo cotton, nói áo được làm từ bông của cây bông, rồi kéo nhẹ sợi bông mềm để bé thấy sợi
+desc: Phóng viên Tôm đưa tin về hành trình chiếc áo, từ cây bông đến tủ đồ của bé.
+age: C
+field: Thế giới quanh bé
+look: default,party|magnifier,balloon
+tags: #ChiếcÁo #CâyBông #KhámPhá
+mau: Bản tin phóng viên
+# hook|phong_khach|👕 📺 🎤|||0
+T! Tin nóng: Chiếc áo của Tôm từ đâu ra?
+V? Anh hỏi lạ quá, mình đi tìm thử nhé.
+# problem|dong_que|🌿 ☁️ 🌤️|||0
+V. Cây bông mọc ngoài đồng, quả nở ra bông trắng.
+T. Bông trắng mềm như đám mây nhỏ.
+# explore|dong_que|☁️ 🧶 🧵|||0
+T! Người ta kéo bông thành sợi dài.
+V. Rồi dệt các sợi thành tấm vải.
+# explore|dong_que|🧵 ✂️ 👕|||0
+V! Cuối cùng, cô thợ may cắt vải và may thành áo.
+T. Chiếc áo này đi cả một hành trình dài.
+# interact|dong_que|☁️ 🧶 👕|||5
+V? Bé đoán xem, áo bằng vải bông làm từ cây gì?
+# end|dong_que|🌿 🧵 👕|||0
+T. Áo bằng vải bông làm từ cây bông.
+V! Bản tin hết rồi, chúc bé mặc áo đẹp.
+
+=== kham 179
+title: Ruộng Nào Xếp Thành Bậc Thang?
+cover: Ruộng bậc thang
+goal: Biết ở vùng núi người dân làm ruộng thành từng bậc trên sườn đồi để giữ nước trồng lúa, đến mùa lúa chín thì cả đồi vàng óng
+tip: Cùng bé xem ảnh ruộng bậc thang ở Sa Pa hoặc Mù Cang Chải, rồi cùng xếp vài chiếc hộp thành bậc thang
+desc: Tôm và Vani lên vùng núi xem ruộng bậc thang. Vì sao ruộng lại xếp thành từng bậc?
+age: C
+field: Văn hóa & quê hương
+look: explorer,default|flag,flower
+tags: #RuộngBậcThang #VùngNúi #QuêHương
+mau: Chuyến đi nhập vai
+# hook|dong_que|🏔️ 🌾 ❓|||0
+T? Ơ! Ruộng sao xếp thành từng bậc thế?
+V! Mình lên núi xem ruộng bậc thang nhé.
+# problem|dong_que|🏔️ 🌾 💧|||0
+V. Đồi núi dốc, nước chảy xuống rất nhanh.
+T~ Làm sao giữ nước cho lúa uống đây?
+# explore|dong_que|🌾 💧 🏔️|||0
+V! Bà con đắp thành từng bậc như cầu thang.
+T. Mỗi bậc giữ nước lại cho lúa.
+# explore|dong_que|🌾 ☀️ 🏡|||0
+T. Đến mùa lúa chín, cả đồi vàng óng.
+V! Đẹp lắm, bà con làm ra hạt gạo thơm.
+# interact|dong_que|🌾 💧 🏔️|||5
+V? Bé đoán xem, ruộng bậc thang giúp giữ nước hay làm nước chảy mất?
+# end|dong_que|🌾 💧 🏔️|||0
+T. Ruộng bậc thang giữ nước cho lúa.
+V! Bà con vùng núi thật khéo tay.
+
+=== kham 180
+title: Cây Nào Cũng Mọc Trên Đất Khô?
+cover: Cây dưới nước
+goal: Biết có những cây sống ở dưới nước hoặc nổi trên mặt nước như sen, bèo, rau muống, không phải cây nào cũng mọc trên đất khô
+tip: Cùng bé nhìn ao sen hoặc chậu bèo, hoặc xem ảnh, hỏi bé cây nào nổi trên nước
+desc: Tôm nói cố tình sai rằng cây nào cũng mọc trên đất khô. Bé có bắt được lỗi không?
+age: C
+field: Thực vật
+look: rain,default|umbrella,flower
+tags: #CâyDướiNước #ThựcVật #KhámPhá
+mau: Ngược đời cố tình sai
+# hook|vuon|🌱 🏜️ ❓|||0
+T! Tôm nói nhé: cây nào cũng mọc trên đất khô!
+V? Bé nghe xem, anh nói đúng không?
+# problem|vuon|🌸 🌿 💧|||0
+V~ Em thấy hoa sen mọc giữa ao nước mà.
+T. Ơ, vậy anh nói sai rồi.
+# explore|vuon|🌸 🌿 💧|||0
+V! Sen có rễ cắm dưới bùn, lá nổi trên nước.
+T. Bèo thì trôi nổi trên mặt nước luôn.
+# explore|vuon|🥬 💧 🐸|||0
+V. Rau muống cũng thích mọc ở chỗ nhiều nước.
+T! Bạn ếch nhảy vào ao chơi nữa chứ.
+# interact|vuon|🌸 🌿 💧|||5
+V? Bé tìm lỗi giúp anh, cây sen mọc trên nước hay trên sa mạc?
+# end|vuon|🌸 🌿 💧|||0
+T. Sen mọc trong nước, không phải trên đất khô.
+V! Có cây sống dưới nước đó nhé.
+
+=== kham 181
+title: Thử Thách Ôn Tập: Gió, Sọc Và Hang Đá
+cover: Thử thách ôn tập
+goal: Thử thách ôn tập: gió đưa hạt bồ công anh bay xa, mỗi chú ngựa vằn có bộ sọc riêng, hang Phong Nha ở Quảng Trị cần đèn pin khi vào
+tip: Cùng bé kể lại ba điều đã học và hỏi bé thích điều nào nhất, vì sao
+desc: Leo thang thử thách ba vòng về bồ công anh, ngựa vằn và hang Phong Nha. Bé vượt qua được không?
+age: C
+field: Thực vật
+look: sport,party|flag,wand
+tags: #ÔnTập #ThửThách #KhámPhá
+mau: Leo thang thử thách ba vòng
+# hook|lop_hoc|🏆 ❓ 🪜|||0
+T! Thử thách ba vòng bắt đầu nào!
+V! Bé trả lời đúng là leo lên một bậc.
+# problem|vuon|🌼 🌬️ 🌱|||0
+V. Vòng một: hạt bồ công anh bay nhờ gì?
+T! Nhờ gió thổi, hạt bay đi thật xa.
+# explore|dong_que|🦓 ⚫ ⚪|||0
+V. Vòng hai: sọc ngựa vằn giống hay khác nhau?
+T! Mỗi chú ngựa vằn có bộ sọc riêng.
+# explore|dong_que|⛰️ 🔦 🛶|||0
+V. Vòng ba: vào hang Phong Nha cần mang gì?
+T! Cần đèn pin vì trong hang tối.
+# interact|lop_hoc|🌼 🦓 🔦|||5
+V? Bé thích bài nào nhất, bồ công anh, ngựa vằn hay hang đá?
+# end|lop_hoc|🏆 🌼 🦓 🔦|||0
+T. Bé đã leo hết ba bậc rồi.
+V! Giỏi quá, bé là nhà khám phá nhí.

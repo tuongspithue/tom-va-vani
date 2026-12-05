@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 742 bài, đã đăng 30, còn 712.**
+**Tổng: 762 bài, đã đăng 30, còn 732.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 190 bài, đã đăng 10, còn 180
@@ -396,7 +396,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 191 | ⏳ | Tôm Viết Nhầm: Uống Sữa Hay Uống Sửa? |  | Hai bé tranh luận rồi cùng thử | Phân biệt sữa (dấu ngã, đồ uống) và sửa (dấu hỏi, làm cho hết hỏng) qua uống sữa, sửa xe | C |
 | 192 | ⏳ | Hành Trình Bốn Trạm Ôn Bài Cũ Nè |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần oi qua tiếng voi, từ trái nghĩa nhanh chậm, từ chỉ màu đỏ, viết hoa Quảng Trị | C |
 
-## BÉ KHÁM PHÁ (`kham`): 161 bài, đã đăng 5, còn 156
+## BÉ KHÁM PHÁ (`kham`): 181 bài, đã đăng 5, còn 176
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -561,6 +561,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 159 | ⏳ | Cây Cầu Từng Chia Đôi Đất Nước | Văn hóa & quê hương | Kể chuyện từng bước | Biết cầu Hiền Lương bắc qua sông Bến Hải ở Quảng Trị, từng chia hai miền, nay là di tích khi đất nước đã thống nhất | C |
 | 160 | ⏳ | A Lô, Biển Cửa Tùng Đây! | Văn hóa & quê hương | Gọi điện thoại | Biết biển Cửa Tùng ở Quảng Trị là nơi sông Bến Hải chảy ra biển, có cát mịn và sóng nhẹ | C |
 | 161 | ⏳ | Thi Đố Vui: Sáo, Phở Và Cầu Quê Mình | Văn hóa & quê hương | Thi đấu đố vui | Thử thách ôn tập: sáo trúc làm từ ống trúc, bún bò Huế ở miền Trung, cầu Hiền Lương bắc qua sông Bến Hải ở Quảng Trị | C |
+| 162 | ⏳ | Bông Trắng Bay Đi Đâu Rồi? | Thực vật | Thí nghiệm dự đoán | Biết hạt bồ công anh có túm lông trắng nhẹ, gió thổi đưa hạt bay xa rồi rơi xuống đất mọc thành cây mới | B |
+| 163 | ⏳ | Xe Nước Chạy Đến Dập Lửa | Thế giới quanh bé | Nhiệm vụ khẩn | Biết lính cứu hỏa lái xe chữa cháy chở nước và vòi phun đến dập lửa, người dân nhớ gọi điện báo cho người lớn | B |
+| 164 | ⏳ | Cắt Móng Tay Có Đau Không? | Cơ thể | Thám tử tìm manh mối | Biết móng tay mọc dài ra từ từ, phần móng dài ra không có cảm giác đau nên cắt tỉa gọn thì không đau, và nhờ người lớn cắt giúp | B |
+| 165 | ⏳ | Ngựa Vằn Mặc Áo Sọc Gì Đây? | Động vật | Bản tin phóng viên | Biết ngựa vằn sống ở thảo nguyên châu Phi, ăn cỏ, và mỗi con có bộ sọc đen trắng khác nhau | B |
+| 166 | ⏳ | Sấm Chớp Ai Đến Trước Ai? | Trái Đất & thời tiết | Tranh luận Tôm sai Vani sửa | Biết ánh sáng chớp đến mắt ta trước, tiếng sấm đến tai sau vì ánh sáng đi nhanh hơn âm thanh, và khi có sấm chớp nên ở trong nhà | C |
+| 167 | ⏳ | Bập Bênh Bên Nào Bổng Lên? | Khoa học vui | Hai bé tranh luận rồi cùng thử | Biết bên nặng hơn thì bập bênh chúc xuống, bên nhẹ hơn thì bổng lên, và bạn nhẹ ngồi xa giữa hơn thì có thể cân bằng | C |
+| 168 | ⏳ | Tàu Hỏa Đi Qua Những Ga Nào? | Thế giới quanh bé | Hành trình bốn bước | Biết tàu hỏa chạy trên đường ray, đi qua nhiều ga, hành khách mua vé, lên tàu, ngồi toa và xuống ở ga mình cần đến | B |
+| 169 | ⏳ | Thư Từ Xứ Lạnh Có Gì Trắng Xóa? | Trái Đất & thời tiết | Thư từ | Biết tuyết là hơi nước trên cao gặp lạnh rơi xuống thành bông trắng, có ở nơi rất lạnh và tan thành nước khi ấm lên | B |
+| 170 | ⏳ | Cây Gì Mà Hay Xấu Hổ? | Thực vật | Câu chuyện có vần | Biết cây trinh nữ có lá khép lại khi được chạm nhẹ, một lúc sau lá lại xòe ra | B |
+| 171 | ⏳ | Hộp Quà Bí Mật Đúc Từ Đồng | Văn hóa & quê hương | Hộp quà bí mật | Biết trống đồng Đông Sơn là cổ vật của người Việt xưa, đúc bằng đồng, mặt trống có ngôi sao ở giữa và hình chim bay quanh | C |
+| 172 | ⏳ | Ông Bà Xưa Chơi Gì Vui Nhất? | Văn hóa & quê hương | Đố vui ba vòng | Biết một số trò chơi dân gian của Việt Nam như kéo co, ô ăn quan, bịt mắt bắt dê, chơi cùng bạn bè không cần máy móc | C |
+| 173 | ⏳ | Vào Hang Đá Lớn Ở Quảng Trị | Văn hóa & quê hương | Chuyến đi nhập vai | Biết Quảng Trị có vùng Phong Nha với những hang động lớn trong núi đá, bên trong tối, có cột đá do nước nhỏ giọt rất lâu tạo thành | C |
+| 174 | ⏳ | Chạy Xong Sao Người Ướt Nhẹp? | Cơ thể | Tôm làm sai Vani sửa | Biết khi chạy nhảy hoặc trời nóng cơ thể ra mồ hôi để làm mát người, và nên uống nước và lau khô sau khi chơi | B |
+| 175 | ⏳ | Voi Dùng Vòi Để Làm Gì? | Động vật | Vani hỏi tại sao Tôm trả lời | Biết voi dùng vòi để hút nước uống, ngửi mùi, nhặt thức ăn và chào bạn | B |
+| 176 | ⏳ | Núi Lửa Nhỏ Trong Bếp Nhà Tôm | Khoa học vui | Trò chơi nhập vai đầu bếp | Biết bột nở trộn với giấm sẽ sủi bọt khí, bọt trào lên như núi lửa mini, và thí nghiệm cần người lớn đi cùng, không được nếm | C |
+| 177 | ⏳ | Trăng Bị Ai Cắn Mất Một Miếng? | Trái Đất & thời tiết | Kể chuyện đêm | Biết Mặt Trăng không bị cắn mất mà ta thấy các phần sáng khác nhau, nên trăng khi tròn khi khuyết và sau khoảng một tháng lại tròn | C |
+| 178 | ⏳ | Chiếc Áo Của Bé Từ Đâu Ra? | Thế giới quanh bé | Bản tin phóng viên | Biết áo bằng vải bông đi qua các bước: quả bông trắng của cây bông, kéo thành sợi, dệt thành vải, rồi may thành áo | C |
+| 179 | ⏳ | Ruộng Nào Xếp Thành Bậc Thang? | Văn hóa & quê hương | Chuyến đi nhập vai | Biết ở vùng núi người dân làm ruộng thành từng bậc trên sườn đồi để giữ nước trồng lúa, đến mùa lúa chín thì cả đồi vàng óng | C |
+| 180 | ⏳ | Cây Nào Cũng Mọc Trên Đất Khô? | Thực vật | Ngược đời cố tình sai | Biết có những cây sống ở dưới nước hoặc nổi trên mặt nước như sen, bèo, rau muống, không phải cây nào cũng mọc trên đất khô | C |
+| 181 | ⏳ | Thử Thách Ôn Tập: Gió, Sọc Và Hang Đá | Thực vật | Leo thang thử thách ba vòng | Thử thách ôn tập: gió đưa hạt bồ công anh bay xa, mỗi chú ngựa vằn có bộ sọc riêng, hang Phong Nha ở Quảng Trị cần đèn pin khi vào | C |
 
 ## BÉ HỌC KỸ NĂNG (`ky`): 199 bài, đã đăng 11, còn 188
 
