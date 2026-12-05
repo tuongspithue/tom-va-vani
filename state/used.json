@@ -1,5 +1,5 @@
 {
- "n": 44,
+ "n": 45,
  "episodes": [
   {
    "code": "TV001",
@@ -608,12 +608,25 @@
    "topic": "BÉ TẬP ĐẾM — Con Nhện Có Mấy Chân?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-05"
+  },
+  {
+   "code": "TV045",
+   "series": "dem",
+   "opening": "Em ơi, thẻ này là số sáu!",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🍒"
+   ],
+   "title": "Sáu Hay Chín? Lật Ngược Thẻ",
+   "topic": "BÉ TẬP ĐẾM — Sáu Hay Chín? Lật Ngược Thẻ",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-05"
   }
  ],
  "series": {
   "kham": 5,
   "ky": 11,
-  "dem": 10,
+  "dem": 11,
   "chu": 4
  }
 }
