@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 722 bài, đã đăng 30, còn 692.**
+**Tổng: 742 bài, đã đăng 30, còn 712.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 190 bài, đã đăng 10, còn 180
@@ -199,7 +199,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 189 | ⏳ | Thang Máy Lên Bốn Tầng, Xuống Ba Tầng |  | Trò chơi nhập vai | Cộng trừ trên số tầng: đang ở tầng năm, lên bốn tầng đến tầng chín, xuống ba tầng đến tầng sáu | C |
 | 190 | ⏳ | Thủ Quỹ Nhí Thu Tiền, Chia Quà, Đếm Nhanh |  | Trò chơi nhập vai | Ôn tập: cộng có nhớ, nhân năm, chia đều, đếm ngày qua vai thủ quỹ lớp | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 172 bài, đã đăng 4, còn 168
+## BÉ HỌC CHỮ CÁI (`chu`): 192 bài, đã đăng 4, còn 188
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -375,6 +375,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 170 | ⏳ | Phóng Viên Hỏi: Ai Rửa Rau Giúp Mẹ? |  | Phỏng vấn phóng viên | Đọc đoạn ba câu Mẹ nấu cơm. Bé rửa rau. Cả nhà ăn ngon. và trả lời ai rửa rau | C |
 | 171 | ⏳ | Sợi Dây Nào Dài, Sợi Nào Ngắn? |  | Hai bé tranh luận rồi cùng thử | Hiểu và đọc hai từ trái nghĩa dài và ngắn | B |
 | 172 | ⏳ | Hộp Quà Chữ: Cún Con Ăn Bún |  | Hộp quà bí mật | Đọc từng chữ trong câu bốn chữ Cún con ăn bún | C |
+| 173 | ⏳ | Nhiệm Vụ Khẩn: Voi Con Lạc Mất Còi |  | Nhiệm vụ khẩn | Nhận biết vần oi và đánh vần các tiếng voi, còi, nói | C |
+| 174 | ⏳ | Thám Tử Tìm Mây Mắc Trên Cây |  | Thám tử tìm manh mối | Nhận biết vần ây và đánh vần các tiếng cây, mây, đầy | C |
+| 175 | ⏳ | Tôm Đọc Nhầm: Sâu Hay Sao Bò Trên Lá? |  | Tôm làm sai Vani sửa | Nhận biết vần âu và đánh vần các tiếng sâu, cầu, đầu | C |
+| 176 | ⏳ | Bản Tin Sáng: Voi, Mây, Sâu Lạc Vần |  | Bản tin phóng viên | Ôn ba vần oi, ây, âu qua các tiếng voi, mây, sâu | C |
+| 177 | ⏳ | Bác Sĩ Tôm Nghe Tim Chú Chim Nhỏ |  | Bác sĩ nhập vai | Nhận biết vần im và đánh vần các tiếng tim, chim, nhím | C |
+| 178 | ⏳ | Quán Của Tôm Mở Vung: Bụng Vani Đói |  | Nhà hàng gọi món | Nhận biết vần ung và đánh vần các tiếng bụng, thùng, vung | C |
+| 179 | ⏳ | Quả Bóng Bay Hay Hòn Đá, Cái Nào Nặng? |  | Thí nghiệm dự đoán | Hiểu và đọc hai từ trái nghĩa nặng và nhẹ | B |
+| 180 | ⏳ | Bức Thư Năm Chữ Gửi Từ Ngoài Đồng |  | Thư từ | Đọc từng chữ trong câu năm chữ Gà mẹ dẫn gà con | C |
+| 181 | ⏳ | Kể Chuyện Chú Thỏ: Thỏ Ngủ Ở Đâu? |  | Kể chuyện cổ tích ngắn | Đọc đoạn ba câu Thỏ ăn cà rốt. Thỏ nhảy rất nhanh. Thỏ ngủ trong hang. và trả lời thỏ ngủ ở đâu | C |
+| 182 | ⏳ | Phi Hành Gia Tôm Bay Qua Ba Vần |  | Trò chơi nhập vai phi hành gia | Ôn ba vần im, ung, oi qua các tiếng chim, thùng, voi | C |
+| 183 | ⏳ | Alô Má Ơi! Mẹ Với Má Khác Nhau Sao? |  | Điện thoại | Hiểu mẹ và má là hai từ cùng nghĩa (cách gọi người mẹ ở các vùng) và đọc hai từ | B |
+| 184 | ⏳ | Tôm Đòi Đi Ngủ Lúc Mặt Trời Mọc |  | Ngược đời cố tình sai để bé bắt lỗi | Biết các buổi trong ngày: sáng, trưa, chiều, tối và đọc bốn từ | B |
+| 185 | ⏳ | Chợ Quê Có Quả Gì Vàng, Gì Đỏ, Gì Xanh? |  | Đi chợ | Đọc các từ chỉ màu vàng, đỏ, xanh qua chuối, cà chua, rau cải | B |
+| 186 | ⏳ | Diều Bay Cùng Bé: Đọc Thơ Vần Ay |  | Câu chuyện có vần | Đọc thơ bốn câu Em vẫy tay. Diều lên bay. Ngày vui này. Em múa may. và nhận ra các tiếng cuối câu cùng vần ay | C |
+| 187 | ⏳ | Chuyến Tàu Đi Quảng Trị, Hà Nội, Huế |  | Chuyến đi nhập vai | Biết viết hoa chữ đầu mỗi tiếng trong tên nơi chốn như Quảng Trị, Hà Nội, Huế | C |
+| 188 | ⏳ | Vani Hỏi Mãi: Con Gì? Cái Gì? |  | Vani hỏi tại sao, Tôm trả lời | Phân biệt câu hỏi con gì (hỏi con vật) và cái gì (hỏi đồ vật) | B |
+| 189 | ⏳ | Máy In Làm Rơi Mất Chữ Trong Câu |  | Máy móc trục trặc cần sửa | Chọn từ thích hợp điền vào chỗ trống trong câu Bé đọc sách và Bé ăn cơm | C |
+| 190 | ⏳ | Rùa Và Thỏ: Ai Nhanh, Ai Chậm? |  | Kể chuyện cổ tích ngắn | Hiểu và đọc hai từ trái nghĩa nhanh và chậm qua chuyện rùa và thỏ | B |
+| 191 | ⏳ | Tôm Viết Nhầm: Uống Sữa Hay Uống Sửa? |  | Hai bé tranh luận rồi cùng thử | Phân biệt sữa (dấu ngã, đồ uống) và sửa (dấu hỏi, làm cho hết hỏng) qua uống sữa, sửa xe | C |
+| 192 | ⏳ | Hành Trình Bốn Trạm Ôn Bài Cũ Nè |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần oi qua tiếng voi, từ trái nghĩa nhanh chậm, từ chỉ màu đỏ, viết hoa Quảng Trị | C |
 
 ## BÉ KHÁM PHÁ (`kham`): 161 bài, đã đăng 5, còn 156
 
