@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 822 bài, đã đăng 34, còn 788.**
+**Tổng: 842 bài, đã đăng 34, còn 808.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 210 bài, đã đăng 12, còn 198
@@ -436,7 +436,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 211 | ⏳ | Đêm Rằm Ngắm Trăng: Đọc Thơ Vần Ang |  | Bài hát vần điệu | Đọc thơ bốn câu Trăng tròn trăng sáng. Bé ngắm trăng vàng. Ngoài sân thênh thang. Cả nhà rộn ràng. và nhận ra sáng, vàng, thang, ràng cùng vần ang | C |
 | 212 | ⏳ | Bốn Trạm Cuối Đường, Ai Về Đích? |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần ôm qua tiếng tôm, từ trái nghĩa mở đóng, từ cùng nghĩa heo lợn, chữ y trong y tá | C |
 
-## BÉ KHÁM PHÁ (`kham`): 181 bài, đã đăng 6, còn 175
+## BÉ KHÁM PHÁ (`kham`): 201 bài, đã đăng 6, còn 195
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -621,6 +621,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 179 | ⏳ | Ruộng Nào Xếp Thành Bậc Thang? | Văn hóa & quê hương | Chuyến đi nhập vai | Biết ở vùng núi người dân làm ruộng thành từng bậc trên sườn đồi để giữ nước trồng lúa, đến mùa lúa chín thì cả đồi vàng óng | C |
 | 180 | ⏳ | Cây Nào Cũng Mọc Trên Đất Khô? | Thực vật | Ngược đời cố tình sai | Biết có những cây sống ở dưới nước hoặc nổi trên mặt nước như sen, bèo, rau muống, không phải cây nào cũng mọc trên đất khô | C |
 | 181 | ⏳ | Thử Thách Ôn Tập: Gió, Sọc Và Hang Đá | Thực vật | Leo thang thử thách ba vòng | Thử thách ôn tập: gió đưa hạt bồ công anh bay xa, mỗi chú ngựa vằn có bộ sọc riêng, hang Phong Nha ở Quảng Trị cần đèn pin khi vào | C |
+| 182 | ⏳ | Ra Nắng Sao Mắt Híp Lại? | Cơ thể | Thí nghiệm dự đoán | Biết ở giữa mắt có chấm đen nhỏ, ra chỗ sáng thì chấm nhỏ lại, vào chỗ tối thì chấm to ra để mắt nhìn rõ | C |
+| 183 | ⏳ | Cá Thở Dưới Nước Bằng Gì? | Động vật | Thám tử tìm manh mối | Biết cá thở bằng mang, lấy khí trong nước chứ không thở bằng mũi như bé | B |
+| 184 | ⏳ | Mướp Leo Giàn Bằng Cách Nào? | Thực vật | Câu chuyện có vần | Biết dây mướp có sợi tua nhỏ cuốn quanh giàn để leo lên cao đón nắng | B |
+| 185 | ⏳ | Khăn Nào Lau Khô Nhanh Nhất? | Khoa học vui | Tôm làm sai Vani sửa | Biết khăn bông và giấy thấm hút nước tốt, còn túi ni lông thì không | B |
+| 186 | ⏳ | Ly Nước Đá Sao Ướt Bên Ngoài? | Trái Đất & thời tiết | Bản tin phóng viên | Biết hơi nước trong không khí gặp ly lạnh thì đọng lại thành giọt nước, giống sương đọng trên lá buổi sáng | C |
+| 187 | ⏳ | Bánh Mì Nóng Từ Bột Mà Ra | Thế giới quanh bé | Nhà hàng gọi món | Biết bánh mì làm từ bột mì, trộn với nước và men cho nở phồng rồi nướng chín trong lò | B |
+| 188 | ⏳ | Màu Nào Ấm, Màu Nào Mát? | Màu sắc & hình | Tranh luận Tôm sai Vani sửa | Biết màu đỏ, cam, vàng gợi cảm giác ấm như lửa, mặt trời; màu xanh lam, xanh lá gợi cảm giác mát như nước, lá cây | B |
+| 189 | ⏳ | Vịt Bơi Sao Không Ướt Lông? | Động vật | Vani hỏi tại sao Tôm trả lời | Biết lông vịt có lớp dầu nên nước lăn đi, vịt bơi không bị ướt và lạnh | B |
+| 190 | ⏳ | Chiếc Bát Làng Gốm Nặn Từ Gì? | Văn hóa & quê hương | Kể chuyện từng bước | Biết ở làng Bát Tràng, Hà Nội, người thợ nặn đất sét thành bát, rồi nung trong lò lửa cho cứng | C |
+| 191 | ⏳ | Đố Vui Ôn Tập: Mắt, Cá Và Sương | Cơ thể | Đố vui ba vòng | Ôn lại ba điều đã khám phá: chấm đen giữa mắt, cá thở bằng mang, giọt nước đọng trên ly lạnh và lá cây | C |
+| 192 | ⏳ | Lưỡi Nếm Được Những Vị Gì? | Cơ thể | Trò chơi nhập vai đầu bếp | Biết lưỡi giúp bé nếm các vị ngọt, mặn, chua, đắng, mỗi món ăn có một vị riêng | B |
+| 193 | ⏳ | Quả Bóng Nào Nảy Cao Nhất? | Khoa học vui | Hai bé tranh luận rồi cùng thử | Biết bóng cao su đàn hồi nên nảy cao, còn hòn đá cứng không nảy, quả bóng mềm nảy thấp hơn | C |
+| 194 | ⏳ | Sáng Sớm, Mặt Trời Mọc Hướng Nào? | Trái Đất & thời tiết | Thám tử tìm manh mối | Biết Mặt Trời mọc ở hướng đông và lặn ở hướng tây, đây là cách bé tìm phương hướng | C |
+| 195 | ⏳ | Cua Sao Lại Bò Đi Ngang? | Động vật | Ngược đời cố tình sai | Biết cua bò ngang vì chân cua có khớp gập sang bên, cua có tám chân và hai càng | C |
+| 196 | ⏳ | Răng Sữa Lung Lay Rồi! | Cơ thể | Bác sĩ nhập vai | Biết răng sữa sẽ lung lay rồi rụng khi bé lớn, răng mới mọc lên thay thế, nên phải giữ gìn răng | C |
+| 197 | ⏳ | Hộp Quà Từ Cây Dừa Có Gì? | Thực vật | Hộp quà bí mật | Biết cây dừa cho nước dừa uống, cùi dừa ăn, xơ dừa làm dây thừng và lá dừa lợp mái | B |
+| 198 | ⏳ | Xe Điện Chạy Bằng Gì? | Thế giới quanh bé | Máy móc trục trặc cần sửa | Biết xe điện chạy bằng điện trong pin, được sạc ở trạm sạc, không thải khói ra không khí | C |
+| 199 | ⏳ | Hạt Gạo Thơm Ở Hải Lăng | Văn hóa & quê hương | Hành trình bốn bước | Biết huyện Hải Lăng ở Quảng Trị có nhiều cánh đồng lúa, hạt lúa được xay thành gạo nấu cơm | C |
+| 200 | ⏳ | Nhiệt Kế Chỉ Nóng Hay Lạnh? | Trái Đất & thời tiết | Gọi điện thoại | Biết nhiệt kế đo độ nóng lạnh của không khí, số càng cao thì trời càng nóng | B |
+| 201 | ⏳ | Thử Thách Ôn Tập: Vị, Dừa Và Mặt Trời | Thực vật | Leo thang thử thách ba vòng | Ôn lại ba điều đã khám phá: lưỡi nếm bốn vị, cây dừa cho nước và cùi, Mặt Trời mọc ở hướng đông | C |
 
 ## BÉ HỌC KỸ NĂNG (`ky`): 219 bài, đã đăng 12, còn 207
 

@@ -1,0 +1,580 @@
+// 20 kịch bản BÉ KHÁM PHÁ (kham 182-201): mắt, cá, mướp, hút nước, giọt nước, bánh mì, màu ấm mát, vịt, Bát Tràng, ôn tập, vị giác, bóng nảy, hướng đông, cua, răng sữa, dừa, xe điện, Hải Lăng, nhiệt kế, ôn tập
+=== kham 182
+title: Ra Nắng Sao Mắt Híp Lại?
+cover: Mắt chỉnh ánh sáng
+goal: Biết ở giữa mắt có chấm đen nhỏ, ra chỗ sáng thì chấm nhỏ lại, vào chỗ tối thì chấm to ra để mắt nhìn rõ
+tip: Cùng bé soi gương ở chỗ sáng rồi chỗ tối nhẹ nhàng, nhìn chấm đen giữa mắt. Không chiếu đèn pin vào mắt
+desc: Tôm ra sân nắng thấy chói. Chấm đen giữa mắt làm gì để mắt khỏi chói?
+age: C
+look: explorer,default|magnifier,flower
+tags: #CơThể #ĐôiMắt #KhoaHọcChoBé
+field: Cơ thể
+mau: Thí nghiệm dự đoán
+# hook|san_choi|☀️ 😎 ❓|||0
+T? Ối! Ra nắng chói quá, mắt híp lại!
+V! Tôm soi gương xem mắt mình đi.
+# problem|phong_khach|👁️ 🪞 ❓|||0
+V. Giữa mắt có một chấm đen nhỏ xíu.
+T~ Chấm đen ấy có to nhỏ khác nhau không nhỉ?
+# explore|san_choi|👁️ ☀️ 🪞|||0
+V! Ở chỗ sáng, chấm đen nhỏ lại.
+T. Nhỏ lại để ánh sáng vào ít, mắt đỡ chói.
+# explore|phong_ngu|👁️ 🌙 🪞|||0
+V. Vào phòng tối, chấm đen to ra.
+T! To ra để hứng nhiều ánh sáng, nhìn rõ hơn.
+# interact|phong_khach|👁️ ☀️ 🌙|||5
+V? Bé đoán xem, ở chỗ tối, chấm đen giữa mắt to ra hay nhỏ lại?
+# end|phong_khach|👁️ 🌙 ☀️|||0
+T. Chỗ tối thì chấm đen to ra.
+V! Mắt biết tự chỉnh, giỏi ghê!
+
+=== kham 183
+title: Cá Thở Dưới Nước Bằng Gì?
+cover: Cá thở bằng mang
+goal: Biết cá thở bằng mang, lấy khí trong nước chứ không thở bằng mũi như bé
+tip: Cùng bé ngắm cá trong bể hoặc video, chỉ cho bé thấy nắp mang đóng mở nhịp nhàng
+desc: Tôm thấy cá không có mũi mà vẫn thở dưới nước. Cá thở bằng gì?
+age: B
+look: default,doctor|magnifier,book
+tags: #ConCá #DướiNước #KhámPháĐộngVật
+field: Động vật
+mau: Thám tử tìm manh mối
+# hook|bien|🐟 💧 ❓|||0
+T? Lạ quá! Cá không có mũi mà vẫn thở!
+V! Thám tử Vani tìm manh mối nhé.
+# problem|bien|🐟 👃 💧|||0
+V. Bé thở bằng mũi, hít khí trên cao.
+T~ Cá ở dưới nước, thở bằng gì nhỉ?
+# explore|bien|🐟 🔍 💧|||0
+V! Nhìn kìa, hai bên đầu cá có khe nhỏ.
+T. Khe nhỏ ấy gọi là mang, mở ra rồi đóng lại.
+# explore|bien|🐟 💧 🫧|||0
+V. Mang lấy khí hòa trong nước cho cá.
+T! Cá nhả nước ra, giữ khí lại để thở.
+# interact|bien|🐟 👃 🫧 💧|||5
+V? Bé chỉ xem, cá thở bằng mũi hay bằng mang?
+# end|bien|🐟 🫧 💧|||0
+T. Cá thở bằng mang đấy.
+V! Cá khác bé nên có cách thở riêng.
+
+=== kham 184
+title: Mướp Leo Giàn Bằng Cách Nào?
+cover: Tua mướp bám giàn
+goal: Biết dây mướp có sợi tua nhỏ cuốn quanh giàn để leo lên cao đón nắng
+tip: Cùng bé quan sát giàn mướp, bầu hoặc bí nếu có, và sờ nhẹ sợi tua nhỏ cuộn tròn
+desc: Dây mướp mềm mà leo lên giàn cao. Nhờ đâu mà mướp leo được?
+age: B
+look: explorer,chef|flower,book
+tags: #CâyMướp #GiànLeo #KhámPháThựcVật
+field: Thực vật
+mau: Câu chuyện có vần
+# hook|vuon|🌿 🏡 ❓|||0
+T? Dây mướp mềm mà leo lên cao!
+V! Mình đọc vần đố mướp nhé.
+# problem|vuon|🌿 🏡 ☀️|||0
+V. Mướp nhỏ muốn lên cao đón nắng.
+T~ Mướp không có tay, không có chân, sao leo?
+# explore|vuon|🌿 🔍 🏡|||0
+V! Mướp có sợi tua nhỏ xoăn xoăn.
+T. Tua quấn quanh que, quanh giàn, bám thật chặt.
+# explore|vuon|🌿 ☀️ 🌼|||0
+V. Nhờ bám giàn mà mướp lên cao.
+T! Lên cao đón nắng, mướp ra hoa vàng.
+# interact|vuon|🌿 🏡 🌼|||5
+V? Bé nói xem, mướp bám giàn bằng sợi tua hay bằng chân?
+# end|vuon|🌿 🏡 🌼|||0
+T. Mướp bám giàn bằng sợi tua.
+V! Tua xoăn xoăn giúp mướp leo cao.
+
+=== kham 185
+title: Khăn Nào Lau Khô Nhanh Nhất?
+cover: Vật nào hút nước
+goal: Biết khăn bông và giấy thấm hút nước tốt, còn túi ni lông thì không
+tip: Cùng bé thử đổ vài giọt nước lên khăn bông, giấy và túi ni lông rồi quan sát
+desc: Nước đổ ra bàn, Tôm lấy túi ni lông lau mà bàn vẫn ướt. Vật nào hút nước?
+age: B
+look: party,chef|magnifier,flower
+tags: #HútNước #ThíNghiệmVui #KhoaHọcVui
+field: Khoa học vui
+mau: Tôm làm sai Vani sửa
+# hook|bep|💧 🥛 😱|||0
+T? Ối! Nước đổ ra bàn rồi!
+V! Tôm lấy cái gì lau đi.
+# problem|bep|💧 🛍️ 😕|||0
+T. Tôm lấy túi ni lông lau bàn.
+V? Sao bàn vẫn ướt thế anh?
+# explore|bep|💧 🛍️ 🧻|||0
+V. Túi ni lông trơn, nước không thấm vào.
+T~ Vậy lấy giấy thấm thử xem.
+# explore|bep|🧻 🧽 💧|||0
+T! Giấy thấm nước vào hết rồi.
+V. Khăn bông cũng hút nước rất giỏi.
+# interact|bep|🛍️ 🧻 🧽 💧|||5
+V? Bé chọn giúp Tôm, vật nào lau khô bàn nhanh nhất?
+# end|bep|🧻 🧽 💧|||0
+T. Giấy và khăn bông hút nước giỏi.
+V! Túi ni lông thì không hút được.
+
+=== kham 186
+title: Ly Nước Đá Sao Ướt Bên Ngoài?
+cover: Giọt nước ly đá
+goal: Biết hơi nước trong không khí gặp ly lạnh thì đọng lại thành giọt nước, giống sương đọng trên lá buổi sáng
+tip: Cùng bé để ly nước đá trên bàn rồi xem giọt nước đọng bên ngoài. Không dùng ly thủy tinh dễ vỡ
+desc: Ly nước đá không rò mà bên ngoài vẫn ướt. Giọt nước từ đâu tới?
+age: C
+look: rain,default|umbrella,book
+tags: #GiọtSương #HơiNước #KhoaHọcChoBé
+field: Trái Đất & thời tiết
+mau: Bản tin phóng viên
+# hook|phong_khach|🥤 💧 ❓|||0
+T? Ly nước đá không rò mà ướt bên ngoài!
+V! Bản tin đặc biệt đây, Tôm nghe nhé.
+# problem|phong_khach|🥤 💧 ❓|||0
+V. Phóng viên Vani đưa tin, ly rất lạnh.
+T~ Nước ở bên ngoài từ đâu ra?
+# explore|phong_khach|💨 🥤 💧|||0
+V! Trong không khí có hơi nước nhỏ xíu.
+T. Gặp ly lạnh, hơi nước đọng thành giọt.
+# explore|vuon|🍃 💧 🌅|||0
+V. Buổi sáng sớm, lá cây cũng đọng giọt sương.
+T! Trời lạnh nên hơi nước thành giọt long lanh.
+# interact|phong_khach|🥤 💧 🍃|||5
+V? Bé đoán xem, giọt nước ngoài ly là hơi nước hay nước trong ly rò ra?
+# end|phong_khach|🥤 💨 💧|||0
+T. Đó là hơi nước đọng lại.
+V! Giống như sương trên lá vậy.
+
+=== kham 187
+title: Bánh Mì Nóng Từ Bột Mà Ra
+cover: Bánh mì từ bột
+goal: Biết bánh mì làm từ bột mì, trộn với nước và men cho nở phồng rồi nướng chín trong lò
+tip: Cùng bé nhào một ít bột và nước, xem bột dẻo ra sao. Việc nướng bánh để người lớn làm
+desc: Tôm vào tiệm bánh mì hỏi bánh đến từ đâu. Một ổ bánh thơm làm thế nào?
+age: B
+look: chef,chef|flower,book
+tags: #BánhMì #TiệmBánh #KhámPháQuanhBé
+field: Thế giới quanh bé
+mau: Nhà hàng gọi món
+# hook|bep|🥖 🔥 ❓|||0
+T? Oa! Bánh mì thơm quá! Làm từ gì thế?
+V! Mình vào bếp tiệm bánh xem nhé.
+# problem|bep|🥖 🌾 ❓|||0
+V. Chú thợ bánh bảo, bánh làm từ bột mì.
+T~ Bột trắng mịn sao thành bánh được?
+# explore|bep|🌾 💧 🥣|||0
+V! Chú trộn bột với nước và men.
+T. Nhào cho dẻo, rồi để bột nở phồng lên.
+# explore|bep|🥖 🔥 🍞|||0
+V. Chú cho bột vào lò nóng để nướng.
+T! Bột chín vàng, thành ổ bánh mì giòn thơm.
+# interact|bep|🥣 🥖 🍞|||5
+V? Bé chỉ xem, bánh mì làm từ bột mì hay làm từ cát?
+# end|bep|🌾 🥖 🔥|||0
+T. Bánh mì làm từ bột mì.
+V! Nhờ lò nóng, bột thành bánh thơm.
+
+=== kham 188
+title: Màu Nào Ấm, Màu Nào Mát?
+cover: Màu ấm màu mát
+goal: Biết màu đỏ, cam, vàng gợi cảm giác ấm như lửa, mặt trời; màu xanh lam, xanh lá gợi cảm giác mát như nước, lá cây
+tip: Cùng bé chia bút màu thành hai nhóm ấm và mát rồi vẽ một bức tranh mùa hè và một bức tranh mùa đông
+desc: Tôm nói màu xanh nóng như lửa, Vani bảo không đúng. Màu nào ấm, màu nào mát?
+age: B
+look: default,default|brush,flower
+tags: #MàuẤm #MàuMát #BéTôMàu
+field: Màu sắc & hình
+mau: Tranh luận Tôm sai Vani sửa
+# hook|lop_hoc|🎨 🖍️ ❓|||0
+T! Màu xanh nóng như lửa đấy!
+V? Không đúng! Mình thử xem nào.
+# problem|lop_hoc|🔥 🌊 ❓|||0
+V. Lửa màu đỏ, cam, vàng. Nhìn là thấy ấm.
+T~ Vậy nước màu gì nhỉ?
+# explore|lop_hoc|🔥 ☀️ 🍊|||0
+V! Mặt trời, lửa, quả cam đều ấm áp.
+T. Đó là các màu ấm, đỏ, cam, vàng.
+# explore|lop_hoc|🌊 🍃 ❄️|||0
+V. Nước biển, lá cây, tuyết gợi cảm giác mát.
+T! Đó là các màu mát, xanh lam, xanh lá.
+# interact|lop_hoc|🔥 🌊 🍃 ☀️|||5
+V? Bé chỉ xem, màu xanh lam ấm hay mát?
+# end|lop_hoc|🔥 🌊 🍃 🍊|||0
+T. Xanh lam là màu mát.
+V! Còn đỏ, cam, vàng là màu ấm.
+
+=== kham 189
+title: Vịt Bơi Sao Không Ướt Lông?
+cover: Lông vịt không ướt
+goal: Biết lông vịt có lớp dầu nên nước lăn đi, vịt bơi không bị ướt và lạnh
+tip: Cùng bé nhỏ vài giọt nước lên lá sen hoặc tờ giấy bóng rồi xem nước lăn đi như trên lông vịt
+desc: Vịt bơi cả ngày dưới ao mà lông vẫn khô. Vì sao lông vịt không ướt?
+age: B
+look: explorer,default|magnifier,umbrella
+tags: #ConVịt #LôngVịt #KhámPháĐộngVật
+field: Động vật
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|vuon|🦆 💧 ❓|||0
+V? Vịt bơi cả ngày mà lông vẫn khô!
+T! Vani hỏi hay quá, Tôm kể nhé.
+# problem|vuon|🦆 🌊 🧥|||0
+V. Em bơi một lúc là áo em ướt sũng.
+T~ Sao lông vịt không ướt nhỉ?
+# explore|vuon|🦆 🪶 💧|||0
+T! Vịt có lớp dầu mỏng phủ trên lông.
+V. Nên giọt nước lăn đi, không thấm vào.
+# explore|vuon|🦆 🪶 ❄️|||0
+T. Lông khô nên vịt ấm áp, không lạnh.
+V! Vịt dùng mỏ chải lông cho thật mượt.
+# interact|vuon|🦆 💧 🪶|||5
+V? Bé nói xem, nước thấm vào lông vịt hay lăn đi?
+# end|vuon|🦆 💧 🪶|||0
+T. Nước lăn đi khỏi lông vịt.
+V! Nhờ lớp dầu mỏng, vịt không bị ướt.
+
+=== kham 190
+title: Chiếc Bát Làng Gốm Nặn Từ Gì?
+cover: Làng gốm Bát Tràng
+goal: Biết ở làng Bát Tràng, Hà Nội, người thợ nặn đất sét thành bát, rồi nung trong lò lửa cho cứng
+tip: Cùng bé nặn bát nhỏ bằng đất nặn. Ngắm bát, đĩa trong nhà và tìm xem món nào là đồ gốm
+desc: Tôm làm vỡ chiếc bát sứ của bà. Bát được làm từ gì, ở đâu mà đẹp thế?
+age: C
+look: default,party|flag,flower
+tags: #BátTràng #LàngGốm #QuêHương
+field: Văn hóa & quê hương
+mau: Kể chuyện từng bước
+# hook|bep|🍚 💔 😢|||0
+T- Ôi! Tôm làm vỡ cái bát của bà rồi!
+V. Đừng buồn, mình tìm hiểu bát làm từ gì.
+# problem|bep|🍚 🏺 ❓|||0
+V. Bà bảo bát này mua ở làng gốm Bát Tràng.
+T? Bát Tràng ở đâu, làm bát thế nào?
+# explore|dong_que|🏺 🏘️ 🗺️|||0
+V! Bát Tràng ở Hà Nội, thủ đô của mình.
+T. Người thợ nặn đất sét thành bát, thành bình.
+# explore|dong_que|🏺 🔥 🎨|||0
+V. Rồi họ vẽ hoa lên, cho vào lò nung.
+T! Lửa nóng làm đất mềm thành bát cứng.
+# interact|bep|🏺 🍚 🔥|||5
+V? Bé đoán xem, bát gốm nặn từ đất sét hay làm từ giấy?
+# end|bep|🏺 🔥 🍚|||0
+T. Bát gốm nặn từ đất sét rồi nung.
+V! Bát Tràng làm ra bao nhiêu món đẹp.
+
+=== kham 191
+title: Đố Vui Ôn Tập: Mắt, Cá Và Sương
+cover: Ôn tập ba vòng đố
+goal: Ôn lại ba điều đã khám phá: chấm đen giữa mắt, cá thở bằng mang, giọt nước đọng trên ly lạnh và lá cây
+tip: Cùng bé nhắc lại từng câu hỏi. Bé trả lời đúng thì cả nhà vỗ tay cổ vũ
+desc: Ba vòng đố vui về mắt, cá và sương. Bé có nhớ hết đáp án không?
+age: C
+look: sport,party|flag,balloon
+tags: #ĐốVui #ÔnTập #BéKhámPhá
+field: Cơ thể
+mau: Đố vui ba vòng
+# hook|lop_hoc|🏆 ❓ 🎉|||0
+T! Thi đố vui ba vòng bắt đầu nào!
+V! Vòng một, nói về đôi mắt.
+# problem|lop_hoc|👁️ ☀️ 🌙|||0
+V? Ra chỗ sáng, chấm đen giữa mắt thế nào?
+T. Chấm đen nhỏ lại, vào tối thì to ra.
+# explore|bien|🐟 🫧 💧|||0
+V! Vòng hai, cá thở bằng gì nhỉ?
+T. Cá thở bằng mang, lấy khí trong nước.
+# explore|vuon|🍃 💧 🥤|||0
+V. Vòng ba, giọt nước trên ly lạnh từ đâu?
+T! Từ hơi nước trong không khí đọng lại.
+# interact|lop_hoc|👁️ 🐟 💧|||5
+V? Bé nhớ không, cá thở bằng mang hay bằng mũi?
+# end|lop_hoc|🏆 🐟 🎉|||0
+T. Cá thở bằng mang đấy.
+V! Bé trả lời giỏi lắm, cả ba vòng!
+
+=== kham 192
+title: Lưỡi Nếm Được Những Vị Gì?
+cover: Lưỡi nếm vị
+goal: Biết lưỡi giúp bé nếm các vị ngọt, mặn, chua, đắng, mỗi món ăn có một vị riêng
+tip: Cùng bé nếm một chút đường, muối, chanh loãng ở bữa ăn, người lớn chuẩn bị và trông chừng
+desc: Nhà hàng của Tôm mở cửa. Mỗi món có một vị riêng. Bé nếm bằng gì?
+age: B
+look: chef,party|magnifier,flower
+tags: #VịGiác #CáiLưỡi #KhámPháCơThể
+field: Cơ thể
+mau: Trò chơi nhập vai đầu bếp
+# hook|bep|🍰 🍋 ❓|||0
+T! Nhà hàng của Tôm mở cửa rồi!
+V! Món nào cũng có vị khác nhau đấy.
+# problem|bep|🍰 🧂 🍋|||0
+V. Bánh ngọt, muối mặn, chanh thì chua.
+T? Sao bé biết được vị của món ăn?
+# explore|bep|👅 🍰 🍬|||0
+V! Bé nếm bằng cái lưỡi nhỏ xinh.
+T. Đường ngọt, muối mặn, chanh chua, mướp đắng thì đắng.
+# explore|bep|🧂 🍋 🥒|||0
+V. Lưỡi nhận ra từng vị rất nhanh.
+T! Nhờ vậy bé chọn món ngon mình thích.
+# interact|bep|👅 🍬 🍋 🧂|||5
+V? Bé nói xem, quả chanh có vị ngọt hay chua?
+# end|bep|👅 🍋 🍬|||0
+T. Quả chanh có vị chua.
+V! Lưỡi giúp bé nếm đủ mọi vị.
+
+=== kham 193
+title: Quả Bóng Nào Nảy Cao Nhất?
+cover: Bóng nảy cao
+goal: Biết bóng cao su đàn hồi nên nảy cao, còn hòn đá cứng không nảy, quả bóng mềm nảy thấp hơn
+tip: Cùng bé thả bóng cao su, bóng bông và hòn sỏi nhỏ từ cùng độ cao, rồi so xem cái nào nảy cao nhất
+desc: Hai bạn cãi nhau, quả bóng nào nảy cao nhất. Cùng thử để biết nhé!
+age: C
+look: sport,sport|flag,balloon
+tags: #BóngNảy #ThíNghiệmVui #KhoaHọcVui
+field: Khoa học vui
+mau: Hai bé tranh luận rồi cùng thử
+# hook|san_choi|⚽ 🏀 🪨|||0
+T! Quả bóng cao su nảy cao nhất!
+V? Không đâu, bóng to mới nảy cao!
+# problem|san_choi|⚽ 🏀 ❓|||0
+V. Hai anh em cãi nhau mãi không xong.
+T~ Mình thả từng quả xuống đất thử nhé.
+# explore|san_choi|🏀 ⚽ ⬇️ ⬆️|||0
+T! Bóng cao su rơi xuống rồi nảy bật lên cao.
+V. Bóng cao su co lại rồi bật ra, nên nảy cao.
+# explore|san_choi|🪨 ⚽ ⬇️|||0
+V! Hòn đá thì cứng, rơi xuống là nằm im.
+T. Bóng bông mềm, chỉ nảy lên một chút.
+# interact|san_choi|🏀 ⚽ 🪨|||5
+V? Bé đoán xem, quả bóng cao su hay hòn đá nảy cao hơn?
+# end|san_choi|🏀 ⚽ ⬆️ 🪨|||0
+T. Bóng cao su nảy cao hơn.
+V! Đá cứng không nảy được đâu.
+
+=== kham 194
+title: Sáng Sớm, Mặt Trời Mọc Hướng Nào?
+cover: Mặt Trời mọc ở đâu
+goal: Biết Mặt Trời mọc ở hướng đông và lặn ở hướng tây, đây là cách bé tìm phương hướng
+tip: Sáng mai cùng bé ngắm hướng Mặt Trời mọc từ cửa sổ, nhớ là hướng đông. Không nhìn thẳng vào Mặt Trời
+desc: Sáng nào cũng có nắng chiếu vào cửa sổ. Mặt Trời mọc ở hướng nào?
+age: C
+look: explorer,explorer|magnifier,flag
+tags: #MặtTrờiMọc #HướngĐông #KhámPháTráiĐất
+field: Trái Đất & thời tiết
+mau: Thám tử tìm manh mối
+# hook|phong_ngu|🌅 🪟 ❓|||0
+T? Ơ! Sáng nào nắng cũng vào cửa sổ này!
+V! Thám tử Vani tìm manh mối nhé.
+# problem|dong_que|🌅 🧭 ❓|||0
+V. Mặt Trời mọc lên từ phía nào nhỉ?
+T~ Nhìn bóng cây xem, bóng ngả về đâu?
+# explore|dong_que|🌅 🌳 ☀️|||0
+V! Sáng sớm, bóng cây ngả về phía tây.
+T. Vì Mặt Trời mọc ở phía đông.
+# explore|dong_que|🌇 🌳 🧭|||0
+V. Chiều tối, Mặt Trời lặn ở phía tây.
+T! Biết hướng mặt trời, bé tìm được đường.
+# interact|dong_que|🌅 🌇 🧭|||5
+V? Bé chỉ xem, Mặt Trời mọc ở hướng đông hay hướng tây?
+# end|dong_que|🌅 🧭 ☀️|||0
+T. Mặt Trời mọc ở hướng đông.
+V! Chiều thì lặn ở hướng tây.
+
+=== kham 195
+title: Cua Sao Lại Bò Đi Ngang?
+cover: Cua đi ngang
+goal: Biết cua bò ngang vì chân cua có khớp gập sang bên, cua có tám chân và hai càng
+tip: Cùng bé xem ảnh hoặc video cua bò, đếm chân cua rồi cùng bò ngang như cua cho vui
+desc: Tôm bảo cua đi thẳng rất nhanh. Vani bắt lỗi ngay. Cua đi thế nào mới đúng?
+age: C
+look: explorer,default|magnifier,flag
+tags: #ConCua #BòNgang #KhámPháĐộngVật
+field: Động vật
+mau: Ngược đời cố tình sai
+# hook|bien|🦀 🏖️ ❓|||0
+T! Cua đi thẳng tới trước rất nhanh!
+V? Tôm nói sai rồi, nhìn kìa!
+# problem|bien|🦀 🏖️ 👀|||0
+V. Cua bò sang bên như đang đi ngang.
+T~ Ơ, thật rồi! Tại sao thế nhỉ?
+# explore|bien|🦀 🔍 🦵|||0
+V! Chân cua có khớp gập sang hai bên.
+T. Nên cua bước ngang thật nhanh và vững.
+# explore|bien|🦀 🦞 🐚|||0
+V. Cua có tám chân đi và hai cái càng to.
+T! Càng để cua kẹp thức ăn và tự vệ.
+# interact|bien|🦀 🏖️ 🦵|||5
+V? Bé đoán xem, cua bò ngang hay bò thẳng tới trước?
+# end|bien|🦀 🏖️ 🦵|||0
+T. Cua bò ngang đấy.
+V! Cua đi ngang vì chân gập sang bên.
+
+=== kham 196
+title: Răng Sữa Lung Lay Rồi!
+cover: Răng sữa lung lay
+goal: Biết răng sữa sẽ lung lay rồi rụng khi bé lớn, răng mới mọc lên thay thế, nên phải giữ gìn răng
+tip: Cùng bé xem nha sĩ chơi nhập vai, đếm răng của bé trong gương. Nếu răng lung lay thật, nói với bố mẹ
+desc: Tôm thấy răng của bạn lung lay thì lo lắng. Răng sữa rụng có sao không?
+age: C
+look: doctor,default|magnifier,flower
+tags: #RăngSữa #NhaSĩ #KhámPháCơThể
+field: Cơ thể
+mau: Bác sĩ nhập vai
+# hook|phong_khach|🦷 😟 ❓|||0
+T? Ôi! Răng của bạn Vani lung lay rồi!
+V. Bác sĩ Tôm khám cho em đi.
+# problem|phong_khach|🦷 🩺 😟|||0
+T~ Răng sữa lung lay có phải bị hỏng không?
+V. Không đâu, đó là bình thường mà.
+# explore|phong_khach|🦷 🪥 🪞|||0
+T! Bé có hai mươi chiếc răng sữa nhỏ xíu.
+V. Lớn lên, răng sữa rụng đi từng chiếc.
+# explore|phong_khach|🦷 🌱 😁|||0
+V! Răng mới mọc lên thay vào chỗ cũ.
+T. Răng mới phải giữ gìn, đánh răng mỗi ngày.
+# interact|phong_khach|🦷 🪥 😁|||5
+V? Bé nói xem, răng sữa rụng thì răng mới mọc lên hay không?
+# end|phong_khach|🦷 🌱 😁|||0
+T. Răng mới sẽ mọc lên thay.
+V! Nhớ đánh răng thật sạch nhé bé.
+
+=== kham 197
+title: Hộp Quà Từ Cây Dừa Có Gì?
+cover: Cây dừa cho gì
+goal: Biết cây dừa cho nước dừa uống, cùi dừa ăn, xơ dừa làm dây thừng và lá dừa lợp mái
+tip: Cùng bé xem trái dừa khô và dừa tươi, sờ lớp xơ ngoài vỏ cho biết nó thô thế nào
+desc: Hộp quà bí mật có món đồ từ cây dừa. Cây dừa cho ta những gì?
+age: B
+look: party,default|magnifier,flower
+tags: #CâyDừa #QuàTặngTựNhiên #KhámPháThựcVật
+field: Thực vật
+mau: Hộp quà bí mật
+# hook|vuon|🎁 🥥 ❓|||0
+T? Hộp quà bí mật này có gì thế?
+V! Quà từ cây dừa đấy, mở ra xem.
+# problem|vuon|🥥 🌴 ❓|||0
+V. Cây dừa cao, có nhiều quả tròn to.
+T~ Cây dừa cho chúng ta những gì nhỉ?
+# explore|vuon|🥥 🥤 🌴|||0
+V! Trong quả có nước dừa mát để uống.
+T. Cùi dừa trắng thơm, ăn rất ngon.
+# explore|vuon|🥥 🪢 🏠|||0
+V. Xơ dừa se thành dây, thành thảm.
+T! Lá dừa cũng được lợp làm mái nhà.
+# interact|vuon|🥥 🥤 🌴|||5
+V? Bé nói xem, nước dừa uống được không?
+# end|vuon|🥥 🥤 🌴|||0
+T. Nước dừa uống được đấy.
+V! Cây dừa cho bé nhiều món quà.
+
+=== kham 198
+title: Xe Điện Chạy Bằng Gì?
+cover: Xe điện chạy bằng điện
+goal: Biết xe điện chạy bằng điện trong pin, được sạc ở trạm sạc, không thải khói ra không khí
+tip: Cùng bé ngắm ô tô, xe máy điện trên đường và cho bé tìm trạm sạc. Cho bé biết không chạm vào dây điện
+desc: Xe của chú hết xăng mà xe điện bên cạnh vẫn chạy. Xe điện chạy bằng gì?
+age: C
+look: explorer,sport|magnifier,flag
+tags: #XeĐiện #TrạmSạc #KhámPháQuanhBé
+field: Thế giới quanh bé
+mau: Máy móc trục trặc cần sửa
+# hook|dong_que|⛽ 🚗 😟|||0
+T? Ối! Xe chú hết xăng giữa đường rồi!
+V! Nhìn kìa, xe điện kia vẫn chạy.
+# problem|dong_que|🚗 ⛽ 🔋|||0
+V. Xe kia không có bình xăng đâu.
+T~ Vậy xe điện chạy bằng gì nhỉ?
+# explore|dong_que|🚗 🔋 ⚡|||0
+V! Xe điện chạy bằng điện trong pin.
+T. Hết điện thì cắm vào trạm sạc.
+# explore|dong_que|🚗 🔌 🌳|||0
+V. Xe điện không xả khói đen ra ngoài.
+T! Không khí sạch hơn cho mọi người.
+# interact|dong_que|🚗 🔋 ⛽|||5
+V? Bé chọn xem, xe điện chạy bằng pin hay chạy bằng nước?
+# end|dong_que|🚗 🔋 🔌|||0
+T. Xe điện chạy bằng pin.
+V! Chú sạc điện là xe lại chạy.
+
+=== kham 199
+title: Hạt Gạo Thơm Ở Hải Lăng
+cover: Lúa Hải Lăng Quảng Trị
+goal: Biết huyện Hải Lăng ở Quảng Trị có nhiều cánh đồng lúa, hạt lúa được xay thành gạo nấu cơm
+tip: Cùng bé xem ảnh cánh đồng lúa chín, sờ hạt gạo sống và nhắc bé ăn cơm không để rơi vãi
+desc: Tôm nhìn bát cơm nóng hỏi gạo từ đâu. Một hạt gạo đến từ cánh đồng nào?
+age: C
+look: explorer,party|flag,flower
+tags: #HảiLăng #QuảngTrị #HạtGạoQuêHương
+field: Văn hóa & quê hương
+mau: Hành trình bốn bước
+# hook|bep|🍚 🌾 ❓|||0
+T? Bát cơm nóng thơm quá! Gạo từ đâu ra?
+V! Vani kể hành trình hạt gạo nhé.
+# problem|dong_que|🌾 🗺️ 🏡|||0
+V. Bước một, ở Hải Lăng, Quảng Trị có ruộng lúa.
+T~ Lúa chín vàng rồi thì làm gì tiếp?
+# explore|dong_que|🌾 🚜 ☀️|||0
+V! Bước hai, bà con gặt lúa, phơi khô.
+T. Bước ba, xay lúa thành hạt gạo trắng.
+# explore|bep|🍚 🔥 🥣|||0
+V. Bước bốn, vo gạo, nấu thành cơm nóng.
+T! Mỗi hạt cơm là công sức của bác nông dân.
+# interact|dong_que|🌾 🍚 🏡|||5
+V? Bé nói xem, hạt gạo lấy từ cây lúa hay cây dừa?
+# end|bep|🌾 🍚 🏡|||0
+T. Hạt gạo lấy từ cây lúa.
+V! Nhớ ăn cơm không bỏ thừa nhé.
+
+=== kham 200
+title: Nhiệt Kế Chỉ Nóng Hay Lạnh?
+cover: Nhiệt kế đo độ nóng
+goal: Biết nhiệt kế đo độ nóng lạnh của không khí, số càng cao thì trời càng nóng
+tip: Cùng bé xem nhiệt kế treo tường hoặc ứng dụng thời tiết, so số buổi sáng và buổi trưa
+desc: Vani gọi điện hỏi Tôm trời nóng hay mát. Làm sao biết chính xác?
+age: B
+look: rain,sport|umbrella,flag
+tags: #NhiệtKế #ThờiTiết #KhámPháTráiĐất
+field: Trái Đất & thời tiết
+mau: Gọi điện thoại
+# hook|phong_khach|📞 🌡️ ❓|||0
+T? Ơ! Trời nóng hay mát đây nhỉ?
+V! Gọi Tôm hỏi nhiệt kế đi.
+# problem|phong_khach|🌡️ ☀️ ❄️|||0
+V. Nhiệt kế là cây thước đo nóng lạnh.
+T? Nó chỉ cho mình biết thế nào?
+# explore|san_choi|🌡️ ☀️ 🥵|||0
+T! Số lên cao thì trời nóng bức.
+V. Trưa nắng, nhiệt kế chỉ ba mươi lăm độ.
+# explore|phong_ngu|🌡️ ❄️ 🧥|||0
+V! Số xuống thấp thì trời lạnh.
+T. Biết thế bé mặc áo mỏng hay áo ấm.
+# interact|phong_khach|🌡️ ☀️ ❄️|||5
+V? Bé nói xem, số cao thì trời nóng hay lạnh?
+# end|phong_khach|🌡️ ☀️ 🧥|||0
+T. Số cao thì trời nóng.
+V! Nhiệt kế giúp bé chọn áo đúng.
+
+=== kham 201
+title: Thử Thách Ôn Tập: Vị, Dừa Và Mặt Trời
+cover: Ôn tập leo ba vòng
+goal: Ôn lại ba điều đã khám phá: lưỡi nếm bốn vị, cây dừa cho nước và cùi, Mặt Trời mọc ở hướng đông
+tip: Cùng bé nhắc lại từng vòng, bé trả lời đúng thì cả nhà chúc mừng bé
+desc: Thử thách ba vòng, ngày càng khó. Bé có vượt qua được cả ba vòng không?
+age: C
+look: sport,party|flag,balloon
+tags: #ThửThách #ÔnTập #BéKhámPhá
+field: Thực vật
+mau: Leo thang thử thách ba vòng
+# hook|lop_hoc|🏆 ⭐ ❓|||0
+T! Thử thách ba vòng bắt đầu nào!
+V! Vòng một dễ nhất, nói về cái lưỡi.
+# problem|bep|👅 🍋 🍬|||0
+V? Quả chanh có vị gì, đường có vị gì?
+T. Chanh vị chua, đường vị ngọt.
+# explore|vuon|🥥 🥤 🌴|||0
+V! Vòng hai, cây dừa cho ta những gì?
+T. Nước dừa để uống, cùi dừa để ăn.
+# explore|dong_que|🌅 🧭 🌇|||0
+V. Vòng ba khó nhất, Mặt Trời mọc hướng nào?
+T! Mặt Trời mọc ở hướng đông.
+# interact|lop_hoc|🌅 🌇 🧭|||5
+V? Bé nhớ không, Mặt Trời lặn ở hướng đông hay hướng tây?
+# end|lop_hoc|🏆 🌇 ⭐|||0
+T. Mặt Trời lặn ở hướng tây.
+V! Bé vượt qua cả ba vòng rồi!
