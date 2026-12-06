@@ -1,5 +1,5 @@
 {
- "n": 45,
+ "n": 46,
  "episodes": [
   {
    "code": "TV001",
@@ -621,10 +621,27 @@
    "topic": "BÉ TẬP ĐẾM — Sáu Hay Chín? Lật Ngược Thẻ",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-05"
+  },
+  {
+   "code": "TV046",
+   "series": "kham",
+   "opening": "Ôi! Khói bay lên từ nồi canh!",
+   "bg": "bep",
+   "emoji": [
+    "♨️",
+    "🍲",
+    "🧊",
+    "🍦",
+    "🚫"
+   ],
+   "title": "Nóng Hay Lạnh? Chạm Vào Là Biết",
+   "topic": "BÉ KHÁM PHÁ — Nóng Hay Lạnh? Chạm Vào Là Biết",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-06"
   }
  ],
  "series": {
-  "kham": 5,
+  "kham": 6,
   "ky": 11,
   "dem": 11,
   "chu": 4
