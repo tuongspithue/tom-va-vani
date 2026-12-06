@@ -1,5 +1,5 @@
 {
- "n": 48,
+ "n": 49,
  "episodes": [
   {
    "code": "TV001",
@@ -668,12 +668,25 @@
    "topic": "BÉ TẬP ĐẾM — Mười Ngón Tay Siêu Nhân",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-06"
+  },
+  {
+   "code": "TV049",
+   "series": "dem",
+   "opening": "Ôi! Diều bay mất rồi, đuổi theo đi!",
+   "bg": "dong_que",
+   "emoji": [
+    "🪁"
+   ],
+   "title": "Đếm Đến Mười Cùng Cánh Diều",
+   "topic": "BÉ TẬP ĐẾM — Đếm Đến Mười Cùng Cánh Diều",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-06"
   }
  ],
  "series": {
   "kham": 6,
   "ky": 12,
-  "dem": 12,
+  "dem": 13,
   "chu": 4
  }
 }
