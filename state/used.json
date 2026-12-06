@@ -1,5 +1,5 @@
 {
- "n": 47,
+ "n": 48,
  "episodes": [
   {
    "code": "TV001",
@@ -655,12 +655,25 @@
    "topic": "BÉ HỌC KỸ NĂNG — Cầu Trượt Không Phải Chỗ Chạy",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-06"
+  },
+  {
+   "code": "TV048",
+   "series": "dem",
+   "opening": "Vani ơi, em giấu tay đi đâu rồi?",
+   "bg": "san_choi",
+   "emoji": [
+    "🖐️"
+   ],
+   "title": "Mười Ngón Tay Siêu Nhân",
+   "topic": "BÉ TẬP ĐẾM — Mười Ngón Tay Siêu Nhân",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-06"
   }
  ],
  "series": {
   "kham": 6,
   "ky": 12,
-  "dem": 11,
+  "dem": 12,
   "chu": 4
  }
 }
