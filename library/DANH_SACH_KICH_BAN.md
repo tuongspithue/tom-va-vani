@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 842 bài, đã đăng 34, còn 808.**
+**Tổng: 862 bài, đã đăng 34, còn 828.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 210 bài, đã đăng 12, còn 198
@@ -642,7 +642,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 200 | ⏳ | Nhiệt Kế Chỉ Nóng Hay Lạnh? | Trái Đất & thời tiết | Gọi điện thoại | Biết nhiệt kế đo độ nóng lạnh của không khí, số càng cao thì trời càng nóng | B |
 | 201 | ⏳ | Thử Thách Ôn Tập: Vị, Dừa Và Mặt Trời | Thực vật | Leo thang thử thách ba vòng | Ôn lại ba điều đã khám phá: lưỡi nếm bốn vị, cây dừa cho nước và cùi, Mặt Trời mọc ở hướng đông | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 219 bài, đã đăng 12, còn 207
+## BÉ HỌC KỸ NĂNG (`ky`): 239 bài, đã đăng 12, còn 227
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -865,3 +865,23 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 217 | ⏳ | Mua Xong Rồi Mà Chán Ngay | Tự chủ & tư duy | Thí nghiệm dự đoán | Biết chờ vài ngày để xem mình có còn thích món đồ không trước khi mua, tránh mua vội | C |
 | 218 | ⏳ | Hai Việc Cùng Gọi, Làm Việc Nào Trước? | Tự chủ & tư duy | Leo thang thử thách ba vòng | Biết sắp xếp thứ tự việc cần làm: việc gấp trước, việc cần làm trước việc chơi | C |
 | 219 | ⏳ | Thử Thách Ba Vòng An Toàn Và Nhớ Nhà | An toàn bản thân | Thử thách ba vòng | Ôn tập cài dây an toàn khi lên xe, không nhặt vật lạ và nhớ địa chỉ nhà | C |
+| 220 | ⏳ | Áo Khoác Nằm Trên Sàn Lớp | Tự phục vụ | Thám tử tìm manh mối | Biết treo áo khoác lên móc thay vì quăng xuống sàn | B |
+| 221 | ⏳ | Hộp Cơm Trưa Tự Mở Tự Cất | Tự phục vụ | Hành trình bốn bước | Biết tự mở hộp cơm, ăn xong đậy nắp và cất vào cặp | B |
+| 222 | ⏳ | Nhận Quà Bằng Hai Tay | Giao tiếp & lễ phép | Chuyến đi nhập vai | Biết nhận quà bằng hai tay và nói lời cảm ơn | A |
+| 223 | ⏳ | Cho Con Đi Qua Với Ạ | Giao tiếp & lễ phép | Ngược đời cố tình sai | Biết nói xin lỗi, cho con đi qua khi lối đi hẹp thay vì đẩy | B |
+| 224 | ⏳ | Ăn Sáng Cho Bụng Có Sức | Sức khỏe & nếp sống | Bản tin phóng viên | Biết ăn sáng để có sức học và chơi cả buổi sáng | B |
+| 225 | ⏳ | Chai Nước Giặt Giống Nước Ngọt | An toàn bản thân | Thám tử tìm manh mối | Biết chai nước giặt, nước rửa chén không phải để uống và báo người lớn | B |
+| 226 | ⏳ | Hộp Diêm Không Phải Đồ Chơi | An toàn bản thân | Hộp bí mật | Biết không chạm vào diêm, bật lửa và báo người lớn khi nhìn thấy | B |
+| 227 | ⏳ | Cửa Thang Máy Không Phải Chỗ Chơi | An toàn bản thân | Luyện tập tình huống | Biết đi thang máy an toàn: nắm tay người lớn, không chặn cửa, không nghịch nút | B |
+| 228 | ⏳ | Gấu Bông Đi Lạc Tôm Buồn Lắm | Cảm xúc | Kể chuyện từng bước | Biết buồn khi mất đồ yêu thích là bình thường, nói với người thân và tìm cách giúp mình | B |
+| 229 | ⏳ | Hai Phút Đánh Răng Dài Bao Lâu | Sức khỏe & nếp sống | Thí nghiệm dự đoán | Biết đánh răng đủ khoảng hai phút, đánh hết các mặt răng | B |
+| 230 | ⏳ | Hôm Nay Đến Phiên Tôm Trực Nhật | Việc nhà & trách nhiệm | Đố vui ba vòng | Biết nhận và làm việc trực nhật của mình đến cùng | B |
+| 231 | ⏳ | Mặc Cả Lịch Sự Ở Chợ Quê | Tự chủ & tư duy | Đi chợ nhập vai | Biết hỏi giá và nhờ bớt giá bằng lời lịch sự, nếu người bán không đồng ý thì cảm ơn | C |
+| 232 | ⏳ | Ống Heo Mua Quà Sinh Nhật Mẹ | Tự chủ & tư duy | Hành trình bốn bước | Biết đặt mục tiêu tiết kiệm nhỏ, để dành từng ít tiền để mua quà cho mẹ | C |
+| 233 | ⏳ | Một Phút Dài Hay Ngắn | Tự chủ & tư duy | Thí nghiệm dự đoán | Hiểu một phút dài bao lâu và biết khi chờ thì mình có thể làm việc có ích | C |
+| 234 | ⏳ | Nhận Xét Bài Vẽ Của Bạn Thế Nào | Bạn bè & xã hội | Bản tin phóng viên | Biết khen điểm đẹp và góp ý nhẹ nhàng, không chê bai bài của bạn | C |
+| 235 | ⏳ | Bạn Viết Bằng Tay Trái Thì Sao | Bạn bè & xã hội | Tranh luận Tôm sai Vani sửa | Hiểu bạn viết bằng tay trái hay tay phải đều bình thường, tôn trọng sự khác biệt | C |
+| 236 | ⏳ | Trò Chơi Bắt Mua Thêm Kim Cương | An toàn bản thân | Máy móc trục trặc cần sửa | Biết không tự bấm mua trong trò chơi trên máy, hỏi người lớn trước khi bấm | C |
+| 237 | ⏳ | Lo Bài Kiểm Tra Ngày Mai | Cảm xúc | Thư từ điện thoại | Biết nói ra nỗi lo, hít thở và chuẩn bị từng bước nhỏ để bớt lo | C |
+| 238 | ⏳ | Bão Về, Cả Nhà Ở Trong Nhà | An toàn bản thân | Luyện tập tình huống | Biết khi trời giông bão thì ở trong nhà cùng người lớn, không ra ngoài chơi | C |
+| 239 | ⏳ | Thử Thách Ba Vòng Giờ Giấc Tiền An Toàn | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập ba kỹ năng: dùng thời gian, tiết kiệm tiền, hỏi người lớn khi gặp việc an toàn | C |
