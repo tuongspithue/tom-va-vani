@@ -1,0 +1,576 @@
+// BÉ TẬP ĐẾM, bài 191-210 (viết ngày 07/12/2026): bảng nhân ba, đổi chỗ phép nhân, nhân với không và một, ghép áo quần, gấp ba lần, bảng nhân bốn, hai vế cân bằng, so tuổi, độ nóng, một ngày hai mươi bốn giờ, tung đồng xu, đếm cách bốn, nhân rồi cộng, cộng số tròn chục, trừ hai lần, tiền tiết kiệm, tháp cộng dồn, cộng hai chữ số, so cột cao thấp, ôn tập ba cổng.
+=== dem 191
+title: Ba Cành Lê, Mỗi Cành Ba Quả
+cover: Bảng nhân ba
+goal: Đọc vần bảng nhân ba: ba lần một bằng ba, ba lần hai bằng sáu, ba lần ba bằng chín, ba lần bốn bằng mười hai, ba lần năm bằng mười lăm
+tip: Cùng bé vừa đi bước vừa đọc bảng ba, mỗi bước một câu, rồi đếm cách ba bằng ngón tay.
+desc: Tôm và Vani đọc vần bảng nhân ba khi đếm lê trên từng cành cây.
+age: C
+look: explorer,default|flower,book
+tags: #BảngBa #NhânBa
+field:
+mau: Câu chuyện có vần
+# hook|vuon|🌳 🍐x3|||
+T? Ơ! Cành nào cũng có ba quả lê!
+V! Mình đọc vần cho dễ nhớ nhé!
+# problem|vuon|🌳 🍐x3 🍐x3|||
+V~ Một cành ba quả. Hai cành thì sao?
+T~ Ba quả thêm ba quả là sáu quả!
+# explore|vuon|🌳 🍐x12|3x4|r|
+V. Ba lần một là ba, ba lần hai là sáu.
+T. Ba lần ba là chín, ba lần bốn là mười hai.
+V! Ba lần năm là mười lăm, nghe thật vui!
+# answer|vuon|🌳 🍐x15|3x5||
+T! Năm cành, mỗi cành ba quả lê.
+V. Tất cả là mười lăm quả lê.
+# interact|vuon|🌳 🍐x9|||5
+V? Ba cành, mỗi cành ba quả lê. Tất cả mấy quả?
+# end|vuon|🌳 🍐x9|3x3||
+T! Ba lần ba là chín. Chín quả lê!
+
+=== dem 192
+title: Hai Lần Ba Hay Ba Lần Hai?
+cover: Đổi chỗ phép nhân
+goal: Đổi chỗ hai số trong phép nhân thì kết quả không đổi: hai lần ba bằng ba lần hai bằng sáu
+tip: Cho bé xếp sáu hạt đậu thành hai hàng ba hạt rồi xoay thành ba hàng hai hạt để thấy vẫn đủ sáu hạt.
+desc: Tôm nghĩ hai nhóm ba nhiều hơn ba nhóm hai, Vani cùng bạn xếp bánh ra đếm thử.
+age: C
+look: chef,sport|brush,umbrella
+tags: #NhânĐổiChỗ #SoSánh
+field:
+mau: Tranh luận Tôm sai Vani sửa
+# hook|san_choi|🥣x2 🍩x6|||
+T! Hai bát, mỗi bát ba bánh rán.
+V? Còn ba bát, mỗi bát hai bánh. Bên nào nhiều hơn?
+# problem|san_choi|🥣x2 🍩x6 🥣x3|||
+T- Em chắc hai nhóm ba nhiều hơn!
+V~ Mình xếp ra rồi đếm thử nhé.
+# explore|san_choi|🥣x2 🍩x6|2x3|r|
+V. Hai lần ba là sáu bánh.
+T? Còn ba lần hai thì sao?
+V! Ba lần hai cũng là sáu bánh.
+# answer|san_choi|🥣x3 🍩x6|6||
+T. Vậy hai bên bằng nhau, đều sáu bánh.
+V. Đổi chỗ hai số, kết quả vẫn không đổi.
+# interact|san_choi|🥣x4 🍩x8|||5
+V? Hai lần bốn là tám. Vậy bốn lần hai là mấy?
+# end|san_choi|🥣x4 🍩x8|4x2||
+T! Bốn lần hai cũng là tám. Đổi chỗ vẫn bằng nhau!
+
+=== dem 193
+title: Ba Hộp Quà Trống, Mấy Viên Kẹo?
+cover: Nhân với không và một
+goal: Số nào nhân với không cũng bằng không, số nào nhân với một cũng giữ nguyên
+tip: Cho bé bỏ một viên đậu vào mỗi cốc rồi để cốc khác trống, hỏi mỗi lần có tất cả mấy hạt.
+desc: Tôm và Vani mở các hộp quà bí mật để thấy phép nhân với một và với không.
+age: C
+look: party,pajama|wand,balloon
+tags: #NhânVớiKhông #HộpQuàBíMật
+field:
+mau: Hộp quà bí mật
+# hook|phong_khach|🎁x3 🍬|||
+T? Hộp quà này có mấy viên kẹo?
+V! Mở từng hộp ra xem nào!
+# problem|phong_khach|🎁x3 🍬x3|||
+V~ Ba hộp, mỗi hộp một viên kẹo.
+T~ Ba lần một là ba viên kẹo.
+# explore|phong_khach|📦x3 🍬|3x0|r|
+V~ Ba hộp kia thì trống, không có kẹo.
+T~ Ba hộp, mỗi hộp không viên, là không viên.
+V! Số nào nhân với không cũng bằng không.
+# answer|phong_khach|🎁x5 🍬x5|5x1||
+V. Nhân với một thì giữ nguyên.
+T. Nhân với không thì về không.
+# interact|phong_khach|📦x4 🍬|||5
+V? Bốn hộp, mỗi hộp không viên kẹo. Tất cả mấy viên?
+# end|phong_khach|📦x4 🍬|4x0||
+T! Bốn lần không bằng không. Hộp trống thì không có kẹo!
+
+=== dem 194
+title: Hai Áo Ba Quần, Mặc Được Mấy Bộ?
+cover: Ghép áo và quần
+goal: Ghép mỗi áo với mỗi quần để tìm số bộ: hai áo, ba quần, hai lần ba bằng sáu bộ
+tip: Cho bé thử ghép áo và quần thật trong tủ, đếm xem mặc được bao nhiêu bộ khác nhau.
+desc: Tôm chọn đồ đi dự tiệc và Vani giúp đếm số bộ có thể mặc.
+age: C
+look: party,default|wand,flower
+tags: #GhépBộ #NhânHaiBa
+field:
+mau: Trò chơi nhập vai
+# hook|phong_ngu|👕x2 👖x3|||
+V? Tôm muốn mặc đẹp đi dự tiệc!
+T! Em có hai áo và ba quần.
+# problem|phong_ngu|👕x2 👖x3|||
+V~ Mỗi áo mặc được với cả ba quần.
+T~ Vậy hai áo thì mặc được mấy bộ?
+# explore|phong_ngu|👕 👖x3|2x3|r|
+V. Áo thứ nhất mặc với ba quần, được ba bộ.
+T. Áo thứ hai cũng được ba bộ nữa!
+V! Ba thêm ba là sáu bộ.
+# answer|phong_ngu|👕x2 👖x3 ✨x6|2x3||
+T. Hai lần ba bằng sáu bộ.
+V. Tôm có sáu cách mặc khác nhau!
+# interact|phong_ngu|👕x3 👖x2|||5
+V? Ba áo, hai quần. Mặc được mấy bộ?
+# end|phong_ngu|👕x3 👖x2 ✨x6|3x2||
+T! Ba lần hai bằng sáu. Sáu bộ khác nhau!
+
+=== dem 195
+title: Vani Có Gấp Ba Lần Số Dâu Của Tôm
+cover: Gấp lên ba lần
+goal: Gấp ba lần là lấy ba lần số đó: gấp ba lần hai bằng sáu, gấp ba lần ba bằng chín
+tip: Cho bé xếp hai hạt đậu, rồi xếp thêm hai nhóm nữa để thấy gấp ba lần là ba nhóm bằng nhau.
+desc: Tôm có hai quả dâu, Vani có gấp ba lần, hai bạn cùng tính xem Vani có mấy quả.
+age: C
+look: default,rain|book,magnifier
+tags: #GấpBaLần #NhânBa
+field:
+mau: Đố vui ba vòng
+# hook|lop_hoc|🍓x2 🧺|||
+V? Vani có gấp ba lần dâu của Tôm!
+T! Em có hai quả dâu thôi.
+# problem|lop_hoc|🍓x2 🧺x3|||
+T~ Gấp ba nghĩa là lấy ba lần.
+V~ Hai quả dâu, lấy ba lần thì được mấy quả?
+# explore|lop_hoc|🍓x6 🧺x3|2x3|r|
+V. Hai thêm hai thêm hai là sáu.
+T! Vani có sáu quả dâu!
+# answer|lop_hoc|🍓x6 🧺|2x3||
+T. Gấp ba lần hai là sáu.
+V. Gấp lên là lấy nhiều lần số đó.
+# interact|lop_hoc|🍓x3 🧺x3|||5
+V? Tôm có ba quả dâu. Vani gấp ba lần. Vani có mấy quả?
+# end|lop_hoc|🍓x9 🧺|3x3||
+T! Ba lần ba là chín. Vani có chín quả dâu!
+
+=== dem 196
+title: Bản Tin: Bốn Xe Có Mấy Bánh Xe?
+cover: Bảng nhân bốn
+goal: Phép nhân với bốn: bốn xe, mỗi xe bốn bánh, bốn lần bốn bằng mười sáu bánh xe
+tip: Cho bé đếm bánh xe của đồ chơi, mỗi xe bốn bánh, rồi đếm cách bốn: bốn, tám, mười hai.
+desc: Phóng viên Vani đưa tin bốn chiếc xe đỗ ở sân, Tôm đếm bánh xe bằng cách đếm cách bốn.
+age: C
+look: sport,explorer|balloon,flag
+tags: #BảngBốn #BảnTin
+field:
+mau: Bản tin phóng viên
+# hook|san_choi|📺 🎤 🚗x4|||
+V! Tin nóng! Có bốn chiếc xe đỗ ở sân!
+T? Bốn xe có tất cả mấy bánh xe?
+# problem|san_choi|🚗x4 ⭕x4|||
+V~ Mỗi chiếc xe có bốn bánh.
+T~ Bốn xe thì đếm bốn lần bốn.
+# explore|san_choi|🚗x4 ⭕x16|4x4|r|
+V. Bốn, tám, mười hai, mười sáu.
+T! Đếm cách bốn nhanh hơn đếm từng bánh.
+V! Bốn lần bốn bằng mười sáu!
+# answer|san_choi|🚗 ⭕x16|16||
+T. Bốn xe có mười sáu bánh xe.
+V. Bản tin đã có đáp án rồi!
+# interact|san_choi|🚗x3 ⭕x12|||5
+V? Ba chiếc xe, mỗi xe bốn bánh. Có mấy bánh xe?
+# end|san_choi|🚗x3 ⭕x12|3x4||
+T! Ba lần bốn bằng mười hai. Mười hai bánh xe!
+
+=== dem 197
+title: Cái Cân Lệch, Thêm Mấy Quả Cho Cân?
+cover: Hai bên bằng nhau
+goal: Hai vế bằng nhau thì cân thăng bằng: ba cộng bốn bằng năm cộng hai bằng bảy
+tip: Cho bé dùng cái cân đồ chơi hoặc hai cái đĩa, thêm bớt đồ vật để hai bên bằng nhau.
+desc: Cái cân bị lệch, Tôm và Vani tìm số quả cần thêm để hai bên bằng nhau.
+age: C
+look: doctor,default|magnifier,wand
+tags: #CânBằng #PhépCộng
+field:
+mau: Thí nghiệm dự đoán
+# hook|lop_hoc|⚖️ 🍊x3 🍎x4|||
+T? Ơ, cái cân bị lệch rồi!
+V! Bên trái ba cam cộng bốn táo.
+# problem|lop_hoc|⚖️ 🍊x5|||
+V~ Bên phải đã có năm quả cam.
+T~ Cần thêm mấy quả nữa cho cân bằng?
+# explore|lop_hoc|⚖️ 🍊x5 🍎x2|3+4|r|
+V. Bên trái ba cộng bốn bằng bảy.
+T~ Bên phải có năm, cần thành bảy.
+V! Năm thêm hai bằng bảy!
+# answer|lop_hoc|⚖️ 🍊x5 🍎x2|7||
+T. Ba cộng bốn bằng năm cộng hai.
+V. Hai bên bằng nhau thì cân thăng bằng.
+# interact|lop_hoc|⚖️ 🍎x2 🍊x6 🍌x5|||5
+V? Bên trái hai cộng sáu. Bên phải năm cộng mấy?
+# end|lop_hoc|⚖️ 🍌x5 🍐x3|5+3||
+T! Hai cộng sáu bằng tám. Năm cộng ba cũng bằng tám!
+
+=== dem 198
+title: Anh Của Na Mấy Tuổi? Hơn Na Ba Tuổi
+cover: Hơn bao nhiêu tuổi
+goal: Hơn ba tuổi nghĩa là cộng thêm ba: bảy cộng ba bằng mười tuổi
+tip: Hỏi bé tuổi của bé và tuổi anh chị, rồi cùng tính hơn nhau mấy tuổi bằng cách đếm thêm.
+desc: Thám tử Vani và Tôm dựa vào manh mối để đoán tuổi anh của bạn Na.
+age: C
+look: explorer,default|magnifier,balloon
+tags: #HơnKémTuổi #PhépCộng
+field:
+mau: Thám tử tìm manh mối
+# hook|phong_khach|🔍 🎂 🎈x7|||
+T? Bạn Na bảy tuổi. Anh Na mấy tuổi?
+V! Manh mối: anh hơn Na ba tuổi.
+# problem|phong_khach|🎈x7 🎂x3|||
+T~ Hơn ba tuổi nghĩa là sao nhỉ?
+V~ Là bảy tuổi, rồi thêm ba nữa.
+# explore|phong_khach|🎈x7 🎂x3|7+3|r|
+V. Từ bảy đếm thêm ba: tám, chín, mười.
+T! Bảy cộng ba bằng mười!
+# answer|phong_khach|🎂x10 🔍|10||
+V. Anh Na mười tuổi.
+T. Vì anh hơn Na ba tuổi, nên mình cộng.
+# interact|phong_khach|🎈x7 🎂x2|||5
+V? Mai bảy tuổi. Chị hơn Mai hai tuổi. Chị mấy tuổi?
+# end|phong_khach|🎈x7 🎂x2|7+2||
+T! Bảy cộng hai bằng chín. Chị Mai chín tuổi!
+
+=== dem 199
+title: Sáng Hai Mươi Độ, Trưa Nóng Thêm Mười Độ
+cover: Nhiệt kế chỉ mấy độ
+goal: Đọc và tính độ nóng: hai mươi độ nóng thêm mười độ là ba mươi độ, ba mươi độ mát đi mười độ còn hai mươi độ
+tip: Cho bé xem nhiệt kế hoặc dự báo thời tiết mỗi sáng, hỏi số nào lớn hơn thì trời nóng hơn.
+desc: Tôm thấy trưa nay nóng hơn sáng, Vani dùng nhiệt kế để cộng trừ số độ.
+age: C
+look: rain,sport|umbrella,flag
+tags: #NhiệtKế #CộngTrừChục
+field:
+mau: Hai bé tranh luận rồi cùng thử
+# hook|vuon|🌡️ ☀️|||
+T? Sáng nay mát. Trưa nay sao nóng quá?
+V! Mình xem nhiệt kế đi!
+# problem|vuon|🌡️ ☀️|||
+V~ Sáng nhiệt kế chỉ hai mươi độ.
+T~ Trưa nóng thêm mười độ thì là bao nhiêu?
+# explore|vuon|🌡️ ☀️|20+10|r|
+V. Hai chục thêm một chục là ba chục.
+T! Hai mươi cộng mười bằng ba mươi độ.
+V. Số độ càng lớn thì trời càng nóng.
+# answer|vuon|☀️ 🌡️ 💧 🧢|30||
+T. Trưa nay ba mươi độ, nóng thật!
+V. Mình nhớ uống nước và đội mũ nhé.
+# interact|vuon|🌡️ 🌥️|||5
+V? Trưa ba mươi độ, chiều mát đi mười độ. Chiều mấy độ?
+# end|vuon|🌡️ 🌥️|30-10||
+T! Ba mươi trừ mười bằng hai mươi. Chiều hai mươi độ!
+
+=== dem 200
+title: Kim Ngắn Quay Hai Vòng Là Một Ngày
+cover: Một ngày hai mươi bốn giờ
+goal: Một vòng kim ngắn là mười hai giờ, hai vòng là hai mươi bốn giờ, tức một ngày
+tip: Cho bé nhìn kim giờ đồng hồ treo tường, sáng đi một vòng, tối đi thêm một vòng, rồi cộng mười hai với mười hai.
+desc: Tôm thắc mắc vì sao kim ngắn quay hết một vòng mà ngày chưa hết, Vani giải thích hai vòng là một ngày.
+age: C
+look: pajama,default|book,flower
+tags: #MộtNgày #ĐồngHồ
+field:
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|phong_ngu|⏰ 🌞 🌙|||
+T? Hết một vòng rồi, sao ngày chưa hết?
+V! Mỗi ngày kim ngắn quay hai vòng đó!
+# problem|phong_ngu|⏰ 🌞 🌙|||
+V~ Một vòng kim ngắn là mười hai giờ.
+T~ Hai vòng thì bao nhiêu giờ?
+# explore|phong_ngu|⏰x2 🌞 🌙|12+12|r|
+V. Vòng một từ nửa đêm đến trưa.
+T. Vòng hai từ trưa đến nửa đêm.
+V! Mười hai cộng mười hai bằng hai mươi bốn!
+# answer|phong_ngu|⏰x2 🌞 🌙|24||
+T. Một ngày có hai mươi bốn giờ.
+V. Kim ngắn quay hai vòng là một ngày.
+# interact|phong_ngu|⏰ 🌞 🌙|||5
+V? Một vòng kim ngắn là bao nhiêu giờ?
+# end|phong_ngu|⏰ 🌞 🌙|24÷2||
+T! Hai mươi bốn chia hai bằng mười hai. Một vòng mười hai giờ!
+
+=== dem 201
+title: Tung Đồng Xu Bốn Lần, Ra Mặt Nào?
+cover: Sấp hay ngửa
+goal: Đồng xu có hai mặt sấp và ngửa, không đoán chắc được mặt nào; tung bốn lần được hai ngửa và hai sấp, trừ để tìm số lần còn lại
+tip: Cho bé tung một đồng xu vài lần, ghi lại số lần ngửa và sấp rồi cộng lại xem đủ số lần tung.
+desc: Tôm đoán chắc ra mặt ngửa, Vani cùng tung đồng xu bốn lần để đếm số lần sấp và ngửa.
+age: C
+look: sport,party|flag,wand
+tags: #SấpNgửa #CộngTrừ
+field:
+mau: Thí nghiệm dự đoán
+# hook|san_choi|🪙 ❓|||
+T? Em tung đồng xu, ra mặt nào đây?
+V! Đồng xu có hai mặt, sấp và ngửa.
+# problem|san_choi|🪙x4|||
+T~ Em chắc chắn sẽ ra mặt ngửa!
+V~ Mình tung bốn lần rồi đếm nhé.
+# explore|san_choi|🪙x4 ✨|2+2|r|
+V. Lần một ngửa, lần hai sấp.
+T. Lần ba sấp, lần bốn ngửa.
+V! Hai lần ngửa, hai lần sấp.
+# answer|san_choi|🪙x4 🤔|2+2||
+T. Hai lần ngửa cộng hai lần sấp là bốn lần.
+V. Không ai đoán chắc trước được mặt nào đâu.
+# interact|san_choi|🪙x3 ✨|||5
+V? Tung ba lần, được hai lần ngửa. Mấy lần sấp?
+# end|san_choi|🪙x3 ✨|3-2||
+T! Ba trừ hai bằng một. Có một lần sấp!
+
+=== dem 202
+title: Leo Núi Cách Bốn Bước, Cột Mốc Nào Tiếp?
+cover: Đếm cách bốn
+goal: Đếm cách bốn: bốn, tám, mười hai, mười sáu, hai mươi
+tip: Cho bé bước chân và đếm cách bốn: cứ bốn bước đặt một món đồ, rồi đếm các món đồ đó.
+desc: Tôm và Vani leo núi, cứ bốn bước có một cột mốc, hai bạn đếm cách bốn để biết số cột mốc.
+age: C
+look: explorer,sport|flag,umbrella
+tags: #ĐếmCáchBốn #LeoNúi
+field:
+mau: Chuyến đi nhập vai
+# hook|dong_que|🌄 🚩|||
+V! Cột mốc đầu tiên là số bốn!
+T? Cột sau sẽ là số mấy nhỉ?
+# problem|dong_que|🌄 🚩x2|||
+T~ Mỗi cột mốc cách nhau bốn bước.
+V~ Mình đếm cách bốn để leo núi.
+# explore|dong_que|🌄 🚩x5|20|r|
+V. Bốn, tám, mười hai.
+T! Mười sáu, hai mươi!
+V. Mỗi lần thêm bốn bước.
+# answer|dong_que|🌄 🚩x5|20||
+T. Các cột mốc là bốn, tám, mười hai, mười sáu, hai mươi.
+V. Hai mươi là cột mốc cuối cùng.
+# interact|dong_que|🌄 🚩x3|||5
+V? Bốn, tám, mười hai, rồi tới số nào?
+# end|dong_que|🌄 🚩x4|16||
+T! Mười hai thêm bốn bằng mười sáu. Cột tiếp theo là mười sáu!
+
+=== dem 203
+title: Ba Hộp Bánh Thêm Hai Cái Lẻ
+cover: Nhân rồi cộng
+goal: Bài toán hai bước: nhân rồi cộng, ba hộp mỗi hộp bốn cái thêm hai cái lẻ, ba lần bốn bằng mười hai, mười hai thêm hai bằng mười bốn
+tip: Cho bé xếp các nhóm đồ vật bằng nhau, thêm vài món lẻ, rồi tính từng bước: nhân trước, cộng sau.
+desc: Tôm bán bánh, Vani mua ba hộp và hai cái lẻ, hai bạn tính tất cả có mấy cái bánh.
+age: C
+look: chef,party|brush,wand
+tags: #NhânRồiCộng #HaiBước
+field:
+mau: Nhà hàng đi chợ gọi món
+# hook|bep|📦x3 🧁x2|||
+V. Cháu mua ba hộp bánh nhỏ ạ.
+T? Mỗi hộp bốn cái, thêm hai cái lẻ nữa nhé?
+# problem|bep|📦x3 🧁x2|||
+T~ Vậy khách được tất cả mấy cái bánh?
+V~ Mình tính hai bước nhé.
+# explore|bep|📦x3 🧁x12|3x4|r|
+V. Bước một, ba hộp, mỗi hộp bốn cái.
+T. Bốn, tám, mười hai cái.
+V! Bước hai, thêm hai cái lẻ nữa.
+# answer|bep|📦x3 🧁x14|12+2||
+T. Mười hai thêm hai bằng mười bốn.
+V. Khách có tất cả mười bốn cái bánh!
+# interact|bep|📦x2 🧁x11|||5
+V? Hai hộp, mỗi hộp năm cái, thêm một cái lẻ. Mấy cái?
+# end|bep|📦x2 🧁x11|2x5+1||
+T! Hai lần năm là mười, thêm một là mười một!
+
+=== dem 204
+title: Hai Chục Bút Chì Cộng Ba Chục Bút Chì
+cover: Cộng số tròn chục
+goal: Cộng số tròn chục: hai chục cộng ba chục bằng năm chục, tức hai mươi cộng ba mươi bằng năm mươi
+tip: Cho bé gom đồ vật thành bó mười, rồi đếm số bó: hai bó cộng ba bó là năm bó, tức năm chục.
+desc: Cô giáo gọi điện nhờ đếm bút chì, Tôm và Vani cộng các bó chục lại với nhau.
+age: C
+look: default,doctor|book,balloon
+tags: #CộngSốTrònChục #BóChục
+field:
+mau: Thư từ điện thoại
+# hook|lop_hoc|📞 ✏️x4|||
+V? Cô gọi nhờ mình đếm bút chì đó!
+T! Hai chục cây, thêm ba chục cây.
+# problem|lop_hoc|📦x2 📦x3 ✏️|||
+V~ Chục là một bó mười cây.
+T~ Hai bó cộng ba bó là mấy bó?
+# explore|lop_hoc|📦x5 ✏️|20+30|r|
+V. Hai chục cộng ba chục là năm chục.
+T! Năm chục là năm mươi cây.
+# answer|lop_hoc|📞 ✏️ 📦x5|50||
+V. Hai mươi cộng ba mươi bằng năm mươi.
+T. Cô cần năm mươi cây bút chì!
+# interact|lop_hoc|📦x7 ✏️|||5
+V? Ba chục cộng bốn chục là mấy chục?
+# end|lop_hoc|📦x7 ✏️|30+40||
+T! Ba chục cộng bốn chục bằng bảy chục. Là bảy mươi!
+
+=== dem 205
+title: Hộp Bánh Quy Bị Lấy Hai Lần
+cover: Trừ hai lần liên tiếp
+goal: Trừ liên tiếp hai lần: hai mươi trừ ba rồi trừ bốn bằng mười ba
+tip: Cho bé bỏ hai mươi hạt đậu vào hộp, lấy ra ba hạt rồi lấy tiếp bốn hạt, hỏi còn lại bao nhiêu.
+desc: Hộp bánh quy bị lấy hai lần, Tôm và Vani trừ từng lần để biết hộp còn mấy cái.
+age: C
+look: chef,rain|flower,umbrella
+tags: #TrừLiênTiếp #BánhQuy
+field:
+mau: Máy móc trục trặc cần sửa
+# hook|bep|🍪x20|||
+V? Hộp bánh quy có hai mươi cái đó!
+T! Em lấy ba cái, chị lấy bốn cái.
+# problem|bep|🍪x20|||
+V~ Hai lần lấy bánh, ta trừ hai lần.
+T~ Hai mươi trừ ba rồi trừ bốn.
+# explore|bep|🍪x17 🥛|20-3|r|
+V. Hai mươi trừ ba bằng mười bảy.
+T! Mười bảy trừ bốn bằng mười ba.
+# answer|bep|🍪x13 🥛|13||
+T. Hai mươi trừ ba trừ bốn bằng mười ba.
+V. Hộp còn mười ba cái bánh quy!
+# interact|bep|🍪x15 🥛|||5
+V? Mười lăm cái, lấy hai rồi lấy bốn. Còn mấy cái?
+# end|bep|🍪x9 🥛|9||
+T! Mười lăm trừ hai bằng mười ba, trừ bốn còn chín!
+
+=== dem 206
+title: Heo Đất Mỗi Ngày Hai Nghìn
+cover: Tiết kiệm mỗi ngày
+goal: Nhân tiền tiết kiệm: mỗi ngày hai nghìn đồng, năm ngày được năm lần hai bằng mười nghìn đồng
+tip: Cho bé bỏ một ít tiền vào heo đất mỗi ngày và cùng đếm cách hai để biết đã dành được bao nhiêu.
+desc: Tôm muốn mua quà cho mẹ, Vani giúp tính số tiền bỏ heo đất sau năm ngày.
+age: C
+look: default,sport|flower,flag
+tags: #TiếtKiệm #NhânHai
+field:
+mau: Kể chuyện từng bước
+# hook|phong_khach|🐷 🎁|||
+T! Em muốn mua quà cho mẹ!
+V? Em có đủ tiền chưa?
+# problem|phong_khach|🐷 💰|||
+V~ Mỗi ngày em bỏ heo hai nghìn đồng.
+T~ Năm ngày thì được bao nhiêu nghìn?
+# explore|phong_khach|🐷 💰x5|5x2|r|
+V. Một ngày hai nghìn, hai ngày bốn nghìn.
+T. Ba ngày sáu nghìn, bốn ngày tám nghìn.
+V! Năm ngày được mười nghìn đồng!
+# answer|phong_khach|🐷 💰x5|10||
+T. Năm lần hai bằng mười.
+V. Heo đất có mười nghìn đồng rồi!
+# interact|phong_khach|🐷 💰x3|||5
+V? Mỗi ngày bỏ hai nghìn. Ba ngày được mấy nghìn?
+# end|phong_khach|🐷 💰x3|3x2||
+T! Ba lần hai bằng sáu. Sáu nghìn đồng!
+
+=== dem 207
+title: Tháp Lon Bốn Tầng Có Mấy Lon?
+cover: Cộng dồn từng tầng
+goal: Cộng dồn các số liên tiếp: một cộng hai cộng ba cộng bốn bằng mười lon
+tip: Cho bé xếp tháp bằng khối gỗ hay hộp nhỏ, tầng trên một khối, mỗi tầng dưới thêm một khối, rồi đếm tổng.
+desc: Tháp lon có bốn tầng tăng dần, Tôm và Vani cộng dồn từng tầng để đếm tất cả các lon.
+age: C
+look: sport,explorer|magnifier,brush
+tags: #CộngDồn #THápLon
+field:
+mau: Hành trình bốn bước
+# hook|san_choi|🥫 ❓|||
+T? Tháp lon bốn tầng này có mấy lon?
+V! Tầng trên cùng một lon thôi!
+# problem|san_choi|🥫x6|||
+V~ Tầng hai có hai lon, tầng ba có ba lon.
+T~ Tầng dưới cùng có bốn lon.
+# explore|san_choi|🥫x10|10|r|
+V. Một cộng hai bằng ba.
+T. Ba cộng ba bằng sáu.
+V! Sáu cộng bốn bằng mười!
+# answer|san_choi|🥫x10|10||
+T. Tháp có mười lon, thật nhiều!
+V. Cộng dồn từng tầng thì không bị nhầm.
+# interact|san_choi|🥫x6|||5
+V? Tháp ba tầng: một, hai, ba lon. Tất cả mấy lon?
+# end|san_choi|🥫x6|6||
+T! Một cộng hai cộng ba bằng sáu. Có sáu lon!
+
+=== dem 208
+title: Hai Mươi Ba Quả Đào Cộng Mười Sáu Quả
+cover: Cộng chục rồi cộng lẻ
+goal: Cộng hai số có hai chữ số không nhớ: cộng chục trước, cộng lẻ sau, hai mươi ba cộng mười sáu bằng ba mươi chín
+tip: Cho bé tách mỗi số thành chục và lẻ, cộng chục với chục, lẻ với lẻ rồi gộp lại.
+desc: Ông gửi thư báo hái đào hai buổi, Tôm và Vani cộng chục trước, lẻ sau để biết tất cả.
+age: C
+look: explorer,default|flower,book
+tags: #CộngHaiChữSố #ThưCủaÔng
+field:
+mau: Thư từ điện thoại
+# hook|dong_que|✉️ 🍑x2|||
+V! Có thư của ông gửi tới!
+T? Ông hái hai mươi ba quả đào sáng nay.
+# problem|dong_que|🍑x4 🧺|||
+V~ Chiều ông hái thêm mười sáu quả đào.
+T~ Tất cả là bao nhiêu quả đào?
+# explore|dong_que|🍑 🧺|23+16|r|
+V. Cộng chục trước: hai chục cộng một chục là ba chục.
+T. Cộng lẻ sau: ba cộng sáu bằng chín.
+V! Ba chục thêm chín là ba mươi chín!
+# answer|dong_que|🧺x3 🍑x9|39||
+T. Hai mươi ba cộng mười sáu bằng ba mươi chín.
+V. Ông có ba mươi chín quả đào!
+# interact|dong_que|🧺x3 🍑x6|||5
+V? Hai mươi hai cộng mười bốn bằng bao nhiêu?
+# end|dong_que|🧺x3 🍑x6|22+14||
+T! Hai chục cộng một chục là ba chục. Hai cộng bốn là sáu. Ba mươi sáu!
+
+=== dem 209
+title: Cột Nào Cao Nhất, Nhiều Hơn Mấy Quả?
+cover: So cột cao thấp
+goal: So sánh số lượng bằng độ cao của cột: cột cao hơn thì nhiều hơn, năm quả hơn ba quả là hai quả
+tip: Cho bé xếp đồ vật thành các cột cạnh nhau, nhìn cột nào cao nhất, rồi đếm chênh nhau mấy món.
+desc: Lớp xếp quả thành ba cột, Tôm và Vani tìm cột cao nhất và tính cột này nhiều hơn cột kia bao nhiêu quả.
+age: C
+look: default,pajama|magnifier,book
+tags: #SoSánhCột #NhiềuHơn
+field:
+mau: Thám tử tìm manh mối
+# hook|lop_hoc|🍎x5 🍌x3 🍇x4|||
+T? Lớp mình xếp quả thành ba cột.
+V! Cột nào cao nhất nhỉ?
+# problem|lop_hoc|🍎x5 🍌x3 🍇x4|||
+V~ Cột táo có năm quả.
+T~ Cột chuối ba quả, cột nho bốn quả.
+# explore|lop_hoc|🍎x5 🍌x3 🍇x4|5>4|r|
+V. Cột nào dài hơn thì nhiều hơn.
+T. Năm lớn hơn bốn, bốn lớn hơn ba.
+V! Cột táo cao nhất, cột chuối thấp nhất.
+# answer|lop_hoc|🍎x5 🍌x3|5-3||
+T. Táo nhiều nhất, năm quả.
+V. Táo nhiều hơn chuối hai quả.
+# interact|lop_hoc|🍇x4 🍌x3|||5
+V? Cột nho bốn quả, chuối ba quả. Nho nhiều hơn chuối mấy quả?
+# end|lop_hoc|🍇x4 🍌x3|4-3||
+T! Bốn trừ ba bằng một. Nho nhiều hơn một quả!
+
+=== dem 210
+title: Ba Chú Cua Qua Ba Cổng Số
+cover: Ôn tập ba cổng
+goal: Ôn tập nhân, cộng, trừ trong một bài: ba lần ba bằng chín, chín cộng sáu bằng mười lăm, mười lăm trừ năm bằng mười
+tip: Cho bé tự ra đề ba bước nhỏ cho cả nhà: nhân một số, cộng thêm, rồi bớt đi, và cùng kiểm tra đáp án.
+desc: Ba chú cua phải qua ba cổng toán ở bãi biển, Tôm và Vani giúp cua trả lời đúng từng cổng.
+age: C
+look: explorer,party|flag,wand
+tags: #ÔnTập #BaCổng
+field:
+mau: Leo thang thử thách ba vòng
+# hook|bien|🌊 🦀x3|||
+V! Ba chú cua phải qua ba cổng!
+T? Trả lời đúng mới được qua cổng!
+# problem|bien|🌊 🦀x3|||
+V~ Cổng một: ba lần ba. Cổng hai: cộng sáu.
+T~ Cổng ba: trừ năm. Cuối cùng ra số mấy?
+# explore|bien|🌊 🦀x3|3x3|r|
+V. Ba lần ba bằng chín.
+T. Chín cộng sáu bằng mười lăm.
+V! Mười lăm trừ năm bằng mười!
+# answer|bien|🏆 🦀x3|10||
+T. Cổng cuối ra số mười.
+V. Ba chú cua qua hết ba cổng!
+# interact|bien|🌊 🦀x3|||5
+V? Hai lần bốn, cộng hai, trừ ba. Ra số mấy?
+# end|bien|🏆 🦀x3|7||
+T! Tám cộng hai bằng mười, trừ ba còn bảy!
