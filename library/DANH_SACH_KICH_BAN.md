@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 802 bài, đã đăng 34, còn 768.**
+**Tổng: 822 bài, đã đăng 34, còn 788.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 210 bài, đã đăng 12, còn 198
@@ -219,7 +219,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 209 | ⏳ | Cột Nào Cao Nhất, Nhiều Hơn Mấy Quả? |  | Thám tử tìm manh mối | So sánh số lượng bằng độ cao của cột: cột cao hơn thì nhiều hơn, năm quả hơn ba quả là hai quả | C |
 | 210 | ⏳ | Ba Chú Cua Qua Ba Cổng Số |  | Leo thang thử thách ba vòng | Ôn tập nhân, cộng, trừ trong một bài: ba lần ba bằng chín, chín cộng sáu bằng mười lăm, mười lăm trừ năm bằng mười | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 192 bài, đã đăng 4, còn 188
+## BÉ HỌC CHỮ CÁI (`chu`): 212 bài, đã đăng 4, còn 208
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -415,6 +415,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 190 | ⏳ | Rùa Và Thỏ: Ai Nhanh, Ai Chậm? |  | Kể chuyện cổ tích ngắn | Hiểu và đọc hai từ trái nghĩa nhanh và chậm qua chuyện rùa và thỏ | B |
 | 191 | ⏳ | Tôm Viết Nhầm: Uống Sữa Hay Uống Sửa? |  | Hai bé tranh luận rồi cùng thử | Phân biệt sữa (dấu ngã, đồ uống) và sửa (dấu hỏi, làm cho hết hỏng) qua uống sữa, sửa xe | C |
 | 192 | ⏳ | Hành Trình Bốn Trạm Ôn Bài Cũ Nè |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần oi qua tiếng voi, từ trái nghĩa nhanh chậm, từ chỉ màu đỏ, viết hoa Quảng Trị | C |
+| 193 | ⏳ | Thám Tử Tìm Ai Ôm Gói Cốm Xanh |  | Thám tử tìm manh mối | Nhận biết vần ôm và đánh vần các tiếng ôm, tôm, cốm | C |
+| 194 | ⏳ | Bản Tin Nóng: Nồi Cơm Thơm Cả Nhà |  | Bản tin phóng viên | Nhận biết vần ơm và đánh vần các tiếng cơm, thơm, bơm | C |
+| 195 | ⏳ | Vani Hỏi: Đêm Nay Gối Sao Mềm Thế? |  | Vani hỏi tại sao Tôm trả lời | Nhận biết vần êm và đánh vần các tiếng êm, đêm, mềm | C |
+| 196 | ⏳ | Đố Vui Ba Vòng: Tôm, Cơm, Đêm |  | Đố vui ba vòng | Ôn ba vần ôm, ơm, êm qua các tiếng tôm, cơm, đêm | C |
+| 197 | ⏳ | Cửa Tự Động Kêu Rè Rè: Mở Hay Đóng? |  | Máy móc trục trặc cần sửa | Hiểu và đọc hai từ trái nghĩa mở và đóng | B |
+| 198 | ⏳ | Chợ Quê Bán Heo Hay Bán Lợn? |  | Đi chợ | Hiểu heo và lợn là hai từ cùng nghĩa (cách gọi con vật ở các vùng) và đọc hai từ | C |
+| 199 | ⏳ | Chú Sếu Con Kêu Gì Giữa Đồng Lúa? |  | Kể chuyện cổ tích ngắn | Nhận biết vần êu và đánh vần các tiếng kêu, sếu, đều | C |
+| 200 | ⏳ | Xếp Thẻ Chữ: Chị Hoa Đọc Sách Cho Em |  | Thi đấu đố vui | Đọc từng chữ trong câu bảy chữ Chị Hoa đọc sách cho em nghe | C |
+| 201 | ⏳ | Hộp Quà Bí Mật Trên Giường Có Gì? |  | Hộp quà bí mật | Nhận biết vần ôc và đánh vần các tiếng ốc, cốc, gốc | C |
+| 202 | ⏳ | Chú Ếch Ngồi Ở Đâu Khi Trời Mưa? |  | Kể chuyện từng bước | Đọc đoạn bốn câu Trời mưa. Ếch ngồi bên ao. Ếch kêu ộp ộp. Mưa tạnh, ếch về hang. và trả lời ếch ngồi ở đâu | C |
+| 203 | ⏳ | Bác Sĩ Tôm Viết Nhầm Chữ Y Tá |  | Bác sĩ nhập vai | Biết viết chữ y (i dài) trong từ y tá, không viết i tá | C |
+| 204 | ⏳ | Leo Thang Thử Thách: Kêu, Ốc, Tôm |  | Leo thang thử thách | Ôn ba vần êu, ôc, ôm qua các tiếng kêu, ốc, tôm | C |
+| 205 | ⏳ | Tôm Xếp Bát Lên Bếp, Vani Sửa Lại |  | Tôm làm sai Vani sửa | Nhận biết vần êp và đánh vần các tiếng bếp, nếp, xếp | C |
+| 206 | ⏳ | Cột Cờ Đỏ Cao: Một, Cột, Tốt |  | Câu chuyện có vần | Nhận biết vần ôt và đánh vần các tiếng một, cột, tốt qua bốn câu có vần | C |
+| 207 | ⏳ | Xô Nước Đầy Chưa? Tôm Đoán, Vani Thử |  | Thí nghiệm dự đoán | Nhận biết vần ươc và đánh vần các tiếng nước, bước, được | C |
+| 208 | ⏳ | Thư Mời Dự Tiệc Có Xiếc Gửi Cho Bé |  | Thư từ điện thoại | Nhận biết vần iêc và đánh vần các tiếng xiếc, việc, tiệc | C |
+| 209 | ⏳ | Thi Đấu Đố Vui: Nước, Tiệc, Bếp |  | Thi đấu đố vui | Ôn ba vần ươc, iêc, êp qua các tiếng nước, tiệc, bếp | C |
+| 210 | ⏳ | Phóng Viên Vani Hỏi: Em Thích Gì? |  | Phỏng vấn phóng viên | Đặt câu hoàn chỉnh có từ thích để nói ai thích gì | C |
+| 211 | ⏳ | Đêm Rằm Ngắm Trăng: Đọc Thơ Vần Ang |  | Bài hát vần điệu | Đọc thơ bốn câu Trăng tròn trăng sáng. Bé ngắm trăng vàng. Ngoài sân thênh thang. Cả nhà rộn ràng. và nhận ra sáng, vàng, thang, ràng cùng vần ang | C |
+| 212 | ⏳ | Bốn Trạm Cuối Đường, Ai Về Đích? |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần ôm qua tiếng tôm, từ trái nghĩa mở đóng, từ cùng nghĩa heo lợn, chữ y trong y tá | C |
 
 ## BÉ KHÁM PHÁ (`kham`): 181 bài, đã đăng 6, còn 175
 

@@ -1,0 +1,562 @@
+// BÉ HỌC CHỮ CÁI bài 193-212 (07/12/2026): vần ôm, ơm, êm, êu, ôc, êp, ôt, ươc, iêc; từ trái nghĩa mở đóng, từ cùng nghĩa heo lợn; đọc câu bảy chữ, đoạn bốn câu, thơ vần ang; chữ y; đặt câu với từ thích
+
+=== chu 193
+title: Thám Tử Tìm Ai Ôm Gói Cốm Xanh
+cover: Vần ôm
+goal: Nhận biết vần ôm và đánh vần các tiếng ôm, tôm, cốm
+tip: Cho bé ôm gấu bông và đọc: ô mờ ôm. Rồi đọc: tờ ôm tôm, cờ ôm cốm.
+desc: Gói cốm xanh biến mất, hai thám tử đi tìm manh mối và đọc ba tiếng ôm, tôm, cốm cùng vần ôm.
+age: C
+look: explorer,default|magnifier,book
+tags: #VầnÔm #ThámTử
+mau: Thám tử tìm manh mối
+# hook|bien|🌾 ❓ 😮|||
+V? Ơ, gói cốm xanh đâu rồi?
+T! Thám tử Tôm vào cuộc đây!
+# problem|bien|🔍 🌾 🦐|||
+T~ Manh mối là ba tiếng đọc được.
+V~ Đọc đúng thì gói cốm hiện ra!
+# explore|bien|🤗 🦐 🌾|ôm|r|
+T! Ô mờ ôm. Tờ ôm tôm.
+V! Cờ ôm côm, sắc cốm. Cùng vần ôm!
+T. Bé đọc theo: ôm, tôm, cốm!
+# answer|bien|🦀 🤗 🌾|||
+V. Chú cua đang ôm gói cốm kìa!
+T. Cua nhặt được, trả lại cho Vani thôi!
+# interact|bien|🤗 🦐 🌾||r|5
+V? Ôm, tôm, cốm cùng vần gì? Bé nói nhé!
+# end|bien|🌾 🦀 🎉|ôm||
+T! Vần ôm! Thám tử giỏi lắm!
+
+=== chu 194
+title: Bản Tin Nóng: Nồi Cơm Thơm Cả Nhà
+cover: Vần ơm
+goal: Nhận biết vần ơm và đánh vần các tiếng cơm, thơm, bơm
+tip: Hỏi bé: nồi gì thơm thế? Rồi đọc: cờ ơm cơm, thờ ơm thơm, bờ ơm bơm.
+desc: Phóng viên Vani đưa tin mùi cơm thơm bay khắp nhà. Bé đọc ba tiếng cơm, thơm, bơm cùng vần ơm.
+age: C
+look: default,party|balloon,wand
+tags: #VầnƠm #BảnTin
+mau: Bản tin phóng viên
+# hook|phong_khach|📺 🎤 🍚|||
+V! Bản tin nóng đây các bạn ơi!
+T? Tin gì mà nóng thế, phóng viên?
+# problem|phong_khach|🎤 🍚 👃|||
+V~ Mùi gì bay khắp nhà thế nhỉ?
+T~ Phóng viên hãy tìm nguồn mùi nhé!
+# explore|phong_khach|🍚 🌸 🚲|ơm|r|
+T! Cờ ơm cơm. Thờ ơm thơm.
+V! Bờ ơm bơm, như bơm xe. Cùng vần ơm!
+T. Bé đọc theo: cơm, thơm, bơm!
+# answer|phong_khach|🍚 😋 📺|||
+V. Tin mới: nồi cơm của mẹ chín rồi!
+T. Cơm thơm quá, cả nhà vào ăn thôi!
+# interact|phong_khach|🍚 🌸 🚲||r|5
+V? Cơm, thơm, bơm cùng vần gì? Bé nói nhé!
+# end|phong_khach|🍚 📺 🎉|ơm||
+T! Vần ơm! Hết bản tin, chào bé!
+
+=== chu 195
+title: Vani Hỏi: Đêm Nay Gối Sao Mềm Thế?
+cover: Vần êm
+goal: Nhận biết vần êm và đánh vần các tiếng êm, đêm, mềm
+tip: Cho bé sờ chiếc gối mềm và đọc: ê mờ êm, đờ êm đêm, mờ êm mêm huyền mềm.
+desc: Vani hỏi vì sao gối đêm nay êm thế. Bé đọc ba tiếng êm, đêm, mềm cùng vần êm.
+age: C
+look: pajama,pajama|book,balloon
+tags: #VầnÊm #VìSao
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|phong_ngu|🛏️ 🌙 😴|||
+V? Sao gối đêm nay êm thế anh?
+T. Hôm qua gối đâu có êm thế này.
+# problem|phong_ngu|🛏️ 🪨 ❓|||
+V~ Hôm qua gối cứng như hòn đá.
+T~ Em nghĩ xem, anh đã làm gì nào?
+# explore|phong_ngu|🛏️ 🌙 🧸|êm|r|
+T! Ê mờ êm. Đờ êm đêm.
+V! Mờ êm mêm, huyền mềm. Cùng vần êm!
+T. Bé đọc theo: êm, đêm, mềm!
+# answer|phong_ngu|🛏️ ☀️ 😴|||
+T. Anh phơi gối dưới nắng đó.
+V. Gối khô nên mềm. Em ngủ ngon rồi!
+# interact|phong_ngu|🛏️ 🌙 🧸||r|5
+V? Êm, đêm, mềm cùng vần gì? Bé nói nhé!
+# end|phong_ngu|🛏️ 🌙 🎉|êm||
+T! Vần êm! Chúc bé ngủ ngon!
+
+=== chu 196
+title: Đố Vui Ba Vòng: Tôm, Cơm, Đêm
+cover: Ôn ôm, ơm, êm
+goal: Ôn ba vần ôm, ơm, êm qua các tiếng tôm, cơm, đêm
+tip: Hỏi bé từng tiếng: tôm vần gì, cơm vần gì, đêm vần gì.
+desc: Cô giáo Vani ra ba câu đố về tôm, cơm, đêm. Bé đoán đúng vần để nhận sao.
+age: C
+look: default,sport|book,wand
+tags: #ÔnTập #ĐốVui
+mau: Đố vui ba vòng
+# hook|lop_hoc|✏️ 📚 ❓|||
+V! Cô giáo Vani ra ba câu đố đây!
+T? Học trò Tôm sẵn sàng rồi!
+# problem|lop_hoc|⭐ ❓ ✏️|||
+V~ Mỗi vòng là một tiếng. Nói đúng vần nhé!
+T~ Đoán đúng thì thêm một ngôi sao!
+# explore|lop_hoc|🦐 🍚 🌙||r|
+V! Vòng một: tôm. Vòng hai: cơm. Vòng ba: đêm.
+T! Tôm vần ôm. Cơm vần ơm. Đêm vần êm.
+V. Bé đọc theo: tôm, cơm, đêm!
+# answer|lop_hoc|⭐ 🦐 😊|||
+V. Anh Tôm trả lời đúng cả ba vòng!
+T. Nhờ có bé đọc cùng anh đó!
+# interact|lop_hoc|🍚 🌙 ❓||r|5
+V? Tiếng nào vần êm: đêm hay cơm? Bé chọn nhé!
+# end|lop_hoc|🌙 ⭐ 🎉|êm||
+T! Đêm vần êm! Bé giỏi lắm!
+
+=== chu 197
+title: Cửa Tự Động Kêu Rè Rè: Mở Hay Đóng?
+cover: Mở và đóng
+goal: Hiểu và đọc hai từ trái nghĩa mở và đóng
+tip: Cho bé mở rồi đóng một cánh cửa tủ, vừa làm vừa nói: mở, đóng.
+desc: Cánh cửa tự động bị hỏng, cứ mở rồi lại đóng nhầm. Bé đọc hai từ trái nghĩa mở và đóng.
+age: B
+look: explorer,doctor|magnifier,flag
+tags: #MởĐóng #TráiNghĩa
+mau: Máy móc trục trặc cần sửa
+# hook|phong_khach|🚪 🔧 ❓|||
+T! Cánh cửa cứ mở ra rồi đóng vào!
+V? Cửa bị hỏng rồi sao anh?
+# problem|phong_khach|🚪 🔘 😵|||
+V~ Em bấm nút mở, cửa lại đóng.
+T~ Anh bấm nút đóng, cửa lại mở.
+# explore|phong_khach|🚪 🔓 🔒|mở|r|
+T! Cửa hé ra là mở.
+V! Cửa khép lại là đóng.
+T. Bé đọc theo: mở, đóng!
+# answer|phong_khach|🔌 🔧 😊|||
+V. Dây điện bị lỏng nên nút nhầm.
+T. Anh nối lại dây, cửa nghe lời rồi!
+# interact|phong_khach|🚪 🏠 ❓||r|5
+V? Muốn vào nhà, cửa cần mở hay đóng? Bé chọn nhé!
+# end|phong_khach|🚪 🔓 🎉|mở||
+T! Cửa mở thì vào được! Bé giỏi lắm!
+
+=== chu 198
+title: Chợ Quê Bán Heo Hay Bán Lợn?
+cover: Heo và lợn
+goal: Hiểu heo và lợn là hai từ cùng nghĩa (cách gọi con vật ở các vùng) và đọc hai từ
+tip: Chỉ tranh con heo hồng cho bé xem và nói: người ta gọi là heo, có nơi gọi là lợn.
+desc: Bà dặn mua thịt heo nhưng chị bán hàng nói thịt lợn. Bé biết heo và lợn là hai từ cùng nghĩa.
+age: C
+look: default,rain|umbrella,flower
+tags: #HeoLợn #TừCùngNghĩa
+mau: Đi chợ
+# hook|cho_que|🐷 🥩 🛒 ❓|||
+T! Bà dặn mua thịt heo, chị bán thịt lợn!
+V? Hai thứ này khác nhau sao anh?
+# problem|cho_que|🥩 🥩 🐷|||
+V~ Hai miếng thịt trông giống hệt nhau.
+T~ Anh nhớ rồi, miền Bắc hay nói lợn.
+# explore|cho_que|🐷 🗺️ 🥩|heo|r|
+T! Miền Bắc nói lợn. Miền Nam nói heo.
+V! Heo và lợn là hai từ cùng nghĩa.
+T. Bé đọc theo: heo, lợn!
+# answer|cho_que|🐖 🥩 😊|||
+V. Cả hai đều chỉ con vật ủn ỉn.
+T. Mình mua đúng thịt rồi, về nấu cho bà thôi!
+# interact|cho_que|🐷 🐖 ❓||r|5
+V? Heo với lợn, cùng nghĩa hay khác nghĩa? Bé chọn nhé!
+# end|cho_que|🐷 🐖 🎉|heo||
+T! Heo và lợn cùng nghĩa! Bé giỏi lắm!
+
+=== chu 199
+title: Chú Sếu Con Kêu Gì Giữa Đồng Lúa?
+cover: Vần êu
+goal: Nhận biết vần êu và đánh vần các tiếng kêu, sếu, đều
+tip: Hỏi bé: chú sếu kêu to để làm gì? Rồi đọc: cờ êu kêu, sờ êu sêu sắc sếu.
+desc: Chú sếu con lạc đàn kêu giữa đồng lúa. Bé đọc ba tiếng kêu, sếu, đều cùng vần êu.
+age: C
+look: sport,default|flag,flower
+tags: #VầnÊu #CổTích
+mau: Kể chuyện cổ tích ngắn
+# hook|dong_que|🌾 🐦 📣|||
+V? Sếu con kêu gì giữa đồng lúa?
+T. Nghe như tiếng gọi mẹ đó.
+# problem|dong_que|🐦 🌾 😢|||
+V~ Ngày xưa, sếu con lạc mất đàn.
+T~ Cả đàn bay xa, sếu con còn bé quá.
+# explore|dong_que|🐦 📣 ☁️|êu|r|
+T! Cờ êu kêu. Sờ êu sêu, sắc sếu.
+V! Đờ êu đêu, huyền đều. Cùng vần êu!
+T. Bé đọc theo: kêu, sếu, đều!
+# answer|dong_que|🐦 ☁️ 😊|||
+V. Sếu mẹ nghe tiếng kêu liền bay lại.
+T. Cả đàn sếu bay đều trên trời xanh.
+# interact|dong_que|🐦 📣 ☁️||r|5
+V? Kêu, sếu, đều cùng vần gì? Bé nói nhé!
+# end|dong_que|🐦 ☁️ 🎉|êu||
+T! Vần êu! Sếu con về đàn rồi!
+
+=== chu 200
+title: Xếp Thẻ Chữ: Chị Hoa Đọc Sách Cho Em
+cover: Câu bảy chữ
+goal: Đọc từng chữ trong câu bảy chữ Chị Hoa đọc sách cho em nghe
+tip: Viết bảy chữ ra bảy mảnh giấy, cho bé xếp thành câu rồi chỉ từng chữ đọc to.
+desc: Gió thổi bay thẻ chữ khắp vườn. Bé giúp hai anh em xếp lại câu Chị Hoa đọc sách cho em nghe.
+age: C
+look: party,explorer|book,brush
+tags: #ĐọcCâu #XếpThẻChữ
+mau: Thi đấu đố vui
+# hook|vuon|🍃 🔤 ❓|||
+T! Gió thổi bay thẻ chữ khắp vườn!
+V? Câu của chị Hoa lộn xộn hết rồi!
+# problem|vuon|🔤 📖 🌸|||
+V~ Có bảy thẻ chữ, ta xếp lại nhé.
+T~ Đầu câu viết hoa, cuối câu có dấu chấm.
+# explore|vuon|👧 📖 🌸 🧒||r|
+T! Chị. Hoa. Đọc. Sách.
+V! Cho. Em. Nghe.
+T. Bé đọc cả câu: Chị Hoa đọc sách cho em nghe.
+# answer|vuon|👧 📖 🌸 😊|||
+V. Xếp đủ bảy chữ rồi!
+T. Chị Hoa đọc sách, em ngồi nghe ngoan.
+# interact|vuon|👧 📖 🌸 🧒||r|5
+V? Chị Hoa đọc gì cho em nghe? Bé trả lời nhé!
+# end|vuon|👧 📖 🌸 🎉|sách||
+T! Chị Hoa đọc sách cho em nghe!
+
+=== chu 201
+title: Hộp Quà Bí Mật Trên Giường Có Gì?
+cover: Vần ôc
+goal: Nhận biết vần ôc và đánh vần các tiếng ốc, cốc, gốc
+tip: Chỉ con ốc, cái cốc, gốc cây cho bé xem và đọc: cờ ôc côc sắc cốc.
+desc: Hộp quà bí mật chỉ mở khi bé đọc đúng. Bé đọc ba tiếng ốc, cốc, gốc cùng vần ôc.
+age: C
+look: pajama,party|balloon,book
+tags: #VầnÔc #HộpQuà
+mau: Hộp quà bí mật
+# hook|phong_ngu|🎁 ❓ 🛏️|||
+V! Có hộp quà bí mật trên giường!
+T? Bên trong có gì nhỉ?
+# problem|phong_ngu|🎁 🔑 ❓|||
+T~ Hộp có ba món. Đọc đúng mới mở được.
+V~ Mỗi món một tiếng, cùng một vần đó!
+# explore|phong_ngu|🐌 🥛 🌳|ôc|r|
+T! Ô cờ ôc, sắc ốc. Cờ ôc côc, sắc cốc.
+V! Gờ ôc gôc, sắc gốc. Cùng vần ôc!
+T. Bé đọc theo: ốc, cốc, gốc!
+# answer|phong_ngu|🐌 🥛 🌱|||
+V. Mở hộp ra, có con ốc nhỏ xinh.
+T. Có cái cốc, có cả cây con nữa!
+# interact|phong_ngu|🐌 🥛 🌳||r|5
+V? Ốc, cốc, gốc cùng vần gì? Bé nói nhé!
+# end|phong_ngu|🎁 🐌 🎉|ôc||
+T! Vần ôc! Quà này tặng bé giỏi!
+
+=== chu 202
+title: Chú Ếch Ngồi Ở Đâu Khi Trời Mưa?
+cover: Đọc đoạn bốn câu
+goal: Đọc đoạn bốn câu Trời mưa. Ếch ngồi bên ao. Ếch kêu ộp ộp. Mưa tạnh, ếch về hang. và trả lời ếch ngồi ở đâu
+tip: Cho bé đọc từng câu, dừng ở dấu chấm, rồi hỏi: ếch ngồi ở đâu?
+desc: Hai anh em đọc đoạn bốn câu về chú ếch ngày mưa. Bé trả lời ếch ngồi ở đâu.
+age: C
+look: rain,rain|umbrella,umbrella
+tags: #ĐọcĐoạn #NgàyMưa
+mau: Kể chuyện từng bước
+# hook|troi_mua|🌧️ ☔ 🐸|||
+V! Trời mưa to quá anh ơi!
+T? Chú ếch đang làm gì nhỉ?
+# problem|troi_mua|🐸 🌧️ ❓|||
+T~ Cùng đọc đoạn về chú ếch nhé.
+V~ Đọc chậm, gặp dấu chấm thì nghỉ.
+# explore|troi_mua|🌧️ 🐸 💧 🌤️||r|
+T! Trời mưa. Ếch ngồi bên ao.
+V! Ếch kêu ộp ộp. Mưa tạnh, ếch về hang.
+T. Bé đọc theo từng câu nhé!
+# answer|troi_mua|🐸 💧 😊|||
+V. Ếch ngồi bên ao, nghe mưa rơi.
+T. Mưa tạnh, ếch nhảy về hang ngủ.
+# interact|troi_mua|🐸 💧 ❓||r|5
+V? Khi trời mưa, ếch ngồi ở đâu? Bé trả lời nhé!
+# end|troi_mua|🐸 💧 🎉|ao||
+T! Ếch ngồi bên ao! Bé giỏi lắm!
+
+=== chu 203
+title: Bác Sĩ Tôm Viết Nhầm Chữ Y Tá
+cover: Chữ y trong y tá
+goal: Biết viết chữ y (i dài) trong từ y tá, không viết i tá
+tip: Cho bé tìm chữ y trong từ y tá và đọc: i dài, y tá.
+desc: Bác sĩ Tôm viết nhầm bảng phòng khám. Vani sửa lại và bé biết y tá viết bằng chữ y.
+age: C
+look: doctor,default|flower,magnifier
+tags: #ChữY #YTá
+mau: Bác sĩ nhập vai
+# hook|phong_khach|🏥 📋 ❓|||
+V? Anh viết sai tấm bảng rồi!
+T? Ơ, phải viết thế nào hả Vani?
+# problem|phong_khach|📋 🩺 😵|||
+V~ Cô y tá chăm bé khỏi bệnh.
+T~ Anh viết là i tá đó mà.
+# explore|phong_khach|🩺 📋 💬|y|r|
+V! Y tá có chữ y, đọc là i dài.
+T! Ý kiến cũng có chữ y, thêm dấu sắc.
+V. Bé đọc theo: i dài, y tá, ý kiến!
+# answer|phong_khach|📋 🩺 😊|||
+T. Anh sửa lại bảng: y tá.
+V. Đúng rồi, cô y tá sẽ vui lắm!
+# interact|phong_khach|🩺 📋 ❓||r|5
+V? Y tá viết chữ y hay chữ i? Bé chọn nhé!
+# end|phong_khach|🩺 📋 🎉|y||
+T! Y tá viết chữ y, i dài! Bé giỏi lắm!
+
+=== chu 204
+title: Leo Thang Thử Thách: Kêu, Ốc, Tôm
+cover: Ôn êu, ôc, ôm
+goal: Ôn ba vần êu, ôc, ôm qua các tiếng kêu, ốc, tôm
+tip: Hỏi bé từng bậc: kêu vần gì, ốc vần gì, tôm vần gì.
+desc: Hai anh em leo ba bậc thang thử thách trên bãi biển. Bé đọc đúng vần để nhận vỏ sò đẹp.
+age: C
+look: sport,explorer|flag,flower
+tags: #ÔnTập #ThửThách
+mau: Leo thang thử thách
+# hook|bien|🏖️ 🐚 ⭐|||
+V! Bãi biển có ba bậc thử thách!
+T? Leo hết là nhận vỏ sò đẹp!
+# problem|bien|🏖️ 🐚 ❓|||
+T~ Bậc một dễ. Bậc ba khó nhất!
+V~ Cùng trả lời nhé, mình đi nào!
+# explore|bien|📣 🐌 🦐||r|
+V! Bậc một: kêu, vần êu.
+T! Bậc hai: ốc, vần ôc. Bậc ba: tôm, vần ôm.
+V. Bé đọc theo: kêu, ốc, tôm!
+# answer|bien|🐚 ⭐ 😊|||
+V. Leo hết ba bậc rồi!
+T. Vỏ sò đẹp này là phần thưởng!
+# interact|bien|🐌 ❓ 🐚||r|5
+V? Ốc vần ôc hay vần ôm? Bé chọn nhé!
+# end|bien|🐌 🐚 🎉|ôc||
+T! Ốc vần ôc! Bé nhận vỏ sò đẹp!
+
+=== chu 205
+title: Tôm Xếp Bát Lên Bếp, Vani Sửa Lại
+cover: Vần êp
+goal: Nhận biết vần êp và đánh vần các tiếng bếp, nếp, xếp
+tip: Cho bé xếp vài chiếc thìa vào ngăn và đọc: xờ êp xêp sắc xếp.
+desc: Tôm xếp bát đũa sai chỗ, Vani sửa lại. Bé đọc ba tiếng bếp, nếp, xếp cùng vần êp.
+age: C
+look: chef,default|brush,book
+tags: #VầnÊp #SửaSai
+mau: Tôm làm sai Vani sửa
+# hook|bep|🍽️ 🥘 ❓|||
+T! Anh xếp bát lên bếp rồi nè!
+V? Ơ, bát phải xếp vào tủ chứ!
+# problem|bep|🍽️ 🗄️ 🌾|||
+T~ Vậy bếp để làm gì hả em?
+V~ Bếp để nấu xôi nếp. Em chỉ anh cách đọc.
+# explore|bep|🥘 🌾 🍽️|êp|r|
+V! Bờ êp bêp, sắc bếp. Nờ êp nêp, sắc nếp.
+T! Xờ êp xêp, sắc xếp. Cùng vần êp!
+V. Bé đọc theo: bếp, nếp, xếp!
+# answer|bep|🍽️ 🗄️ 😊|||
+T. Anh xếp bát gọn vào tủ rồi.
+V. Còn bếp để nấu xôi nếp thơm!
+# interact|bep|🥘 🌾 🍽️||r|5
+V? Bếp, nếp, xếp cùng vần gì? Bé nói nhé!
+# end|bep|🥘 🍽️ 🎉|êp||
+T! Vần êp! Bé giúp anh sửa sai rồi!
+
+=== chu 206
+title: Cột Cờ Đỏ Cao: Một, Cột, Tốt
+cover: Vần ôt
+goal: Nhận biết vần ôt và đánh vần các tiếng một, cột, tốt qua bốn câu có vần
+tip: Cho bé chỉ một cột cờ hay cột điện và đọc: mờ ôt môt nặng một, cờ ôt côt nặng cột.
+desc: Hai anh em nhìn cột cờ đỏ trong sân và đọc bốn câu có vần. Bé đọc ba tiếng một, cột, tốt cùng vần ôt.
+age: C
+look: default,party|flag,wand
+tags: #VầnÔt #CóVần
+mau: Câu chuyện có vần
+# hook|dong_que|🚩 🌾 ❓|||
+V! Cột cờ đỏ cao quá anh ơi!
+T? Em đếm xem có mấy cột nào?
+# problem|dong_que|🚩 🏡 ❓|||
+V~ Trong sân chỉ có một cột thôi.
+T~ Anh đọc thơ về cột cờ nhé.
+# explore|dong_que|🚩 💨 🏡|ôt|r|
+T! Một cột cờ đỏ. Gió thổi bay tốt.
+V! Mờ ôt môt, nặng một. Cờ ôt côt, nặng cột.
+T! Tờ ôt tôt, sắc tốt. Cùng vần ôt!
+V. Bé đọc theo: một, cột, tốt!
+# answer|dong_que|🚩 😊 🏡|||
+V. Cờ bay phấp phới thật là tốt.
+T. Cả làng nhìn cờ, ai cũng vui.
+# interact|dong_que|🚩 ❓ 🌾||r|5
+V? Một, cột, tốt cùng vần gì? Bé nói nhé!
+# end|dong_que|🚩 🏡 🎉|ôt||
+T! Vần ôt! Bé đọc thơ hay quá!
+
+=== chu 207
+title: Xô Nước Đầy Chưa? Tôm Đoán, Vani Thử
+cover: Vần ươc
+goal: Nhận biết vần ươc và đánh vần các tiếng nước, bước, được
+tip: Cho bé múc nước đổ vào xô và đọc: nờ ươc nươc sắc nước, bờ ươc bươc sắc bước.
+desc: Tôm đoán xô nước sắp đầy, Vani đi thử. Bé đọc ba tiếng nước, bước, được cùng vần ươc.
+age: C
+look: rain,sport|balloon,umbrella
+tags: #VầnƯơc #ThíNghiệm
+mau: Thí nghiệm dự đoán
+# hook|san_choi|🪣 💧 ❓|||
+T! Anh đoán xô nước sắp đầy rồi!
+V? Em đoán còn thiếu nhiều lắm!
+# problem|san_choi|🪣 💧 👣|||
+V~ Mình đi lấy thêm nước, rồi xem nhé.
+T~ Mỗi bước đi là một ca nước đầy.
+# explore|san_choi|💧 👣 ✅|ươc|r|
+T! Nờ ươc nươc, sắc nước. Bờ ươc bươc, sắc bước.
+V! Đờ ươc đươc, nặng được. Cùng vần ươc!
+T. Bé đọc theo: nước, bước, được!
+# answer|san_choi|🪣 💧 😊|||
+V. Đổ thêm vài ca, xô đầy rồi.
+T. Em đoán được rồi. Em giỏi quá!
+# interact|san_choi|💧 👣 ✅||r|5
+V? Nước, bước, được cùng vần gì? Bé nói nhé!
+# end|san_choi|🪣 💧 🎉|ươc||
+T! Vần ươc! Bé giỏi lắm!
+
+=== chu 208
+title: Thư Mời Dự Tiệc Có Xiếc Gửi Cho Bé
+cover: Vần iêc
+goal: Nhận biết vần iêc và đánh vần các tiếng xiếc, việc, tiệc
+tip: Cho bé làm một tấm thiệp mời tiệc và đọc: tờ iêc tiêc nặng tiệc.
+desc: Có thư mời dự tiệc sinh nhật gửi cho hai anh em. Bé đọc ba tiếng xiếc, việc, tiệc cùng vần iêc.
+age: C
+look: default,explorer|book,balloon
+tags: #VầnIêc #ThưTừ
+mau: Thư từ điện thoại
+# hook|lop_hoc|✉️ 🎂 ❓|||
+V! Có thư gửi cho hai anh em này!
+T? Ai gửi thư mời thế nhỉ?
+# problem|lop_hoc|✉️ 🔍 ❓|||
+T~ Thư viết ba tiếng bí mật.
+V~ Đọc được mới biết bạn mời đi đâu!
+# explore|lop_hoc|🎪 💼 🎂|iêc|r|
+V! Xờ iêc xiêc, sắc xiếc. Vờ iêc viêc, nặng việc.
+T! Tờ iêc tiêc, nặng tiệc. Cùng vần iêc!
+V. Bé đọc theo: xiếc, việc, tiệc!
+# answer|lop_hoc|🎂 🎪 🎁|||
+V. Thư mời đi tiệc sinh nhật có xiếc.
+T. Mình đi nhé, nhớ mang quà theo!
+# interact|lop_hoc|🎪 💼 🎂||r|5
+V? Xiếc, việc, tiệc cùng vần gì? Bé nói nhé!
+# end|lop_hoc|🎂 ✉️ 🎉|iêc||
+T! Vần iêc! Bé nhận thư mời rồi!
+
+=== chu 209
+title: Thi Đấu Đố Vui: Nước, Tiệc, Bếp
+cover: Ôn ươc, iêc, êp
+goal: Ôn ba vần ươc, iêc, êp qua các tiếng nước, tiệc, bếp
+tip: Hỏi bé từng tiếng: nước vần gì, tiệc vần gì, bếp vần gì.
+desc: Hai anh em thi xem ai nhớ vần giỏi hơn. Bé giúp chọn đúng vần của nước, tiệc, bếp.
+age: C
+look: sport,party|flag,book
+tags: #ÔnTập #ThiĐấu
+mau: Thi đấu đố vui
+# hook|phong_khach|🏆 ❓ ⭐|||
+T! Hai anh em thi đấu đố vui nào!
+V! Ai nhớ vần giỏi hơn sẽ thắng!
+# problem|phong_khach|🏆 ⭐ ❓|||
+V~ Có ba tiếng cho mỗi bên.
+T~ Bé làm trọng tài giúp anh em nhé!
+# explore|phong_khach|💧 🎂 🥘||r|
+T! Nước, vần ươc.
+V! Tiệc, vần iêc. Bếp, vần êp.
+T. Bé đọc theo: nước, tiệc, bếp!
+# answer|phong_khach|🏆 ⭐ 😊|||
+V. Hai anh em hòa nhau rồi!
+T. Cả hai nhớ đúng ba vần!
+# interact|phong_khach|🥘 🎂 ❓||r|5
+V? Bếp vần êp hay vần iêc? Bé làm trọng tài nhé!
+# end|phong_khach|🥘 🏆 🎉|êp||
+T! Bếp vần êp! Trọng tài giỏi lắm!
+
+=== chu 210
+title: Phóng Viên Vani Hỏi: Em Thích Gì?
+cover: Đặt câu với thích
+goal: Đặt câu hoàn chỉnh có từ thích để nói ai thích gì
+tip: Hỏi bé: con thích ăn gì, thích chơi gì? Cho bé nói cả câu: Con thích ăn...
+desc: Phóng viên Vani phỏng vấn anh Tôm thích gì. Bé học nói cả câu có từ thích.
+age: C
+look: default,explorer|brush,magnifier
+tags: #ĐặtCâu #Thích
+mau: Phỏng vấn phóng viên
+# hook|dong_que|🎤 🌾 😊|||
+V! Phóng viên Vani phỏng vấn đây!
+T? Hỏi anh gì cũng được!
+# problem|dong_que|🎤 🥭 🪁|||
+V~ Anh thích ăn gì, thích chơi gì?
+T~ Anh trả lời cả câu, không nói cụt lủn.
+# explore|dong_que|🥭 🪁 🎤 🍬|thích|r|
+T! Anh thích ăn xoài.
+V! Em thích chơi thả diều.
+T. Bé nói theo: con thích ăn kẹo.
+# answer|dong_que|🎤 😊 💬|||
+V. Câu có từ thích nói ai thích gì.
+T. Nói đủ câu nghe rõ và hay!
+# interact|dong_que|🎤 🍬 🪁||r|5
+V? Bé thích ăn gì? Nói cả câu nhé!
+# end|dong_que|🎤 🥭 🎉|thích||
+T! Bé nói cả câu hay quá!
+
+=== chu 211
+title: Đêm Rằm Ngắm Trăng: Đọc Thơ Vần Ang
+cover: Thơ vần ang
+goal: Đọc thơ bốn câu Trăng tròn trăng sáng. Bé ngắm trăng vàng. Ngoài sân thênh thang. Cả nhà rộn ràng. và nhận ra sáng, vàng, thang, ràng cùng vần ang
+tip: Cho bé đọc to từng câu, rồi hỏi: tiếng cuối câu nào nghe giống nhau?
+desc: Đêm rằm trăng sáng, hai anh em ra sân đọc thơ. Bé nhận ra các tiếng cuối câu cùng vần ang.
+age: C
+look: pajama,party|balloon,flower
+tags: #ĐọcThơ #VầnAng
+mau: Bài hát vần điệu
+# hook|san_choi|🌕 ✨ 🏡|||
+V! Trăng rằm lên sáng quá anh ơi!
+T! Mình ra sân đọc thơ đi!
+# problem|san_choi|🌕 👂 ❓|||
+T~ Bài thơ có bốn câu.
+V~ Nghe kỹ tiếng cuối mỗi câu nhé.
+# explore|san_choi|🌕 👧 🏡|ang|r|
+T! Trăng tròn trăng sáng. Bé ngắm trăng vàng.
+V! Ngoài sân thênh thang. Cả nhà rộn ràng.
+T. Bé đọc theo: sáng, vàng, thang, ràng!
+# answer|san_choi|🌕 🏡 😊|||
+V. Sáng, vàng, thang, ràng cùng vần ang.
+T. Đọc thơ nghe vui tai quá!
+# interact|san_choi|🌕 ✨ ❓||r|5
+V? Sáng, vàng cùng vần gì? Bé nói nhé!
+# end|san_choi|🌕 🏡 🎉|ang||
+T! Vần ang! Bé đọc thơ hay quá!
+
+=== chu 212
+title: Bốn Trạm Cuối Đường, Ai Về Đích?
+cover: Ôn tổng hợp
+goal: Ôn tổng hợp bốn bài: vần ôm qua tiếng tôm, từ trái nghĩa mở đóng, từ cùng nghĩa heo lợn, chữ y trong y tá
+tip: Hỏi bé từng trạm: tôm vần gì, mở trái nghĩa với từ nào, heo và lợn thế nào, y tá viết chữ gì.
+desc: Hai anh em đi qua bốn trạm cuối đường để ôn bài cũ. Bé trả lời đúng để về đích nhận sao.
+age: C
+look: explorer,party|flag,wand
+tags: #ÔnTậpTổngHợp #HànhTrình
+mau: Hành trình bốn bước
+# hook|vuon|🗺️ 🏁 ⭐ ❓|||
+T! Đường về đích có bốn trạm nè!
+V! Qua đủ bốn trạm là nhận sao!
+# problem|vuon|🗺️ ⭐|||
+V~ Mỗi trạm có một câu hỏi nhỏ.
+T~ Bé cùng trả lời với anh em nhé!
+# explore|vuon|🦐 🚪 🐷 🩺|ôm|r|
+T! Trạm một: tôm vần ôm. Trạm hai: mở và đóng trái nghĩa nhau.
+V! Trạm ba: heo và lợn cùng nghĩa. Trạm bốn: y tá viết chữ y.
+T. Bé đọc theo: tôm, mở, heo, y!
+# answer|vuon|🗺️ ⭐ 😊|||
+V. Bốn trạm xong rồi!
+T. Bé trả lời đúng cả bốn trạm đó!
+# interact|vuon|🚪 🔓 🔒||r|5
+V? Mở và đóng cùng nghĩa hay trái nghĩa? Bé chọn nhé!
+# end|vuon|🚪 ⭐ 🎉|đóng||
+T! Trái nghĩa! Bé nhận bốn ngôi sao!
