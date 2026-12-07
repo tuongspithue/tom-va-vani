@@ -1,5 +1,5 @@
 {
- "n": 51,
+ "n": 52,
  "episodes": [
   {
    "code": "TV001",
@@ -716,12 +716,27 @@
    "topic": "BÉ HỌC KỸ NĂNG — Ai Dọn Bàn Ăn Sau Bữa Cơm?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-07"
+  },
+  {
+   "code": "TV052",
+   "series": "dem",
+   "opening": "Nhà bà xa quá, em mệt rồi!",
+   "bg": "dong_que",
+   "emoji": [
+    "🏠",
+    "👣",
+    "💖"
+   ],
+   "title": "Đếm Bước Chân Đến Nhà Bà",
+   "topic": "BÉ TẬP ĐẾM — Đếm Bước Chân Đến Nhà Bà",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-07"
   }
  ],
  "series": {
   "kham": 7,
   "ky": 13,
-  "dem": 13,
+  "dem": 14,
   "chu": 4
  }
 }
