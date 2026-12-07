@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 902 bài, đã đăng 37, còn 865.**
+**Tổng: 922 bài, đã đăng 37, còn 885.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 230 bài, đã đăng 13, còn 217
@@ -682,7 +682,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 220 | ⏳ | Râu Mèo Dùng Để Làm Gì? | Động vật | Tôm làm sai Vani sửa | Biết râu mèo giúp mèo cảm nhận khe hở, đồ vật xung quanh nên mèo không bị kẹt khi chui qua chỗ hẹp | B |
 | 221 | ⏳ | Thi Đố Vui: Đom Đóm, Gióng, Đàn T'rưng | Văn hóa & quê hương | Đố vui ba vòng | Ôn lại ba điều đã khám phá: đom đóm tự phát sáng, truyện Thánh Gióng, ống tre ngắn kêu cao và ống dài kêu trầm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 239 bài, đã đăng 13, còn 226
+## BÉ HỌC KỸ NĂNG (`ky`): 259 bài, đã đăng 13, còn 246
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -925,3 +925,23 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 237 | ⏳ | Lo Bài Kiểm Tra Ngày Mai | Cảm xúc | Thư từ điện thoại | Biết nói ra nỗi lo, hít thở và chuẩn bị từng bước nhỏ để bớt lo | C |
 | 238 | ⏳ | Bão Về, Cả Nhà Ở Trong Nhà | An toàn bản thân | Luyện tập tình huống | Biết khi trời giông bão thì ở trong nhà cùng người lớn, không ra ngoài chơi | C |
 | 239 | ⏳ | Thử Thách Ba Vòng Giờ Giấc Tiền An Toàn | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập ba kỹ năng: dùng thời gian, tiết kiệm tiền, hỏi người lớn khi gặp việc an toàn | C |
+| 240 | ⏳ | Trưa Rồi Mà Tôm Không Chịu Ngủ | Sức khỏe & nếp sống | Tôm làm sai Vani sửa | Biết nằm yên nghỉ trưa để chiều có sức học và chơi | A |
+| 241 | ⏳ | Ăn Xong Tôm Ngứa Khắp Người | Sức khỏe & nếp sống | Bác sĩ nhập vai | Biết nói với người lớn ngay khi thấy ngứa, nổi mẩn hoặc khó chịu sau khi ăn | B |
+| 242 | ⏳ | Đèn Đỏ Dừng, Đèn Xanh Đi | An toàn bản thân | Đố vui ba vòng | Biết đèn đỏ thì dừng, đèn xanh thì đi, và luôn nắm tay người lớn khi qua đường | B |
+| 243 | ⏳ | Cô Lạ Cho Kẹo, Có Nhận Không? | An toàn bản thân | Luyện tập thoát hiểm | Biết không nhận đồ ăn của người lạ, nói không và quay về chỗ người thân | B |
+| 244 | ⏳ | Siêu Thị Rộng, Tôm Chạy Mất Rồi | An toàn bản thân | Kể chuyện từng bước | Biết đi siêu thị cạnh người lớn hoặc xe đẩy, không chạy lung tung, lạc thì đứng yên chờ | B |
+| 245 | ⏳ | Xin Lỗi Bằng Việc Làm Nhé | Bạn bè & xã hội | Thư từ điện thoại | Biết xin lỗi bằng lời và việc làm: nhặt đồ giúp bạn khi lỡ làm rơi | B |
+| 246 | ⏳ | Tôm Run Run Đứng Trước Lớp | Cảm xúc | Hành trình bốn bước | Biết hít thở, đứng thẳng, nhìn bạn và nói chậm khi kể trước lớp | C |
+| 247 | ⏳ | Nhận Tiền Thối Phải Đếm Lại | Tự chủ & tư duy | Nhà hàng gọi món | Biết đưa tiền, chờ và đếm lại tiền thối khi mua đồ cùng người lớn | C |
+| 248 | ⏳ | Mai Có Tiết Gì, Sắp Cặp Sao? | Tự chủ & tư duy | Tôm làm sai Vani sửa | Biết xem thời khóa biểu để chuẩn bị sách vở đúng cho ngày mai | C |
+| 249 | ⏳ | Thử Thách Ba Vòng Nghỉ, Đèn Và Xin Lỗi | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập nghỉ trưa, đèn giao thông và xin lỗi bằng việc làm | C |
+| 250 | ⏳ | Tôm Ghen Tị Với Chiếc Xe Mới Của Bạn | Cảm xúc | Hai bé tranh luận rồi cùng thử | Nhận ra ghen tị khi bạn có đồ mới là cảm xúc bình thường, nói ra và cùng bạn chơi | C |
+| 251 | ⏳ | Rạp Chiếu Phim Phải Nói Nhỏ | Giao tiếp & lễ phép | Chuyến đi nhập vai | Biết nói nhỏ, ngồi yên và tắt tiếng đồ chơi khi ở rạp phim, bệnh viện | B |
+| 252 | ⏳ | Dây Sạc Đang Cắm Không Phải Đồ Chơi | An toàn bản thân | Máy móc trục trặc cần sửa | Biết không nghịch dây sạc, ổ cắm điện và gọi người lớn khi thấy dây hở | B |
+| 253 | ⏳ | Thử Nước Nóng Trước Khi Tắm | An toàn bản thân | Hành trình bốn bước | Biết nước nóng làm bỏng, nhờ người lớn pha nước ấm và thử nhẹ bằng tay trước khi tắm | B |
+| 254 | ⏳ | Giấy Trắng Còn Một Mặt Nữa | Việc nhà & trách nhiệm | Câu chuyện có vần | Biết dùng cả hai mặt giấy để tiết kiệm giấy và bảo vệ cây xanh | B |
+| 255 | ⏳ | Một Miếng Nhỏ Món Lạ Thử Xem | Sức khỏe & nếp sống | Hộp quà bí mật | Biết thử một miếng nhỏ món lạ, nói cảm nhận thật và không chê món người khác nấu | B |
+| 256 | ⏳ | Nhật Ký Bằng Tranh Của Tôm | Tự chủ & tư duy | Thư từ điện thoại | Biết nhớ lại một ngày và kể bằng tranh, gồm việc vui và việc làm tốt | C |
+| 257 | ⏳ | Tôm Làm Hỏng Hình Vẽ, Sửa Sao? | Tự chủ & tư duy | Tôm làm sai Vani sửa | Biết bình tĩnh khi làm sai, dùng cục tẩy hoặc vẽ lại thay vì xé bỏ hay giận dỗi | C |
+| 258 | ⏳ | Bạn Mới Chuyển Đến Chưa Biết Ai | Bạn bè & xã hội | Bản tin phóng viên | Biết chủ động chào, hỏi tên và rủ bạn mới chuyển đến cùng chơi, giúp bạn hòa nhập | C |
+| 259 | ⏳ | Thử Thách Ba Vòng Thở, Tiền Và Sửa Sai | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập hít thở khi run, đếm tiền thối và sửa sai bình tĩnh | C |
