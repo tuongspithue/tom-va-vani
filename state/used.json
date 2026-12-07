@@ -1,5 +1,5 @@
 {
- "n": 50,
+ "n": 51,
  "episodes": [
   {
    "code": "TV001",
@@ -698,11 +698,29 @@
    "topic": "BÉ KHÁM PHÁ — Mặt Trời Đi Ngủ Rồi",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-07"
+  },
+  {
+   "code": "TV051",
+   "series": "ky",
+   "opening": "Ôi! Chén thìa nằm lung tung kìa!",
+   "bg": "bep",
+   "emoji": [
+    "🍽️",
+    "🥄",
+    "🥛",
+    "🚰",
+    "✨",
+    "😊"
+   ],
+   "title": "Ai Dọn Bàn Ăn Sau Bữa Cơm?",
+   "topic": "BÉ HỌC KỸ NĂNG — Ai Dọn Bàn Ăn Sau Bữa Cơm?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-07"
   }
  ],
  "series": {
   "kham": 7,
-  "ky": 12,
+  "ky": 13,
   "dem": 13,
   "chu": 4
  }
