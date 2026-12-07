@@ -1,5 +1,5 @@
 {
- "n": 49,
+ "n": 50,
  "episodes": [
   {
    "code": "TV001",
@@ -681,10 +681,27 @@
    "topic": "BÉ TẬP ĐẾM — Đếm Đến Mười Cùng Cánh Diều",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-06"
+  },
+  {
+   "code": "TV050",
+   "series": "kham",
+   "opening": "Anh ơi! Mặt trời đâu mất rồi?",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🌆",
+    "🌙",
+    "☀️",
+    "⭐",
+    "😴"
+   ],
+   "title": "Mặt Trời Đi Ngủ Rồi",
+   "topic": "BÉ KHÁM PHÁ — Mặt Trời Đi Ngủ Rồi",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-07"
   }
  ],
  "series": {
-  "kham": 6,
+  "kham": 7,
   "ky": 12,
   "dem": 13,
   "chu": 4
