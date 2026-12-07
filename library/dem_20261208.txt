@@ -1,0 +1,581 @@
+// 20 kịch bản dem 211-230 (đêm 08/12/2026): nhân sáu/bảy/tám/chín, chia có dư, ngoặc và thứ tự phép tính, nhân số tròn chục, đo độ dài, lát gạch, tia số, số ba chữ số, tiền, thời gian, đếm hình.
+
+=== dem 211
+title: Bốn Chú Bọ Rùa Có Mấy Cái Chân?
+cover: Bọ rùa sáu chân
+goal: Phép nhân với sáu: bọ rùa có sáu chân, bốn chú có bốn lần sáu bằng hai mươi bốn chân
+tip: Cho bé tìm tranh hoặc đồ chơi côn trùng, đếm chân một con rồi đếm cách sáu cho nhiều con.
+desc: Bốn chú bọ rùa bò trên lá, Tôm và Vani đếm cách sáu để biết tất cả có bao nhiêu chân.
+age: C
+look: explorer,default|magnifier,flower
+tags: #BảngNhân #BọRùa
+field:
+mau: Thám tử tìm manh mối
+# hook|vuon|🐞x4 🌿|||
+V? Ơ! Có bốn chú bọ rùa trên lá!
+T! Chú nào cũng bò lung tung!
+# problem|vuon|🐞x4 🔍|||
+T~ Bọ rùa có sáu cái chân. Bốn chú thì có mấy chân?
+V~ Mình cộng sáu bốn lần nhé.
+# explore|vuon|🐞x4|4x6|r|
+V. Sáu, mười hai, mười tám, hai mươi bốn.
+T. Đếm cách sáu, được bốn lần.
+V! Bốn lần sáu bằng hai mươi bốn chân!
+# answer|vuon|🐞x4 🌿|24||
+T. Bốn chú bọ rùa có hai mươi bốn chân.
+V. Mỗi chú sáu chân, không thiếu chân nào!
+# interact|vuon|🐞x2 🌿|||5
+V? Hai chú bọ rùa có mấy chân? Bé cộng sáu hai lần nhé!
+# end|vuon|🐞x2 🌿|2x6||
+T! Sáu cộng sáu bằng mười hai chân!
+
+=== dem 212
+title: Mẹ Đi Công Tác Ba Tuần Là Mấy Ngày?
+cover: Ba tuần mấy ngày?
+goal: Phép nhân với bảy qua lịch: một tuần có bảy ngày, ba tuần là ba lần bảy bằng hai mươi mốt ngày
+tip: Cùng bé chỉ vào tờ lịch, đếm một hàng bảy ô là một tuần, rồi đếm cách bảy.
+desc: Mẹ đi công tác ba tuần, Tôm và Vani đếm cách bảy trên tờ lịch để biết bao nhiêu ngày mẹ mới về.
+age: C
+look: pajama,default|book,balloon
+tags: #LịchTuần #CáchBảy
+field:
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|phong_khach|📅 😢|||
+T- Mẹ đi công tác ba tuần đấy!
+V? Ba tuần là mấy ngày nhỉ?
+# problem|phong_khach|📅 😢|||
+V~ Một tuần có bảy ngày.
+T~ Ba tuần thì bảy, bảy, bảy. Cộng lại sao?
+# explore|phong_khach|📅x3|3x7|r|
+V. Bảy, mười bốn, hai mươi mốt.
+T. Mình đếm cách bảy ba lần.
+V! Ba tuần là hai mươi mốt ngày!
+# answer|phong_khach|📅 ❤️|21||
+T. Hai mươi mốt ngày nữa mẹ về.
+V. Mình gạch lịch mỗi ngày, mẹ sẽ về thôi.
+# interact|phong_khach|📅x2|||5
+V? Hai tuần là mấy ngày? Bé đếm cách bảy nhé!
+# end|phong_khach|📅x2|2x7||
+T! Bảy cộng bảy bằng mười bốn ngày!
+
+=== dem 213
+title: Bản Tin: Hai Chú Nhện Trốn Mưa
+cover: Nhện tám chân
+goal: Phép nhân với tám: nhện có tám chân, hai chú nhện có mười sáu chân, ba chú có hai mươi bốn chân; nhện khác côn trùng sáu chân
+tip: Cho bé xem hình con nhện, đếm tám chân rồi đếm cách tám: tám, mười sáu, hai mươi bốn.
+desc: Phóng viên Vani đưa tin hai chú nhện trốn mưa, Tôm đếm chân nhện bằng cách cộng tám.
+age: C
+look: rain,rain|umbrella,book
+tags: #Nhện #BảngTám
+field:
+mau: Bản tin phóng viên
+# hook|troi_mua|🕷️x2 🌧️ 📺|||
+T! Tin nóng! Hai chú nhện trốn mưa!
+V? Phóng viên Vani hỏi: nhện có mấy chân?
+# problem|troi_mua|🕷️x2 🌧️|||
+T~ Nhện có tám cái chân.
+V~ Hai chú nhện thì có mấy chân?
+# explore|troi_mua|🕷️x2|2x8|r|
+V. Tám cộng tám bằng mười sáu chân.
+T. Bọ rùa chỉ có sáu chân.
+V! Nhện tám chân, bọ rùa sáu chân, khác nhau nhé!
+# answer|troi_mua|🕷️x2 🐞|16||
+T. Hai chú nhện có mười sáu chân.
+V. Bản tin kết thúc, nhện đã hết ướt!
+# interact|troi_mua|🕷️x3|||5
+V? Ba chú nhện thì có mấy chân? Bé đếm cách tám nhé!
+# end|troi_mua|🕷️x3|3x8||
+T! Tám, mười sáu, hai mươi bốn chân!
+
+=== dem 214
+title: Ảo Thuật Bảng Chín, Bí Mật Ở Đâu?
+cover: Bí mật bảng chín
+goal: Bảng nhân chín: kết quả có hàng chục tăng một, hàng đơn vị giảm một: chín, mười tám, hai mươi bảy, ba mươi sáu, bốn mươi lăm
+tip: Cho bé tự viết các kết quả bảng chín thành một cột và tìm điểm lạ của chúng.
+desc: Tôm làm ảo thuật nhẩm bảng chín nhanh như chớp, Vani tìm ra bí mật của các kết quả.
+age: C
+look: party,default|wand,magnifier
+tags: #BảngChín #ẢoThuật
+field:
+mau: Trò chơi nhập vai
+# hook|san_choi|🎩 ✨|||
+V! Tôm là nhà ảo thuật số!
+T! Chín lần hai bằng mười tám!
+# problem|san_choi|🎩 ❓|||
+V? Sao Tôm nhẩm nhanh vậy?
+T~ Bí mật nằm ở bảng chín.
+# explore|san_choi|🎩 ✨|9x3|r|
+V. Chín, mười tám, hai mươi bảy, ba mươi sáu.
+T. Hàng chục tăng một, hàng lẻ giảm một.
+V! Hai mươi bảy, ba mươi sáu, đúng thật!
+# answer|san_choi|🎩 ✨|9x4||
+T. Chín lần bốn bằng ba mươi sáu.
+V. Ba cộng sáu bằng chín, bí mật đây rồi!
+# interact|san_choi|🎩 🪄|||5
+V? Ba mươi sáu, chục tăng một, lẻ giảm một. Chín lần năm bằng mấy?
+# end|san_choi|🎩 ✨|9x5||
+T! Bốn mươi lăm! Chục là bốn, lẻ là năm!
+
+=== dem 215
+title: Đố Vui Ba Gian Hàng Ở Chợ Quê
+cover: Ôn tập ba gian hàng
+goal: Ôn tập nhân sáu, nhân tám và bảng chín qua ba gian hàng đố vui: bốn chú bọ rùa hai mươi bốn chân, hai chú nhện mười sáu chân, chín lần ba hai mươi bảy
+tip: Cho bé tự đố cả nhà một câu về số chân con vật: cần nhớ sáu chân côn trùng, tám chân nhện.
+desc: Ở chợ quê có ba gian hàng đố vui, Tôm và Vani trả lời nhân đúng để nhận quà.
+age: C
+look: default,chef|flag,flower
+tags: #ÔnTập #ĐốVuiChợQuê
+field:
+mau: Đố vui ba vòng
+# hook|cho_que|🛒 🎁 🏪|||
+V! Chợ quê có ba gian hàng đố vui!
+T! Trả lời đúng là được quà!
+# problem|cho_que|🐞x4|||
+V~ Gian một: bốn bọ rùa, mỗi con sáu chân.
+T~ Gian hai: hai chú nhện. Gian ba: chín lần ba.
+# explore|cho_que|🐞x4 🕷️x2|4x6|r|
+T. Bốn lần sáu bằng hai mươi bốn chân.
+V. Hai chú nhện bằng tám cộng tám, mười sáu chân.
+T! Chín lần ba bằng hai mươi bảy!
+# answer|cho_que|🎁 🏪|27||
+V. Ba gian hàng, ba câu trả lời đúng!
+T. Chúng mình nhận được ba món quà!
+# interact|cho_que|🕷️x3 🎁|||5
+V? Quà cuối: ba chú nhện, mỗi chú tám chân. Tất cả mấy chân?
+# end|cho_que|🕷️x3 🎁|3x8||
+T! Tám, mười sáu, hai mươi bốn chân. Đúng rồi!
+
+=== dem 216
+title: Mười Bốn Viên Bi Chia Bốn Bạn Còn Dư?
+cover: Chia bi còn dư
+goal: Chia có dư: mười bốn viên bi chia cho bốn bạn, mỗi bạn ba viên, dư hai viên vì bốn lần ba bằng mười hai
+tip: Cho bé chia hạt hoặc kẹo cho vài bạn gấu bông, xem còn thừa mấy viên không chia đều được.
+desc: Tôm có mười bốn viên bi muốn chia cho bốn bạn, Vani giúp tìm xem mỗi bạn được mấy viên và dư mấy viên.
+age: C
+look: pajama,pajama|book,balloon
+tags: #ChiaCóDư #ViênBi
+field:
+mau: Chia phần
+# hook|phong_ngu|🔵x14 🧸|||
+V! Tôm có mười bốn viên bi xanh!
+T? Chia cho bốn bạn sao cho đều?
+# problem|phong_ngu|🔵x12 🔴x2|||
+T~ Mỗi bạn ba viên thì hết mười hai viên.
+V~ Còn mấy viên chưa chia?
+# explore|phong_ngu|🔵x12 🔴x2|4x3|r|
+V. Bốn bạn, mỗi bạn ba viên, là mười hai viên.
+T. Mười bốn trừ mười hai còn hai viên đỏ.
+V! Hai viên không đủ chia cho bốn bạn!
+# answer|phong_ngu|🔵x12 🔴x2|2||
+T. Mỗi bạn ba viên, dư hai viên.
+V. Dư nghĩa là còn thừa, không chia đều nữa.
+# interact|phong_ngu|🔵x12 🔴|||5
+V? Mười ba viên chia bốn bạn. Mỗi bạn ba viên, dư mấy viên?
+# end|phong_ngu|🔵x12 🔴|1||
+T! Mười ba trừ mười hai còn một viên dư!
+
+=== dem 217
+title: Máy Làm Bánh Hiểu Lệnh Có Ngoặc
+cover: Tính trong ngoặc trước
+goal: Biểu thức có ngoặc: tính trong ngoặc trước, ba cộng hai bằng năm rồi nhân hai bằng mười
+tip: Cho bé tự nghĩ lệnh có ngoặc cho cả nhà làm bằng đồ vật thật, nhớ tính trong ngoặc trước.
+desc: Máy làm bánh nhận lệnh có ngoặc nên bị rối, Tôm và Vani chỉ cho máy tính trong ngoặc trước.
+age: C
+look: chef,chef|wand,magnifier
+tags: #Ngoặc #ThứTựPhépTính
+field:
+mau: Máy móc trục trặc cần sửa
+# hook|bep|🍪x3 🍩x2 🤖|||
+T! Máy làm bánh kêu bíp bíp!
+V? Lệnh là ngoặc ba cộng hai, nhân hai. Máy rối rồi!
+# problem|bep|🍪x3 🍩x2|||
+T~ Ngoặc nghĩa là tính trong ngoặc trước.
+V~ Ba cộng hai trước, rồi mới nhân hai.
+# explore|bep|🍪x3 🍩x2|(3+2)|r|
+V. Ba cộng hai bằng năm.
+T. Năm nhân hai bằng mười.
+V! Máy phải làm mười cái bánh!
+# answer|bep|🍪x5 🍩x5|10||
+T. Mười cái bánh thơm lừng!
+V. Nhớ nhé, trong ngoặc tính trước.
+# interact|bep|🍪x2 🍩x3 🤖|||5
+V? Ngoặc hai cộng ba, nhân ba. Máy làm mấy cái bánh?
+# end|bep|🍪x5 🍩x5 🍪x5|(2+3)||
+T! Hai cộng ba bằng năm, năm nhân ba bằng mười lăm!
+
+=== dem 218
+title: Hai Quả Ổi Cộng Ba Túi Cam, Tôm Sai Ở Đâu?
+cover: Nhân trước cộng sau
+goal: Thứ tự phép tính: nhân trước, cộng sau; hai cộng ba nhân bốn bằng hai cộng mười hai bằng mười bốn
+tip: Cho bé xếp đồ vật thật theo bài toán: một nhóm lẻ và vài túi giống nhau, rồi đếm xem tất cả mấy món.
+desc: Tôm cộng trước rồi nhân nên tính sai, Vani chỉ ra nhân trước cộng sau để ra đáp án đúng.
+age: C
+look: default,explorer|book,flag
+tags: #NhânTrướcCộngSau #TômSaiVaniSửa
+field:
+mau: Tôm làm sai, Vani sửa
+# hook|lop_hoc|🍐x2 🍊x3 ❌|||
+V! Tôm tính sai rồi!
+T? Hai cộng ba nhân bốn bằng hai mươi!
+# problem|lop_hoc|🍐x2 🍊x12|||
+V~ Có hai quả ổi, thêm ba túi cam.
+T~ Mỗi túi bốn quả cam. Tất cả mấy quả?
+# explore|lop_hoc|🍐x2 🍊x12|2+3x4|r|
+V. Nhân trước, cộng sau nhé.
+T. Ba túi mỗi túi bốn quả, là mười hai quả cam.
+V! Mười hai cộng hai quả ổi bằng mười bốn!
+# answer|lop_hoc|🍐x2 🍊x12|14||
+T. Mười bốn quả mới đúng.
+V. Nhân trước, cộng sau, đừng quên nhé!
+# interact|lop_hoc|🍐 🍊x6|||5
+V? Một quả ổi, hai túi cam, mỗi túi ba quả. Tất cả mấy quả?
+# end|lop_hoc|🍐 🍊x6|1+2x3||
+T! Hai lần ba bằng sáu, cộng một bằng bảy!
+
+=== dem 219
+title: Ba Giỏ Trứng, Mỗi Giỏ Hai Chục Quả
+cover: Nhân số tròn chục
+goal: Nhân số tròn chục: ba giỏ mỗi giỏ hai chục quả, ba lần hai bằng sáu nên ba lần hai chục bằng sáu chục, tức sáu mươi
+tip: Cho bé dùng que tính bó chục, xếp vài bó rồi đếm chục để biết tổng.
+desc: Bác nông dân có ba giỏ trứng, mỗi giỏ hai chục quả, Tôm và Vani tính số trứng bằng cách nhân chục.
+age: C
+look: explorer,default|flag,flower
+tags: #NhânSốTrònChục #GiỏTrứng
+field:
+mau: Kể chuyện từng bước
+# hook|dong_que|🧺x3 🥚|||
+T! Bác nông dân có ba giỏ trứng!
+V? Mỗi giỏ hai chục quả. Tất cả mấy quả?
+# problem|dong_que|🧺x3 🥚|||
+T~ Hai chục là hai mươi, đếm mệt lắm.
+V~ Mình nhân chục, chỉ cần nhân hai trước.
+# explore|dong_que|🧺x3 🥚|3x2|r|
+V. Ba lần hai bằng sáu.
+T. Vậy ba lần hai chục bằng sáu chục.
+V! Sáu chục là sáu mươi quả trứng!
+# answer|dong_que|🧺x3 🥚|60||
+T. Ba giỏ có sáu mươi quả trứng.
+V. Nhân chục thì thêm chữ chục vào sau.
+# interact|dong_que|🧺x4 🥚|||5
+V? Bốn giỏ, mỗi giỏ hai chục quả. Tất cả mấy chục?
+# end|dong_que|🧺x4 🥚|4x2||
+T! Bốn lần hai bằng tám, tám chục là tám mươi!
+
+=== dem 220
+title: Hành Trình Bốn Bước Qua Biển Số
+cover: Ôn tập bốn bước
+goal: Ôn tập: có ngoặc, nhân trước cộng sau, chia có dư, nhân số tròn chục qua bốn bước đi qua biển
+tip: Cho bé tự ra đề bốn bước nhỏ cho cả nhà, mỗi bước một kiểu tính, cùng kiểm tra đáp án.
+desc: Tôm và Vani chèo thuyền qua bốn bến trên biển, mỗi bến một câu toán phải trả lời đúng.
+age: C
+look: sport,explorer|flag,magnifier
+tags: #ÔnTập #BốnBước
+field:
+mau: Hành trình bốn bước
+# hook|bien|⛵ 🌊 🏝️|||
+V! Thuyền của mình qua bốn bến toán!
+T? Trả lời đúng mới được cập bến!
+# problem|bien|⛵ 🏝️|||
+V~ Bến một: ngoặc hai cộng ba, nhân hai.
+T~ Bến hai: hai cộng ba nhân hai.
+# explore|bien|⛵ 🏝️|(2+3)|r|
+T. Bến một: hai cộng ba bằng năm, nhân hai là mười.
+V. Bến hai: nhân trước, ba nhân hai bằng sáu, cộng hai bằng tám.
+T! Bến ba: ba lần hai chục là sáu mươi!
+# answer|bien|⛵ 🏝️ 🔵x13|60||
+V. Bến bốn: mười ba viên bi chia bốn bạn, dư một.
+T. Cập bến cả bốn nơi rồi!
+# interact|bien|⛵ 🏝️|||5
+V? Mười bốn viên chia ba bạn, mỗi bạn bốn viên. Dư mấy viên?
+# end|bien|🔵x12 🔴x2|2||
+T! Ba lần bốn bằng mười hai, dư hai viên!
+
+=== dem 221
+title: Bút Chì Ngắn Hơn Thước Mấy Xăng-ti-mét?
+cover: Đo bằng xăng-ti-mét
+goal: Đo và so sánh độ dài bằng xăng-ti-mét: bút chì chín xăng-ti-mét, thước mười lăm xăng-ti-mét, thước hơn bút sáu xăng-ti-mét
+tip: Cho bé dùng thước kẻ đo vài đồ vật quen thuộc, nhớ đặt đầu đồ vật đúng vạch không.
+desc: Tôm và Vani tranh luận bút chì hay thước dài hơn rồi đo bằng xăng-ti-mét để biết kém nhau bao nhiêu.
+age: C
+look: default,default|magnifier,book
+tags: #XăngTiMét #ĐoĐộDài
+field:
+mau: Tranh luận Tôm sai Vani sửa
+# hook|lop_hoc|✏️ 📏|||
+T! Bút chì dài hơn thước đấy!
+V? Không đúng! Thước dài hơn bút!
+# problem|lop_hoc|✏️ 📏|||
+T~ Vậy mình đo bằng thước kẻ nhé.
+V~ Đặt đầu bút đúng vạch không rồi đọc số.
+# explore|lop_hoc|✏️ 📏|9<15|r|
+V. Bút chì dài chín xăng-ti-mét.
+T. Thước dài mười lăm xăng-ti-mét.
+V! Chín bé hơn mười lăm, thước dài hơn!
+# answer|lop_hoc|✏️ 📏|15-9||
+T. Mười lăm trừ chín bằng sáu.
+V. Thước dài hơn bút sáu xăng-ti-mét.
+# interact|lop_hoc|✏️ 📏|||5
+V? Cục tẩy dài ba xăng-ti-mét, bút dài chín. Bút dài hơn mấy xăng-ti-mét?
+# end|lop_hoc|✏️ 🧽|9-3||
+T! Chín trừ ba bằng sáu xăng-ti-mét!
+
+=== dem 222
+title: Cuộn Ruy Băng Hai Mét Bằng Mấy Xăng-ti-mét?
+cover: Một mét là một trăm
+goal: Một mét bằng một trăm xăng-ti-mét, hai mét bằng hai trăm xăng-ti-mét
+tip: Cho bé dùng thước dây hoặc cuộn dây dài một mét, đếm cách một trăm: một trăm, hai trăm.
+desc: Vani có cuộn ruy băng hai mét muốn cắt, Tôm hỏi tại sao đổi ra xăng-ti-mét thì nhiều thế.
+age: C
+look: explorer,explorer|flower,magnifier
+tags: #Mét #ĐổiĐơnVị
+field:
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|vuon|🎀 🌸|||
+V! Cuộn ruy băng này dài hai mét!
+T? Hai mét là bao nhiêu xăng-ti-mét?
+# problem|vuon|🎀 📏|||
+V~ Thước kẻ chỉ dài ba mươi xăng-ti-mét thôi.
+T~ Ruy băng dài hơn nhiều, nên dùng mét.
+# explore|vuon|🎀 📏|1m|r|
+V. Một mét bằng một trăm xăng-ti-mét.
+T. Một trăm cộng một trăm là hai trăm.
+V! Hai mét bằng hai trăm xăng-ti-mét!
+# answer|vuon|🎀 📏|200||
+T. Cuộn ruy băng dài hai trăm xăng-ti-mét.
+V. Dài hơn thước kẻ rất nhiều!
+# interact|vuon|🎀 📏|||5
+V? Một mét bằng bao nhiêu xăng-ti-mét?
+# end|vuon|🎀 📏|100||
+T! Một trăm xăng-ti-mét là một mét!
+
+=== dem 223
+title: Bản Tin: Lát Nền Nhà Hết Mấy Viên Gạch?
+cover: Đếm gạch lát nền
+goal: Đếm ô vuông phủ kín một hình chữ nhật: ba hàng, mỗi hàng bốn viên gạch, ba lần bốn bằng mười hai viên
+tip: Cho bé xếp giấy vuông nhỏ phủ kín một tờ giấy, đếm theo hàng rồi nhân.
+desc: Phóng viên Tôm đưa tin nền nhà được lát gạch vuông, Vani đếm theo hàng để biết cần bao nhiêu viên.
+age: C
+look: default,pajama|magnifier,book
+tags: #LátGạch #ĐếmÔVuông
+field:
+mau: Bản tin phóng viên
+# hook|phong_khach|🟦x12 📺|||
+T! Tin mới! Nhà bác Ba lát nền mới!
+V? Nền lát hết bao nhiêu viên gạch?
+# problem|phong_khach|🟦x12|||
+V~ Gạch xếp thành ba hàng.
+T~ Mỗi hàng có bốn viên gạch.
+# explore|phong_khach|🟦x12|3x4|r|
+V. Một hàng bốn viên, hai hàng tám viên.
+T. Ba hàng là mười hai viên.
+V! Ba lần bốn bằng mười hai viên gạch!
+# answer|phong_khach|🟦x12|12||
+T. Nền nhà cần mười hai viên gạch.
+V. Đếm theo hàng nhanh hơn đếm từng viên.
+# interact|phong_khach|🟦x10|||5
+V? Hai hàng, mỗi hàng năm viên gạch. Tất cả mấy viên?
+# end|phong_khach|🟦x10|2x5||
+T! Năm cộng năm bằng mười viên gạch!
+
+=== dem 224
+title: Thỏ Nhảy Trên Tia Số Về Đâu?
+cover: Nhảy trên tia số
+goal: Cộng trừ trên tia số: đứng ở số tám, nhảy lùi ba bước về số năm, nhảy tới bốn bước về số chín
+tip: Cho bé vẽ tia số bằng phấn ngoài sân rồi nhảy tới nhảy lui theo phép tính.
+desc: Chú thỏ đứng trên tia số, Tôm và Vani chỉ chú nhảy tới hoặc lùi để ra đúng số.
+age: C
+look: sport,sport|flag,balloon
+tags: #TiaSố #CộngTrừ
+field:
+mau: Trò chơi nhập vai
+# hook|san_choi|🐇 🔢|||
+V! Chú thỏ đứng ở số tám!
+T? Thỏ muốn nhảy lùi ba bước!
+# problem|san_choi|🐇 🔢|||
+T~ Nhảy lùi nghĩa là trừ đi.
+V~ Từ tám, lùi ba bước, thỏ đến đâu?
+# explore|san_choi|🐇 🔢|8-3|r|
+V. Tám, bảy, sáu, năm.
+T. Thỏ lùi ba bước đến số năm.
+V! Tám trừ ba bằng năm!
+# answer|san_choi|🐇 🥕|5||
+T. Giờ thỏ nhảy tới bốn bước.
+V. Năm, sáu, bảy, tám, chín. Thỏ đến số chín!
+# interact|san_choi|🐇 🔢|||5
+V? Thỏ ở số sáu, nhảy tới ba bước. Thỏ đến số mấy?
+# end|san_choi|🐇 🥕|6+3||
+T! Bảy, tám, chín. Sáu cộng ba bằng chín!
+
+=== dem 225
+title: Thi Đấu Đố Vui Mét, Gạch Và Tia Số
+cover: Ôn tập đo và tia số
+goal: Ôn tập: đo xăng-ti-mét, mét đổi xăng-ti-mét, đếm gạch lát, nhảy trên tia số
+tip: Cho bé đo một đồ vật bằng thước rồi tự đố cả nhà so sánh với đồ vật khác.
+desc: Tôm và Vani thi đấu đố vui bốn câu về đo độ dài, đếm gạch và nhảy trên tia số.
+age: C
+look: rain,rain|umbrella,flag
+tags: #ÔnTập #ThiĐấu
+field:
+mau: Thi đấu đố vui
+# hook|troi_mua|🏆 🌧️ 📏|||
+T! Mưa to quá, mình thi đố vui nhé!
+V! Ai trả lời đúng nhiều hơn thắng!
+# problem|troi_mua|📏 🟦x6|||
+V~ Câu một: hai mét bằng mấy xăng-ti-mét?
+T~ Câu hai: hai hàng, mỗi hàng ba viên gạch.
+# explore|troi_mua|📏 🟦x6|2x3|r|
+T. Hai mét bằng hai trăm xăng-ti-mét.
+V. Hai lần ba bằng sáu viên gạch.
+T! Thỏ ở số mười, lùi bốn bước đến sáu!
+# answer|troi_mua|🏆 🐇|6||
+V. Cả ba câu mình đều đúng!
+T. Hòa nhau rồi, vui quá!
+# interact|troi_mua|🐇 🔢|||5
+V? Câu cuối: thỏ ở số bảy, nhảy tới hai bước. Đến số mấy?
+# end|troi_mua|🏆 🐇|7+2||
+T! Tám, chín. Bảy cộng hai bằng chín!
+
+=== dem 226
+title: Hai Cuốn Sách, Số Trang Na Ná Nhau
+cover: So sánh ba chữ số
+goal: So sánh số có ba chữ số: so hàng trăm trước, bằng nhau thì so hàng chục; ba trăm bốn mươi lăm bé hơn ba trăm năm mươi tư
+tip: Cho bé viết hai số ba chữ số gần nhau lên giấy, so từng hàng từ trái sang phải.
+desc: Sách của Tôm và Vani có số trang gần giống nhau, hai bạn so từng hàng để biết sách nào dày hơn.
+age: C
+look: pajama,pajama|book,book
+tags: #SoSánhSố #BaChữSố
+field:
+mau: Thám tử tìm manh mối
+# hook|phong_ngu|📖 📚|||
+V? Sách nào dày hơn nhỉ?
+T! Sách Tôm ba trăm bốn mươi lăm trang!
+# problem|phong_ngu|📖 📚|354||
+V~ Sách Vani ba trăm năm mươi tư trang.
+T~ Hai số na ná nhau, so sao đây?
+# explore|phong_ngu|📖 📚|345|r|
+V. So hàng trăm trước, cùng là ba trăm.
+T. So hàng chục: bốn chục bé hơn năm chục.
+V! Ba trăm bốn mươi lăm bé hơn ba trăm năm mươi tư!
+# answer|phong_ngu|📚|354||
+T. Sách của Vani dày hơn.
+V. Số trang nhiều hơn thì sách dày hơn.
+# interact|phong_ngu|📖 📚|||5
+V? Sách hai trăm tám mươi trang hay hai trăm chín mươi trang dày hơn?
+# end|phong_ngu|📖 📚|290||
+T! Hai trăm chín mươi trang, vì chín chục lớn hơn tám chục!
+
+=== dem 227
+title: Tờ Một Trăm Nghìn Đổi Mấy Tờ Hai Chục?
+cover: Đổi tiền một trăm nghìn
+goal: Đổi tiền: một tờ một trăm nghìn đồng đổi được năm tờ hai mươi nghìn đồng, đếm cách hai mươi
+tip: Cho bé chơi đổi tiền giả: đổi tờ lớn ra các tờ nhỏ rồi đếm cách để kiểm tra.
+desc: Cô bán rau chỉ có tiền hai mươi nghìn để trả lại, Tôm và Vani đếm cách hai mươi để đổi tờ một trăm nghìn.
+age: C
+look: default,chef|flower,flag
+tags: #ĐổiTiền #MộtTrămNghìn
+field:
+mau: Nhà hàng đi chợ gọi món
+# hook|cho_que|💵 🥬 🛒|||
+V? Cô bán rau muốn đổi tiền!
+T! Cô có tờ một trăm nghìn đồng!
+# problem|cho_que|💵 💰x5|||
+T~ Cô chỉ muốn tờ hai mươi nghìn thôi.
+V~ Một trăm nghìn đổi được mấy tờ?
+# explore|cho_que|💵 💰x5|5x20|r|
+V. Hai mươi, bốn mươi, sáu mươi.
+T. Tám mươi, một trăm.
+V! Đếm cách hai mươi năm lần thì đủ một trăm!
+# answer|cho_que|💰x5 🥬|5||
+T. Đổi được năm tờ hai mươi nghìn.
+V. Cô bán rau cười vui vẻ.
+# interact|cho_que|💵 💰x2|||5
+V? Bốn mươi nghìn đổi được mấy tờ hai mươi nghìn?
+# end|cho_que|💰x2|2||
+T! Hai mươi cộng hai mươi bằng bốn mươi, hai tờ!
+
+=== dem 228
+title: Tiết Học Cộng Giờ Ra Chơi Là Mấy Phút?
+cover: Bốn lăm cộng mười lăm
+goal: Cộng thời gian bằng phút: tiết học bốn mươi lăm phút cộng giờ ra chơi mười lăm phút bằng sáu mươi phút, tức một giờ
+tip: Cho bé xem đồng hồ, tự đo một việc làm trong mười lăm phút rồi cộng thêm để đủ một giờ.
+desc: Tôm và Vani tính tiết học và giờ ra chơi dài tổng cộng bao nhiêu phút, vừa đủ một giờ.
+age: C
+look: default,default|book,flag
+tags: #Phút #MộtGiờ
+field:
+mau: Thách đố ba vòng leo thang
+# hook|lop_hoc|⏰ 🔔 📚|||
+T! Reng reng! Hết tiết học rồi!
+V? Tiết học dài mấy phút nhỉ?
+# problem|lop_hoc|⏰ 📚|||
+V~ Tiết học dài bốn mươi lăm phút.
+T~ Giờ ra chơi mười lăm phút. Tất cả mấy phút?
+# explore|lop_hoc|⏰ 📚|45+15|r|
+V. Bốn mươi lăm cộng năm là năm mươi.
+T. Năm mươi cộng mười là sáu mươi.
+V! Sáu mươi phút bằng một giờ!
+# answer|lop_hoc|⏰ 🔔|60||
+T. Tiết học cộng ra chơi là một giờ.
+V. Chuông lại reng, vào học thôi!
+# interact|lop_hoc|⏰ ⚽|||5
+V? Ra chơi mười lăm phút, tiết học bốn mươi lăm phút. Cộng lại là mấy phút?
+# end|lop_hoc|⏰ ⚽|60||
+T! Sáu mươi phút, đúng một giờ!
+
+=== dem 229
+title: Hình Vuông Chia Bốn Ô Có Mấy Hình Vuông?
+cover: Đếm hình vuông
+goal: Đếm hình ẩn: hình vuông lớn chia bốn ô nhỏ có bốn hình vuông nhỏ và một hình vuông lớn, tất cả năm hình vuông
+tip: Cho bé vẽ hình vuông chia bốn ô và dùng bút màu tô từng hình để không đếm sót.
+desc: Tôm và Vani đếm hình vuông trên viên gạch chia bốn ô và phát hiện thêm một hình vuông ẩn.
+age: C
+look: explorer,default|magnifier,magnifier
+tags: #ĐếmHình #HìnhVuông
+field:
+mau: Thám tử tìm manh mối
+# hook|bep|🟥x4 🔍|||
+T! Viên gạch này chia bốn ô!
+V? Trong đó có mấy hình vuông nhỉ?
+# problem|bep|🟥x4|||
+V~ Tôm đếm bốn ô nhỏ.
+T~ Nhưng nhìn kỹ còn một hình nữa.
+# explore|bep|🟥x4 🔲|4+1|r|
+V. Bốn hình vuông nhỏ.
+T. Cả viên gạch lớn cũng là hình vuông.
+V! Bốn cộng một bằng năm hình vuông!
+# answer|bep|🟥x4 🔲|5||
+T. Tất cả có năm hình vuông.
+V. Thám tử nhớ đếm cả hình lớn nhé!
+# interact|bep|🟥x4 🔲|||5
+V? Bốn ô nhỏ và một hình lớn. Tất cả mấy hình vuông?
+# end|bep|🟥x4 🔲|5||
+T! Bốn cộng một bằng năm hình vuông!
+
+=== dem 230
+title: Ba Hộp Quà Ôn Tập Cuối Đợt
+cover: Ôn tập ba hộp quà
+goal: Ôn tập: so sánh số ba chữ số, đổi tiền hai mươi nghìn, cộng thời gian bằng phút, đếm hình vuông
+tip: Cho bé giấu mỗi câu đố vào một hộp quà nhỏ, bốc câu nào thì trả lời câu đó.
+desc: Tôm và Vani mở ba hộp quà, trong mỗi hộp là một câu đố ôn lại những gì đã học.
+age: C
+look: party,party|wand,balloon
+tags: #ÔnTập #HộpQuàBíMật
+field:
+mau: Hộp quà bí mật
+# hook|dong_que|🎁x3 ✨|||
+V! Có ba hộp quà bí mật!
+T? Trong hộp có gì nhỉ?
+# problem|dong_que|🎁x3|||
+T~ Hộp một: hai trăm bảy mươi hay hai trăm bảy mươi tám lớn hơn?
+V~ Hộp hai: một trăm nghìn đổi mấy tờ hai mươi nghìn?
+# explore|dong_que|🎁x3 💰x5|278|r|
+V. Hộp một: tám lớn hơn không, nên hai trăm bảy mươi tám lớn hơn.
+T. Hộp hai: đếm cách hai mươi năm lần là năm tờ.
+V! Hộp ba: bốn mươi lăm cộng mười lăm bằng sáu mươi phút!
+# answer|dong_que|🎁x3 ✨|60||
+T. Cả ba hộp mình đều trả lời đúng!
+V. Mở quà thôi, quà là kẹo ngọt!
+# interact|dong_que|🟥x4 🔲|||5
+V? Hộp cuối: bốn ô nhỏ và một ô lớn. Có mấy hình vuông?
+# end|dong_que|🟥x4 🔲|4+1||
+T! Bốn cộng một bằng năm hình vuông!
