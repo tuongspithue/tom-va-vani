@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 882 bài, đã đăng 37, còn 845.**
+**Tổng: 902 bài, đã đăng 37, còn 865.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 230 bài, đã đăng 13, còn 217
@@ -456,7 +456,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 211 | ⏳ | Đêm Rằm Ngắm Trăng: Đọc Thơ Vần Ang |  | Bài hát vần điệu | Đọc thơ bốn câu Trăng tròn trăng sáng. Bé ngắm trăng vàng. Ngoài sân thênh thang. Cả nhà rộn ràng. và nhận ra sáng, vàng, thang, ràng cùng vần ang | C |
 | 212 | ⏳ | Bốn Trạm Cuối Đường, Ai Về Đích? |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần ôm qua tiếng tôm, từ trái nghĩa mở đóng, từ cùng nghĩa heo lợn, chữ y trong y tá | C |
 
-## BÉ KHÁM PHÁ (`kham`): 201 bài, đã đăng 7, còn 194
+## BÉ KHÁM PHÁ (`kham`): 221 bài, đã đăng 7, còn 214
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -661,6 +661,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 199 | ⏳ | Hạt Gạo Thơm Ở Hải Lăng | Văn hóa & quê hương | Hành trình bốn bước | Biết huyện Hải Lăng ở Quảng Trị có nhiều cánh đồng lúa, hạt lúa được xay thành gạo nấu cơm | C |
 | 200 | ⏳ | Nhiệt Kế Chỉ Nóng Hay Lạnh? | Trái Đất & thời tiết | Gọi điện thoại | Biết nhiệt kế đo độ nóng lạnh của không khí, số càng cao thì trời càng nóng | B |
 | 201 | ⏳ | Thử Thách Ôn Tập: Vị, Dừa Và Mặt Trời | Thực vật | Leo thang thử thách ba vòng | Ôn lại ba điều đã khám phá: lưỡi nếm bốn vị, cây dừa cho nước và cùi, Mặt Trời mọc ở hướng đông | C |
+| 202 | ⏳ | Ai Thức Dậy Khi Trời Tối? | Động vật | Thám tử tìm manh mối | Biết cú mèo ngủ ban ngày, đêm mới đi săn; mắt to giúp nhìn trong tối | B |
+| 203 | ⏳ | Xoa Hai Tay, Sao Nóng Lên? | Khoa học vui | Thí nghiệm dự đoán | Biết khi hai vật cọ xát vào nhau thì sinh ra nóng, như xoa hai bàn tay | B |
+| 204 | ⏳ | Sao Bầu Trời Lại Màu Xanh? | Trái Đất & thời tiết | Vani hỏi tại sao Tôm trả lời | Biết ánh sáng Mặt Trời có nhiều màu, màu xanh lam tản ra khắp bầu trời nên ban ngày trời xanh | C |
+| 205 | ⏳ | Bác Sĩ Tôm Nghe Chiếc Lồng Xương | Cơ thể | Bác sĩ nhập vai | Biết xương sườn xếp quanh ngực như chiếc lồng, bảo vệ tim và phổi | B |
+| 206 | ⏳ | Hộp Quà Này Có Mấy Mặt Vuông? | Màu sắc & hình | Hộp quà bí mật | Biết khối lập phương là hình hộp có sáu mặt vuông bằng nhau, như con xúc xắc | B |
+| 207 | ⏳ | Cành Rau Nhỏ Mọc Thành Cây Mới | Thực vật | Kể chuyện từng bước | Biết một số cây như rau muống, khoai lang, trầu bà có thể mọc rễ từ cành cắm vào nước hoặc đất ẩm | C |
+| 208 | ⏳ | Cân Đĩa Nghiêng Về Bên Nào? | Thế giới quanh bé | Nhà hàng gọi món | Biết dùng cân đĩa để so sánh nặng nhẹ: bên nặng hơn thì đĩa hạ xuống thấp | B |
+| 209 | ⏳ | Rùa Đá Cõng Gì Ở Văn Miếu? | Văn hóa & quê hương | Chuyến đi nhập vai | Biết ở Văn Miếu Quốc Tử Giám, Hà Nội, có những con rùa đá cõng bia ghi tên người học giỏi, nhắc mọi người chăm học | C |
+| 210 | ⏳ | Bản Tin Đêm: Đom Đóm Phát Sáng | Động vật | Bản tin phóng viên | Biết đom đóm là côn trùng tự tạo ra ánh sáng ở cuối bụng để gọi bạn | C |
+| 211 | ⏳ | Thử Thách Ôn Tập: Cú, Tay Và Trời | Khoa học vui | Leo thang thử thách ba vòng | Ôn lại ba điều đã khám phá: cú mèo thức đêm, xoa tay thì nóng, ban ngày trời xanh vì ánh sáng hắt ra | C |
+| 212 | ⏳ | Cửa Sổ Nào Nhìn Thấy Bên Kia? | Khoa học vui | Hai bé tranh luận rồi cùng thử | Phân biệt vật trong suốt (kính trong) cho ánh sáng đi qua, vật mờ cho đi một phần, vật đục thì chắn hết | B |
+| 213 | ⏳ | Dấu Tay Ai Lưu Trên Ly Sữa? | Cơ thể | Thám tử tìm manh mối | Biết đầu ngón tay có những đường vân nhỏ, mỗi người có vân tay riêng, không ai giống ai | C |
+| 214 | ⏳ | Phi Hành Gia Sao Bay Lơ Lửng? | Trái Đất & thời tiết | Trò chơi nhập vai phi hành gia | Biết trong tàu vũ trụ trên quỹ đạo, phi hành gia và đồ vật bay lơ lửng vì không đứng yên trên sàn như trên mặt đất | C |
+| 215 | ⏳ | Dòng Sông Nào Qua Thành Cổ? | Văn hóa & quê hương | Hành trình bốn bước | Biết sông Thạch Hãn là dòng sông của Quảng Trị, chảy qua Thành Cổ rồi ra biển ở cửa Việt | C |
+| 216 | ⏳ | Đất Nước Mình Hình Chữ Gì? | Văn hóa & quê hương | Tranh luận Tôm sai Vani sửa | Biết bản đồ Việt Nam có hình chữ S, dài và cong, một bên là biển | B |
+| 217 | ⏳ | Ống Tre Thành Đàn T'rưng | Văn hóa & quê hương | Câu chuyện có vần | Biết đàn t'rưng của Tây Nguyên làm từ những ống tre nứa dài ngắn khác nhau, ống ngắn kêu cao, ống dài kêu trầm | B |
+| 218 | ⏳ | Cậu Bé Làng Phù Đổng Lớn Nhanh | Văn hóa & quê hương | Kể chuyện cổ tích ngắn | Biết truyện Thánh Gióng: cậu bé làng Phù Đổng lớn nhanh để giúp dân đuổi giặc, thể hiện lòng yêu nước | C |
+| 219 | ⏳ | Rau Muống Nổi Trên Nước Nhờ Gì? | Thực vật | Ngược đời cố tình sai | Biết thân rau muống rỗng bên trong chứa không khí nên nhẹ, giúp rau nổi trên mặt nước | B |
+| 220 | ⏳ | Râu Mèo Dùng Để Làm Gì? | Động vật | Tôm làm sai Vani sửa | Biết râu mèo giúp mèo cảm nhận khe hở, đồ vật xung quanh nên mèo không bị kẹt khi chui qua chỗ hẹp | B |
+| 221 | ⏳ | Thi Đố Vui: Đom Đóm, Gióng, Đàn T'rưng | Văn hóa & quê hương | Đố vui ba vòng | Ôn lại ba điều đã khám phá: đom đóm tự phát sáng, truyện Thánh Gióng, ống tre ngắn kêu cao và ống dài kêu trầm | C |
 
 ## BÉ HỌC KỸ NĂNG (`ky`): 239 bài, đã đăng 13, còn 226
 

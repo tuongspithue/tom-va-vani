@@ -1,0 +1,580 @@
+// 20 kịch bản BÉ KHÁM PHÁ (kham 202-221): cú mèo, xoa tay nóng, trời xanh, xương sườn, khối lập phương, cây từ cành, cân đĩa, Văn Miếu, đom đóm, ôn tập, trong suốt, vân tay, phi hành gia, sông Thạch Hãn, hình chữ S, đàn t'rưng, Thánh Gióng, rau muống, râu mèo, ôn tập
+=== kham 202
+title: Ai Thức Dậy Khi Trời Tối?
+cover: Cú mèo thức đêm
+goal: Biết cú mèo ngủ ban ngày, đêm mới đi săn; mắt to giúp nhìn trong tối
+tip: Cùng bé xem tranh hoặc video cú mèo, hỏi bé vì sao cú cần mắt to. Kể bé nghe có loài ngủ ngày, thức đêm
+desc: Đêm xuống, Tôm nghe tiếng kêu lạ ngoài vườn. Ai đang thức dậy lúc trời tối?
+age: B
+look: pajama,explorer|magnifier,flower
+tags: #CúMèo #BanĐêm #KhámPháĐộngVật
+field: Động vật
+mau: Thám tử tìm manh mối
+# hook|vuon|🌙 🌳 ❓|||0
+T? Ơ! Ai kêu ngoài vườn lúc tối thế?
+V! Thám tử Vani đi tìm manh mối nhé.
+# problem|vuon|🌳 🔍 🌙|||0
+V. Nhìn kìa, trên cành có hai mắt tròn to.
+T~ Mắt to sáng như đèn pin, là ai nhỉ?
+# explore|vuon|🦉 🌳 🌙|||0
+V! Là bạn cú mèo đấy.
+T. Cú mèo ngủ cả ngày, đêm mới thức dậy.
+# explore|vuon|🦉 👀 🐭|||0
+V. Cú có đôi mắt to để nhìn trong tối.
+T! Nhờ vậy cú tìm được chú chuột nhỏ.
+# interact|vuon|🦉 🌞 🌙|||5
+V? Bé chỉ xem, cú mèo thức dậy ban ngày hay ban đêm?
+# end|vuon|🦉 🌙 👀|||0
+T. Cú mèo thức dậy ban đêm.
+V! Mỗi bạn thú có giờ ngủ riêng.
+
+=== kham 203
+title: Xoa Hai Tay, Sao Nóng Lên?
+cover: Xoa tay thì nóng
+goal: Biết khi hai vật cọ xát vào nhau thì sinh ra nóng, như xoa hai bàn tay
+tip: Cùng bé xoa hai bàn tay thật nhanh rồi áp lên má. Nhắc bé chỉ thử bằng tay, không thử với lửa hay đồ nóng
+desc: Trời lạnh, Tôm xoa tay thấy ấm dần. Nóng từ đâu ra vậy?
+age: B
+look: rain,sport|umbrella,balloon
+tags: #XoaTay #KhoaHọcVui #ThíNghiệm
+field: Khoa học vui
+mau: Thí nghiệm dự đoán
+# hook|phong_khach|🥶 🧤 ❓|||0
+T? Brrr! Tay Tôm lạnh cóng rồi!
+V! Tôm xoa hai tay đi, nhanh lên.
+# problem|phong_khach|🖐️ 🥶 ❓|||0
+T~ Ơ, xoa một lúc tay nóng lên thật!
+V? Không có lò sưởi, nóng từ đâu ra nhỉ?
+# explore|phong_khach|🖐️ 🖐️ 🔥|||0
+V. Hai tay cọ vào nhau thật nhanh.
+T! Cọ càng nhanh, tay càng nóng.
+# explore|phong_ngu|🛷 🪵 ❓|||0
+V. Cọ hai vật vào nhau cũng làm nóng đấy.
+T. Nhưng chỉ thử bằng tay thôi nhé.
+# interact|phong_khach|🖐️ 🏃 🥶|||5
+V? Bé xoa tay nhanh nào. Tay bé nóng lên hay lạnh đi?
+# end|phong_khach|🖐️ 😊 🔥|||0
+T. Xoa nhanh thì tay nóng lên.
+V! Cọ vào nhau sinh ra hơi ấm đó.
+
+=== kham 204
+title: Sao Bầu Trời Lại Màu Xanh?
+cover: Trời xanh vì sao
+goal: Biết ánh sáng Mặt Trời có nhiều màu, màu xanh lam tản ra khắp bầu trời nên ban ngày trời xanh
+tip: Cùng bé nhìn bầu trời ban ngày và lúc hoàng hôn, hỏi bé trời đổi màu thế nào. Không nhìn thẳng vào Mặt Trời
+desc: Vani hỏi tại sao trời màu xanh chứ không phải màu đỏ. Tôm giải thích thế nào?
+age: C
+look: explorer,default|flag,book
+tags: #BầuTrời #ÁnhSáng #KhámPháTráiĐất
+field: Trái Đất & thời tiết
+mau: Vani hỏi tại sao Tôm trả lời
+# hook|dong_que|☁️ 🔵 ❓|||0
+V? Tôm ơi, sao bầu trời màu xanh?
+T! Câu hỏi hay quá, Tôm kể nhé.
+# problem|dong_que|☀️ 🌈 ❓|||0
+T. Ánh sáng Mặt Trời trông như màu trắng.
+V~ Nhưng thật ra trong đó có đủ bảy sắc cầu vồng.
+# explore|dong_que|☀️ 🌈 💨|||0
+T! Ánh sáng đi qua không khí trên cao.
+V. Màu xanh bị hắt ra khắp bầu trời nhiều nhất.
+# explore|dong_que|🌅 🟠 ☁️|||0
+T. Lúc hoàng hôn, ánh sáng đi xa hơn.
+V! Nên trời nhuộm màu cam và đỏ đẹp lắm.
+# interact|dong_que|☀️ 🔵 🟠|||5
+V? Bé chỉ xem, ban ngày bầu trời màu gì?
+# end|dong_que|🔵 ☁️ 🌅|||0
+T. Ban ngày trời màu xanh.
+V! Màu xanh hắt ra khắp nơi đó.
+
+=== kham 205
+title: Bác Sĩ Tôm Nghe Chiếc Lồng Xương
+cover: Xương sườn là lồng
+goal: Biết xương sườn xếp quanh ngực như chiếc lồng, bảo vệ tim và phổi
+tip: Cùng bé đặt tay lên ngực, sờ nhẹ những xương sườn khi bé hít vào, thở ra
+desc: Bác sĩ Tôm khám cho Vani và sờ thấy những thanh cong cong ở ngực. Đó là gì?
+age: B
+look: doctor,default|book,magnifier
+tags: #XươngSườn #CơThể #BácSĩNhỏ
+field: Cơ thể
+mau: Bác sĩ nhập vai
+# hook|phong_khach|🩺 🏥 ❓|||0
+T? Ơ, ngực Vani có những thanh cong cong!
+V! Bác sĩ Tôm khám cho kỹ nhé.
+# problem|phong_khach|🩺 🫁 ❓|||0
+V. Bác sĩ nghe thử xem trong ngực có gì.
+T~ Có tim đập và phổi phồng lên, xẹp xuống.
+# explore|phong_khach|🦴 🫁 ❤️|||0
+V! Những thanh cong cong là xương sườn.
+T. Xương sườn xếp quanh như một chiếc lồng.
+# explore|phong_khach|🦴 ❤️ 🫁|||0
+V. Lồng xương che chắn cho tim và phổi.
+T! Nhờ vậy tim và phổi khó bị đau.
+# interact|phong_khach|🦴 ❤️ 🫁|||5
+V? Bé sờ ngực xem, xương sườn bảo vệ tim hay bảo vệ bàn chân?
+# end|phong_khach|🦴 ❤️ 🫁|||0
+T. Xương sườn bảo vệ tim và phổi.
+V! Cơ thể bé có lồng xương thật khéo.
+
+=== kham 206
+title: Hộp Quà Này Có Mấy Mặt Vuông?
+cover: Khối lập phương
+goal: Biết khối lập phương là hình hộp có sáu mặt vuông bằng nhau, như con xúc xắc
+tip: Cùng bé tìm vật hình khối lập phương trong nhà như hộp, xúc xắc, khối gỗ, rồi đếm mặt của chúng
+desc: Tôm gói hộp quà nhưng thiếu giấy gói. Hộp có bao nhiêu mặt vuông?
+age: B
+look: party,chef|balloon,flower
+tags: #KhốiLậpPhương #HìnhKhối #HộpQuà
+field: Màu sắc & hình
+mau: Hộp quà bí mật
+# hook|phong_khach|🎁 📦 ❓|||0
+T? Ối! Giấy gói thiếu mất một mảnh rồi!
+V! Mình đếm xem hộp quà có mấy mặt nhé.
+# problem|phong_khach|🎁 🟦 ❓|||0
+V. Hộp này vuông vức, đều như nhau.
+T~ Mặt trên, mặt dưới, rồi còn mấy mặt nữa nhỉ?
+# explore|phong_khach|🎁 🟦 🟦||r|0
+V! Trên một mặt, dưới một mặt.
+T. Trước, sau, trái, phải, đủ sáu mặt vuông.
+# explore|phong_ngu|🎲 🎁 📦|||0
+V. Con xúc xắc cũng có sáu mặt vuông bằng nhau.
+T! Hình này gọi là khối lập phương.
+# interact|phong_khach|🎁 🎲 ⚽|||5
+V? Bé chỉ xem, vật nào là khối lập phương, hộp quà hay quả bóng?
+# end|phong_khach|🎁 🎲 🟦|||0
+T. Hộp quà có sáu mặt vuông.
+V! Đó là khối lập phương, đúng rồi.
+
+=== kham 207
+title: Cành Rau Nhỏ Mọc Thành Cây Mới
+cover: Cây mọc từ cành
+goal: Biết một số cây như rau muống, khoai lang, trầu bà có thể mọc rễ từ cành cắm vào nước hoặc đất ẩm
+tip: Cùng bé cắm một cành rau muống hoặc trầu bà vào cốc nước, đặt nơi có ánh sáng, mỗi ngày nhìn rễ nhỏ mọc ra
+desc: Tôm bẻ nhầm một cành rau. Vani chỉ cách cho cành ấy thành cây mới.
+age: C
+look: explorer,chef|flower,book
+tags: #CâyCon #GiâmCành #KhámPháThựcVật
+field: Thực vật
+mau: Kể chuyện từng bước
+# hook|vuon|🌿 ✂️ 😢|||0
+T? Ối! Tôm lỡ bẻ gãy cành rau rồi!
+V! Đừng bỏ đi, cành này còn dùng được.
+# problem|vuon|🌿 🥤 ❓|||0
+T~ Một cành nhỏ thì làm được gì?
+V. Mình thử cắm cành vào cốc nước nhé.
+# explore|bep|🌿 🥤 💧|||0
+V! Bước một, cắm cành vào cốc nước sạch.
+T. Bước hai, đặt cốc chỗ sáng, đừng để nắng gắt.
+# explore|vuon|🌱 🥤 ☀️|||0
+V. Vài ngày sau, rễ trắng nhỏ mọc ra.
+T! Bước ba, đem trồng xuống đất, thành cây mới.
+# interact|vuon|🌿 🥤 💧|||5
+V? Bé đoán xem, cành cắm trong nước sẽ mọc gì ra?
+# end|vuon|🌱 🌿 💧|||0
+T. Cành mọc rễ rồi thành cây mới.
+V! Có cây nhờ cành mà sinh ra đấy.
+
+=== kham 208
+title: Cân Đĩa Nghiêng Về Bên Nào?
+cover: Cân nặng nhẹ
+goal: Biết dùng cân đĩa để so sánh nặng nhẹ: bên nặng hơn thì đĩa hạ xuống thấp
+tip: Cùng bé làm cân đĩa bằng móc áo và hai cốc nhỏ, thử đặt hai món đồ rồi xem bên nào hạ xuống
+desc: Cô bán hàng ở chợ cân hai món. Cân nghiêng về bên nào thì bên đó nặng hơn?
+age: B
+look: chef,sport|flower,balloon
+tags: #CânĐĩa #NặngNhẹ #ĐiChợ
+field: Thế giới quanh bé
+mau: Nhà hàng gọi món
+# hook|cho_que|⚖️ 🍊 🍉|||0
+T? Tôm muốn mua cam hay dưa hấu nhỉ?
+V! Mình nhờ cô cân xem bên nào nặng.
+# problem|cho_que|⚖️ 🍊 🍉|||0
+V. Cô đặt cam một bên, dưa hấu một bên.
+T~ Cân đĩa sẽ nghiêng về phía nào đây?
+# explore|cho_que|⚖️ 🍉 ⬇️|||0
+V! Nhìn kìa, đĩa dưa hấu hạ xuống thấp.
+T. Bên nào hạ xuống là bên đó nặng hơn.
+# explore|cho_que|⚖️ 🍊 ⬆️|||0
+V. Đĩa cam nhẹ hơn nên bay lên cao.
+T! Cân giúp mình biết vật nào nặng, vật nào nhẹ.
+# interact|cho_que|⚖️ 🍊 🍉|||5
+V? Bé chỉ xem, quả nào nhẹ hơn, cam hay dưa hấu?
+# end|cho_que|⚖️ 🍊 🍉|||0
+T. Quả cam nhẹ hơn.
+V! Bên nào thấp hơn là bên nặng hơn.
+
+=== kham 209
+title: Rùa Đá Cõng Gì Ở Văn Miếu?
+cover: Rùa đá Văn Miếu
+goal: Biết ở Văn Miếu Quốc Tử Giám, Hà Nội, có những con rùa đá cõng bia ghi tên người học giỏi, nhắc mọi người chăm học
+tip: Cùng bé xem ảnh Văn Miếu và rùa đá, hỏi bé vì sao người xưa khắc tên người học giỏi lên bia đá
+desc: Tôm và Vani đến Hà Nội thăm Văn Miếu. Vì sao rùa đá lại cõng những tấm bia?
+age: C
+look: explorer,party|flag,book
+tags: #VănMiếu #HàNội #VănHóaViệtNam
+field: Văn hóa & quê hương
+mau: Chuyến đi nhập vai
+# hook|lop_hoc|🏯 🐢 ❓|||0
+T? Ô! Con rùa đá này cõng gì trên lưng thế?
+V! Mình đang thăm Văn Miếu ở Hà Nội đấy.
+# problem|lop_hoc|🏯 🐢 🪨|||0
+V. Văn Miếu là ngôi trường rất xưa của nước mình.
+T~ Rùa đá cõng tấm bia, bia ghi gì vậy nhỉ?
+# explore|lop_hoc|🪨 📜 🐢|||0
+V! Bia khắc tên những người học giỏi.
+T. Người xưa muốn mọi người nhớ mãi họ.
+# explore|lop_hoc|📚 🐢 🪨|||0
+V. Rùa sống rất lâu, nên chọn làm chú rùa cõng bia.
+T! Bia đá nhắc chúng mình chăm chỉ học hành.
+# interact|lop_hoc|🐢 🪨 📚|||5
+V? Bé chỉ xem, rùa đá ở Văn Miếu cõng gì trên lưng?
+# end|lop_hoc|🐢 🪨 📚|||0
+T. Rùa đá cõng tấm bia.
+V! Bia ghi tên người học giỏi, giỏi lắm.
+
+=== kham 210
+title: Bản Tin Đêm: Đom Đóm Phát Sáng
+cover: Đom đóm tự phát sáng
+goal: Biết đom đóm là côn trùng tự tạo ra ánh sáng ở cuối bụng để gọi bạn
+tip: Nếu có dịp, cùng bé ngắm đom đóm từ xa vào buổi tối, không bắt, không nhốt. Hoặc xem video đom đóm cùng bé
+desc: Phóng viên Tôm đưa tin từ bụi cỏ: có những đốm sáng nhỏ bay lập lòe trong đêm.
+age: C
+look: explorer,pajama|magnifier,flower
+tags: #ĐomĐóm #BanĐêm #BảnTinNhỏ
+field: Động vật
+mau: Bản tin phóng viên
+# hook|dong_que|📺 🌃 ✨|||0
+T? Bản tin đêm! Có đốm sáng bay kìa!
+V! Phóng viên Tôm đưa tin từ ruộng quê.
+# problem|dong_que|✨ 🌾 ❓|||0
+T. Những đốm sáng nhỏ lập lòe trong bụi cỏ.
+V~ Không phải đèn, cũng không phải sao. Là gì nhỉ?
+# explore|dong_que|🐞 ✨ 🌿|||0
+V! Đó là những chú đom đóm đấy.
+T. Đom đóm là côn trùng nhỏ, tự phát sáng được.
+# explore|dong_que|🐞 ✨ 🌙|||0
+V. Ánh sáng ở cuối bụng, nhấp nháy như tín hiệu.
+T! Chúng gọi bạn đến chơi trong đêm tối.
+# interact|dong_que|🐞 ✨ 💡|||5
+V? Bé chỉ xem, đom đóm phát sáng từ đâu, từ bóng đèn hay từ người nó?
+# end|dong_que|🐞 ✨ 🌙|||0
+T. Đom đóm tự phát sáng.
+V! Ngắm từ xa thôi, đừng bắt bạn nhé.
+
+=== kham 211
+title: Thử Thách Ôn Tập: Cú, Tay Và Trời
+cover: Ôn cú, tay, trời xanh
+goal: Ôn lại ba điều đã khám phá: cú mèo thức đêm, xoa tay thì nóng, ban ngày trời xanh vì ánh sáng hắt ra
+tip: Hỏi bé nhắc lại từng câu trả lời trước khi nghe Tôm và Vani nói. Khen bé mỗi lần trả lời đúng
+desc: Ba vòng thử thách vui: một bạn thức đêm, một cách làm ấm tay, một màu của bầu trời.
+age: C
+look: party,explorer|flag,magnifier
+tags: #ÔnTập #KhoaHọcVui #ThửThách
+field: Khoa học vui
+mau: Leo thang thử thách ba vòng
+# hook|lop_hoc|🏆 ❓ ⭐|||0
+V! Thử thách ba vòng bắt đầu rồi!
+T? Tôm sẽ trả lời được hết cho xem!
+# problem|lop_hoc|🦉 🌙 ❓|||0
+V. Vòng một. Cú mèo thức dậy lúc nào?
+T. Ban đêm, nhờ đôi mắt to nhìn trong tối.
+# problem|phong_khach|🖐️ 🥶 ❓|||0
+V. Vòng hai. Làm sao cho hai tay ấm lên?
+T! Xoa hai tay thật nhanh vào nhau.
+# problem|dong_que|☀️ 🔵 ❓|||0
+V. Vòng ba. Ban ngày bầu trời màu gì, vì sao?
+T~ Màu xanh, vì ánh sáng xanh hắt ra khắp nơi.
+# interact|lop_hoc|🦉 🖐️ 🔵|||5
+V? Bé nhắc lại giúp Tôm, cú mèo thức dậy lúc nào?
+# end|lop_hoc|🏆 🦉 🌙|||0
+T. Cú mèo thức dậy ban đêm.
+V! Ba vòng xong rồi, bé giỏi lắm.
+
+=== kham 212
+title: Cửa Sổ Nào Nhìn Thấy Bên Kia?
+cover: Trong suốt và đục
+goal: Phân biệt vật trong suốt (kính trong) cho ánh sáng đi qua, vật mờ cho đi một phần, vật đục thì chắn hết
+tip: Cùng bé dùng đèn pin soi vào cốc thủy tinh, tờ giấy mỏng và quyển sách, xem ánh sáng qua được vật nào
+desc: Tôm và Vani cãi nhau xem qua tấm nào nhìn thấy bên kia. Họ thử cùng nhau.
+age: B
+look: default,rain|magnifier,umbrella
+tags: #TrongSuốt #ÁnhSáng #KhoaHọcVui
+field: Khoa học vui
+mau: Hai bé tranh luận rồi cùng thử
+# hook|phong_khach|🪟 👀 ❓|||0
+T? Qua tấm nào cũng nhìn thấy hết đúng không?
+V! Chưa chắc đâu, mình thử xem.
+# problem|phong_khach|🪟 📄 📖|||0
+V. Có tấm kính, tờ giấy mỏng và quyển sách.
+T~ Đặt trước đèn, ánh sáng qua được tấm nào?
+# explore|phong_khach|🪟 💡 👀|||0
+T! Qua kính trong thì thấy rõ bên kia.
+V. Kính trong cho ánh sáng đi qua hết, gọi là trong suốt.
+# explore|phong_khach|📄 📖 💡|||0
+V. Giấy mỏng thì thấy mờ mờ.
+T. Còn quyển sách thì chắn hết, không thấy gì.
+# interact|phong_khach|🪟 📄 📖|||5
+V? Bé chỉ xem, vật nào nhìn xuyên qua rõ nhất?
+# end|phong_khach|🪟 💡 👀|||0
+T. Tấm kính trong là rõ nhất.
+V! Vật trong suốt cho ánh sáng đi qua.
+
+=== kham 213
+title: Dấu Tay Ai Lưu Trên Ly Sữa?
+cover: Dấu vân tay
+goal: Biết đầu ngón tay có những đường vân nhỏ, mỗi người có vân tay riêng, không ai giống ai
+tip: Cùng bé ấn ngón tay lên gương hoặc ly thủy tinh, nhìn dấu hiện ra và dùng kính lúp xem đường vân của mỗi người
+desc: Có dấu tay lạ trên ly sữa. Thám tử Vani tìm xem ai đã cầm ly.
+age: C
+look: explorer,default|magnifier,book
+tags: #VânTay #ThámTử #CơThể
+field: Cơ thể
+mau: Thám tử tìm manh mối
+# hook|bep|🥛 🖐️ ❓|||0
+T? Ly sữa có dấu tay lạ này!
+V! Thám tử Vani vào cuộc ngay.
+# problem|bep|🔍 🥛 🖐️|||0
+V. Dùng kính lúp soi kỹ nào.
+T~ Dấu có nhiều đường cong nhỏ xíu.
+# explore|bep|🔍 🖐️ 🌀|||0
+V! Đó là vân tay ở đầu ngón tay.
+T. Đường vân xoắn xoắn, giúp ta cầm nắm chắc hơn.
+# explore|bep|🖐️ 👪 🔍|||0
+V. Mỗi người có vân tay riêng.
+T! Không ai có vân tay giống ai, kể cả anh em.
+# interact|bep|🖐️ 🔍 🥛|||5
+V? Bé giơ ngón tay lên xem, đầu ngón tay bé có gì?
+# end|bep|🖐️ 🔍 🌀|||0
+T. Đầu ngón tay có đường vân.
+V! Vân tay của bé là của riêng bé thôi.
+
+=== kham 214
+title: Phi Hành Gia Sao Bay Lơ Lửng?
+cover: Lơ lửng trong tàu
+goal: Biết trong tàu vũ trụ trên quỹ đạo, phi hành gia và đồ vật bay lơ lửng vì không đứng yên trên sàn như trên mặt đất
+tip: Cùng bé xem ảnh hoặc video phi hành gia trong trạm vũ trụ, hỏi bé nếu thả quả bóng trong đó thì bóng làm gì
+desc: Tôm làm phi hành gia bay vào vũ trụ. Sao mọi thứ trong tàu cứ lơ lửng thế?
+age: C
+look: explorer,party|flag,balloon
+tags: #PhiHànhGia #VũTrụ #KhámPháTráiĐất
+field: Trái Đất & thời tiết
+mau: Trò chơi nhập vai phi hành gia
+# hook|phong_khach|🚀 🛰️ 🌌|||0
+T? Ôi! Tôm bay lơ lửng rồi này!
+V! Phi hành gia Tôm đang ở trong tàu vũ trụ.
+# problem|phong_khach|🚀 🥤 🍎|||0
+V. Nhìn kìa, cốc nước và quả táo cũng bay lơ lửng.
+T~ Sao đồ vật không rơi xuống sàn nhỉ?
+# explore|phong_khach|🌍 🚀 🌌|||0
+V! Tàu bay vòng quanh Trái Đất rất nhanh.
+T. Trên tàu, mọi thứ cùng bay nên thấy nhẹ bỗng.
+# explore|phong_khach|🚀 🛰️ ⭐|||0
+V. Phi hành gia ngủ cũng phải buộc dây vào tường.
+T! Không buộc thì bay đi lơ lửng khắp tàu.
+# interact|phong_khach|🚀 🍎 🥤|||5
+V? Bé chỉ xem, trong tàu vũ trụ quả táo rơi xuống hay bay lơ lửng?
+# end|phong_khach|🚀 🍎 🌍|||0
+T. Quả táo bay lơ lửng.
+V! Trong vũ trụ mọi thứ nhẹ bỗng.
+
+=== kham 215
+title: Dòng Sông Nào Qua Thành Cổ?
+cover: Sông Thạch Hãn
+goal: Biết sông Thạch Hãn là dòng sông của Quảng Trị, chảy qua Thành Cổ rồi ra biển ở cửa Việt
+tip: Cùng bé xem ảnh sông Thạch Hãn và bản đồ Quảng Trị, chỉ đường sông chảy từ núi ra biển
+desc: Tôm và Vani theo dòng sông Thạch Hãn đi từ núi ra biển qua bốn chặng.
+age: C
+look: explorer,rain|flag,umbrella
+tags: #SôngThạchHãn #QuảngTrị #QuêHương
+field: Văn hóa & quê hương
+mau: Hành trình bốn bước
+# hook|dong_que|🌊 🚣 ❓|||0
+T? Dòng sông này chảy từ đâu ra biển?
+V! Mình đi theo sông Thạch Hãn nhé.
+# problem|dong_que|⛰️ 💧 🌲|||0
+V. Chặng một, nước bắt đầu từ núi rừng phía tây.
+T~ Nước chảy xuống, thành dòng suối nhỏ.
+# explore|dong_que|🌊 🌾 🏡|||0
+V! Chặng hai, sông chảy qua đồng lúa và làng mạc.
+T. Chặng ba, sông đi qua Thành Cổ Quảng Trị.
+# explore|bien|🌊 🚣 🌅|||0
+V. Chặng bốn, sông ra biển ở cửa Việt.
+T! Sông về biển, hết một chuyến đi dài.
+# interact|bien|🌊 ⛰️ 🏯|||5
+V? Bé chỉ xem, sông Thạch Hãn chảy qua Thành Cổ đúng không?
+# end|bien|🌊 🏯 🌅|||0
+T. Đúng rồi, sông chảy qua Thành Cổ.
+V! Rồi sông đổ ra biển, thật là đẹp.
+
+=== kham 216
+title: Đất Nước Mình Hình Chữ Gì?
+cover: Việt Nam chữ S
+goal: Biết bản đồ Việt Nam có hình chữ S, dài và cong, một bên là biển
+tip: Cùng bé nhìn bản đồ Việt Nam, dùng ngón tay vẽ chữ S theo hình đất nước và chỉ nơi nhà mình ở
+desc: Tôm nói bản đồ Việt Nam hình chữ O. Vani chỉ cho Tôm thấy hình thật.
+age: B
+look: default,explorer|flag,magnifier
+tags: #ViệtNam #BảnĐồ #ChữS
+field: Văn hóa & quê hương
+mau: Tranh luận Tôm sai Vani sửa
+# hook|lop_hoc|🗺️ 🇻🇳 ❓|||0
+T! Nhìn bản đồ này, đất nước mình hình chữ O!
+V? Tôm xem kỹ lại đi, đúng chưa nhỉ?
+# problem|lop_hoc|🗺️ 🇻🇳 🔍|||0
+V. Chữ O tròn tròn. Còn đất nước mình dài dài.
+T~ Ơ, đúng rồi, hình dài và cong cong.
+# explore|lop_hoc|🗺️ 🇻🇳 ✏️|||0
+V! Dài và cong như chữ S đấy.
+T. Mình vẽ chữ S theo hình đất nước nhé.
+# explore|bien|🌊 🇻🇳 🗺️|||0
+V. Một bên của chữ S là biển xanh.
+T! Quảng Trị nằm ở giữa chữ S đó.
+# interact|lop_hoc|🗺️ 🇻🇳 ✏️|||5
+V? Bé đoán xem, đất nước mình giống chữ S hay chữ O?
+# end|lop_hoc|🗺️ 🇻🇳 🌊|||0
+T. Đất nước mình hình chữ S.
+V! Dài và cong, có biển xanh bên cạnh.
+
+=== kham 217
+title: Ống Tre Thành Đàn T'rưng
+cover: Đàn t'rưng Tây Nguyên
+goal: Biết đàn t'rưng của Tây Nguyên làm từ những ống tre nứa dài ngắn khác nhau, ống ngắn kêu cao, ống dài kêu trầm
+tip: Cùng bé gõ nhẹ vào các cốc nước hoặc ống nhựa dài ngắn khác nhau, nghe tiếng cao và trầm
+desc: Những ống tre xếp hàng trên giá thành một cây đàn lạ. Ống nào kêu cao, ống nào kêu trầm?
+age: B
+look: party,explorer|balloon,flower
+tags: #ĐànTrưng #TâyNguyên #NhạcCụ
+field: Văn hóa & quê hương
+mau: Câu chuyện có vần
+# hook|vuon|🎋 🎵 ❓|||0
+T? Ống tre xếp hàng, ai gõ thành đàn?
+V! Mình đọc vần về đàn t'rưng nhé.
+# problem|vuon|🎋 🪵 🎶|||0
+V. Ống tre dài ngắn khác nhau, xếp hàng trên giá gỗ.
+T~ Ống nào kêu cao, ống nào kêu trầm nhỉ?
+# explore|vuon|🎋 🎶 🔔|||0
+V! Ống ngắn thì kêu cao, đọc nghe líu lo.
+T. Ống dài thì kêu trầm, nghe ồm ồm vang xa.
+# explore|vuon|🎋 🎶 ⛰️|||0
+V. Đàn t'rưng của bà con Tây Nguyên.
+T! Gõ vào tre nứa, núi rừng cũng hát theo.
+# interact|vuon|🎋 🎶 🔔|||5
+V? Bé chỉ xem, ống tre ngắn kêu cao hay kêu trầm?
+# end|vuon|🎋 🎶 ⛰️|||0
+T. Ống ngắn kêu cao.
+V! Ống dài kêu trầm, đàn t'rưng thật vui.
+
+=== kham 218
+title: Cậu Bé Làng Phù Đổng Lớn Nhanh
+cover: Truyện Thánh Gióng
+goal: Biết truyện Thánh Gióng: cậu bé làng Phù Đổng lớn nhanh để giúp dân đuổi giặc, thể hiện lòng yêu nước
+tip: Kể cho bé nghe truyện Thánh Gióng bằng lời của ba mẹ, hỏi bé thích chi tiết nào nhất
+desc: Cậu bé ba tuổi chưa biết nói bỗng lớn vụt lên. Vì sao cậu lớn nhanh như vậy?
+age: C
+look: explorer,party|flag,book
+tags: #ThánhGióng #TruyệnCổTích #VănHóaViệtNam
+field: Văn hóa & quê hương
+mau: Kể chuyện cổ tích ngắn
+# hook|dong_que|👦 🏡 ❓|||0
+T? Có cậu bé ba tuổi mà chưa biết nói!
+V! Đó là cậu bé làng Phù Đổng, nghe nhé.
+# problem|dong_que|⚔️ 🏡 😨|||0
+V. Giặc đến, cả làng lo sợ vô cùng.
+T~ Bỗng cậu bé cất tiếng, xin một con ngựa sắt.
+# explore|dong_que|👦 🍚 🐴|||0
+V! Cậu ăn thật nhiều cơm, lớn nhanh như thổi.
+T. Dân làng góp cơm góp áo nuôi cậu.
+# explore|dong_que|🐴 🌳 ☁️|||0
+V. Cậu cưỡi ngựa sắt đuổi giặc đi.
+T! Xong việc, cậu bay lên trời, người ta gọi là Thánh Gióng.
+# interact|dong_que|👦 🐴 🍚|||5
+V? Bé đoán xem, cậu bé ăn thật nhiều để làm gì?
+# end|dong_que|👦 🐴 🇻🇳|||0
+T. Để lớn nhanh giúp dân.
+V! Cả nước nhớ ơn Thánh Gióng.
+
+=== kham 219
+title: Rau Muống Nổi Trên Nước Nhờ Gì?
+cover: Thân rau muống rỗng
+goal: Biết thân rau muống rỗng bên trong chứa không khí nên nhẹ, giúp rau nổi trên mặt nước
+tip: Cùng bé nhìn một đoạn thân rau muống khi rửa rau, bẻ ngang cho bé thấy bên trong rỗng
+desc: Tôm nói rau muống sẽ chìm xuống đáy ao. Vani cho Tôm xem thân rau để sửa lại.
+age: B
+look: chef,default|flower,magnifier
+tags: #RauMuống #NổiChìm #KhámPháThựcVật
+field: Thực vật
+mau: Ngược đời cố tình sai
+# hook|vuon|🥬 💧 ❓|||0
+T! Rau muống trên ao chắc sẽ chìm xuống đáy!
+V? Tôm nói thế có đúng không nhỉ?
+# problem|vuon|🥬 💧 🏞️|||0
+V. Nhìn kìa, rau muống nằm nổi trên ao.
+T~ Ơ, rau vẫn nổi, sao nặng mà không chìm?
+# explore|bep|🥬 🔍 💨|||0
+V! Mình bẻ ngang thân rau xem.
+T. Bên trong thân rau rỗng, chứa đầy không khí.
+# explore|vuon|🥬 💧 💨|||0
+V. Không khí làm thân rau nhẹ bỗng.
+T! Nhờ vậy rau nổi trên mặt nước.
+# interact|vuon|🥬 💧 🔍|||5
+V? Bé đoán xem, thân rau muống rỗng bên trong hay đặc?
+# end|vuon|🥬 💨 💧|||0
+T. Thân rau muống rỗng bên trong.
+V! Rỗng nhẹ nên rau nổi trên nước.
+
+=== kham 220
+title: Râu Mèo Dùng Để Làm Gì?
+cover: Râu mèo cảm nhận
+goal: Biết râu mèo giúp mèo cảm nhận khe hở, đồ vật xung quanh nên mèo không bị kẹt khi chui qua chỗ hẹp
+tip: Cùng bé quan sát râu của mèo (nếu có) hoặc xem ảnh mèo, không kéo hay cắt râu mèo vì râu rất nhạy
+desc: Tôm nói râu mèo chỉ để làm đẹp. Vani kể cho Tôm biết công dụng thật của râu mèo.
+age: B
+look: pajama,default|flower,book
+tags: #ConMèo #RâuMèo #KhámPháĐộngVật
+field: Động vật
+mau: Tôm làm sai Vani sửa
+# hook|phong_khach|🐱 ✨ ❓|||0
+T. Râu mèo chỉ để làm đẹp thôi nhỉ?
+V? Tôm nói chưa đúng đâu nhé.
+# problem|phong_khach|🐱 🕳️ ❓|||0
+V. Nhìn mèo định chui qua khe hẹp kìa.
+T~ Mèo có bị kẹt không nhỉ?
+# explore|phong_khach|🐱 🕳️ 👀|||0
+V! Râu mèo chạm vào hai bên khe hẹp.
+T. Râu giúp mèo biết mình chui lọt hay không.
+# explore|phong_ngu|🐱 🌙 ✨|||0
+V. Ban đêm, râu giúp mèo cảm nhận đồ vật quanh mình.
+T! Râu mèo rất nhạy, ta không kéo râu mèo nhé.
+# interact|phong_khach|🐱 🕳️ 👀|||5
+V? Bé đoán xem, râu mèo giúp mèo làm gì?
+# end|phong_khach|🐱 🕳️ ✨|||0
+T. Râu giúp mèo cảm nhận khe hẹp.
+V! Râu mèo không chỉ để làm đẹp đâu.
+
+=== kham 221
+title: Thi Đố Vui: Đom Đóm, Gióng, Đàn T'rưng
+cover: Ôn đom đóm, Gióng, t'rưng
+goal: Ôn lại ba điều đã khám phá: đom đóm tự phát sáng, truyện Thánh Gióng, ống tre ngắn kêu cao và ống dài kêu trầm
+tip: Hỏi bé nhắc lại từng câu trả lời, rồi cùng bé gõ nhẹ các vật dài ngắn để nghe tiếng cao, trầm
+desc: Ba vòng đố vui vui: một bạn phát sáng, một cậu bé anh hùng, một cây đàn bằng tre.
+age: C
+look: party,explorer|flag,magnifier
+tags: #ÔnTập #ĐốVui #VănHóaViệtNam
+field: Văn hóa & quê hương
+mau: Đố vui ba vòng
+# hook|lop_hoc|🏆 ❓ ⭐|||0
+V! Thi đố vui ba vòng đây!
+T? Ai thắng sẽ nhận ngôi sao vàng nhé!
+# problem|dong_que|🐞 ✨ ❓|||0
+V. Vòng một. Con gì tự phát sáng trong đêm?
+T. Đom đóm, sáng ở cuối bụng.
+# problem|dong_que|👦 🐴 ❓|||0
+V. Vòng hai. Cậu bé nào lớn nhanh để đuổi giặc?
+T! Thánh Gióng của làng Phù Đổng.
+# problem|vuon|🎋 🎶 ❓|||0
+V. Vòng ba. Ống tre nào kêu cao?
+T~ Ống ngắn kêu cao, ống dài kêu trầm.
+# interact|lop_hoc|🐞 👦 🎋|||5
+V? Bé nhắc lại giúp Tôm, con gì tự phát sáng trong đêm?
+# end|lop_hoc|🏆 🐞 ⭐|||0
+T. Đom đóm tự phát sáng.
+V! Ba vòng xong rồi, bé nhận sao vàng nhé.
