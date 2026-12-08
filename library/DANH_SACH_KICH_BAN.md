@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 982 bài, đã đăng 41, còn 941.**
+**Tổng: 1002 bài, đã đăng 41, còn 961.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 15, còn 235
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 259 bài, đã đăng 15, còn 244
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 15, còn 264
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -1005,3 +1005,23 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 257 | ⏳ | Tôm Làm Hỏng Hình Vẽ, Sửa Sao? | Tự chủ & tư duy | Tôm làm sai Vani sửa | Biết bình tĩnh khi làm sai, dùng cục tẩy hoặc vẽ lại thay vì xé bỏ hay giận dỗi | C |
 | 258 | ⏳ | Bạn Mới Chuyển Đến Chưa Biết Ai | Bạn bè & xã hội | Bản tin phóng viên | Biết chủ động chào, hỏi tên và rủ bạn mới chuyển đến cùng chơi, giúp bạn hòa nhập | C |
 | 259 | ⏳ | Thử Thách Ba Vòng Thở, Tiền Và Sửa Sai | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập hít thở khi run, đếm tiền thối và sửa sai bình tĩnh | C |
+| 260 | ⏳ | Mèo Mướp Kêu Meo Meo Vì Đói | Việc nhà & trách nhiệm | Kể chuyện từng bước | Biết chăm thú cưng mỗi ngày: cho ăn và cho uống nước sạch | B |
+| 261 | ⏳ | Mẹ Về Muộn, Sao Con Thấy Lo? | Cảm xúc | Vani hỏi tại sao | Biết gọi tên cảm xúc lo lắng và nói với người lớn khi mẹ về muộn | B |
+| 262 | ⏳ | Tôm Nói Nhỏ Quá, Vani Không Nghe | Giao tiếp & lễ phép | Tôm làm sai Vani sửa | Biết nhìn bạn, nói to và rõ ràng để người khác hiểu mình cần gì | B |
+| 263 | ⏳ | Bếp Đang Nóng, Tôm Đứng Xa Ra | An toàn bản thân | Nhà hàng gọi món | Biết bếp, nồi và chảo đang nấu rất nóng, bé đứng xa và hỏi người lớn | B |
+| 264 | ⏳ | Thử Thách Ba Vòng Lo, Nói Rõ Và Bếp | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập nói ra nỗi lo, nói to rõ và đứng xa bếp nóng | B |
+| 265 | ⏳ | Chọn Đội Chơi, Không Bỏ Ai Lại | Bạn bè & xã hội | Đố vui ba vòng | Biết chọn đội công bằng để không bạn nào bị bỏ lại một mình | C |
+| 266 | ⏳ | So Giá Hai Rổ Cam Ở Chợ | Tự chủ & tư duy | Chuyến đi nhập vai | Biết so sánh giá và chất lượng trước khi mua cùng người lớn | C |
+| 267 | ⏳ | Điện Thoại Ngủ Ngoài Phòng Nhé | Sức khỏe & nếp sống | Thám tử tìm manh mối | Biết cất điện thoại, màn hình ra ngoài phòng ngủ để dễ ngủ ngon | C |
+| 268 | ⏳ | Chìa Khóa Đâu Rồi? Cất Đúng Chỗ | Việc nhà & trách nhiệm | Thám tử tìm manh mối | Biết mỗi đồ vật có một chỗ cất riêng để dễ tìm và không bị thất lạc | B |
+| 269 | ⏳ | Bị Mắng Oan, Con Nói Sao Đây? | Cảm xúc | Hai bạn tranh luận rồi cùng thử | Biết bình tĩnh nói điều mình thấy và nhờ người lớn giúp khi bị hiểu lầm | C |
+| 270 | ⏳ | Đồng Hồ Cát Ba Phút Dọn Phòng | Tự chủ & tư duy | Chuyến đi nhập vai | Biết dùng đồng hồ cát để làm việc đúng thời gian và cảm nhận một lúc dài hay ngắn | B |
+| 271 | ⏳ | Mật Khẩu Gia Đình Khi Có Người Đón | An toàn bản thân | Luyện tập thoát hiểm | Biết chỉ đi theo người đã được ba mẹ dặn trước và hỏi mật khẩu gia đình khi có người lạ đến đón | C |
+| 272 | ⏳ | Bạn Lỡ Làm Gãy Bút Của Tôm | Bạn bè & xã hội | Thư từ, điện thoại | Biết nghe bạn xin lỗi khi bạn vô tình làm hỏng đồ và chọn tha thứ | C |
+| 273 | ⏳ | Đọc Hướng Dẫn Rồi Mới Lắp Nhé | Tự chủ & tư duy | Máy móc trục trặc cần sửa | Biết nhìn hướng dẫn và làm từng bước để lắp đồ chơi đúng | C |
+| 274 | ⏳ | Thử Thách Ba Vòng Giá, Cát Và Hướng Dẫn | Tự chủ & tư duy | Thử thách ba vòng | Ôn tập so giá khi mua, dùng đồng hồ cát và đọc hướng dẫn | C |
+| 275 | ⏳ | Gửi Áo Cũ Cho Bạn Nhỏ Chưa Có Áo Ấm | Bạn bè & xã hội | Hộp quà bí mật | Biết chia sẻ đồ còn tốt với bạn nhỏ cần giúp và cảm nhận niềm vui cho đi | C |
+| 276 | ⏳ | Ly Nước Ở Mép Bàn Sẽ Ra Sao? | Tự chủ & tư duy | Thí nghiệm dự đoán | Biết nghĩ trước điều có thể xảy ra rồi mới làm | B |
+| 277 | ⏳ | Khát Nước Thì Uống Nước Gì Nhỉ? | Sức khỏe & nếp sống | Nhà hàng gọi món | Biết uống nước lọc khi khát và chỉ uống nước ngọt thỉnh thoảng | B |
+| 278 | ⏳ | Răng Lung Lay, Tôm Đừng Sợ Nhé | Sức khỏe & nếp sống | Bác sĩ nhập vai | Hiểu răng sữa lung lay là bình thường, không tự nhổ và nói với người lớn | B |
+| 279 | ⏳ | Sách Thư Viện Nhớ Trả Đúng Hạn | Việc nhà & trách nhiệm | Câu chuyện có vần | Biết giữ gìn sách mượn và nhớ trả đúng hạn để bạn khác cũng được đọc | C |
