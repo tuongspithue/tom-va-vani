@@ -1,5 +1,5 @@
 {
- "n": 56,
+ "n": 57,
  "episodes": [
   {
    "code": "TV001",
@@ -794,12 +794,27 @@
    "topic": "BÉ TẬP ĐẾM — Bên Nào Nhiều Bánh Hơn?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-08"
+  },
+  {
+   "code": "TV057",
+   "series": "dem",
+   "opening": "Tên lửa không chịu bay lên!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🚀",
+    "⭐",
+    "✨"
+   ],
+   "title": "Phóng Tên Lửa Đếm Ngược",
+   "topic": "BÉ TẬP ĐẾM — Phóng Tên Lửa Đếm Ngược",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-08"
   }
  ],
  "series": {
   "kham": 7,
   "ky": 15,
-  "dem": 16,
+  "dem": 17,
   "chu": 4
  }
 }
