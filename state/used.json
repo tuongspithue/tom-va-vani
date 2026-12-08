@@ -1,5 +1,5 @@
 {
- "n": 54,
+ "n": 55,
  "episodes": [
   {
    "code": "TV001",
@@ -764,11 +764,28 @@
    "topic": "BÉ HỌC KỸ NĂNG — Thể Dục Buổi Sáng Cùng Tôm Và Vani",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-08"
+  },
+  {
+   "code": "TV055",
+   "series": "ky",
+   "opening": "Cho anh quả táo kia!",
+   "bg": "cho_que",
+   "emoji": [
+    "🍎",
+    "😕",
+    "🙏",
+    "💖",
+    "😊"
+   ],
+   "title": "Từ Thần Kỳ Của Cô Bán Hàng",
+   "topic": "BÉ HỌC KỸ NĂNG — Từ Thần Kỳ Của Cô Bán Hàng",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-08"
   }
  ],
  "series": {
   "kham": 7,
-  "ky": 14,
+  "ky": 15,
   "dem": 15,
   "chu": 4
  }
