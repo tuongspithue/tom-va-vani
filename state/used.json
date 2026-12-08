@@ -1,5 +1,5 @@
 {
- "n": 55,
+ "n": 56,
  "episodes": [
   {
    "code": "TV001",
@@ -781,12 +781,25 @@
    "topic": "BÉ HỌC KỸ NĂNG — Từ Thần Kỳ Của Cô Bán Hàng",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-08"
+  },
+  {
+   "code": "TV056",
+   "series": "dem",
+   "opening": "Đĩa của anh nhiều bánh hơn em!",
+   "bg": "bep",
+   "emoji": [
+    "🍩"
+   ],
+   "title": "Bên Nào Nhiều Bánh Hơn?",
+   "topic": "BÉ TẬP ĐẾM — Bên Nào Nhiều Bánh Hơn?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-08"
   }
  ],
  "series": {
   "kham": 7,
   "ky": 15,
-  "dem": 15,
+  "dem": 16,
   "chu": 4
  }
 }
