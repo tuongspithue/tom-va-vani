@@ -1,10 +1,10 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 922 bài, đã đăng 37, còn 885.**
+**Tổng: 942 bài, đã đăng 41, còn 901.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 230 bài, đã đăng 13, còn 217
+## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 15, còn 235
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -21,8 +21,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 11 | ✅ | Sáu Hay Chín? Lật Ngược Thẻ |  |  | Nhận biết số 9, phân biệt 6 và 9 | B |
 | 12 | ✅ | Mười Ngón Tay Siêu Nhân |  |  | Nhận biết số 10, hai bàn tay là mười ngón | B |
 | 13 | ✅ | Đếm Đến Mười Cùng Cánh Diều |  |  | Đếm trôi chảy từ 1 đến 10 theo nhịp | B |
-| 14 | ⏳ | Đếm Bước Chân Đến Nhà Bà |  |  | Đếm bằng cơ thể: bước chân, nhảy, vỗ tay (1-10) | B |
-| 15 | ⏳ | Tôm Đếm Sót Một Quả Táo |  |  | Đếm đúng từng món một, không sót, không lặp | B |
+| 14 | ✅ | Đếm Bước Chân Đến Nhà Bà |  |  | Đếm bằng cơ thể: bước chân, nhảy, vỗ tay (1-10) | B |
+| 15 | ✅ | Tôm Đếm Sót Một Quả Táo |  |  | Đếm đúng từng món một, không sót, không lặp | B |
 | 16 | ⏳ | Bên Nào Nhiều Bánh Hơn? |  |  | So sánh nhiều hơn, ít hơn, bằng nhau bằng cách ghép đôi | B |
 | 17 | ⏳ | Phóng Tên Lửa Đếm Ngược |  |  | Đếm ngược từ 5 về 1 | B |
 | 18 | ⏳ | Ai Về Nhất, Ai Về Nhì? |  |  | Hiểu số thứ tự: thứ nhất, thứ hai, thứ ba | B |
@@ -238,6 +238,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 228 | ⏳ | Tiết Học Cộng Giờ Ra Chơi Là Mấy Phút? |  | Thách đố ba vòng leo thang | Cộng thời gian bằng phút: tiết học bốn mươi lăm phút cộng giờ ra chơi mười lăm phút bằng sáu mươi phút, tức một giờ | C |
 | 229 | ⏳ | Hình Vuông Chia Bốn Ô Có Mấy Hình Vuông? |  | Thám tử tìm manh mối | Đếm hình ẩn: hình vuông lớn chia bốn ô nhỏ có bốn hình vuông nhỏ và một hình vuông lớn, tất cả năm hình vuông | C |
 | 230 | ⏳ | Ba Hộp Quà Ôn Tập Cuối Đợt |  | Hộp quà bí mật | Ôn tập: so sánh số ba chữ số, đổi tiền hai mươi nghìn, cộng thời gian bằng phút, đếm hình vuông | C |
+| 231 | ⏳ | Tôm Đọc Thêm Ba Mươi Trang, Tới Đâu? |  | Kể chuyện từng bước | Cộng số ba chữ số với số tròn chục: ba trăm hai mươi cộng ba mươi bằng ba trăm năm mươi, hàng trăm giữ nguyên | C |
+| 232 | ⏳ | Năm Trăm Trừ Hai Trăm, Tôm Tính Sai? |  | Tôm làm sai, Vani sửa | Trừ số tròn trăm: năm trăm trừ hai trăm bằng ba trăm, như năm trừ hai rồi thêm hai chữ số không | C |
+| 233 | ⏳ | Đồng Dao Bảng Bốn Trong Vườn Cỏ |  | Câu chuyện có vần | Đọc vần bảng nhân bốn: bốn lần một bằng bốn đến bốn lần năm bằng hai mươi, mỗi cỏ bốn lá | C |
+| 234 | ⏳ | Ba Mươi Hai Quả Trứng Chia Bốn Hộp |  | Nhà hàng đi chợ gọi món | Phép chia liên hệ bảng nhân bốn: ba mươi hai chia bốn bằng tám vì bốn lần tám bằng ba mươi hai | C |
+| 235 | ⏳ | Thi Đấu Đố Vui Trăm, Bốn Và Chia |  | Đố vui ba vòng | Ôn tập: cộng số tròn chục vào số ba chữ số, trừ số tròn trăm, bảng bốn và phép chia | C |
+| 236 | ⏳ | Sao Tháng Hai Lại Ngắn Nhất? |  | Vani hỏi tại sao Tôm trả lời | Số ngày trong tháng: nhiều tháng có ba mươi mốt hoặc ba mươi ngày, tháng hai ngắn nhất có hai mươi tám ngày, năm nhuận có hai mươi chín ngày | B |
+| 237 | ⏳ | Một Ki-lô-gam Bằng Mấy Gam Gạo? |  | Thí nghiệm dự đoán | Một ki-lô-gam bằng một nghìn gam: hai túi gạo mỗi túi năm trăm gam cộng lại là một nghìn gam, tức một ki-lô-gam | C |
+| 238 | ⏳ | Bánh Bị Ăn Mất Một Miếng, Còn Mấy Phần? |  | Kể chuyện từng bước | Phân số ba phần tư: bánh chia bốn phần bằng nhau, mất một phần thì còn ba phần, tức ba phần tư | C |
+| 239 | ⏳ | Ba Bạn Chia Kẹo Chưa Đều, Sửa Sao? |  | Chia phần | Gộp rồi chia lại cho đều: ba bạn có hai, bốn, sáu viên kẹo, gộp mười hai viên chia ba, mỗi bạn bốn viên | C |
+| 240 | ⏳ | Ba Hộp Quà, Ba Câu Đố Ôn Tập |  | Hộp quà bí mật | Ôn tập: số ngày tháng hai, một ki-lô-gam bằng một nghìn gam, ba phần tư, gộp và chia đều | C |
+| 241 | ⏳ | Thám Tử Đếm Cạnh Cái Hộp |  | Thám tử tìm manh mối | Khối hộp lập phương có mười hai cạnh và tám đỉnh: bốn cạnh trên, bốn cạnh dưới, bốn cạnh đứng | C |
+| 242 | ⏳ | Bản Tin: Cánh Bướm Có Mấy Chấm? |  | Bản tin phóng viên | Hình đối xứng: gập đôi thì hai nửa trùng khít, cánh trái ba chấm thì cánh phải cũng ba chấm, tổng sáu chấm | C |
+| 243 | ⏳ | Ba Cây Bút Hết Bao Nhiêu Tiền? |  | Nhà hàng đi chợ gọi món | Nhân tiền: ba cây bút mỗi cây năm nghìn đồng, ba lần năm bằng mười lăm nghìn đồng | C |
+| 244 | ⏳ | Mười Ba Quả Táo Chia Ba, Hết Hay Dư? |  | Ngược đời bắt lỗi | Chia hết và chia có dư: mười hai chia hết cho ba, mười ba chia ba còn dư một | C |
+| 245 | ⏳ | Bốn Bước Ghép Bản Đồ Kho Báu |  | Hành trình bốn bước | Ôn tập: đếm cạnh khối hộp, hình đối xứng, nhân tiền, chia hết qua bốn bước ghép bản đồ | C |
+| 246 | ⏳ | Máy Tính Bấm Ra Mười, Sai Ở Đâu? |  | Máy móc trục trặc cần sửa | Tính từ trái sang phải: mười tám trừ sáu bằng mười hai, mười hai cộng hai bằng mười bốn | C |
+| 247 | ⏳ | Tin Nhắn Của Mẹ Bị Che Mất Số |  | Thư từ điện thoại | Tìm số bị trừ bằng phép cộng ngược: cho đi sáu viên còn chín viên thì lúc đầu có chín cộng sáu bằng mười lăm viên | C |
+| 248 | ⏳ | Chín Giờ Kém Mười Lăm Là Mấy Giờ? |  | Hai bé tranh luận rồi cùng thử | Đọc giờ kém: kim dài chỉ số chín là bốn mươi lăm phút, còn mười lăm phút nữa tới chín giờ, tức tám giờ bốn mươi lăm | C |
+| 249 | ⏳ | Đi Một Vòng Quanh Hồ Tam Giác |  | Trò chơi nhập vai | Chu vi hình tam giác: ba cạnh ba, bốn, năm mét cộng lại bằng mười hai mét | C |
+| 250 | ⏳ | Bốn Ổ Khoá Cổng Lâu Đài |  | Kể chuyện cổ tích ngắn | Ôn tập: tính từ trái sang phải, tìm số bị trừ, đọc giờ kém, chu vi tam giác qua bốn ổ khoá lâu đài | C |
 
 ## BÉ HỌC CHỮ CÁI (`chu`): 212 bài, đã đăng 4, còn 208
 
@@ -682,7 +702,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 220 | ⏳ | Râu Mèo Dùng Để Làm Gì? | Động vật | Tôm làm sai Vani sửa | Biết râu mèo giúp mèo cảm nhận khe hở, đồ vật xung quanh nên mèo không bị kẹt khi chui qua chỗ hẹp | B |
 | 221 | ⏳ | Thi Đố Vui: Đom Đóm, Gióng, Đàn T'rưng | Văn hóa & quê hương | Đố vui ba vòng | Ôn lại ba điều đã khám phá: đom đóm tự phát sáng, truyện Thánh Gióng, ống tre ngắn kêu cao và ống dài kêu trầm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 259 bài, đã đăng 13, còn 246
+## BÉ HỌC KỸ NĂNG (`ky`): 259 bài, đã đăng 15, còn 244
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -699,8 +719,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 11 | ✅ | Ai Chờ Đến Lượt Mình? | Bạn bè & xã hội |  | Biết xếp hàng và chờ đến lượt | B |
 | 12 | ✅ | Cầu Trượt Không Phải Chỗ Chạy | An toàn bản thân |  | Chơi cầu trượt an toàn: ngồi trượt, chờ bạn xong mới lên | B |
 | 13 | ✅ | Ai Dọn Bàn Ăn Sau Bữa Cơm? | Việc nhà & trách nhiệm |  | Biết tự dọn chén, thìa sau khi ăn | B |
-| 14 | ⏳ | Thể Dục Buổi Sáng Cùng Tôm Và Vani | Sức khỏe & nếp sống |  | Tập thể dục buổi sáng để cơ thể khỏe, tinh thần vui | A |
-| 15 | ⏳ | Từ Thần Kỳ Của Cô Bán Hàng | Giao tiếp & lễ phép |  | Biết nói xin chào, xin lỗi và cảm ơn khi cần | A |
+| 14 | ✅ | Thể Dục Buổi Sáng Cùng Tôm Và Vani | Sức khỏe & nếp sống |  | Tập thể dục buổi sáng để cơ thể khỏe, tinh thần vui | A |
+| 15 | ✅ | Từ Thần Kỳ Của Cô Bán Hàng | Giao tiếp & lễ phép |  | Biết nói xin chào, xin lỗi và cảm ơn khi cần | A |
 | 16 | ⏳ | Bản Tin Cảm Xúc Của Hôm Nay | Cảm xúc |  | Nhận biết và gọi tên bốn cảm xúc cơ bản: vui, buồn, giận, sợ | A |
 | 17 | ⏳ | Một Chiếc Xe, Hai Bạn Nhỏ | Bạn bè & xã hội |  | Biết chia sẻ và luân phiên khi chơi chung | B |
 | 18 | ⏳ | Nước Không Phải Chỗ Chơi Một Mình | An toàn bản thân |  | Không chơi gần nước khi không có người lớn | B |
