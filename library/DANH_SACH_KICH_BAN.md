@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 962 bài, đã đăng 41, còn 921.**
+**Tổng: 982 bài, đã đăng 41, còn 941.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 15, còn 235
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 221 bài, đã đăng 7, còn 214
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 7, còn 234
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -721,6 +721,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 219 | ⏳ | Rau Muống Nổi Trên Nước Nhờ Gì? | Thực vật | Ngược đời cố tình sai | Biết thân rau muống rỗng bên trong chứa không khí nên nhẹ, giúp rau nổi trên mặt nước | B |
 | 220 | ⏳ | Râu Mèo Dùng Để Làm Gì? | Động vật | Tôm làm sai Vani sửa | Biết râu mèo giúp mèo cảm nhận khe hở, đồ vật xung quanh nên mèo không bị kẹt khi chui qua chỗ hẹp | B |
 | 221 | ⏳ | Thi Đố Vui: Đom Đóm, Gióng, Đàn T'rưng | Văn hóa & quê hương | Đố vui ba vòng | Ôn lại ba điều đã khám phá: đom đóm tự phát sáng, truyện Thánh Gióng, ống tre ngắn kêu cao và ống dài kêu trầm | C |
+| 222 | ⏳ | Bóng Của Tôm Dài Hay Ngắn? | Khoa học vui | Thí nghiệm dự đoán | Biết bóng dài khi mặt trời thấp (sáng, chiều) và ngắn khi mặt trời lên cao (trưa) | B |
+| 223 | ⏳ | Nam Châm Hút Được Những Gì? | Khoa học vui | Thám tử tìm manh mối | Biết nam châm hút các đồ vật có sắt như kẹp giấy, đinh sắt và không hút lá cây, đồ nhựa | B |
+| 224 | ⏳ | Sâu Bướm Ăn Hết Lá Rồi! | Động vật | Kể chuyện từng bước | Biết sâu bướm ăn lá, nằm yên trong nhộng rồi biến thành bướm | B |
+| 225 | ⏳ | Cờ Tổ Quốc Nền Xanh Sao Đỏ? | Văn hóa & quê hương | Tôm làm sai Vani sửa | Biết lá cờ Tổ quốc Việt Nam có nền đỏ và ngôi sao vàng năm cánh | B |
+| 226 | ⏳ | Phố Nào Treo Đèn Lồng Rực Rỡ? | Văn hóa & quê hương | Chuyến đi nhập vai | Biết Hội An là phố cổ ở miền Trung, nhà mái ngói và treo nhiều đèn lồng đủ màu | B |
+| 227 | ⏳ | Thuyền Gì Mà Tròn Như Cái Rổ? | Văn hóa & quê hương | Vani hỏi tại sao | Biết thuyền thúng tròn, đan bằng tre, được ngư dân miền Trung dùng đi gần bờ; ra biển phải mặc áo phao | B |
+| 228 | ⏳ | Bác Sĩ Tôm Nghe Tiếng Tim Đập | Cơ thể | Bác sĩ nhập vai | Biết tim nằm trong ngực, bơm máu đi khắp cơ thể và đập nhanh hơn khi chạy nhảy | B |
+| 229 | ⏳ | Bướu Lạc Đà Chứa Nước Phải Không? | Động vật | Hai bé tranh luận rồi cùng thử | Biết bướu lạc đà chứa mỡ dự trữ chứ không chứa nước; lạc đà uống nhiều nước một lần nên chịu khát lâu | C |
+| 230 | ⏳ | Bản Tin Vườn Chuối: Chuối Con Ở Đâu? | Thực vật | Bản tin phóng viên | Biết cây chuối con mọc thành chồi non bên cạnh gốc cây chuối mẹ | B |
+| 231 | ⏳ | Bà Gọi Điện: Ngoài Này Lạnh Lắm! | Trái Đất & thời tiết | Gọi điện thoại | Biết miền Bắc có bốn mùa xuân, hạ, thu, đông; miền Nam và quê mình chủ yếu có mùa mưa và mùa nắng | C |
+| 232 | ⏳ | Điện Về Nhà Từ Cánh Quạt Gió | Thế giới quanh bé | Hành trình bốn bước | Biết gió làm cánh quạt khổng lồ quay, máy phát ra điện và điện theo dây về nhà | C |
+| 233 | ⏳ | Nhà Sàn Xây Cao Cho Đẹp Thôi? | Văn hóa & quê hương | Tôm làm sai Vani sửa | Biết nhà sàn ở miền núi xây cao trên cột để tránh ẩm thấp, nước dâng và mát mẻ | B |
+| 234 | ⏳ | Quả Cam Nổi, Bóc Vỏ Lại Chìm? | Khoa học vui | Thí nghiệm dự đoán | Biết quả cam còn vỏ nổi vì vỏ chứa nhiều túi khí nhỏ, bóc vỏ rồi thì chìm | C |
+| 235 | ⏳ | Ôi, Ống Hút Bị Gãy Rồi! | Khoa học vui | Ngược đời cố tình sai | Biết ống hút không gãy; ánh sáng bị bẻ lệch khi đi qua nước nên mắt thấy ống hút như bị gãy | C |
+| 236 | ⏳ | Mái Nhà Sao Lại Hình Tam Giác? | Màu sắc & hình | Hai bé tranh luận rồi cùng thử | Biết mái nhà thường dốc hình tam giác để nước mưa trượt xuống và tam giác đứng vững | C |
+| 237 | ⏳ | Sao Rơi Xuống Kìa! Ước Đi! | Trái Đất & thời tiết | Kể chuyện đêm | Biết sao băng không phải ngôi sao rơi mà là mảnh đá nhỏ từ vũ trụ cháy sáng khi lao vào không khí quanh Trái Đất | C |
+| 238 | ⏳ | Thư Của Chim Én Từ Xứ Lạnh | Động vật | Thư từ | Biết nhiều loài chim én bay đến nơi ấm áp để tránh rét rồi trở về khi xuân đến | B |
+| 239 | ⏳ | Nhà Hàng Quảng Trị Có Bánh Lọc | Văn hóa & quê hương | Nhà hàng gọi món | Biết bánh lọc là món đặc sản Quảng Trị, bột trong, nhân tôm thịt, gói trong lá chuối | B |
+| 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
+| 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
 ## BÉ HỌC KỸ NĂNG (`ky`): 259 bài, đã đăng 15, còn 244
 
