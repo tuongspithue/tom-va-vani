@@ -1,5 +1,5 @@
 {
- "n": 53,
+ "n": 54,
  "episodes": [
   {
    "code": "TV001",
@@ -745,11 +745,30 @@
    "topic": "BÉ TẬP ĐẾM — Tôm Đếm Sót Một Quả Táo",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-08"
+  },
+  {
+   "code": "TV054",
+   "series": "ky",
+   "opening": "Vani ơi! Dậy tập thể dục thôi!",
+   "bg": "vuon",
+   "emoji": [
+    "😴",
+    "☀️",
+    "🙆",
+    "🤸",
+    "🏃",
+    "💪",
+    "😄"
+   ],
+   "title": "Thể Dục Buổi Sáng Cùng Tôm Và Vani",
+   "topic": "BÉ HỌC KỸ NĂNG — Thể Dục Buổi Sáng Cùng Tôm Và Vani",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-08"
   }
  ],
  "series": {
   "kham": 7,
-  "ky": 13,
+  "ky": 14,
   "dem": 15,
   "chu": 4
  }
