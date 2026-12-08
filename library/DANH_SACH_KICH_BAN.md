@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 942 bài, đã đăng 41, còn 901.**
+**Tổng: 962 bài, đã đăng 41, còn 921.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 15, còn 235
@@ -259,7 +259,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 249 | ⏳ | Đi Một Vòng Quanh Hồ Tam Giác |  | Trò chơi nhập vai | Chu vi hình tam giác: ba cạnh ba, bốn, năm mét cộng lại bằng mười hai mét | C |
 | 250 | ⏳ | Bốn Ổ Khoá Cổng Lâu Đài |  | Kể chuyện cổ tích ngắn | Ôn tập: tính từ trái sang phải, tìm số bị trừ, đọc giờ kém, chu vi tam giác qua bốn ổ khoá lâu đài | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 212 bài, đã đăng 4, còn 208
+## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 4, còn 228
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -475,6 +475,26 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 210 | ⏳ | Phóng Viên Vani Hỏi: Em Thích Gì? |  | Phỏng vấn phóng viên | Đặt câu hoàn chỉnh có từ thích để nói ai thích gì | C |
 | 211 | ⏳ | Đêm Rằm Ngắm Trăng: Đọc Thơ Vần Ang |  | Bài hát vần điệu | Đọc thơ bốn câu Trăng tròn trăng sáng. Bé ngắm trăng vàng. Ngoài sân thênh thang. Cả nhà rộn ràng. và nhận ra sáng, vàng, thang, ràng cùng vần ang | C |
 | 212 | ⏳ | Bốn Trạm Cuối Đường, Ai Về Đích? |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần ôm qua tiếng tôm, từ trái nghĩa mở đóng, từ cùng nghĩa heo lợn, chữ y trong y tá | C |
+| 213 | ⏳ | Dép Mất Một Chiếc, Bóng Xẹp Lép Rồi |  | Nhiệm vụ khẩn | Nhận biết vần ep và đánh vần các tiếng dép, kẹp, xẹp | C |
+| 214 | ⏳ | Xe Đạp Xì Hơi, Hộp Đồ Nghề Khóa Chặt |  | Máy móc trục trặc | Nhận biết vần ôp và đánh vần các tiếng hộp, lốp, xốp | C |
+| 215 | ⏳ | Tin Nóng: Búp Bê Giành Cúp Vàng |  | Bản tin phóng viên | Nhận biết vần up và đánh vần các tiếng búp, cúp, chụp | C |
+| 216 | ⏳ | Đố Vui Ba Vòng: Dép, Hộp, Cúp |  | Đố vui ba vòng | Ôn ba vần ep, ôp, up qua các tiếng dép, hộp, cúp | C |
+| 217 | ⏳ | Tập Vở Bị Gập Góc, Ai Ngồi Lên Đây? |  | Thám tử tìm manh mối | Nhận biết vần âp và đánh vần các tiếng tập, gập, mập | C |
+| 218 | ⏳ | Cô Sóc Con Muốn Đi Học, Tóc Rối Bù |  | Kể chuyện cổ tích ngắn | Nhận biết vần oc và đánh vần các tiếng học, sóc, tóc | C |
+| 219 | ⏳ | Cúc Áo Rơi Mất, Bục Giảng Đang Chờ |  | Trò chơi nhập vai | Nhận biết vần uc và đánh vần các tiếng cúc, bục, chục | C |
+| 220 | ⏳ | Lọ Mực Đổ Rồi! Sức Ai Lau Được? |  | Tranh luận Tôm sai Vani sửa | Nhận biết vần ưc và đánh vần các tiếng mực, sức, thức | C |
+| 221 | ⏳ | Canh Nóng Quá, Nước Đá Lạnh Quá |  | Nhà hàng gọi món | Hiểu và đọc hai từ trái nghĩa nóng và lạnh | B |
+| 222 | ⏳ | Thử Thách Leo Thang: Học, Cúc, Mực |  | Leo thang thử thách | Ôn ba vần oc, uc, ưc qua các tiếng học, cúc, mực | C |
+| 223 | ⏳ | Cô Giáo Dặn Viết Bài, Tôm Không Biết Viết |  | Tranh luận Tôm sai Vani sửa | Nhận biết vần iêt và đánh vần các tiếng viết, biết, tiết | C |
+| 224 | ⏳ | Alô, Chuột Nhắt Chạy Tuột Khỏi Hang |  | Điện thoại | Nhận biết vần uôt và đánh vần các tiếng chuột, suốt, tuột | C |
+| 225 | ⏳ | Mưa Rơi Ướt Sân, Tôm Trượt Té Rồi |  | Thí nghiệm dự đoán | Nhận biết vần ươt và đánh vần các tiếng ướt, mượt, trượt | C |
+| 226 | ⏳ | Hộp Quà Bí Mật Có Ba Tiếng Lạ |  | Hộp quà bí mật | Ôn ba vần iêt, uôt, ươt qua các tiếng viết, chuột, ướt | C |
+| 227 | ⏳ | Thư Gửi Bà: Mua Quả Hay Mua Trái? |  | Thư từ | Hiểu quả và trái là hai từ cùng nghĩa (cách gọi ở các vùng) và đọc hai từ | B |
+| 228 | ⏳ | Gà Mừng Quả Trứng, Đừng Đụng Vào Nhé |  | Câu chuyện có vần | Nhận biết vần ưng và đánh vần các tiếng trứng, mừng, đừng | C |
+| 229 | ⏳ | Ngược Đời: Vani Xinh Hay Vani Xấu? |  | Ngược đời | Nhận biết vần inh và đánh vần các tiếng xinh, bình, mình | C |
+| 230 | ⏳ | Phóng Viên Hỏi: Lịch Có Gì Thích Nhất? |  | Phỏng vấn phóng viên | Nhận biết vần ich và đánh vần các tiếng lịch, thích, kịch | C |
+| 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
+| 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
 ## BÉ KHÁM PHÁ (`kham`): 221 bài, đã đăng 7, còn 214
 
