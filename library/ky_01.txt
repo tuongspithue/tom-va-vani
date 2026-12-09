@@ -544,13 +544,13 @@ look: doctor,doctor|magnifier,wand
 tags: #ĐánhRăng
 # hook|phong_ngu|🦷||||
 T? Ôi! Răng anh có lốm đốm gì này!
-V? Là vi khuẩn bé tí nhảy múa!
+V! Là vi khuẩn bé tí đang nhảy múa trên răng anh! [cười]
 # problem|phong_ngu|🦠||||
 V~ Chúng thích ăn bánh còn dính trên răng.
 T. Phải đuổi chúng đi mới được!
 # explore|phong_ngu|🪥 🦷 🫧||r|
 V! Chải mặt ngoài, mặt trong, mặt nhai.
-T! Chải nhẹ nhàng, đủ hai phút.
+T! Chải nhẹ nhàng, đủ hai phút. Bọt trắng xóa như ông già Noel! [cười]
 V. Súc miệng sạch, vi khuẩn chạy mất!
 # answer|phong_ngu|🦷 ✨||||
 T. Đánh răng sáng và tối cho răng chắc.
@@ -558,7 +558,7 @@ V. Răng sạch, cười xinh quá!
 # interact|phong_ngu|🪥 🦷||r|4
 T? Bé nào nhớ, mỗi ngày đánh răng mấy lần?
 # end|phong_ngu|🦷 ✨|||
-V! Hai lần, sáng và tối! Vi khuẩn bay hết!
+V! Hai lần, sáng và tối! Vi khuẩn chạy mất tiêu! [cười chung]
 
 === ky 21
 title: Dạ, Thưa Ông Bà!
@@ -572,21 +572,21 @@ look: default,default|book,flower
 tags: #LễPhép #VănHóaViệt
 # hook|dong_que|👴||||
 T? Gì đấy?
-V? Anh Tôm! Ông nghe buồn đó!
+V? Anh Tôm! Anh nói nghe như tiếng cú kêu, ông buồn đó! [cười]
 # problem|dong_que|👴 😕||||
 V~ Ông gọi, anh trả lời cộc lốc.
 T. Anh quên mất. Phải nói thế nào?
 # explore|dong_que|👴 🙏 😊||r|
 V! Dạ, ông gọi cháu ạ?
 T! Cháu chào ông ạ. Cháu thưa ông.
-V. Ông cười rồi, vui quá!
+V! Ông cười tít cả mắt rồi, vui quá! [cười]
 # answer|dong_que|👴 👵 💖||||
 T. Chào hỏi, dạ thưa làm người lớn vui.
 V. Đó là nét đẹp của người Việt.
 # interact|dong_que|👴 🙏||r|4
 V? Khi ông gọi, bé trả lời thế nào nhỉ?
 # end|dong_que|🙏 💖|||
-T! Dạ, ông ạ! Bé lễ phép lắm!
+T! Dạ, ông ạ! Bé lễ phép lắm! [cười chung]
 
 === ky 22
 title: Ổ Điện Không Phải Đồ Chơi
@@ -611,10 +611,12 @@ T. Thấy ổ điện, mình đi ra chỗ khác.
 # answer|phong_khach|👩 👨 📣||||
 V. Cần giúp thì gọi mẹ hoặc bố ngay.
 T. Mình gọi to: mẹ ơi, có ổ điện!
+V! Anh gọi to đến nỗi mẹ chạy ào tới! [cười]
 # interact|phong_khach|🔌 🚫||r|4
 V? Thấy ổ điện, bé nên làm gì?
 # end|phong_khach|👩 💖|||
 T! Tránh xa và gọi mẹ! Bé giỏi lắm!
+V! Mẹ khen bé giỏi, vui ghê! [cười chung]
 
 === ky 23
 title: Đồ Chơi Ơi, Về Nhà Thôi!
@@ -628,21 +630,23 @@ look: default,default|book,balloon
 tags: #CấtĐồChơi
 # hook|phong_ngu|🧸 🚗 🧩||||
 V? Ôi! Đồ chơi đi lạc khắp nơi!
-T? Em dẫm vào xe hơi đau quá!
+T? Ái! Anh dẫm vào xe hơi, đau quá!
+V! Xe hơi kêu bíp bíp kêu cứu kìa! [cười]
 # problem|phong_ngu|📦||||
 T~ Chơi xong phải cất vào hộp.
 V. Em muốn chơi thêm cơ.
 # explore|phong_ngu|🧸 🚗 🧩 📦||r|
 T! Gấu bông về nhà trước.
 V! Xe hơi về gara. Xếp hình vào hộp.
-T. Mỗi món một chỗ, gọn gàng quá!
+T! Gấu bông ngủ trong hộp, ngáy khò khò! [cười]
 # answer|phong_ngu|📦 ✨||||
 V. Cất đồ chơi gọn thì lần sau tìm thấy ngay.
 T. Phòng sạch, em đi lại không đau chân.
 # interact|phong_ngu|🧸 🚗 📦||r|4
 T? Bé nào nhớ, chơi xong đồ chơi cần làm gì?
 # end|phong_ngu|📦 ✨|||
-V! Cất vào hộp! Em cất xong rồi!
+V! Cất vào hộp! Phòng gọn ơi là gọn!
+T! Đồ chơi chúc bé ngủ ngon! [cười chung]
 
 === ky 24
 title: Nắm Tay Mẹ Khi Qua Đường
@@ -671,6 +675,7 @@ T. Đi chậm, đi trên vạch cho người đi bộ.
 V? Đèn đỏ thì mình làm gì?
 # end|cho_que|🟢 🚶|||
 T! Dừng lại! Bé nhớ nắm tay mẹ nhé!
+V! Bé qua đường an toàn, hoan hô! [cười chung]
 
 === ky 25
 title: Số Điện Thoại Của Mẹ Là Gì?
@@ -684,21 +689,21 @@ look: default,default|book,flower
 tags: #AnToànChoBé
 # hook|san_choi|📞||||
 T? Chú công an hỏi số mẹ, anh quên mất!
-V? Anh Tôm, nhớ lại đi anh!
+V! Anh nhớ cả tên chú mèo mà quên số mẹ! [cười]
 # problem|san_choi|❓||||
 T~ Anh chỉ nhớ tên của mẹ thôi.
 V. Mẹ dạy mình học số rồi mà.
 # explore|san_choi|📞 🔢 🎵||r|
 V! Đọc từng cặp số một, chậm rãi.
 T! Rồi hát lên theo giai điệu quen thuộc.
-V. Mỗi ngày nói to một lần là nhớ.
+V! Anh hát số điện thoại nghe như bài hát vui! [cười]
 # answer|san_choi|📞 👮 😊||||
 T. Giờ anh nhớ hết số của mẹ rồi.
 V. Nhớ số điện thoại giúp mình an toàn.
 # interact|san_choi|📞 🎵||r|4
 V? Bé có nhớ tên và số điện thoại của mẹ không?
 # end|san_choi|📞 💖|||
-T! Hãy nói to cùng bố mẹ mỗi ngày nhé!
+T! Hãy đọc to cùng bố mẹ mỗi ngày nhé! [cười chung]
 
 === ky 26
 title: Bí Quyết Cầm Đũa Của Tôm
@@ -712,7 +717,7 @@ look: chef,chef|book,flower
 tags: #CầmĐũa
 # hook|bep|🥢||||
 T? Ôi! Hai chiếc đũa bắt chéo nhau rồi!
-V? Anh không gắp được món ăn!
+V! Anh gắp mãi mà miếng thịt chạy trốn! [cười]
 # problem|bep|🥢 🍖||||
 T~ Anh cầm đũa mà cứ run run.
 V. Anh cầm sai cách rồi!
@@ -720,13 +725,14 @@ V. Anh cầm sai cách rồi!
 V! Cầm đũa trên bằng ba ngón tay.
 T! Đũa dưới nằm yên giữa ngón cái và ngón áp út.
 V. Chỉ cử động đũa trên để gắp thôi.
+T! Anh gắp được rồi! Miếng thịt không chạy nữa! [cười]
 # answer|bep|🥢 🍖 😋||||
 T. Gắp được rồi, giỏi quá!
 V. Tập từ từ, ngày nào cũng tiến bộ.
 # interact|bep|🥢||r|4
 T? Bé thử gắp một viên đậu bằng đũa xem?
 # end|bep|🥢 😋|||
-V! Đũa nghe lời bé rồi!
+V! Đũa nghe lời bé rồi, hoan hô! [cười chung]
 
 === ky 27
 title: Tủ Đồ Chơi Mở Ra Là Đổ Ập

@@ -374,21 +374,23 @@ look: chef,chef|brush,flower
 tags: #ĂnTráiCây
 # hook|cho_que|🍎 🍌 🍇||||
 V? Ôi! Rổ trái cây đẹp như cầu vồng!
-T? Em chọn quả nào trước?
+T! Ồ, anh muốn ăn hết cả rổ! [cười]
 # problem|cho_que|🍎 🍌 🍇||||
 V~ Em chỉ thích ăn kẹo thôi.
-T. Nhưng trái cây có nhiều vitamin tốt đấy!
+T? Kẹo nhiều thì răng kêu ái ái đó! [cười]
+V. Trái cây thì có nhiều vitamin tốt.
 # explore|cho_que|🍎 🍊 🍌 🥝 🍇||r|
-T! Táo đỏ, cam cam, chuối vàng.
-V! Kiwi xanh, nho tím. Nhiều màu quá!
-T. Mỗi loại trái cây giúp mình một cách.
+T! Táo đỏ, cam cam, chuối vàng!
+V! Kiwi xanh, nho tím. Đủ màu cầu vồng luôn!
+T. Mỗi loại giúp mình khỏe một cách.
 # answer|cho_que|🍎 🍊 🍌 🥝 🍇||||
 V. Ăn nhiều loại thì khỏe nhiều hơn.
-T. Hôm nay em chọn thử một quả nhé.
+T! Anh ăn chuối, khỏe như khỉ con! [cười]
+V. Hôm nay em thử một quả nhé.
 # interact|cho_que|🍎 🍌 🍇||r|4
 V? Bé thích ăn loại trái cây nào nhất?
 # end|cho_que|🍎 🍊 🍌 🥝 🍇|||
-T! Tất cả đều ngon và bổ! Ăn đa dạng nhé!
+T! Tất cả đều ngon và bổ! Ăn đa dạng nhé! [cười chung]
 
 === kham 15
 title: Nhà Của Ai Ở Đâu?
@@ -401,15 +403,16 @@ field: Động vật
 look: explorer,explorer|magnifier,flower
 tags: #ConVật
 # hook|dong_que|🐶 🐟 🐦||||
-V? Ôi! Các bạn thú lạc nhà rồi!
-T? Mình đưa bạn về nhà nhé!
+V? Ôi! Mấy bạn thú lạc nhà rồi!
+T! Chú cá đang đi bộ trên đường, ngộ quá! [cười]
 # problem|dong_que|🏠 🌳 🌊||||
 T~ Mỗi bạn có một nơi ở riêng.
 V. Ai ở đâu hả anh?
 # explore|dong_que|🐶 🏠 🐟 🌊 🐦 🪺||r|
-T! Chó ở trong nhà, trong sân.
+T! Chó ở trong nhà, ngoài sân.
 V! Cá sống dưới nước, trong ao.
-T. Chim sống trong tổ trên cây.
+T. Chim ở trong tổ trên cây.
+V! Cá mà ở trên cây thì ùm, rớt xuống liền! [cười]
 # answer|dong_que|🏠 🌊 🪺||||
 V. Mỗi con vật có một nơi ở thích hợp.
 T. Về đúng nhà, bạn thú rất vui.
@@ -417,6 +420,7 @@ T. Về đúng nhà, bạn thú rất vui.
 V? Bé nhớ không, cá sống ở đâu?
 # end|dong_que|🐟 🌊|||
 T! Dưới nước! Cá về nhà rồi!
+V! Cá bơi vui quá, cười lên nào! [cười chung]
 
 === kham 16
 title: Năm Cánh Cửa Bí Mật Của Cơ Thể
@@ -430,14 +434,15 @@ look: explorer,explorer|magnifier,flower
 tags: #NămGiácQuan
 # hook|vuon|🎁||||
 V? Hộp bí mật có gì bên trong thế?
-T? Em nhắm mắt, đoán thử xem!
+T! Anh đoán là một con voi! [cười]
+V. Voi sao nhét vừa cái hộp bé tí!
 # problem|vuon|🎁||||
 V~ Nhắm mắt thì làm sao biết?
 T. Mình còn bốn cánh cửa khác!
 # explore|vuon|👁️ 👂 👃 👅 ✋||r|
 T! Mắt để nhìn. Tai để nghe.
 V! Mũi để ngửi. Lưỡi để nếm. Tay để sờ!
-T. Em ngửi thử xem hộp có mùi gì.
+T! Anh ngửi thử, hít hít, mũi kêu khịt khịt! [cười]
 # answer|vuon|🍊 😋||||
 V. Thơm thơm! Em sờ thấy tròn tròn, là quả cam!
 T. Năm giác quan giúp mình biết thế giới.
@@ -445,6 +450,7 @@ T. Năm giác quan giúp mình biết thế giới.
 V? Bé dùng gì để nghe tiếng chim hót?
 # end|vuon|👂 🐦|||
 T! Tai! Bé nghe giỏi lắm!
+V! Cả nhà cùng vỗ tay nào! [cười chung]
 
 === kham 17
 title: Nổi Hay Chìm Đây?
@@ -459,18 +465,21 @@ tags: #NổiChìm #ThíNghiệmVui #KhámPháKhoaHọc
 mau: Thí nghiệm dự đoán
 # hook|bep|🥣 💧 🍃 🪨|||0
 V? Thả vào nước, cái nào nổi nhỉ?
-T! Dự đoán rồi thử nào!
+T! Anh đoán cái gì cũng chìm hết!
+V. Mình thử rồi biết nhé!
 # explore|bep|🍃 💧|||0
 V. Vani đoán lá sẽ nổi.
 T. Anh thả thử… Lá nổi thật!
+V! Lá đi dạo trên nước như đi thuyền! [cười]
 # explore|bep|🪨 💧|||0
 T~ Giờ anh thả hòn đá xuống.
 V! Ùm! Hòn đá chìm rồi!
+T! Đá nặng quá, rơi tõm như ăn no quá! [cười]
 # interact|bep|🍃 🪨 🥣|||4
 T? Bé đoán nút chai nổi hay chìm?
 # end|bep|🍃 🪨 💧|||0
 V. Lá nổi, đá chìm.
-T! Mỗi vật mỗi khác nhau đó.
+T! Mỗi vật mỗi khác nhau đó. [cười chung]
 
 === kham 18
 title: Bốn Mùa Đi Qua Vườn Nhà
@@ -486,9 +495,11 @@ mau: Hành trình bốn trạm
 # hook|vuon|🌳 🍂 🌸 ❄️|||0
 V? Ơ, sao cây lại rụng lá vậy?
 T! Cây thay áo theo từng mùa đó em!
+V! Cây cởi áo ra thì lạnh quá! [cười]
 # explore|vuon|🌸 🐝 🌼|||0
 T. Mùa xuân ấm áp, hoa nở khắp nơi.
-V. Mùa hạ nắng nóng, mình ăn kem mát lạnh!
+V! Mùa hạ nắng nóng, ăn kem mát ghê!
+T! Anh ăn ba cây kem, lạnh cả răng! [cười]
 # explore|dong_que|🍂 🍁 🍃|||0
 T. Mùa thu mát mẻ, lá vàng rơi xuống.
 V. Mùa đông lạnh, mình mặc áo ấm thật dày!
@@ -496,7 +507,7 @@ V. Mùa đông lạnh, mình mặc áo ấm thật dày!
 T? Bé thử nói tên bốn mùa theo thứ tự nào?
 # end|vuon|🌸 ☀️ 🍂 ❄️|||0
 V! Xuân, hạ, thu, đông!
-T. Bốn mùa cứ thế quay vòng mãi.
+T. Bốn mùa cứ thế quay vòng mãi. [cười chung]
 
 === kham 19
 title: Hình Tròn, Hình Vuông Và Tam Giác
@@ -510,7 +521,8 @@ look: default,default|brush,book
 tags: #HìnhHọc
 # hook|san_choi|🟦||||
 V? Anh ơi! Bánh xe hình vuông không lăn!
-T? Đẩy mãi mà xe vẫn đứng yên!
+T? Đẩy mãi mà xe cứ lộc cộc!
+V! Xe nhảy như con ếch! [cười]
 # problem|san_choi|🟦 ⚪||||
 T~ Chắc bánh xe phải có hình khác.
 V. Hình gì lăn được nhỉ?
@@ -518,6 +530,7 @@ V. Hình gì lăn được nhỉ?
 T! Hình tròn lăn được, như quả bóng.
 V! Hình vuông có bốn cạnh bằng nhau.
 T. Hình tam giác có ba cạnh, như mái nhà.
+V! Hình tròn lăn lông lốc vui ghê! [cười]
 # answer|san_choi|⚪ 🟦 🔺||||
 V. Bánh xe nên là hình tròn.
 T. Đổi bánh tròn, xe chạy vù vù!
@@ -525,6 +538,7 @@ T. Đổi bánh tròn, xe chạy vù vù!
 V? Bé chỉ giúp: hình nào có ba cạnh?
 # end|san_choi|🔺 🏠|||
 T! Hình tam giác! Như mái nhà này!
+V! Bánh xe tròn chạy vù vù! [cười chung]
 
 === kham 20
 title: Ai Làm Việc Gì Đây?

@@ -472,6 +472,7 @@ tags: #SốThứTự
 # hook|san_choi|🐰 🐢 🐶||||
 V? Ôi! Ai thắng cuộc đua rồi?
 T? Ba bạn cùng chạm vạch đích!
+V! Rùa tới nơi mà vẫn vẫy tay chào! [cười]
 # problem|san_choi|🐰 🐢 🐶||||
 T~ Làm sao biết bạn nào thứ mấy?
 V. Mình nhìn ai chạm vạch trước nhé.
@@ -479,13 +480,14 @@ V. Mình nhìn ai chạm vạch trước nhé.
 T! Chú chó về trước, là thứ nhất!
 V! Thỏ về sau chó, là thứ hai!
 T. Rùa chậm nhất nhưng vẫn về, là thứ ba.
+V! Rùa chạy chậm mà vẫn cười toe! [cười]
 # answer|san_choi|🥇 🥈 🥉||||
 V. Thứ nhất, thứ hai, thứ ba.
 T. Thứ nhất là đứng đầu hàng nhé.
 # interact|san_choi|🐶 🐰 🐢|||4
 V? Bé nào nhớ, chú thỏ về thứ mấy?
 # end|san_choi|🥇 🥈 🥉||||
-T! Thứ hai! Cả ba bạn đều giỏi!
+T! Thứ hai! Cả ba bạn đều giỏi! [cười chung]
 
 === dem 19
 title: Hai Cộng Một Là Mấy?
@@ -499,6 +501,7 @@ tags: #ThêmVào
 # hook|vuon|🐝 🐝||||
 V? Ong ơi, bay nhanh đi đâu thế?
 T? Hình như có bạn ong mới bay tới!
+V! Vù vù! Ong bay nhanh như tên lửa! [cười]
 # problem|vuon|🐝 🐝 🐝||||
 T~ Ban đầu hai chú ong.
 V. Giờ thêm một chú nữa. Là mấy chú nhỉ?
@@ -506,13 +509,14 @@ V. Giờ thêm một chú nữa. Là mấy chú nhỉ?
 T! Mình đếm lại từ đầu nhé.
 V! Một, hai, ba chú ong!
 T. Hai thêm một là ba.
+V! Ba chú ong xếp hàng như đi học! [cười]
 # answer|vuon|🐝 🐝 🐝|3||
 V. Thêm vào thì được nhiều hơn.
 T. Hai thêm một bằng ba.
 # interact|vuon|🌸 🌸 🌸 🌸|||4
 T? Có ba bông hoa, thêm một bông nữa. Có mấy bông?
 # end|vuon|🌸 🌸 🌸 🌸|4||
-V! Bốn bông! Ba thêm một là bốn!
+V! Bốn bông! Ba thêm một là bốn! [cười chung]
 
 === dem 20
 title: Ba Chú Chim, Bay Mất Một
@@ -526,6 +530,7 @@ tags: #BớtĐi
 # hook|vuon|🐦 🐦 🐦||||
 V? Ôi! Chim bay đi mất rồi!
 T? Mới đó có ba chú mà!
+V! Chim bay vù, nhanh như chớp! [cười]
 # problem|vuon|🐦 🐦||||
 T~ Một chú bay đi rồi.
 V. Còn lại mấy chú trên cành nhỉ?
@@ -533,13 +538,14 @@ V. Còn lại mấy chú trên cành nhỉ?
 T! Mình đếm những chú còn lại.
 V! Một chú. Hai chú!
 T. Ba bớt một còn hai.
+V! Hai chú còn lại đang hót chào mình! [cười]
 # answer|vuon|🐦 🐦|2||
 V. Bớt đi thì còn ít hơn.
 T. Ba bớt một bằng hai.
 # interact|vuon|🐦|||4
 V? Hai chú nữa bay đi. Bé đoán xem còn mấy chú?
 # end|vuon|🐦|1||
-T! Còn một chú. Bé đoán đúng rồi!
+T! Còn một chú. Bé đoán đúng rồi! [cười chung]
 
 === dem 21
 title: Mười Và Thêm Nữa: Số Mười Một
@@ -553,6 +559,7 @@ tags: #Số11Đến15
 # hook|phong_ngu|🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵||||
 V? Hộp bi đầy rồi mà còn bi nè!
 T? Ôi, nhiều hơn mười viên rồi!
+V! Bi lăn tròn lông lốc, chạy khắp nơi! [cười]
 # problem|phong_ngu|🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵||||
 T~ Mười viên là một hộp đầy.
 V. Mình đếm tiếp xem còn mấy viên.
@@ -566,7 +573,7 @@ V. Mười lăm là mười và năm nữa.
 # interact|phong_ngu|🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵|||4
 T? Một hộp mười, thêm hai viên. Là số mấy?
 # end|phong_ngu|🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵 🔵|12||
-V! Mười hai! Bé đếm giỏi quá!
+V! Mười hai! Bé đếm giỏi quá! [cười chung]
 
 === dem 22
 title: Đếm Sao Trên Trời Đến Hai Mươi

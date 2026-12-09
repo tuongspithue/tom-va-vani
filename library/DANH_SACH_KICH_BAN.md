@@ -1,10 +1,10 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 41, còn 961.**
+**Tổng: 1002 bài, đã đăng 46, còn 956.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 15, còn 235
+## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 17, còn 233
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -23,8 +23,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 13 | ✅ | Đếm Đến Mười Cùng Cánh Diều |  |  | Đếm trôi chảy từ 1 đến 10 theo nhịp | B |
 | 14 | ✅ | Đếm Bước Chân Đến Nhà Bà |  |  | Đếm bằng cơ thể: bước chân, nhảy, vỗ tay (1-10) | B |
 | 15 | ✅ | Tôm Đếm Sót Một Quả Táo |  |  | Đếm đúng từng món một, không sót, không lặp | B |
-| 16 | ⏳ | Bên Nào Nhiều Bánh Hơn? |  |  | So sánh nhiều hơn, ít hơn, bằng nhau bằng cách ghép đôi | B |
-| 17 | ⏳ | Phóng Tên Lửa Đếm Ngược |  |  | Đếm ngược từ 5 về 1 | B |
+| 16 | ✅ | Bên Nào Nhiều Bánh Hơn? |  |  | So sánh nhiều hơn, ít hơn, bằng nhau bằng cách ghép đôi | B |
+| 17 | ✅ | Phóng Tên Lửa Đếm Ngược |  |  | Đếm ngược từ 5 về 1 | B |
 | 18 | ⏳ | Ai Về Nhất, Ai Về Nhì? |  |  | Hiểu số thứ tự: thứ nhất, thứ hai, thứ ba | B |
 | 19 | ⏳ | Hai Cộng Một Là Mấy? |  |  | Phép cộng trong phạm vi 5 bằng đồ vật (2 thêm 1 là 3) | B |
 | 20 | ⏳ | Ba Chú Chim, Bay Mất Một |  |  | Phép trừ trong phạm vi 5 (3 bớt 1 còn 2) | B |
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 7, còn 234
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 10, còn 231
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -507,9 +507,9 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 5 | ✅ | Đầu, Vai, Gối, Chân Đi Đâu? | Cơ thể |  | Gọi tên bộ phận cơ thể: đầu, vai, tay, gối, chân | A |
 | 6 | ✅ | Nóng Hay Lạnh? Chạm Vào Là Biết | Khoa học vui |  | Phân biệt nóng – lạnh, tránh vật nóng | B |
 | 7 | ✅ | Mặt Trời Đi Ngủ Rồi | Trái Đất & thời tiết |  | Hiểu ngày có mặt trời, đêm có mặt trăng và sao | A |
-| 8 | ⏳ | Bóng Nào To, Bóng Nào Nhỏ? | Màu sắc & hình |  | So sánh to – nhỏ bằng hai quả bóng | A |
-| 9 | ⏳ | Xe Nào Chạy Ở Đâu? | Thế giới quanh bé | Đố vui ba vòng | Nhận biết phương tiện đi trên đường bộ, đường sắt, đường thủy và đường hàng không | A |
-| 10 | ⏳ | Đàn Và Trống Hát Gì Đây? | Văn hóa & quê hương | Đoán tiếng đố vui | Nhận biết tiếng và hình dáng một số nhạc cụ: trống, đàn, kèn | A |
+| 8 | ✅ | Bóng Nào To, Bóng Nào Nhỏ? | Màu sắc & hình |  | So sánh to – nhỏ bằng hai quả bóng | A |
+| 9 | ✅ | Xe Nào Chạy Ở Đâu? | Thế giới quanh bé | Đố vui ba vòng | Nhận biết phương tiện đi trên đường bộ, đường sắt, đường thủy và đường hàng không | A |
+| 10 | ✅ | Đàn Và Trống Hát Gì Đây? | Văn hóa & quê hương | Đoán tiếng đố vui | Nhận biết tiếng và hình dáng một số nhạc cụ: trống, đàn, kèn | A |
 | 11 | ⏳ | Tiếng Trống To, Tiếng Trống Nhỏ | Khoa học vui | Bản tin phóng viên | Phân biệt âm thanh to và nhỏ, biết dùng lực mạnh hay nhẹ tạo ra âm thanh khác nhau | A |
 | 12 | ⏳ | Ông Trăng Và Các Vì Sao | Trái Đất & thời tiết | Kể chuyện đêm | Nhận biết trăng và sao xuất hiện trên bầu trời đêm | A |
 | 13 | ⏳ | Đồ Dùng Trong Nhà Biết Làm Gì? | Thế giới quanh bé | Nhà hàng gọi món | Biết công dụng của một số đồ dùng quen thuộc: ca uống nước, nồi nấu, bàn chải, khăn | A |

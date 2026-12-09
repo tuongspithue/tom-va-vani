@@ -487,11 +487,30 @@ def frame(script, segs, t, total, nosub=False):
         sp = draw_char(who, emo, opened, blink, script.get(f'{who}_outfit', 'default'), sc.get(f'{who}_item', script.get(f'{who}_item', '')))
         sw, sh = int(sp.width * scale), int(sp.height * scale)
         sp = sp.resize((sw, sh), Image.BILINEAR)
-        bob = int(14 * abs(math.sin(t * 9))) if is_sp else int(4 * math.sin(t * 2 + (1 if who == "vani" else 0)))
+        joy = seg["kind"] == "line" and (seg.get("laugh") or seg.get("praise"))
+        if joy:
+            emo = "excited"; opened = int(t * 10) % 2 == 0
+        bob = int(30 * abs(math.sin(t * 10 + (0.8 if who == "vani" else 0)))) if joy else \
+            int(14 * abs(math.sin(t * 9))) if is_sp else int(4 * math.sin(t * 2 + (1 if who == "vani" else 0)))
         tilt = 4 * math.sin(t * 7) if is_sp else 0
         sp = sp.rotate(tilt, resample=Image.BILINEAR, expand=True)
         d.ellipse([cx - sw // 3, 1140 - 12, cx + sw // 3, 1140 + 14], fill=(0, 0, 0, 45))  # bóng
         img.paste(sp, (cx - sp.width // 2, 1148 - sp.height - bob), sp)
+
+    # pháo giấy khi bé được khen hoặc khi cả nhà cười
+    if seg["kind"] == "line" and (seg.get("laugh") or seg.get("praise")) and not nosub:
+        pal = [(255, 90, 90), (255, 190, 40), (70, 190, 120), (80, 150, 255), (190, 100, 230), (255, 120, 190)]
+        for i in range(46):
+            px = (i * 97 + int(30 * math.sin(t * 3 + i))) % W
+            py = int((t * 260 + i * 61) % (H + 80)) - 40
+            sz = 9 + (i * 7) % 12
+            c_ = pal[i % len(pal)] + (235,)
+            if i % 3 == 0:
+                d.ellipse([px, py, px + sz, py + sz], fill=c_)
+            else:
+                a_ = t * 6 + i
+                dx, dy = int(sz * math.cos(a_)), int(sz * 0.6 * math.sin(a_))
+                d.polygon([(px - dx, py - dy), (px + dy + 4, py + dx), (px + dx, py + dy), (px - dy - 4, py - dx)], fill=c_)
 
     # emoji cảm xúc bay lên cạnh người đang nói
     if seg["kind"] == "line" and seg["start"] <= t < seg["end"] and not nosub:
