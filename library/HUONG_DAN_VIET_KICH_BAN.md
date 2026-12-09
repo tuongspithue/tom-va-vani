@@ -88,3 +88,5 @@ Trước khi viết bài mới, đọc `DANH_SACH_KICH_BAN.md` (cột Tiêu đ�
 - Không viết "voi to, chuột nhỏ" trên hai emoji bằng nhau. Nếu không muốn đặt tỉ lệ thì bỏ lời so sánh.
 - So sánh số lượng thì số emoji hai bên phải khác nhau đúng như lời nói.
 - `python3 library/audit.py` báo "SO SÁNH KÍCH THƯỚC" khi cảnh có lời so sánh mà không có tỉ lệ: PHẢI sửa hết trước khi đẩy lên.
+
+- Thán từ cảm xúc: chương trình tự chèn "Ô!", "Oa!", "Woa!", "Ồ!", "Hay ghê!" từ người còn lại sau các câu hào hứng/ngạc nhiên (tối đa 3 lần/tập). Khi viết kịch bản, cứ mở đầu câu bằng thán từ ("Ôi!", "Oa!", "Ồ!") ở những chỗ bất ngờ; không viết thêm thán từ đứng riêng sau câu của bạn kia.

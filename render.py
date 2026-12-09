@@ -125,6 +125,25 @@ def add_extras(script):
             who = "vani" if (nxt["lines"] and nxt["lines"][0]["who"] == "tom") else "tom"
             nxt["lines"].insert(0, {"who": who, "emotion": "excited", "text": PRAISE[ep % len(PRAISE)], "_praise": True})
             break
+    WOW = ["Ô!", "Oa!", "Woa!", "Ồ!", "Ôi hay quá!", "Hay ghê!", "Ồ, thích quá!", "Tuyệt quá!"]
+    cnt = 0
+    for i, s_ in enumerate(sc):
+        if cnt >= 3 or s_.get("phase") not in ("problem", "explore", "answer") or not s_["lines"]:
+            continue
+        L_ = s_["lines"]
+        idx = next((j for j, l_ in enumerate(L_) if l_.get("emotion") in ("excited", "surprised")
+                    and not l_.get("_praise") and not l_.get("_wow") and len(l_["text"].split()) >= 3), None)
+        if idx is None or (idx == len(L_) - 1 and len(sc) > i + 1 and sc[i + 1]["lines"]
+                           and sc[i + 1]["lines"][0].get("_praise")):
+            continue
+        ln = L_[idx]; w_ = WOW[(ep + cnt * 3 + i) % len(WOW)]
+        if idx + 1 < len(L_) and L_[idx + 1]["who"] != ln["who"]:
+            nx = L_[idx + 1]  # người kia kêu lên rồi nói tiếp ngay trong một lượt
+            if not nx.get("_wow"):
+                nx["text"] = w_ + " " + nx["text"]; nx["emotion"] = "surprised"
+        else:
+            L_.insert(idx + 1, {"who": "vani" if ln["who"] == "tom" else "tom", "emotion": "surprised", "text": w_, "_wow": True})
+        cnt += 1
     last = sc[-1]
     sc.append({"phase": "outro", "bg": last.get("bg", "sky"), "props": ["👋", "💛"], "big": "", "count_up": False,
                "pause_seconds": 0, "lines": [{"who": "tom", "emotion": "excited", "text": "Hẹn gặp lại bé nhé!"},
