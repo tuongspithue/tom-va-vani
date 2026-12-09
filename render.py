@@ -276,7 +276,8 @@ def build_audio(script, mode):
         use_file = bool(music) and ep % 2 == 1
         out = sfx.mix(v, sfx_events(script, segs), ser, music if use_file else None,
                       music_vol=0.10 if use_file else 0.15)
-        sfx.write_wav(mixed, out)
+        sfx.write_wav(mixed + ".raw.wav", out)
+        run(["ffmpeg", "-y", "-i", mixed + ".raw.wav", "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", "24000", "-ac", "1", mixed])
     except ImportError:
         run(["ffmpeg", "-y", "-i", voice, "-af", "apad=pad_dur=0.8", "-ar", "24000", mixed])
     return segs, mixed, total

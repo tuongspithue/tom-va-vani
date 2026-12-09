@@ -152,7 +152,7 @@ def duck_gain(voice, floor=0.38, attack=0.04, release=0.35):
     return np.repeat(g, hop)[: len(voice)] if len(voice) >= m * hop else g
 
 
-def mix(voice, events, series, music_path=None, music_vol=0.15, sfx_vol=1.35):
+def mix(voice, events, series, music_path=None, music_vol=0.15, sfx_vol=2.4):
     """voice: mảng giọng đọc; events: [(giây, tên_sfx, độ_to)] ; trả về mảng đã trộn."""
     n = len(voice); S = make_sfx()
     out = voice.copy()
@@ -171,10 +171,8 @@ def mix(voice, events, series, music_path=None, music_vol=0.15, sfx_vol=1.35):
     out = out + music_vol * m * g
     fade = int(0.5 * SR)
     out[-fade:] *= np.linspace(1, 0, fade)
-    peak = np.abs(out).max()
-    if peak > 0.97:
-        out = out / peak * 0.97
-    return out
+    out = np.tanh(out * 1.15) / np.tanh(1.15)  # giới hạn mềm: hiệu ứng to mà giọng không bị nhỏ đi
+    return out * 0.95
 
 
 if __name__ == "__main__":
