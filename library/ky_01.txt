@@ -886,14 +886,14 @@ V. Hai anh em không chơi cùng nhau nữa.
 T! Anh xin lỗi vì đã giành đồ của em.
 V! Em tha lỗi cho anh nhé.
 T. Mình làm lành, cùng chơi vui.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Hết giận rồi! Mặt anh xẹp như bóng bay hết gió! [cười]
 # answer|phong_khach|🤝 😊 😊||||
-V. Làm lành xong, lòng nhẹ nhõm hẳn.
+V. Làm lành xong, bụng em hết giận, còn réo đòi bánh! [cười]
 T. Xin lỗi và tha thứ giúp tình anh em bền.
 # interact|phong_khach|🤝 💖||r|4
 T? Hai bạn giận nhau, làm sao làm lành nhỉ?
 # end|phong_khach|🤝 💖|||
-V! Xin lỗi và tha thứ! Bé giỏi quá! [cười chung]
+T! Xin lỗi rồi tha thứ! Mình ôm nhau nhé! [cười chung]
 
 === ky 32
 title: Việc Gì Trước, Việc Gì Sau?
@@ -915,14 +915,14 @@ V. Việc nào trước, việc nào sau nhỉ?
 V! Thức dậy, gấp chăn. Rồi đánh răng rửa mặt.
 T! Ăn sáng, thay đồ, đeo cặp.
 V. Làm đúng thứ tự thì không bị trễ.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Làm ngược thì mặt sạch mà áo ướt sũng! [cười]
 # answer|phong_ngu|🎒 ✅ 😊||||
-T. Ngày mai anh sẽ làm đúng thứ tự.
+T. Mai anh làm đúng thứ tự, không đội cặp lên đầu nữa! [cười]
 V. Sắp xếp việc làm mình nhanh hơn.
 # interact|phong_ngu|🪥 🍳||r|4
 V? Bé đánh răng trước hay ăn sáng trước?
 # end|phong_ngu|✅ 😊|||
-T! Làm theo thứ tự! Bé giỏi lắm! [cười chung]
+T! Đúng thứ tự là không trễ! Anh chạy vèo luôn! [cười chung]
 
 === ky 33
 title: Lạc Mất Mẹ Ở Cửa Hàng
@@ -944,14 +944,14 @@ T. Anh nhớ cô giáo dạy cách xử lý.
 T! Đứng yên một chỗ, không đi theo ai.
 V! Nhờ cô chú nhân viên mặc đồng phục.
 T. Nói tên mẹ và số điện thoại của mẹ.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Em nhớ rồi! Em đứng yên như cây cột!
 # answer|cho_que|👩 🤗 💖||||
-V. Cô nhân viên gọi loa tìm mẹ giúp em.
+V. Cô nhân viên gọi loa, tiếng vang to như voi! [cười]
 T. Mẹ đến ngay, ôm hai anh em thật chặt.
 # interact|cho_que|🧍 👮||r|4
 T? Khi lạc, bé nên đứng yên hay chạy đi?
 # end|cho_que|🧍 🤗|||
-V! Đứng yên và nhờ chú nhân viên! [cười chung]
+V! Đứng yên, nhờ chú nhân viên! Em im như tượng! [cười chung]
 
 === ky 34
 title: Áo Nhăn Nhúm Trong Ngăn Kéo
@@ -973,14 +973,14 @@ V. Em chỉ anh ba bước nhé.
 V! Bước một, trải áo phẳng lên giường.
 T! Bước hai, gập hai tay áo vào giữa.
 V! Bước ba, gập đôi từ dưới lên. Xong!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Áo nằm im, phẳng lì như bánh tráng! [cười]
 # answer|phong_ngu|👕 😄 🗄️||||
-T. Áo vuông vức như quyển sách luôn!
+T. Áo vuông vức như quyển sách, nhìn mà muốn đọc! [cười]
 V. Xếp gọn thì sáng mai dễ tìm áo.
 # interact|phong_ngu|👕 🙌||r|5
 V? Gập hai tay áo vào, đó là bước thứ mấy?
 # end|phong_ngu|👕 🗄️|||
-T! Bước hai! Áo gọn xinh, bé giỏi lắm! [cười chung]
+T! Bước hai! Áo gọn, ngăn kéo vui như có khách quý! [cười chung]
 
 === ky 35
 title: Rác Ơi, Về Nhà Thôi!
@@ -1002,14 +1002,14 @@ V. Mình dọn giúp nhé!
 V! Nhặt vỏ kẹo bỏ vào thùng.
 T! Hộp sữa, cốc nước cũng bỏ vào thùng.
 V. Sân sạch bong, thơm ngát!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Thùng rác há miệng: ăm ăm, no rồi! [cười]
 # answer|san_choi|🗑️ 🌳 ✨||||
-T. Có rác thì bỏ vào thùng rác nhé.
+T. Có rác bỏ vào thùng nhé. Thùng no, ợ một tiếng! [cười]
 V. Môi trường sạch, mình chơi vui hơn.
 # interact|san_choi|🍬 🗑️||r|4
 T? Ăn kẹo xong, bé bỏ vỏ ở đâu?
-# end|san_choi|🗑️ 🌳|||
-V! Vào thùng rác! Bé giỏi lắm! [cười chung]
+# end|san_choi|🗑️ 🌳 🍬|||
+V! Vào thùng rác! Vỏ kẹo về nhà ngủ rồi! [cười chung]
 
 === ky 36
 title: Muốn Mượn Phải Hỏi Trước
@@ -1031,10 +1031,10 @@ T. Anh xin lỗi. Anh nên làm sao?
 V! Anh hỏi: cho anh mượn chiếc xe được không?
 T! Cho anh mượn xe được không em?
 V. Em đồng ý, anh nhớ trả lại nhé!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh xin nhẹ nhàng, chiếc xe còn gật đầu nữa! [cười]
 # answer|phong_khach|🚙 😊 🤝||||
 T. Cảm ơn em, anh sẽ giữ gìn cẩn thận.
-V. Hỏi trước thì ai cũng vui.
+V. Hỏi trước thì ai cũng vui, xe cũng vui! [cười]
 # interact|phong_khach|🚙 🙏||r|4
 V? Muốn mượn đồ của bạn, bé hỏi thế nào?
 # end|phong_khach|🚙 🤝|||
@@ -1060,14 +1060,14 @@ V. Chỉ cần ngồi cạnh bạn là được.
 V! Hỏi nhẹ: bạn ơi, bạn sao thế?
 T! Ngồi cạnh bạn, đưa cho bạn chiếc khăn.
 V! Mình chia cho bạn một nửa que kem nhé.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Mình chờ bạn nín khóc, không vội đâu.
 # answer|vuon|🧒 🍦 😊||||
-T. Bạn Mi lau nước mắt rồi mỉm cười.
-V. Biết thương bạn, bạn cũng thương mình.
+T. Bạn Mi lau nước mắt, mỉm cười. Biết thương bạn, bạn thương mình.
+V. Ôi, anh Tôm có râu kem trắng xóa! [cười]
 # interact|vuon|😢 🤗||r|5
 T? Thấy bạn khóc, bé nên hỏi bạn câu gì?
 # end|vuon|🤗 😊|||
-V! Bạn ơi, bạn sao thế? Bé tốt bụng ghê! [cười chung]
+V! Bạn ơi, bạn sao thế? Hỏi nhẹ thôi nhé! [cười chung]
 
 === ky 38
 title: Tay Trái Tay Phải
@@ -1089,14 +1089,14 @@ V. Mình tìm mẹo để nhớ nhé!
 V! Tay đeo vòng này là tay phải.
 T! Tay còn lại là tay trái.
 V. Nhớ nhé: vòng đeo ở tay phải!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh nhớ rồi! Tay phải đeo vòng như vua đeo nhẫn! [cười]
 # answer|dong_que|🗺️ 💎||||
 T. Rẽ trái bằng tay trái, tìm thấy kho báu!
-V. Tay trái và tay phải khác nhau.
+V. Lúc nãy anh rẽ nhầm, suýt đâm vào bụi cây! [cười]
 # interact|dong_que|✋ 🤚||r|4
-V? Bé giơ tay phải lên nào, giỏi lắm!
+V? Bé giơ tay phải lên nào!
 # end|dong_que|💎 ✨|||
-T! Giỏi quá! Bé biết trái phải rồi! [cười chung]
+T! Tay phải đeo vòng! Kho báu lấp lánh! [cười chung]
 
 === ky 39
 title: Cơ Thể Của Con Là Của Con
@@ -1118,14 +1118,14 @@ T. Cơ thể em là của em mà.
 T! Em nói to: Mình không thích, dừng lại!
 V! Nếu họ không dừng, em đi tìm mẹ.
 T. Rồi kể mẹ nghe, mẹ luôn tin em.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Em nhớ rồi! Em nói to như cái loa!
 # answer|phong_khach|👩 🤗 💖||||
-V. Em kể mẹ nghe rồi, em thấy an toàn.
+V. Em kể mẹ nghe rồi, em thấy an toàn. Em ôm gấu bông cho vui! [cười]
 T. Không ai được làm em khó chịu.
 # interact|phong_khach|🙅 👩||r|4
 T? Bé không thích, bé có quyền nói gì nhỉ?
 # end|phong_khach|🙅 💖|||
-V! Dừng lại! Rồi kể mẹ nghe! [cười chung]
+V! Dừng lại! Rồi kể mẹ nghe! Gấu bông gật đầu luôn! [cười chung]
 
 === ky 40
 title: Bọt Xà Phòng Biến Mất Đâu Rồi?
@@ -1147,14 +1147,14 @@ V. Mình tắm lại đúng thứ tự nhé.
 V! Làm ướt người, xoa xà phòng thơm.
 T! Kỳ cọ cổ, tai, nách và hai bàn chân.
 V! Xả nước thật sạch bọt, lau khô người.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Anh sạch bong, trơn tuột như cá chạch! [cười]
 # answer|phong_ngu|🧖 🧴 😄||||
-T. Người thơm tho, mát rượi luôn!
+T. Người thơm tho, mát rượi như cục xà phòng biết đi! [cười]
 V. Có mẹ ở gần, mình tắm rất an toàn.
 # interact|phong_ngu|🫧 🚿||r|5
 T? Tắm xong còn bọt, bé phải làm gì?
 # end|phong_ngu|🚿 🧼|||
-V! Xả nước cho sạch bọt! Bé giỏi quá! [cười chung]
+V! Xả nước cho sạch bọt! Anh hết râu bọt rồi nhé! [cười chung]
 
 === ky 41
 title: Ai Quên Tắt Đèn Rồi?
@@ -1176,14 +1176,14 @@ V. Điện tốn thì tốn tiền của mẹ.
 T! Mình bấm công tắc để tắt đèn.
 V! Ra khỏi phòng nhớ tắt đèn nhé.
 T. Tiết kiệm điện cũng bảo vệ môi trường.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Em bấm tách! Đèn đi ngủ rồi! [cười]
 # answer|phong_khach|💡 🌙 💤 🌳||||
 V. Phòng tối, đèn nghỉ, mình đi chơi thôi.
-T. Ban ngày dùng ánh sáng mặt trời.
+T. Ban ngày có mặt trời, sáng miễn phí luôn! [cười]
 # interact|phong_khach|💡 🔘||r|4
 V? Khi ra khỏi phòng, bé nên làm gì với đèn?
 # end|phong_khach|💡 🔘|||
-T! Tắt đèn! Bé biết tiết kiệm điện rồi! [cười chung]
+T! Ra khỏi phòng là tắt đèn! Tách! [cười chung]
 
 === ky 42
 title: Lời Khen Làm Bạn Vui
@@ -1205,14 +1205,14 @@ V. Nói thật lòng, nhưng nhẹ nhàng.
 V! Màu bạn tô thật tươi đẹp.
 T! Bạn vẽ nhiều chi tiết dễ thương.
 V. Khen đúng điều mình thấy ấn tượng.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh khen thử: màu bạn tươi như cầu vồng! [cười]
 # answer|lop_hoc|😊 💖 🖼️||||
-T. Bạn Mai cười rồi, lại vẽ tiếp.
+T. Bạn Mai cười rồi, vẽ tiếp, vẽ cả mặt trời cười! [cười]
 V. Lời khen làm bạn vui và tự tin.
 # interact|lop_hoc|🖼️ ⭐||r|4
 V? Bé tìm một điều đáng khen ở bạn nhé!
 # end|lop_hoc|😊 ⭐|||
-T! Bạn tô màu đẹp quá! Bé khen thật hay! [cười chung]
+T! Bạn tô màu đẹp quá! Tranh cười theo luôn! [cười chung]
 
 === ky 43
 title: Bạn Mới Đứng Một Mình Ở Góc Sân
@@ -1234,10 +1234,10 @@ T. Anh với em đi cùng nhau nhé.
 T! Mình mỉm cười, nói: chào bạn!
 V! Bạn tên là gì? Mình chơi cùng nhé?
 T! Rồi rủ bạn vào nhóm chơi bóng.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Em nói rõ rồi, hết kêu như muỗi! [cười]
 # answer|san_choi|🧒 ⚽ 😄||||
 V. Bạn cười toe, bạn chạy vào chơi cùng.
-T. Có thêm một người bạn mới rồi!
+T. Bạn mới đá giỏi, anh phải chạy theo hụt hơi! [cười]
 # interact|san_choi|👋 🧒||r|5
 T? Gặp bạn mới, bé nên mỉm cười và nói gì?
 # end|san_choi|👋 😊|||
@@ -1263,14 +1263,14 @@ T. Mình tìm trò chơi để chờ nhé.
 T! Mình hát một bài hát ngắn.
 V! Rồi xếp hình trong lúc chờ.
 T. Thấy chưa, thời gian trôi nhanh lắm!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Bụng em kêu ọc ọc, em hát to át luôn! [cười]
 # answer|bep|🍬 😋 🍚||||
 V. Ăn cơm xong, em được ăn kẹo rồi.
-T. Chờ đợi làm kẹo ngon hơn nữa.
+T. Chờ đợi làm kẹo ngon hơn nữa. Em liếm môi chùn chụt! [cười]
 # interact|bep|⏳ 🍬||r|4
 V? Khi phải chờ, bé làm gì cho vui?
 # end|bep|🍬 😋|||
-T! Hát hoặc chơi! Bé kiên nhẫn quá! [cười chung]
+T! Chờ thì hát hoặc chơi! Thời gian chạy vèo! [cười chung]
 
 === ky 45
 title: Viên Thuốc Không Phải Kẹo
@@ -1292,14 +1292,14 @@ V. Thuốc nhìn giống kẹo thật!
 T! Chỉ uống thuốc khi mẹ đưa.
 V! Nếu thấy thuốc, em không chạm vào.
 T. Em gọi mẹ ngay để cất đi.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Em hiểu rồi! Thuốc không phải kẹo!
 # answer|phong_khach|👩 💖 🔒||||
-V. Mẹ cất thuốc lên cao rồi.
+V. Mẹ cất thuốc lên cao tít, anh kiễng chân cũng không với tới! [cười]
 T. Chỉ mẹ hay bố được đưa thuốc.
 # interact|phong_khach|💊 🚫||r|4
 T? Thấy viên thuốc, bé nên làm gì?
 # end|phong_khach|👩 💖|||
-V! Không chạm vào, gọi mẹ ngay! [cười chung]
+V! Không chạm vào, gọi mẹ ngay! Chạy nhanh như tên lửa! [cười chung]
 
 === ky 46
 title: Trời Mưa Rồi, Mặc Gì Đây?
@@ -1314,19 +1314,19 @@ tags: #ThờiTiết #TựPhụcVụ #BéHọcKỹNăng
 mau: Đố vui ba vòng
 # hook|troi_mua|🌧️ 👗 🩴|||0
 V! Em mặc váy mỏng đi chơi đây!
-T? Ơ, trời đang mưa mà em!
+T? Ơ, trời đang mưa mà em! Em định đi bơi hả? [cười]
 # explore|troi_mua|🌧️ 🧥 ☂️|||0
 T. Trời mưa thì mặc áo mưa, mang ô.
 V. Chân đi ủng cho khỏi ướt!
 # explore|vuon|❄️ 🧣 🧤|||0
 T. Trời lạnh thì mặc áo ấm, đội khăn.
 V! Trời nắng thì đội mũ nón nhé.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Trời nắng mà mặc áo ấm, anh nóng như bánh chưng! [cười]
 # interact|vuon|🧣 ☂️ 👒|||4
 T? Trời nắng, bé chọn đội cái gì nào?
 # end|vuon|☂️ 🧣 👒|||0
 V. Thời tiết nào, đồ ấy.
-T. Chọn đúng đồ, bé không bị ốm. [cười chung]
+T. Chọn đúng đồ, bé không bị ốm, hắt xì cũng không! [cười chung]
 
 === ky 47
 title: Quyển Sách Bị Nhăn
@@ -1348,14 +1348,14 @@ T. Sách rách thì không đọc được nữa.
 T! Lật sách bằng ngón tay, nhẹ nhàng thôi.
 V! Không viết vẽ lên sách của thư viện.
 T. Đọc xong thì cất lên giá sách.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Em lật nhẹ như cánh bướm nè! [cười]
 # answer|phong_khach|📚 ✨||||
-V. Em dán lại trang sách bằng băng dính.
+V. Em dán băng dính, trang sách còn nhăn mặt! [cười]
 T. Giữ sách cẩn thận, sách đọc được lâu.
 # interact|phong_khach|📖 ✋||r|4
 V? Bé lật sách thế nào cho sách không rách?
 # end|phong_khach|📚 💖|||
-T! Nhẹ nhàng! Sách sẽ bền đẹp lâu! [cười chung]
+T! Lật nhẹ như bướm! Sách sống lâu như ông cụ! [cười chung]
 
 === ky 48
 title: Cảm Ơn Mẹ Vì Điều Gì?
@@ -1369,7 +1369,7 @@ look: party,party|balloon,flower
 tags: #BiếtƠn
 # hook|phong_khach|💌||||
 V? Anh ơi, có thư trên bàn nè!
-T? Là thư mẹ viết cho chúng mình!
+T? Thư thơm mùi bánh, chắc của mẹ rồi! [cười]
 # problem|phong_khach|💌||||
 T~ Mẹ hỏi, hai con biết mẹ làm gì không?
 V. Em chưa nghĩ ra nữa.
@@ -1377,7 +1377,7 @@ V. Em chưa nghĩ ra nữa.
 T! Mẹ nấu cơm cho mình ăn.
 V! Mẹ giặt áo, tắm cho em.
 T. Mẹ đọc sách cho mình nghe nữa.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Mẹ còn đuổi cả con muỗi dám cắn anh! [cười]
 # answer|phong_khach|👩 💖 🌸||||
 V. Con cảm ơn mẹ nhiều lắm!
 T. Mẹ ơi, tụi con thương mẹ!
@@ -1406,14 +1406,14 @@ V. Em nhỏ hơn mà!
 T! Anh nhường em ngồi ghế mát nhé.
 V! Cảm ơn anh. Em cũng đẩy ghế cạnh cho anh.
 T. Mình ngồi cạnh nhau, mát cả hai.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Quạt thổi tóc anh bay như sư tử! [cười]
 # answer|phong_khach|🪑 🪑 😊||||
-V. Nhường nhau thì ai cũng vui.
+V. Nhường nhau thì ai cũng vui, quạt cũng vui! [cười]
 T. Em nhỏ cần được nhường, anh cũng thương em.
 # interact|phong_khach|🪑 🌬️||r|4
 V? Bạn nhỏ cũng muốn chỗ của bé, bé làm gì?
 # end|phong_khach|😊 💖|||
-T! Nhường bạn! Bé làm anh chị tốt rồi! [cười chung]
+T! Nhường bạn, mát cả hai! Quạt quay vù vù! [cười chung]
 
 === ky 50
 title: Tháp Đổ Rồi, Xây Lại Nào!
@@ -1431,18 +1431,18 @@ V? Anh Tôm đừng bỏ cuộc!
 # problem|phong_khach|🧱||||
 T~ Anh chán quá, anh không xây nữa.
 V. Mình tìm cách khác xem sao.
-# explore|phong_khach|🧱 🔍 💡||r|
+# explore|phong_khach|🧱^1.8 🧱^0.7 🔍 💡||r|
 V! Xếp khối to ở dưới, khối nhỏ ở trên.
 T! Đặt chắc chắn từng khối một.
 V. Mỗi lần đổ là một lần học thêm.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Lúc nãy tháp đổ kêu ầm như cái trống! [cười]
 # answer|phong_khach|🏗️ 🧱 🎉||||
 T. Tháp cao lên và đứng vững rồi!
-V. Cố gắng thêm một lần là được.
+V. Cố thêm một lần là được. Tháp cao vút tận mây! [cười]
 # interact|phong_khach|🧱 💥||r|4
 T? Tháp đổ rồi, bé sẽ làm gì nhỉ?
 # end|phong_khach|🏗️ 🎉|||
-V! Xây lại! Bé kiên trì lắm! [cười chung]
+V! Đổ thì xây lại! Lần này tháp cao tới trần nhà! [cười chung]
 
 === ky 51
 title: Em Thấy Mệt Rồi, Mẹ Ơi
