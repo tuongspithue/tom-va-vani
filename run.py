@@ -44,7 +44,7 @@ def main():
     mode = "fake" if a.fake_tts else "gtts" if a.gtts else "edge"
 
     now = datetime.datetime.utcnow() + datetime.timedelta(hours=7)
-    ser = a.series or SR.pick_series(now.hour + now.minute / 60)
+    ser = a.series or SR.pick_series(now.hour + now.minute / 60, now.weekday())
     ns = st.setdefault("series", {}).get(ser, 0)
     SI = SR.SERIES[ser]
 

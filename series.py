@@ -11,9 +11,11 @@ SERIES = {
 }
 
 
-def pick_series(hour):
-    """Khung giờ Việt Nam (chừa chỗ GitHub chạy trễ): sáng=đếm, trưa/chiều=chữ cái, tối=khám phá."""
-    return "dem" if hour < 10 else "chu" if hour < 14 else "kham" if hour < 18 else "ky"
+def pick_series(hour, weekday=0):
+    """Khung giờ Việt Nam. Giờ sáng: 'đếm' chỉ 2 ngày/tuần (thứ 3, thứ 7), còn lại xen kẽ khám phá/kỹ năng."""
+    if hour < 10:
+        return "dem" if weekday in (1, 5) else ("kham" if weekday in (0, 3, 6) else "ky")
+    return "chu" if hour < 14 else "kham" if hour < 18 else "ky"
 
 
 # ---------------------------------------------------------------- BÉ TẬP ĐẾM (age, bài, ghi chú sư phạm)

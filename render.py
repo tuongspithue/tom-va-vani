@@ -349,44 +349,71 @@ def frame(script, segs, t, total, nosub=False):
         if props:
             rx0, rw = cx0 + cw + 10, W - (cx0 + cw + 10) - 12
 
-    # đồ vật (emoji) — count_up: hiện dần từng cái trong cảnh
+    # đồ vật (emoji) — vùng cao rộng, nảy ra, lắc lư, có vầng sáng
     if props:
         n = len(props)
-        shown = n
-        if sc.get("count_up"):
-            sc_segs = [s for s in segs if s["scene"] == seg["scene"]]
-            a, b = sc_segs[0]["start"], sc_segs[-1]["end"]
-            rt = reveal_times(segs, seg["scene"]) if sc.get("numbers", True) else []
-            if rt:  # hiện đúng theo số đang được đọc
-                shown = min(n, max([1] + [k for tt, k in rt if t >= tt]))
-            else:
-                shown = min(n, max(1, int((t - a) / max(0.1, (b - a)) * (n + 1)) + 1)) if t >= a else 1
-        size = 200 if n <= 3 else 150 if n <= 6 else 105
-        per_row = 3 if n <= 6 else 5 if n <= 10 else 6 if n <= 12 else 7 if n <= 15 else 8
-        avail = rw if rw < W else 680
-        size = min(size, avail // per_row - 14)
+        sc_segs = [x for x in segs if x["scene"] == seg["scene"]]
+        a_, b_ = sc_segs[0]["start"], sc_segs[-1]["end"]
+        rt = reveal_times(segs, seg["scene"]) if (sc.get("count_up") and sc.get("numbers", True)) else []
+        first_rt = {}
+        for tt, kk in rt:
+            first_rt.setdefault(kk, tt)
+
+        def appear(k):
+            if not sc.get("count_up"):
+                return a_ + 0.12 * (k - 1)
+            if first_rt:
+                return first_rt.get(k, a_ if k == 1 else a_ + (k - 1) / (n + 1) * (b_ - a_))
+            return a_ if k == 1 else a_ + (k - 1) / (n + 1) * (b_ - a_)
+
+        base = 300 if n <= 2 else 235 if n == 3 else 200 if n <= 6 else 150 if n <= 8 else 125 if n <= 12 else 100
+        per_row = 3 if n <= 6 else 4 if n <= 12 else 5 if n <= 20 else 6
+        zt, zb = 165, (590 if seg["kind"] == "pause" else 735)
+        avail = rw - 20 if rw < W else W - 30
         rows = [props[i:i + per_row] for i in range(0, n, per_row)]
-        y0 = 300 - (len(rows) * (size + 10)) // 2 + 20
+        size = min(base, avail // per_row - 16, (zb - zt) // len(rows) - 28)
+        cell_w, cell_h = size + 16, size + 28
+        y0 = (zt + zb) // 2 - len(rows) * cell_h // 2
+        speak = seg["kind"] == "line"
         k = 0
         for r_, row in enumerate(rows):
-            x0 = rx0 + rw // 2 - (len(row) * (size + 16)) // 2
+            x0 = rx0 + rw // 2 - len(row) * cell_w // 2
             for c, ch in enumerate(row):
                 k += 1
-                if k > shown:
+                age = t - appear(k)
+                if age < 0:
                     continue
-                bounce = int(10 * abs(math.sin(t * 4 + k))) if seg["kind"] == "line" else 0
+                p = min(age / 0.45, 1.0)
+                sc_ = 1 + 2.70158 * (p - 1) ** 3 + 1.70158 * (p - 1) ** 2 if p < 1 else 1.0
+                sc_ *= 1 + (0.05 * math.sin(t * 8 + k) if speak else 0.02 * math.sin(t * 3 + k))
+                ang = (7 if speak else 4) * math.sin(t * (4.5 if speak else 2.2) + k * 1.3)
+                bounce = int((14 if speak else 5) * abs(math.sin(t * 4 + k)))
+                cx_, cy_ = x0 + c * cell_w + cell_w // 2, y0 + r_ * cell_h + size // 2 + 6
+                rad = int(size * 0.58 * sc_)
+                d.ellipse([cx_ - rad, cy_ - rad - bounce, cx_ + rad, cy_ + rad - bounce], fill=(255, 255, 255, 105))
+                d.ellipse([cx_ - rad // 2, cy_ + int(size * 0.52) - 6, cx_ + rad // 2, cy_ + int(size * 0.52) + 8],
+                          fill=(0, 0, 0, 35))
                 e = emoji_img(ch, size)
-                img.paste(e, (x0 + c * (size + 16), y0 + r_ * (size + 10) - bounce), e)
-                if sc.get("count_up") and n > 1 and sc.get("numbers", True):  # số đếm nhỏ dưới mỗi vật
-                    d.text((x0 + c * (size + 16) + size // 2, y0 + r_ * (size + 10) + size + 2 - bounce),
-                           str(k), font=font(34), fill=(90, 50, 30), anchor="mm")
+                w2 = max(8, int(size * sc_)); e = e.resize((w2, w2), Image.BILINEAR)
+                if abs(ang) > 0.3:
+                    e = e.rotate(ang, resample=Image.BICUBIC, expand=True)
+                img.paste(e, (cx_ - e.width // 2, cy_ - e.height // 2 - bounce), e)
+                if 0 <= age < 0.5:  # lấp lánh lúc vừa hiện ra
+                    for j in range(3):
+                        ax = j * 2.1 + k
+                        rr = rad * (0.9 + 0.5 * age / 0.5)
+                        sx, sy = cx_ + int(rr * math.cos(ax)), cy_ - bounce + int(rr * math.sin(ax))
+                        sp_ = emoji_img("✨", 36); img.paste(sp_, (sx - 18, sy - 18), sp_)
+                if sc.get("count_up") and n > 1 and sc.get("numbers", True):
+                    d.text((cx_, cy_ + size // 2 + 20), str(k), font=font(34), fill=(90, 50, 30), anchor="mm")
 
     # đếm ngược suy nghĩ
     if seg["kind"] == "pause":
         left = max(0, seg["end"] - t)
-        d.ellipse([W // 2 - 75, 500, W // 2 + 75, 650], fill=(255, 255, 255, 235), outline=(255, 140, 40, 255), width=8)
-        d.text((W // 2, 575), str(int(math.ceil(left))), font=font(110), fill=(255, 120, 20), anchor="mm")
-        d.text((W // 2, 685), "Nghĩ nhanh nào!", font=font(40), fill=(90, 50, 30), anchor="mm")
+        d.ellipse([W // 2 - 62, 603, W // 2 + 62, 727], fill=(255, 255, 255, 240), outline=(255, 140, 40, 255), width=8)
+        d.text((W // 2, 665), str(int(math.ceil(left))), font=font(84), fill=(255, 120, 20), anchor="mm")
+        d.text((W // 2 + 190, 665), "Nghĩ nhanh nào!", font=font(32), fill=(90, 50, 30), anchor="lm") if False else None
+        d.text((W // 2, 748), "Nghĩ nhanh nào!", font=font(32), fill=(90, 50, 30), anchor="mm")
 
     # nhân vật
     speaking = seg["kind"] == "line" and seg["start"] <= t < seg["end"]
@@ -418,15 +445,15 @@ def frame(script, segs, t, total, nosub=False):
 
     # phụ đề
     if seg["kind"] == "line" and not nosub:
-        f = font(38)
-        ls = wrap(seg["text"], f, 600)
-        bh = 36 + len(ls) * 50
-        y = 488
+        f = font(36)
+        ls = wrap(seg["text"], f, 610)
+        bh = 24 + len(ls) * 46
+        y = 1262 - (bh + 36)
         d.rounded_rectangle([40, y, W - 40, y + bh + 36], 34, fill=(255, 255, 255, 235), outline=TAG[seg["who"]] + (255,), width=5)
         d.rounded_rectangle([60, y - 22, 60 + 130, y + 24], 22, fill=TAG[seg["who"]] + (255,))
         d.text((125, y + 1), NAME[seg["who"]], font=font(30), fill="white", anchor="mm")
         for i, ln in enumerate(ls):
-            d.text((W // 2, y + 44 + 22 + i * 50), ln, font=f, fill=(60, 40, 30), anchor="mm")
+            d.text((W // 2, y + 48 + i * 46), ln, font=f, fill=(60, 40, 30), anchor="mm")
     return img
 
 
