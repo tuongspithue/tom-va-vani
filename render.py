@@ -144,6 +144,10 @@ def sfx_events(script, segs):
             seen_scene.add(si)
             if si > 0:
                 ev.append((max(0, s["start"] - 0.14), "whoosh", 0.55))
+            if sc.get("phase") == "answer":
+                ev.append((s["start"] - 0.05, "ding", 1.0)); ev.append((s["start"], "sparkle", 0.8))  # kiến thức
+            if sc.get("phase") == "interact":
+                ev.append((s["start"] - 0.05, "ooh", 0.9)); ev.append((s["start"] + 0.1, "ding", 0.9))  # câu hỏi
             if sc.get("phase") == "outro":
                 ev.append((s["start"], "sparkle", 0.6)); ev.append((s["end"] - 0.2, "bye", 0.6))
         if s["kind"] == "pause":
@@ -222,7 +226,7 @@ def build_audio(script, mode):
         # tập chẵn: nhạc tự tạo riêng chuyên mục; tập lẻ: bản nhạc có sẵn trong thư mục music (nếu có)
         use_file = bool(music) and ep % 2 == 1
         out = sfx.mix(v, sfx_events(script, segs), ser, music if use_file else None,
-                      music_vol=0.12 if use_file else 0.17)
+                      music_vol=0.10 if use_file else 0.15)
         sfx.write_wav(mixed, out)
     except ImportError:
         run(["ffmpeg", "-y", "-i", voice, "-af", "apad=pad_dur=0.8", "-ar", "24000", mixed])
