@@ -553,13 +553,14 @@ tags: #NgheNghiep #KhámPháThếGiới #BéHọc
 mau: Nhập vai nghề nghiệp
 # hook|lop_hoc|🏥 🏫 🚒 🌾|||0
 V? Anh Tôm ơi, ai giúp mình khi bị ốm?
-T! Cùng tìm hiểu các nghề nhé!
+T! Cùng tìm hiểu các nghề nhé! Anh làm bác sĩ, ho khụ khụ! [cười]
 # explore|phong_khach|🩺 💊|||0
 T. Bác sĩ khám bệnh cho mọi người.
 V. Cô giáo thì dạy chữ cho em!
 # explore|dong_que|🚒 🔥 🌾|||0
 T. Chú lính cứu hỏa dập tắt đám cháy.
 V! Bác nông dân trồng lúa cho mình có cơm!
+T! Không có bác, bụng mình kêu ọc ọc luôn! [cười]
 # interact|dong_que|🩺 📚 🚒 🌾|||4
 T? Bé muốn làm nghề nào khi lớn lên?
 # end|dong_que|🩺 📚 🚒 🌾|||0
@@ -579,6 +580,7 @@ tags: #Tết #VănHóaViệt
 # hook|phong_khach|🧧||||
 V? Ôi! Nhà mình đầy đồ đỏ đẹp quá!
 T? Sắp Tết rồi đó em!
+V! Em được lì xì, em nhảy tưng tưng! [cười]
 # problem|phong_khach|🧧 🌸||||
 V~ Tết có gì mà mọi người vui thế?
 T. Anh kể cho em nghe nhé!
@@ -586,13 +588,14 @@ T. Anh kể cho em nghe nhé!
 T! Bánh chưng gói bằng lá dong xanh.
 V! Hoa đào hồng, hoa mai vàng đón xuân.
 T. Người lớn lì xì cho bé lấy may.
+V! Em ăn bánh chưng, bụng tròn như bánh luôn! [cười]
 # answer|phong_khach|🧧 👪 🌸||||
 V. Tết là lúc cả nhà quây quần.
 T. Mình chúc ông bà sống lâu, khỏe mạnh.
 # interact|phong_khach|🟩 🌸||r|4
 V? Bé nào biết, bánh chưng gói bằng lá gì?
 # end|phong_khach|🟩 🧧|||
-T! Lá dong! Chúc bé năm mới vui vẻ!
+T! Lá dong! Chúc bé năm mới vui vẻ! [cười chung]
 
 === kham 22
 title: Bông Hoa Nào Có Ong Ghé?
@@ -607,13 +610,14 @@ tags: #Ong #Hoa #KhámPháThiênNhiên
 mau: Thám tử tìm manh mối
 # hook|vuon|🐝 🌸 🌼 🌺|||0
 V? Ong ơi! Sao ong cứ bay quanh hoa vậy?
-T! Thám tử Tôm vào cuộc đây!
+T! Thám tử Tôm vào cuộc đây! Kính lúp đâu rồi? [cười]
 # explore|vuon|🌸 🍯 🐝|||0
 T~ Anh thấy ong chui vào giữa bông hoa.
 V. Trong hoa có mật ngọt đó anh!
 # answer|vuon|🐝 🌸 🍯|||0
 T. Ong lấy mật hoa mang về làm mật ong.
 V! Hoa cho mật, ong giúp hoa mọc thêm hoa mới!
+T! Ong làm việc chăm quá, vù vù cả ngày! [cười]
 # interact|vuon|🌸 🌼 🌺 🐝|||4
 T? Bé thấy ong đang bay đến bông hoa nào?
 # end|vuon|🍯 🐝 🌸|||0
@@ -633,13 +637,15 @@ tags: #ĂnRau
 # hook|bep|🥬||||
 V? Em không ăn rau đâu! Chán lắm!
 T? Ơ, rau có phép thuật đấy!
+V! Phép thuật gì, biến em thành ếch hả? [cười]
 # problem|bep|🥬 🥦||||
 V~ Phép thuật gì ạ? Rau chỉ xanh xanh thôi.
 T. Rau giúp mình khỏe và mắt sáng.
 # explore|bep|🥬 🥦 🥕 🌽||r|
 T! Rau xanh có nhiều vitamin.
 V! Cà rốt giúp mắt sáng, rau giúp da đẹp.
-T. Ăn rau, đi chơi không mệt.
+T! Ăn rau xong, anh khỏe như siêu nhân! [cười]
+V. Ăn rau, đi chơi không mệt.
 # answer|bep|🥬 💪 ✨||||
 V. Vậy em ăn thử một miếng nhé.
 T. Em ăn thử, thấy ngon không?
@@ -647,6 +653,7 @@ T. Em ăn thử, thấy ngon không?
 V? Bé thấy rau có giúp mình khỏe không?
 # end|bep|🥬 💪|||
 T! Có chứ! Ăn rau để khỏe mạnh!
+V! Em ăn hết rau luôn, hoan hô! [cười chung]
 
 === kham 24
 title: Cái Bóng Theo Tôm Khắp Nơi

@@ -747,6 +747,7 @@ tags: #TựLập #GọnGàng
 # hook|phong_khach|🧸 🚗 📚 🗄️||||
 V? Ôi! Mở tủ là đồ chơi đổ ào ra!
 T? Gấu, xe, sách, lộn xộn hết cả!
+V! Gấu bông rơi trúng đầu anh kìa! [cười]
 # problem|phong_khach|🧸 🚗 📚 😵||||
 T~ Anh nhét bừa nên cánh cửa không đóng được.
 V. Mỗi món cần một chỗ riêng.
@@ -760,7 +761,7 @@ V. Lần sau lấy đồ chơi là thấy ngay.
 # interact|phong_khach|🧸 🚗 📚||r|5
 V? Chú gấu bông phải cất ngăn nào nhỉ?
 # end|phong_khach|🧸 🗄️|||
-T! Ngăn trên! Mỗi đồ có chỗ của nó!
+T! Ngăn trên! Mỗi đồ có chỗ của nó! [cười chung]
 
 === ky 28
 title: Bát Cơm Có Cả Thịt Cá Rau
@@ -776,12 +777,14 @@ mau: Nhà hàng gọi món
 # hook|bep|🍚 🥦 🐟|||0
 V- Em chỉ ăn cơm thôi, không ăn rau cá!
 T? Vani ơi, đầu bếp Tôm có thực đơn đây!
+V! Đầu bếp Tôm đội mũ cao ngộ quá! [cười]
 # explore|bep|🍚 🐟 🥩|||0
 T. Cơm cho sức khỏe, cá thịt giúp mình lớn.
 V. Cá thơm ngon, em ăn thử nhé!
 # explore|bep|🥦 🥕 🍎|||0
 T. Rau củ giúp bụng khỏe, da đẹp.
 V! Trái cây ngọt ngọt thật là ngon!
+T! Ăn đủ món, bụng no tròn như quả bóng! [cười]
 # interact|bep|🍚 🐟 🥦 🍎|||4
 T? Bé thử ăn một miếng rau xem sao nhé!
 # end|bep|🍚 🐟 🥦 🍎|||0
@@ -801,6 +804,7 @@ tags: #LắngNghe
 # hook|phong_khach|🗣️ 🗣️||||
 T? Anh kể chuyện trước nè!
 V? Không, em kể trước cơ!
+T! Hai anh em cãi nhau như hai chú vẹt! [cười]
 # problem|phong_khach|🔊||||
 T~ Cả hai cùng nói, ồn quá!
 V. Em không nghe được gì cả.
@@ -808,13 +812,14 @@ V. Em không nghe được gì cả.
 T! Mình có hai tai và một miệng.
 V! Nghĩa là nghe nhiều hơn nói.
 T. Ai cầm gấu bông thì người đó nói.
+V! Gấu bông nói luôn thì vui ghê! [cười]
 # answer|phong_khach|🧸 👂 😊||||
 V. Anh nói xong, em lắng nghe.
 T. Rồi đến lượt em kể chuyện.
 # interact|phong_khach|👂 👄||r|4
 V? Bạn đang nói, bé nên dùng gì để nghe?
 # end|phong_khach|👂 😊|||
-T! Đôi tai! Lắng nghe làm bạn vui!
+T! Đôi tai! Lắng nghe làm bạn vui! [cười chung]
 
 === ky 30
 title: Trằn Trọc Mãi Mà Chưa Ngủ Được
@@ -829,6 +834,7 @@ tags: #GiấcNgủ #ThưGiãn
 # hook|phong_ngu|🌙 😵||||
 T? Anh nằm mãi mà không ngủ được!
 V? Mắt anh cứ mở thao láo kìa!
+T! Mắt anh sáng như mắt cú mèo! [cười]
 # problem|phong_ngu|🌙 💭||||
 T~ Đầu anh nghĩ ngợi đủ thứ chuyện.
 V. Em chỉ anh cách thư giãn nhé.
@@ -836,13 +842,14 @@ V. Em chỉ anh cách thư giãn nhé.
 V! Tắt đèn sáng, chỉ để đèn ngủ nhỏ.
 T! Hít vào chậm, thở ra thật dài.
 V! Nghĩ ba điều vui hôm nay, như đang ngắm sao.
+T! Anh nghĩ đến kem, rồi ngáp ngủ liền! [cười]
 # answer|phong_ngu|😴 🌙||||
 T. Anh thấy người nhẹ, mắt díu lại rồi.
 V. Ngủ ngon nhé, mai lại vui nữa.
 # interact|phong_ngu|🌬️ ☁️||r|5
 V? Trước khi ngủ, bé hít vào chậm hay chạy nhảy?
 # end|phong_ngu|😴 ⭐|||
-T! Hít thở chậm! Chúc bé ngủ ngon!
+T! Hít thở chậm! Chúc bé ngủ ngon! [cười chung]
 
 === ky 31
 title: Giận Nhau Rồi Làm Lành Sao?
