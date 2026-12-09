@@ -501,14 +501,14 @@ V? Không! Sợi dây xanh mới dài!
 # problem|lop_hoc|🔴 🔵 ❓|||
 T~ Anh bảo dây đỏ dài. Em bảo dây xanh dài.
 V~ Mình đặt hai sợi cạnh nhau thử!
-# explore|lop_hoc|🔴 🔵 📏|dài|r|
+# explore|lop_hoc|🔴^0.8 🔵^1.8 📏|dài|r|
 T! Đặt hai đầu bằng nhau nhé.
 V! Dây xanh dài hơn. Dây đỏ ngắn hơn.
 T. Bé đọc theo: dài, ngắn!
-# answer|lop_hoc|🔴 🔵 😊|||
+# answer|lop_hoc|🔴^0.8 🔵^1.8 😊|||
 T. Anh nhầm rồi. Dây xanh dài.
 V. Dây đỏ ngắn hơn dây xanh.
-# interact|lop_hoc|🔴 🔵 📏||r|5
+# interact|lop_hoc|🔴^0.8 🔵^1.8 📏||r|5
 V? Dây nào ngắn? Dây xanh hay dây đỏ? Bé chọn nhé!
 # end|lop_hoc|🔴 📏 🎉|ngắn||
 T! Dây đỏ ngắn! Giỏi lắm!

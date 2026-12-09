@@ -307,11 +307,11 @@ V? Không đúng! Thước dài hơn bút!
 # problem|lop_hoc|✏️ 📏|||
 T~ Vậy mình đo bằng thước kẻ nhé.
 V~ Đặt đầu bút đúng vạch không rồi đọc số.
-# explore|lop_hoc|✏️ 📏|9<15|r|
+# explore|lop_hoc|✏️^1.2 📏^2.0|9<15|r|
 V. Bút chì dài chín xăng-ti-mét.
 T. Thước dài mười lăm xăng-ti-mét.
 V! Chín bé hơn mười lăm, thước dài hơn!
-# answer|lop_hoc|✏️ 📏|15-9||
+# answer|lop_hoc|✏️^1.2 📏^2.0|15-9||
 T. Mười lăm trừ chín bằng sáu.
 V. Thước dài hơn bút sáu xăng-ti-mét.
 # interact|lop_hoc|✏️ 📏|||5
@@ -333,14 +333,14 @@ mau: Vani hỏi tại sao Tôm trả lời
 # hook|vuon|🎀 🌸|||
 V! Cuộn ruy băng này dài hai mét!
 T? Hai mét là bao nhiêu xăng-ti-mét?
-# problem|vuon|🎀 📏|||
+# problem|vuon|🎀^2.0 📏^0.6|||
 V~ Thước kẻ chỉ dài ba mươi xăng-ti-mét thôi.
 T~ Ruy băng dài hơn nhiều, nên dùng mét.
 # explore|vuon|🎀 📏|1m|r|
 V. Một mét bằng một trăm xăng-ti-mét.
 T. Một trăm cộng một trăm là hai trăm.
 V! Hai mét bằng hai trăm xăng-ti-mét!
-# answer|vuon|🎀 📏|200||
+# answer|vuon|🎀^2.0 📏^0.6|200||
 T. Cuộn ruy băng dài hai trăm xăng-ti-mét.
 V. Dài hơn thước kẻ rất nhiều!
 # interact|vuon|🎀 📏|||5

@@ -202,22 +202,22 @@ age: A
 field: Màu sắc & hình
 look: sport,sport|flag,balloon
 tags: #ToNhỏ
-# hook|san_choi|⚽ 🏀||||
+# hook|san_choi|🏀^1.8 ⚾^0.7||||
 V? Quả bóng này chui lọt vào lỗ!
 T? Còn quả này thì không lọt!
-# problem|san_choi|⚽ 🏀||||
+# problem|san_choi|🏀^1.8 ⚾^0.7||||
 T~ Vì sao thế nhỉ?
 V. Chắc một quả to, một quả nhỏ.
-# explore|san_choi|🏀 ⚽||r|
+# explore|san_choi|🏀^1.8 ⚾^0.7||r|
 T! Đặt cạnh nhau nhé.
-V! Bóng rổ to hơn. Bóng nhỏ là bóng tennis!
+V! Bóng rổ to hơn. Bóng nhỏ là bóng chày!
 T. Cái to không lọt, cái nhỏ lọt lỗ.
-# answer|san_choi|🐘 🐭||||
+# answer|san_choi|🐘^1.9 🐭^0.55||||
 V. Voi thì to, chuột thì nhỏ.
 T. To và nhỏ, so sánh để biết.
-# interact|san_choi|🐘 🐭||r|4
+# interact|san_choi|🐘^1.9 🐭^0.55||r|4
 T? Bé xem, con nào to hơn?
-# end|san_choi|🐘|||
+# end|san_choi|🐘^1.9 🐭^0.55|||
 V! Con voi! Voi to hơn chuột nhiều!
 
 === kham 09

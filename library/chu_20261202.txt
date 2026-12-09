@@ -90,7 +90,7 @@ age: B
 look: pajama,pajama|balloon,flower
 tags: #TráiNghĩa #ToNhỏ
 mau: Hộp quà bí mật
-# hook|phong_ngu|🎁 🎁|||
+# hook|phong_ngu|🎁^1.9 🎁^0.8|||
 V! Ba có hai hộp quà cho mình!
 T? Hộp nào to, hộp nào nhỏ nhỉ?
 # problem|phong_ngu|🎁 ❓|||
@@ -103,7 +103,7 @@ V. Bé đọc theo: to, to, to!
 # answer|phong_ngu|🐭|nhỏ||
 T. Nhờ, o, nho, hỏi nhỏ. Chuột nhỏ xíu!
 V. To và nhỏ nghĩa ngược nhau đó.
-# interact|phong_ngu|🐘 🐭||r|5
+# interact|phong_ngu|🐘^1.9 🐭^0.5||r|5
 V? Voi to hay nhỏ? Chuột to hay nhỏ?
 # end|phong_ngu|🐘 🐭 🎉|to||
 T! Voi to, chuột nhỏ! Trái nghĩa nhau!
@@ -390,7 +390,7 @@ mau: Tranh luận rồi cùng thử
 # hook|bien|🌴 🌱|||
 T! Cây dừa cao chạm tới trời luôn!
 V? Anh nói cao, còn cây con thì sao?
-# problem|bien|🌴 🌱 ❓|||
+# problem|bien|🌴^1.9 🌱^0.5 ❓|||
 V~ Cây con bé xíu, sát mặt đất.
 T~ Mình tìm từ ngược lại với cao.
 # explore|bien|🌴|cao|r|
@@ -400,7 +400,7 @@ T. Bé đọc theo: cao, cao, cao!
 # answer|bien|🌱|thấp||
 V. Thờ, âp, thâp, sắc thấp. Cây con thấp!
 T. Cao và thấp nghĩa ngược nhau.
-# interact|bien|🌴 🌱||r|5
+# interact|bien|🌴^1.9 🌱^0.5||r|5
 V? Cây dừa cao hay thấp? Bé trả lời nhé!
 # end|bien|🌴 🌱 🎉|cao||
 T! Dừa cao, cây con thấp! Trái nghĩa nhé!

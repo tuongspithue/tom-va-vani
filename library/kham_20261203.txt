@@ -162,13 +162,13 @@ V? Ơ, anh so sánh đúng chưa?
 # problem|lop_hoc|✏️ 🖍️ 📏|||0
 V. Anh để hai bút lệch nhau rồi.
 T? Nhưng bút của anh nhô ra mà.
-# explore|lop_hoc|✏️ 🖍️ 📏|||0
+# explore|lop_hoc|✏️^1.9 🖍️^1.0 ✅|||0
 V. Phải đặt hai bút cùng một đầu.
 T. À, để hai đầu thẳng hàng nhé.
 # explore|lop_hoc|✏️ 🖍️ ✅|||0
 T! Giờ thì thấy rõ rồi.
 V. Bút chì xanh dài hơn bút màu đỏ.
-# interact|lop_hoc|✏️ 🖍️ ❓|||5
+# interact|lop_hoc|✏️^1.9 🖍️^1.0 ❓|||5
 T? Bé nhìn xem, bút nào ngắn hơn?
 # end|lop_hoc|✏️ 📏|||0
 V. So sánh phải xếp cùng một đầu.

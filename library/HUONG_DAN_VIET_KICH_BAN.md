@@ -81,3 +81,10 @@ Trước khi viết bài mới, đọc `DANH_SACH_KICH_BAN.md` (cột Tiêu đ�
 - Cuối tập có điểm bất ngờ/đùa nhỏ, không kết bằng bài học khô khan.
 - KHÔNG viết lời khen sau cảnh interact và lời chào cuối: chương trình tự thêm ("Bé giỏi quá!", "Hẹn gặp lại bé nhé!", vỗ tay, nhạc).
 - Âm thanh do chương trình lo (nhạc nền theo chuyên mục, tiếng bụp khi hiện đồ vật, whoosh đổi cảnh, tích tắc lúc chờ bé trả lời).
+
+
+## So sánh kích thước: hình phải khớp lời (bắt buộc)
+- Mọi emoji mặc định vẽ CÙNG cỡ. Lời thoại nói to/nhỏ, cao/thấp, dài/ngắn, nặng/nhẹ thì trong props phải đặt tỉ lệ bằng hậu tố `^`: `🐘^1.9 🐭^0.45` (1.0 = cỡ thường; vật to 1.6–2.0; vật nhỏ 0.4–0.8). Có thể dùng cùng một emoji hai tỉ lệ: `🎁^1.9 🎁^0.8`.
+- Không viết "voi to, chuột nhỏ" trên hai emoji bằng nhau. Nếu không muốn đặt tỉ lệ thì bỏ lời so sánh.
+- So sánh số lượng thì số emoji hai bên phải khác nhau đúng như lời nói.
+- `python3 library/audit.py` báo "SO SÁNH KÍCH THƯỚC" khi cảnh có lời so sánh mà không có tỉ lệ: PHẢI sửa hết trước khi đẩy lên.

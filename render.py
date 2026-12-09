@@ -366,19 +366,25 @@ def frame(script, segs, t, total, nosub=False):
                 return first_rt.get(k, a_ if k == 1 else a_ + (k - 1) / (n + 1) * (b_ - a_))
             return a_ if k == 1 else a_ + (k - 1) / (n + 1) * (b_ - a_)
 
+        parsed = []
+        for tok in props:
+            m = re.fullmatch(r"(.+?)\^([0-9.]+)", tok)
+            parsed.append((m.group(1), float(m.group(2))) if m else (tok, 1.0))
+        chars_ = [p_[0] for p_ in parsed]; sc_list = [p_[1] for p_ in parsed]
+        mx = max(sc_list)
         base = 300 if n <= 2 else 235 if n == 3 else 200 if n <= 6 else 150 if n <= 8 else 125 if n <= 12 else 100
         per_row = 3 if n <= 6 else 4 if n <= 12 else 5 if n <= 20 else 6
         zt, zb = 165, (590 if seg["kind"] == "pause" else 735)
         avail = rw - 20 if rw < W else W - 30
-        rows = [props[i:i + per_row] for i in range(0, n, per_row)]
-        size = min(base, avail // per_row - 16, (zb - zt) // len(rows) - 28)
+        rows = [parsed[i:i + per_row] for i in range(0, n, per_row)]
+        size = min(base * (mx if mx > 1 else 1), avail // per_row - 16, (zb - zt) // len(rows) - 28)
         cell_w, cell_h = size + 16, size + 28
         y0 = (zt + zb) // 2 - len(rows) * cell_h // 2
         speak = seg["kind"] == "line"
         k = 0
         for r_, row in enumerate(rows):
             x0 = rx0 + rw // 2 - len(row) * cell_w // 2
-            for c, ch in enumerate(row):
+            for c, (ch, rel) in enumerate(row):
                 k += 1
                 age = t - appear(k)
                 if age < 0:
@@ -388,13 +394,14 @@ def frame(script, segs, t, total, nosub=False):
                 sc_ *= 1 + (0.05 * math.sin(t * 8 + k) if speak else 0.02 * math.sin(t * 3 + k))
                 ang = (7 if speak else 4) * math.sin(t * (4.5 if speak else 2.2) + k * 1.3)
                 bounce = int((14 if speak else 5) * abs(math.sin(t * 4 + k)))
-                cx_, cy_ = x0 + c * cell_w + cell_w // 2, y0 + r_ * cell_h + size // 2 + 6
-                rad = int(size * 0.58 * sc_)
+                isz = max(30, int(size * rel / mx))
+                cx_, cy_ = x0 + c * cell_w + cell_w // 2, y0 + r_ * cell_h + size - isz // 2 + 6
+                rad = int(isz * 0.58 * sc_)
                 d.ellipse([cx_ - rad, cy_ - rad - bounce, cx_ + rad, cy_ + rad - bounce], fill=(255, 255, 255, 105))
-                d.ellipse([cx_ - rad // 2, cy_ + int(size * 0.52) - 6, cx_ + rad // 2, cy_ + int(size * 0.52) + 8],
+                d.ellipse([cx_ - rad // 2, cy_ + int(isz * 0.52) - 6, cx_ + rad // 2, cy_ + int(isz * 0.52) + 8],
                           fill=(0, 0, 0, 35))
-                e = emoji_img(ch, size)
-                w2 = max(8, int(size * sc_)); e = e.resize((w2, w2), Image.BILINEAR)
+                e = emoji_img(ch, isz)
+                w2 = max(8, int(isz * sc_)); e = e.resize((w2, w2), Image.BILINEAR)
                 if abs(ang) > 0.3:
                     e = e.rotate(ang, resample=Image.BICUBIC, expand=True)
                 img.paste(e, (cx_ - e.width // 2, cy_ - e.height // 2 - bounce), e)
@@ -405,7 +412,7 @@ def frame(script, segs, t, total, nosub=False):
                         sx, sy = cx_ + int(rr * math.cos(ax)), cy_ - bounce + int(rr * math.sin(ax))
                         sp_ = emoji_img("✨", 36); img.paste(sp_, (sx - 18, sy - 18), sp_)
                 if sc.get("count_up") and n > 1 and sc.get("numbers", True):
-                    d.text((cx_, cy_ + size // 2 + 20), str(k), font=font(34), fill=(90, 50, 30), anchor="mm")
+                    d.text((cx_, y0 + r_ * cell_h + size + 26), str(k), font=font(34), fill=(90, 50, 30), anchor="mm")
 
     # đếm ngược suy nghĩ
     if seg["kind"] == "pause":

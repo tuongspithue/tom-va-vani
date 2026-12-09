@@ -295,7 +295,7 @@ mau: Thí nghiệm dự đoán
 # hook|san_choi|🍕 🍕||||
 T? Hai chiếc bánh y hệt nhau!
 V! Bánh này cắt đôi, bánh kia cắt bốn.
-# problem|san_choi|🍕 🍕||||
+# problem|san_choi|🍕^1.7 🍕^1.2||||
 V~ Em muốn lấy miếng to hơn!
 T~ Em đoán miếng nào to hơn nhỉ?
 # explore|san_choi|🍕 🍕|1/2|r|
@@ -304,9 +304,9 @@ V! Cắt bốn thành bốn phần, mỗi phần nhỏ hơn.
 # answer|san_choi|🍕|1/2||
 V. Một nửa to hơn một phần tư.
 T. Chia thành ít phần hơn thì mỗi phần to hơn!
-# interact|san_choi|🍕 🍕|||5
+# interact|san_choi|🍕^1.7 🍕^1.2|||5
 T? Cắt bánh thành ba phần hay năm phần, phần nào to hơn?
-# end|san_choi|🍕 🍕|1/3||
+# end|san_choi|🍕^1.7 🍕^1.2|1/3||
 V! Chia ba phần thì to hơn chia năm phần!
 
 === dem 162
@@ -379,7 +379,7 @@ mau: Hai bé tranh luận rồi cùng thử
 # hook|vuon|🍼 🏺||||
 T! Chai cao chứa nhiều nước hơn bình thấp!
 V? Sao Tôm chắc chắn thế?
-# problem|vuon|🍼 🏺||||
+# problem|vuon|🍼^1.8 🏺^1.1||||
 T. Chai này cao hơn mà!
 V~ Cao hơn chưa chắc nhiều hơn. Mình đong thử!
 # explore|vuon|🍼 🥛 🏺 🥛x2|1|r|

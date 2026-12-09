@@ -459,12 +459,12 @@ V. Phải đặt thẳng một đầu cho bằng nhau.
 # explore|lop_hoc|✏️ 🖍️ 📏||||
 V! Hai đầu bên trái đều chạm vạch thước.
 T! Đầu bên phải, bút của em dài ra hơn!
-# answer|lop_hoc|✏️ 🖍️ 📏||||
+# answer|lop_hoc|🖍️^1.8 ✏️^1.0 📏||||
 T. Bút của Vani dài hơn bút của Tôm.
 V. Bút của anh ngắn hơn bút của em.
-# interact|lop_hoc|✏️ 🖍️ 📏|||5
+# interact|lop_hoc|🖍️^1.8 ✏️^1.0 📏|||5
 V? Chiếc bút nào dài hơn, bút chì hay bút màu?
-# end|lop_hoc|🖍️ 📏||||
+# end|lop_hoc|🖍️^1.8 ✏️^1.0 📏||||
 T! Bút màu dài hơn! Anh hết cãi rồi!
 
 === dem 69

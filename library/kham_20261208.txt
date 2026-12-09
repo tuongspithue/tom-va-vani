@@ -198,7 +198,7 @@ V. Đĩa cam nhẹ hơn nên bay lên cao.
 T! Cân giúp mình biết vật nào nặng, vật nào nhẹ.
 # interact|cho_que|⚖️ 🍊 🍉|||5
 V? Bé chỉ xem, quả nào nhẹ hơn, cam hay dưa hấu?
-# end|cho_que|⚖️ 🍊 🍉|||0
+# end|cho_que|⚖️ 🍊^0.7 🍉^1.6|||0
 T. Quả cam nhẹ hơn.
 V! Bên nào thấp hơn là bên nặng hơn.
 

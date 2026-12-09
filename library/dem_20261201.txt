@@ -333,9 +333,9 @@ T! Bốn gang, năm gang, sáu gang!
 # answer|phong_ngu|🛏️ 🖐️x6|6||
 V. Giường dài sáu gang tay.
 T. Nhớ đo bằng cùng một bàn tay nhé.
-# interact|phong_ngu|🛏️ 🛏️ 🖐️x3 🖐️x6|||5
+# interact|phong_ngu|🛏️^1.0 🛏️^2.0|||5
 T? Giường nhỏ dài ba gang, giường to dài sáu gang. Giường nào dài hơn?
-# end|phong_ngu|🛏️ 🖐️x6|6||
+# end|phong_ngu|🛏️^1.0 🛏️^2.0|6||
 V! Giường sáu gang dài hơn, giường ba gang ngắn hơn!
 
 === dem 84
