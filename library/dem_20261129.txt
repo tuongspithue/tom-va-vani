@@ -18,7 +18,7 @@ V. Mình đếm xem có đủ không nhé.
 T! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười.
 V! Mười một, mười hai, mười ba, mười bốn, mười lăm.
 T. Mười sáu, mười bảy, mười tám, mười chín, hai mươi!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Tàu kêu tu tu, đếm đến toa cuối, em líu cả lưỡi! [cười]
 # answer|dong_que|🚂 🚃 🚃 🚃|20||
 V. Đủ hai mươi toa rồi, tàu chạy được!
 T. Sau số mười chín là số hai mươi.
@@ -45,7 +45,7 @@ T. Đi từ số lớn về số bé, bớt dần một.
 T! Hai mươi, mười chín, mười tám, mười bảy, mười sáu!
 V! Mười lăm, mười bốn, mười ba, mười hai, mười một!
 T. Mười! Anh đi tìm đây!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Em trốn sau gốc cây, mà đuôi tóc còn lòi ra! [cười]
 # answer|san_choi|🙈|||
 V. Đếm ngược là bớt đi một mỗi lần.
 T. Từ hai mươi về mười.
@@ -71,7 +71,7 @@ V. Miệng cá sấu mở về phía số lớn hơn.
 # explore|vuon|🍪 🍪 🍪 🍩 🍩|3>2||
 T! Ba lớn hơn hai, nên miệng há về bên ba.
 V! Hai bé hơn ba, nên đuôi quay về bên hai.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Cá sấu há miệng to, nuốt cả cái bánh vòng! Ngoạm! [cười]
 # answer|vuon|🐊 🍪 🍪 🍪|3>2||
 V. Miệng há rộng về phía số lớn.
 T. Ba lớn hơn hai, hai bé hơn ba.
@@ -98,7 +98,7 @@ V. Vậy nhà số tám nằm ở giữa hai nhà đó.
 T! Trước số tám là số bảy.
 V! Sau số tám là số chín.
 T. Số bảy là liền trước, số chín là liền sau.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Bác đưa thư gõ nhầm cửa, cô mèo ra mở! Meo! [cười]
 # answer|san_choi|🏠 🏠 🏠|8||
 V. Liền trước là số bé hơn một.
 T. Liền sau là số lớn hơn một.
@@ -125,7 +125,7 @@ V. Nhảy đến lá hai, rồi lá bốn, lá sáu.
 T! Hai, bốn, sáu, tám, mười!
 V! Mỗi bước ếch nhảy qua hai lá.
 T. Đếm cách hai nhanh hơn đếm từng lá.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ếch nhảy tùm! Một lá sen rung rinh như xích đu! [cười]
 # answer|dong_que|🐸 🍃 🍃|||
 V. Hai, bốn, sáu, tám, mười.
 T. Ếch qua ao chỉ với năm bước nhảy.
@@ -152,7 +152,7 @@ T. Một bàn tay có năm ngón, nên mỗi lần đếm năm viên.
 V! Năm, mười, mười lăm, hai mươi!
 T! Bốn bàn tay, mỗi bàn tay năm viên kẹo.
 V. Đếm cách năm nhanh hơn nhiều!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Bốn bàn tay đếm xong, bàn tay nào cũng dính kẹo! [cười]
 # answer|lop_hoc|🍬 🍬 🍬 🍬 🍬 ✋|5||
 T. Mỗi nhóm năm viên là một bàn tay.
 V. Năm, mười, mười lăm, hai mươi.
@@ -179,7 +179,7 @@ T. Em đếm đi, anh xem.
 V! Một, hai, ba, bốn! Có bốn chú thôi!
 T? Thì ra một cộng ba là bốn!
 V. Anh phải đếm hết cả hai nhóm.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Anh đếm gà mà quên cả gà mẹ! Cục tác! [cười]
 # answer|phong_ngu|🐥 🐤 🐤 🐤|1+3||
 T. Một cộng ba bằng bốn.
 V. Gộp hai nhóm lại rồi đếm là ra.

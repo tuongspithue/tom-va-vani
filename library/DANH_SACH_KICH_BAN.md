@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 46, còn 956.**
+**Tổng: 1002 bài, đã đăng 48, còn 954.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 17, còn 233
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 10, còn 231
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 11, còn 230
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -510,7 +510,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 8 | ✅ | Bóng Nào To, Bóng Nào Nhỏ? | Màu sắc & hình |  | So sánh to – nhỏ bằng hai quả bóng | A |
 | 9 | ✅ | Xe Nào Chạy Ở Đâu? | Thế giới quanh bé | Đố vui ba vòng | Nhận biết phương tiện đi trên đường bộ, đường sắt, đường thủy và đường hàng không | A |
 | 10 | ✅ | Đàn Và Trống Hát Gì Đây? | Văn hóa & quê hương | Đoán tiếng đố vui | Nhận biết tiếng và hình dáng một số nhạc cụ: trống, đàn, kèn | A |
-| 11 | ⏳ | Tiếng Trống To, Tiếng Trống Nhỏ | Khoa học vui | Bản tin phóng viên | Phân biệt âm thanh to và nhỏ, biết dùng lực mạnh hay nhẹ tạo ra âm thanh khác nhau | A |
+| 11 | ✅ | Tiếng Trống To, Tiếng Trống Nhỏ | Khoa học vui | Bản tin phóng viên | Phân biệt âm thanh to và nhỏ, biết dùng lực mạnh hay nhẹ tạo ra âm thanh khác nhau | A |
 | 12 | ⏳ | Ông Trăng Và Các Vì Sao | Trái Đất & thời tiết | Kể chuyện đêm | Nhận biết trăng và sao xuất hiện trên bầu trời đêm | A |
 | 13 | ⏳ | Đồ Dùng Trong Nhà Biết Làm Gì? | Thế giới quanh bé | Nhà hàng gọi món | Biết công dụng của một số đồ dùng quen thuộc: ca uống nước, nồi nấu, bàn chải, khăn | A |
 | 14 | ⏳ | Cầu Vồng Trong Rổ Trái Cây | Thực vật |  | Ăn nhiều loại trái cây nhiều màu sắc | B |
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 15, còn 264
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 16, còn 263
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -761,7 +761,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 13 | ✅ | Ai Dọn Bàn Ăn Sau Bữa Cơm? | Việc nhà & trách nhiệm |  | Biết tự dọn chén, thìa sau khi ăn | B |
 | 14 | ✅ | Thể Dục Buổi Sáng Cùng Tôm Và Vani | Sức khỏe & nếp sống |  | Tập thể dục buổi sáng để cơ thể khỏe, tinh thần vui | A |
 | 15 | ✅ | Từ Thần Kỳ Của Cô Bán Hàng | Giao tiếp & lễ phép |  | Biết nói xin chào, xin lỗi và cảm ơn khi cần | A |
-| 16 | ⏳ | Bản Tin Cảm Xúc Của Hôm Nay | Cảm xúc |  | Nhận biết và gọi tên bốn cảm xúc cơ bản: vui, buồn, giận, sợ | A |
+| 16 | ✅ | Bản Tin Cảm Xúc Của Hôm Nay | Cảm xúc |  | Nhận biết và gọi tên bốn cảm xúc cơ bản: vui, buồn, giận, sợ | A |
 | 17 | ⏳ | Một Chiếc Xe, Hai Bạn Nhỏ | Bạn bè & xã hội |  | Biết chia sẻ và luân phiên khi chơi chung | B |
 | 18 | ⏳ | Nước Không Phải Chỗ Chơi Một Mình | An toàn bản thân |  | Không chơi gần nước khi không có người lớn | B |
 | 19 | ⏳ | Cây Nhỏ Cần Bé Chăm Sóc | Việc nhà & trách nhiệm |  | Biết chăm sóc cây và thú cưng: nhớ làm đều đặn | B |
