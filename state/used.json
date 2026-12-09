@@ -1,5 +1,5 @@
 {
- "n": 62,
+ "n": 63,
  "episodes": [
   {
    "code": "TV001",
@@ -904,10 +904,29 @@
    "topic": "BÉ HỌC KỸ NĂNG — Bản Tin Cảm Xúc Của Hôm Nay",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-09"
+  },
+  {
+   "code": "TV063",
+   "series": "kham",
+   "opening": "Ôi, tiếng gì to đùng vậy anh?",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🥁",
+    "🔊",
+    "🔉",
+    "🔈",
+    "🎵",
+    "👋",
+    "💛"
+   ],
+   "title": "Tiếng Trống To, Tiếng Trống Nhỏ",
+   "topic": "BÉ KHÁM PHÁ — Tiếng Trống To, Tiếng Trống Nhỏ",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-09"
   }
  ],
  "series": {
-  "kham": 10,
+  "kham": 11,
   "ky": 16,
   "dem": 17,
   "chu": 4
