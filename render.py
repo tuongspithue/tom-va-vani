@@ -54,9 +54,9 @@ def _fake(text, out):
                               * (0.5 + 0.5 * math.sin(i / 2200)))) for i in range(int(24000 * n))))
 
 
-async def _edge(text, v, mp3, plain=False):
+async def _edge(text, v, mp3, plain=False, prosody=None):
     import edge_tts
-    kw = {} if plain else dict(rate=v["rate"], pitch=v["pitch"])
+    kw = {} if plain else dict(rate=(prosody or (v["rate"], v["pitch"]))[0], pitch=(prosody or (v["rate"], v["pitch"]))[1])
     await asyncio.wait_for(edge_tts.Communicate(text, v["voice"], **kw).save(mp3), 30)
 
 
@@ -66,9 +66,23 @@ def _clean(text):
     return re.sub(r"\s+", " ", t).strip() or text
 
 
-def tts(who, text, mode):
+PROSODY = {"happy": (0, 0), "excited": (10, 8), "surprised": (4, 14), "thinking": (-12, -6), "sad": (-15, -10)}  # (tốc độ %, cao độ Hz)
+
+
+def _prosody(v, emotion, text):
+    dr, dp = PROSODY.get(emotion, (0, 0))
+    if text.strip().endswith("?"):
+        dp += 5
+    if text.strip().endswith("!"):
+        dr += 3
+    r = int(v["rate"].rstrip("%")) + dr
+    p = int(v["pitch"].replace("Hz", "")) + dp
+    return f"{r:+d}%", f"{p:+d}Hz"
+
+
+def tts(who, text, mode, emotion="happy"):
     os.makedirs(WORK, exist_ok=True)
-    h = hashlib.md5(f"{mode}|{who}|{text}".encode()).hexdigest()[:12]
+    h = hashlib.md5(f"{mode}|{who}|{emotion}|{text}".encode()).hexdigest()[:12]
     wav = os.path.join(WORK, f"{h}.wav")
     if os.path.exists(wav):
         return wav
@@ -81,7 +95,7 @@ def tts(who, text, mode):
         for k, (plain, wait) in enumerate(((False, 0), (False, 2), (True, 3), (True, 6))):  # thử lại, rồi bỏ cao độ/tốc độ, rồi mới gTTS
             try:
                 time.sleep(wait)
-                asyncio.run(_edge(clean, v, mp3, plain))
+                asyncio.run(_edge(clean, v, mp3, plain, _prosody(v, emotion, text)))
                 if os.path.exists(mp3) and os.path.getsize(mp3) > 500:
                     run(["ffmpeg", "-y", "-i", mp3, "-ar", "24000", "-ac", "1", wav])
                     return wav
@@ -95,17 +109,96 @@ def tts(who, text, mode):
     return wav
 
 
+PRAISE = ["Bé giỏi quá!", "Hoan hô bé!", "Đúng rồi, tuyệt vời!", "Bé thông minh ghê!", "Giỏi lắm, vỗ tay nào!"]
+LEAD = 0.55  # giây dạo đầu: tiếng "tách" mở màn trước câu thoại đầu tiên
+
+
+def add_extras(script):
+    """Thêm lời khen sau khi bé trả lời và cảnh chào cuối (chỉ một lần cho mỗi kịch bản)."""
+    if script.get("_extras"):
+        return script
+    sc = script["scenes"]
+    ep = int(script.get("ep_no", 0) or 0)
+    for i, s_ in enumerate(sc[:-1]):
+        if float(s_.get("pause_seconds", 0) or 0) > 0:
+            nxt = sc[i + 1]
+            who = "vani" if (nxt["lines"] and nxt["lines"][0]["who"] == "tom") else "tom"
+            nxt["lines"].insert(0, {"who": who, "emotion": "excited", "text": PRAISE[ep % len(PRAISE)], "_praise": True})
+            break
+    last = sc[-1]
+    sc.append({"phase": "outro", "bg": last.get("bg", "sky"), "props": ["👋", "💛"], "big": "", "count_up": False,
+               "pause_seconds": 0, "lines": [{"who": "tom", "emotion": "excited", "text": "Hẹn gặp lại bé nhé!"},
+                                              {"who": "vani", "emotion": "happy", "text": "Bye bye bé!"}]})
+    script["_extras"] = True
+    return script
+
+
+def sfx_events(script, segs):
+    ev, seen_scene = [], set()
+    first = segs[0]
+    ev.append((0.05, {"sad": "uhoh", "surprised": "ooh"}.get(first.get("emotion"), "boing"), 0.9))
+    k = 0
+    for s in segs:
+        si = s["scene"]; sc = script["scenes"][si]
+        if si not in seen_scene:
+            seen_scene.add(si)
+            if si > 0:
+                ev.append((max(0, s["start"] - 0.14), "whoosh", 0.55))
+            if sc.get("phase") == "outro":
+                ev.append((s["start"], "sparkle", 0.6)); ev.append((s["end"] - 0.2, "bye", 0.6))
+        if s["kind"] == "pause":
+            tt, j = s["start"], 0
+            while tt < s["end"] - 0.3:
+                ev.append((tt, "tick" if j % 2 == 0 else "tock", 0.7)); tt += 0.6; j += 1
+            ev.append((s["end"] - 0.05, "ding", 0.8))
+            continue
+        em = s.get("emotion", "happy")
+        if s.get("praise"):
+            ev.append((s["start"] - 0.02, "clap", 0.7)); ev.append((s["start"], "sparkle", 0.6))
+        elif em == "surprised":
+            ev.append((s["start"] - 0.05, "ooh", 0.5))
+        elif em == "sad":
+            ev.append((s["start"] - 0.05, "wah", 0.45))
+        elif em == "excited":
+            k += 1
+            if k % 2 == 0:
+                ev.append((s["start"] - 0.05, "sparkle", 0.4))
+    for si, sc in enumerate(script["scenes"]):  # tiếng "bụp" mỗi khi một đồ vật hiện ra
+        props = sc.get("props") or []
+        if not (sc.get("count_up") and len(props) > 1):
+            continue
+        sg = [x for x in segs if x["scene"] == si]
+        a, b = sg[0]["start"], sg[-1]["end"]
+        rt = reveal_times(segs, si) if sc.get("numbers", True) else []
+        n = len(props)
+        if rt:
+            got = set()
+            for tt, kk in rt:
+                if kk <= n and kk not in got:
+                    got.add(kk); ev.append((tt, "pop", 0.8))
+        else:
+            for kk in range(2, n + 1):
+                ev.append((a + (kk - 1) / (n + 1) * (b - a), "pop", 0.8))
+    ev.append((segs[-1]["end"] + 0.1, "tada" if script["scenes"][segs[-1]["scene"]].get("phase") != "outro" else "swish", 0.5))
+    return ev
+
+
 def build_audio(script, mode):
     """Trả về (segments, audio_wav, tổng_giây)."""
-    segs, t, files = [], 0.0, []
+    add_extras(script)
+    segs, t, files = [], LEAD, []
     sil = os.path.join(WORK, "sil_gap.wav")
     run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", str(GAP), sil])
+    lead = os.path.join(WORK, "sil_lead.wav")
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", str(LEAD), lead])
+    files.append(lead)
     for si, sc in enumerate(script["scenes"]):
         for ln in sc["lines"]:
-            wav = tts(ln["who"], ln["text"], mode)
+            emo = ln.get("emotion", "happy")
+            wav = tts(ln["who"], ln["text"], mode, emo)
             d = duration(wav)
             segs.append(dict(kind="line", start=t, end=t + d, scene=si, who=ln["who"], text=ln["text"],
-                             emotion=ln.get("emotion", "happy")))
+                             emotion=emo, praise=bool(ln.get("_praise"))))
             files += [wav, sil]; t += d + GAP
         p = float(sc.get("pause_seconds", 0) or 0)
         if p > 0:
@@ -116,15 +209,23 @@ def build_audio(script, mode):
     open(lst, "w").write("".join(f"file '{f}'\n" for f in files))
     voice = os.path.join(WORK, "voice.wav")
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", voice])
-    total = duration(voice) + 0.6
-    music = next((os.path.join(HERE, "music", m) for m in sorted(os.listdir(os.path.join(HERE, "music")))
-                  if m.lower().endswith((".mp3", ".wav", ".m4a"))), None) if os.path.isdir(os.path.join(HERE, "music")) else None
+    total = duration(voice) + 0.8
+    mdir = os.path.join(HERE, "music")
+    music = next((os.path.join(mdir, m) for m in sorted(os.listdir(mdir)) if m.lower().endswith((".mp3", ".wav", ".m4a"))), None) \
+        if os.path.isdir(mdir) else None
     mixed = os.path.join(WORK, "mixed.wav")
-    if music:  # nhạc nền nhỏ, lặp vòng, không lấn lời
-        run(["ffmpeg", "-y", "-i", voice, "-stream_loop", "-1", "-i", music, "-filter_complex",
-             f"[0:a]apad=pad_dur=0.8[v];[1:a]volume=0.10,atrim=0:{total}[m];[v][m]amix=inputs=2:duration=first:normalize=0", "-ar", "24000", mixed])
-    else:
-        run(["ffmpeg", "-y", "-i", voice, "-af", "apad=pad_dur=0.6", "-ar", "24000", mixed])
+    try:
+        import numpy as np, sfx
+        ser = script.get("series", "dem"); ep = int(script.get("ep_no", 0) or 0)
+        v = sfx.read_wav_array(voice)
+        v = np.concatenate([v, np.zeros(int(0.8 * sfx.SR))])
+        # tập chẵn: nhạc tự tạo riêng chuyên mục; tập lẻ: bản nhạc có sẵn trong thư mục music (nếu có)
+        use_file = bool(music) and ep % 2 == 1
+        out = sfx.mix(v, sfx_events(script, segs), ser, music if use_file else None,
+                      music_vol=0.12 if use_file else 0.17)
+        sfx.write_wav(mixed, out)
+    except ImportError:
+        run(["ffmpeg", "-y", "-i", voice, "-af", "apad=pad_dur=0.8", "-ar", "24000", mixed])
     return segs, mixed, total
 
 
@@ -203,7 +304,7 @@ def reveal_times(segs, si):
 
 
 def frame(script, segs, t, total, nosub=False):
-    seg = next((s for s in segs if s["start"] <= t < s["end"] + GAP), segs[-1])
+    seg = next((s for s in segs if s["start"] <= t < s["end"] + GAP), segs[0] if t < segs[0]["start"] else segs[-1])
     sc = script["scenes"][seg["scene"]]
     img = bg_image(sc.get("bg", "sky"), seg["scene"]).copy()
     d = ImageDraw.Draw(img, "RGBA")

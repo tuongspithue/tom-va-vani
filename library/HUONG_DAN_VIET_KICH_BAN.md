@@ -72,3 +72,12 @@ Thứ tự cột là `# phase|bg|props|big|flags|pause`. Cảnh không có thẻ
 
 ## Quy tắc chống trùng lặp
 Trước khi viết bài mới, đọc `DANH_SACH_KICH_BAN.md` (cột Tiêu đề, Lĩnh vực, Mục tiêu). Không viết bài có cùng mục tiêu với bài đã có. Chuyên mục `kham` chỉ khám phá thế giới; chuyên mục `ky` chỉ kỹ năng, thói quen, đạo đức, an toàn. Dùng các mẫu: Thám tử tìm manh mối; Thí nghiệm dự đoán; Đố vui ba vòng; Bản tin phóng viên; Tranh luận Tôm sai Vani sửa; Câu chuyện có vần; Chuyến đi nhập vai; Nhà hàng gọi món; Bác sĩ nhập vai; Hành trình bốn bước; Luyện tập thoát hiểm; Kể chuyện từng bước. Độ dài lời thoại 60-115 từ là chấp nhận được (video 28-50 giây); bài tuổi A có thể ngắn.
+
+
+## Văn phong SINH ĐỘNG (bắt buộc từ 09/12)
+- Lời thoại như hai đứa trẻ đang chơi thật: câu RẤT ngắn (3-8 từ), có tiếng kêu/tượng thanh (Ôi! Ùm! Hihi! Oa! Tèn ten! Bụp!), cảm xúc đổi liên tục (ngạc nhiên → thử → ồ ra → reo).
+- Câu cửa miệng: Tôm "Để anh thử nhé!"; Vani "Em biết rồi!" hoặc "Tại sao vậy anh?". Chỉ 1-2 lần/tập.
+- Cảnh interact: hai bé nhìn bé, mời trả lời to ("Bé nói to lên nào!"). Ký tự cảm xúc quyết định giọng và hiệu ứng: `!` hào hứng (có lấp lánh), `?` ngạc nhiên (tiếng "ồ"), `-` buồn (tiếng "huhu"), `~` nghĩ (giọng chậm).
+- Cuối tập có điểm bất ngờ/đùa nhỏ, không kết bằng bài học khô khan.
+- KHÔNG viết lời khen sau cảnh interact và lời chào cuối: chương trình tự thêm ("Bé giỏi quá!", "Hẹn gặp lại bé nhé!", vỗ tay, nhạc).
+- Âm thanh do chương trình lo (nhạc nền theo chuyên mục, tiếng bụp khi hiện đồ vật, whoosh đổi cảnh, tích tắc lúc chờ bé trả lời).

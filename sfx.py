@@ -1,0 +1,184 @@
+"""Âm thanh tự tạo (không bản quyền): hiệu ứng vui nhộn + nhạc nền riêng từng chuyên mục. Mono 24 kHz."""
+import math, os, random, subprocess, wave
+import numpy as np
+
+SR = 24000
+HERE = os.path.dirname(os.path.abspath(__file__))
+NOTE = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+
+
+def hz(semi_from_c4):
+    return 261.63 * 2 ** (semi_from_c4 / 12)
+
+
+def _env(n, a=0.004, decay=6.0):
+    t = np.arange(n) / SR
+    e = np.exp(-decay * t)
+    k = int(a * SR)
+    if k:
+        e[:k] *= np.linspace(0, 1, k)
+    return e
+
+
+def pluck(f, dur=0.5, vol=0.5, bright=0.35):
+    """Âm marimba/ukulele: sin + hoạ âm ngắn, tắt dần."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    w = np.sin(2 * np.pi * f * t) + 0.45 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-9 * t) \
+        + bright * np.sin(2 * np.pi * 4.01 * f * t) * np.exp(-22 * t)
+    return vol * w * _env(n, 0.003, 5.5) / 1.6
+
+
+def sweep(f0, f1, dur, vol=0.4, decay=4.0, wob=0.0):
+    n = int(dur * SR); t = np.arange(n) / SR
+    f = f0 + (f1 - f0) * (t / dur) + wob * np.sin(2 * np.pi * 9 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    return vol * np.sin(ph) * _env(n, 0.005, decay)
+
+
+def noise(dur, vol=0.3, lp=0.15, decay=5.0, seed=1):
+    rng = np.random.default_rng(seed)
+    x = rng.standard_normal(int(dur * SR))
+    y = np.zeros_like(x); a = lp; s = 0.0
+    for i in range(len(x)):  # lọc thấp đơn giản
+        s += a * (x[i] - s); y[i] = s
+    y /= max(1e-6, np.abs(y).max())
+    return vol * y * _env(len(y), 0.01, decay)
+
+
+def put(buf, x, t):
+    i = int(t * SR)
+    if i >= len(buf):
+        return
+    j = min(len(buf), i + len(x))
+    buf[i:j] += x[: j - i]
+
+
+# ---------------------------------------------------------------- hiệu ứng
+def make_sfx():
+    S = {}
+    S["pop"] = sweep(900, 260, 0.09, 0.55, 30)
+    dg = np.zeros(int(0.7 * SR)); put(dg, pluck(hz(28), 0.5, 0.45), 0); put(dg, pluck(hz(35), 0.6, 0.35), 0.0); S["ding"] = dg
+    S["whoosh"] = noise(0.32, 0.22, 0.06, 7.0) * np.hanning(int(0.32 * SR)) * 2
+    arp = np.zeros(int(1.0 * SR))
+    for k, s in enumerate((0, 4, 7, 12, 16)):
+        put(arp, pluck(hz(s + 12), 0.45, 0.4), 0.07 * k)
+    put(arp, pluck(hz(19), 0.8, 0.35), 0.4); put(arp, pluck(hz(24), 0.8, 0.3), 0.4)
+    S["tada"] = arp
+    S["uhoh"] = np.concatenate([sweep(420, 380, 0.16, 0.4, 5, 6), sweep(330, 270, 0.30, 0.4, 3.5, 7)])
+    sp = np.zeros(int(0.7 * SR))
+    for k, s in enumerate((19, 24, 28, 31, 36)):
+        put(sp, pluck(hz(s), 0.25, 0.22, 0.6), 0.055 * k)
+    S["sparkle"] = sp
+    S["ooh"] = sweep(380, 760, 0.28, 0.35, 3.5, 12)
+    S["wah"] = sweep(480, 250, 0.42, 0.38, 3.0, 8)
+    S["boing"] = sweep(240, 520, 0.22, 0.4, 7, 30)
+    S["tick"] = pluck(hz(20), 0.07, 0.25, 0.9) * 0.7
+    S["tock"] = pluck(hz(14), 0.07, 0.25, 0.9) * 0.7
+    cl = np.zeros(int(1.3 * SR))
+    for k in range(34):  # tiếng vỗ tay: nhiều nhịp ồn ngắn
+        put(cl, noise(0.05, 0.5, 0.35, 40, seed=k), random.Random(k).uniform(0, 1.0))
+    S["clap"] = cl * np.hanning(len(cl)) ** 0.5 * 0.55
+    S["bye"] = np.concatenate([pluck(hz(24), 0.18, 0.4), pluck(hz(19), 0.18, 0.4), pluck(hz(12), 0.5, 0.4)])
+    S["swish"] = noise(0.18, 0.18, 0.12, 12.0, seed=5)
+    return S
+
+
+# ---------------------------------------------------------------- nhạc nền
+# (tông, nhịp/phút, thang âm, tiến trình hợp âm) cho từng chuyên mục
+THEMES = {
+    "dem": dict(root=0, bpm=116, scale=(0, 2, 4, 7, 9), prog=((0, 4, 7), (9, 12, 16), (5, 9, 12), (7, 11, 14))),
+    "chu": dict(root=7, bpm=104, scale=(0, 2, 4, 7, 9), prog=((0, 4, 7), (5, 9, 12), (7, 11, 14), (0, 4, 7))),
+    "kham": dict(root=2, bpm=92, scale=(0, 2, 4, 7, 9), prog=((0, 4, 7), (7, 11, 14), (9, 12, 16), (5, 9, 12))),
+    "ky": dict(root=5, bpm=108, scale=(0, 2, 4, 7, 9), prog=((0, 4, 7), (5, 9, 12), (9, 12, 16), (7, 11, 14))),
+}
+
+
+def make_music(series, seconds=34.0, variant=0):
+    th = THEMES.get(series, THEMES["dem"]); rng = random.Random(f"{series}{variant}")
+    beat = 60.0 / th["bpm"]; buf = np.zeros(int((seconds + 2) * SR))
+    bars = int(seconds / (beat * 4)) + 1
+    mel_prev = 7
+    for b in range(bars):
+        ch = th["prog"][b % 4]; t0 = b * beat * 4
+        for k in range(4):  # bass: gốc hợp âm ở phách 1 và 3
+            if k in (0, 2):
+                put(buf, pluck(hz(th["root"] + ch[0] - 12), beat * 1.6, 0.34, 0.1), t0 + k * beat)
+        for k in range(8):  # rải hợp âm nửa phách
+            put(buf, pluck(hz(th["root"] + ch[k % 3]), beat, 0.17, 0.3), t0 + k * beat / 2 + (beat / 4 if k % 2 else 0) * 0)
+        for k in range(4):  # giai điệu ngẫu nhiên theo thang ngũ cung, nhảy nhẹ
+            if rng.random() < 0.78:
+                step = rng.choice((-2, -1, 0, 1, 2)); mel_prev = max(3, min(12, mel_prev + step))
+                sc = th["scale"]; semi = th["root"] + 12 + sc[mel_prev % 5] + 12 * (mel_prev // 5 - 1)
+                put(buf, pluck(hz(semi), beat * 0.9, 0.24, 0.5), t0 + k * beat + rng.choice((0, 0, beat / 2)))
+    buf = buf[: int(seconds * SR)]
+    n = len(buf); fade = int(0.25 * SR)
+    buf[:fade] *= np.linspace(0, 1, fade); buf[-fade:] *= np.linspace(1, 0, fade)  # nối vòng không bị "tạch"
+    return buf / max(1e-6, np.abs(buf).max()) * 0.8
+
+
+def load_wav(path):
+    tmp = path + ".tmp24.wav"
+    subprocess.run(["ffmpeg", "-y", "-i", path, "-ar", str(SR), "-ac", "1", "-sample_fmt", "s16", tmp],
+                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    with wave.open(tmp) as w:
+        a = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float32) / 32768
+    os.remove(tmp)
+    return a
+
+
+def read_wav_array(path):
+    with wave.open(path) as w:
+        return np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float32) / 32768
+
+
+def write_wav(path, a):
+    a = np.clip(a, -1, 1)
+    with wave.open(path, "w") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((a * 32767).astype("<i2").tobytes())
+
+
+def duck_gain(voice, floor=0.38, attack=0.04, release=0.35):
+    """Nhạc nhỏ đi khi có lời: đường bao giọng nói làm mịn → độ lợi nhạc."""
+    hop = int(0.02 * SR)
+    m = len(voice) // hop
+    env = np.abs(voice[: m * hop]).reshape(m, hop).max(axis=1)
+    on = (env > 0.02).astype(np.float32)
+    g = np.zeros(m, dtype=np.float32); cur = 1.0
+    for i in range(m):
+        tgt = floor if on[i] else 1.0
+        k = attack / 0.02 if tgt < cur else release / 0.02
+        cur += (tgt - cur) / max(1.0, k); g[i] = cur
+    return np.repeat(g, hop)[: len(voice)] if len(voice) >= m * hop else g
+
+
+def mix(voice, events, series, music_path=None, music_vol=0.17, sfx_vol=0.7):
+    """voice: mảng giọng đọc; events: [(giây, tên_sfx, độ_to)] ; trả về mảng đã trộn."""
+    n = len(voice); S = make_sfx()
+    out = voice.copy()
+    sfx = np.zeros(n)
+    for t, name, g in events:
+        if name in S:
+            put(sfx, S[name] * g, t)
+    out = out + sfx_vol * sfx
+    m = load_wav(music_path) if music_path else make_music(series, 34.0)
+    if len(m) < 1:
+        m = make_music(series, 34.0)
+    reps = int(n / len(m)) + 1
+    m = np.tile(m, reps)[:n]
+    g = duck_gain(voice)
+    g = np.pad(g, (0, max(0, n - len(g))), constant_values=1.0)[:n]
+    out = out + music_vol * m * g
+    fade = int(0.5 * SR)
+    out[-fade:] *= np.linspace(1, 0, fade)
+    peak = np.abs(out).max()
+    if peak > 0.97:
+        out = out / peak * 0.97
+    return out
+
+
+if __name__ == "__main__":
+    os.makedirs(os.path.join(HERE, "work"), exist_ok=True)
+    for s in THEMES:
+        write_wav(os.path.join(HERE, "work", f"music_{s}.wav"), make_music(s))
+    print("ok")
