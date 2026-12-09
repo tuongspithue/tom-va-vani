@@ -144,17 +144,14 @@ def add_extras(script):
         else:
             L_.insert(idx + 1, {"who": "vani" if ln["who"] == "tom" else "tom", "emotion": "surprised", "text": w_, "_wow": True})
         cnt += 1
-    LAUGH = [("Hi hi hi hi!", "Ha ha ha ha!"), ("Ha ha ha ha!", "Hi hi hi hi!"), ("Hí hí hí hí!", "Hô hô hô hô!")]
-    pair = LAUGH[ep % len(LAUGH)]
-    for s_ in sc:  # một tràng cười giữa tập, sau cảnh khám phá
-        if s_.get("phase") == "explore" and s_["lines"] and not s_.get("pause_seconds"):
-            lw = s_["lines"][-1]["who"]
-            s_["lines"].append({"who": "vani" if lw == "tom" else "tom", "emotion": "excited",
-                                "text": pair[0] if lw == "tom" else pair[1], "_laugh": True})
-            break
+    marked = any("[cười" in l_["text"] for s_ in sc for l_ in s_["lines"])
+    if not marked:  # kịch bản chưa có chỗ cười riêng: tự thêm một tiếng cười giữa tập và một tràng cười chung cuối tập
+        for s_ in sc:
+            if s_.get("phase") == "explore" and s_["lines"] and not s_.get("pause_seconds"):
+                s_["lines"][-1]["text"] += " [cười]"
+                break
+        sc[-1]["lines"][-1]["text"] += " [cười chung]"
     last = sc[-1]
-    last["lines"].append({"who": "vani", "emotion": "excited", "text": pair[0], "_laugh": True})
-    last["lines"].append({"who": "tom", "emotion": "excited", "text": pair[1], "_laugh": True})
     sc.append({"phase": "outro", "bg": last.get("bg", "sky"), "props": ["👋", "💛"], "big": "", "count_up": False,
                "pause_seconds": 0, "lines": [{"who": "tom", "emotion": "excited", "text": "Hẹn gặp lại bé nhé!"},
                                               {"who": "vani", "emotion": "happy", "text": "Bye bye bé!"}]})
@@ -189,7 +186,7 @@ def sfx_events(script, segs):
         if s.get("praise"):
             ev.append((s["start"] - 0.02, "clap", 0.7)); ev.append((s["start"], "sparkle", 0.6))
         elif s.get("laugh"):
-            ev.append((s["start"], "sparkle", 0.7)); ev.append((s["start"] + 0.2, "boing", 0.6))
+            pass
         elif em == "surprised":
             ev.append((s["start"] - 0.05, "ooh", 0.5))
         elif em == "sad":
@@ -230,11 +227,32 @@ def build_audio(script, mode):
     for si, sc in enumerate(script["scenes"]):
         for ln in sc["lines"]:
             emo = ln.get("emotion", "happy")
-            wav = tts(ln["who"], ln["text"], mode, emo)
-            d = duration(wav)
-            segs.append(dict(kind="line", start=t, end=t + d, scene=si, who=ln["who"], text=ln["text"],
-                             emotion=emo, praise=bool(ln.get("_praise")), laugh=bool(ln.get("_laugh"))))
-            files += [wav, sil]; t += d + GAP
+            raw = ln["text"]
+            mk = re.search(r"\[cười( chung)?\]", raw)
+            spoken = re.sub(r"\s*\[cười( chung)?\]\s*", " ", raw).strip()
+            if spoken:
+                wav = tts(ln["who"], spoken, mode, emo)
+                d = duration(wav)
+                segs.append(dict(kind="line", start=t, end=t + d, scene=si, who=ln["who"], text=spoken,
+                                 emotion=emo, praise=bool(ln.get("_praise"))))
+                files += [wav, sil]; t += d + GAP
+            if mk:
+                import numpy as np, sfx
+                ser_ = script.get("series", "x"); ep_ = int(script.get("ep_no", 0) or 0)
+                tag = hashlib.md5(f"{ser_}{ep_}{si}{raw}".encode()).hexdigest()[:8]
+                lw = os.path.join(WORK, f"laugh_{tag}.wav")
+                v1 = sfx.make_laugh(ln["who"], int(tag, 16) % 97)
+                if mk.group(1):
+                    other = "tom" if ln["who"] == "vani" else "vani"
+                    v2 = sfx.make_laugh(other, int(tag, 16) % 89 + 1)
+                    L_ = max(len(v1), len(v2) + int(0.12 * sfx.SR)); mixv = np.zeros(L_)
+                    mixv[:len(v1)] += v1; mixv[int(0.12 * sfx.SR):int(0.12 * sfx.SR) + len(v2)] += v2 * 0.9
+                    v1 = mixv / max(1e-6, np.abs(mixv).max()) * 0.88
+                sfx.write_wav(lw, v1)
+                d = len(v1) / sfx.SR
+                segs.append(dict(kind="line", start=t, end=t + d, scene=si, who=ln["who"],
+                                 text=("Ha ha ha!" if ln["who"] == "tom" else "Hi hi hi!"), emotion="excited", laugh=True))
+                files += [lw, sil]; t += d + GAP
         p = float(sc.get("pause_seconds", 0) or 0)
         if p > 0:
             f = os.path.join(WORK, f"sil_{p}.wav")

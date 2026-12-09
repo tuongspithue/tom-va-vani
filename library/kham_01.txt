@@ -258,19 +258,21 @@ look: party,party|flag,balloon
 tags: #NhạcCụ #ÂmNhạc #KhámPháÂmNhạc
 mau: Đoán tiếng đố vui
 # hook|lop_hoc|🎵 🎶|||0
-V! Có tiếng gì vui vui kìa anh!
-T? Nhạc cụ nào đang kêu vậy?
+V? Ôi, ai gõ cửa nhà mình ầm ầm thế?
+T! Không phải cửa đâu! Là cái trống của anh! Tùng tùng tùng! [cười]
 # explore|lop_hoc|🥁|||0
-T. Tùng tùng tùng! Là cái trống.
-V. Trống gõ vang to ơi là vang!
+T. Trống gõ vào là kêu tùng tùng.
+V! Em gõ thử nha! Tùng! Ối, to quá! [cười]
+T. Nhẹ tay thôi, kẻo hàng xóm chạy sang đó!
 # explore|lop_hoc|🎸 🎺|||0
-T. Còn đây là đàn, gảy lên nghe ngân nga.
-V! Kèn thổi nghe vang xa lắm!
+T. Còn đây là cây đàn, gảy lên nghe ngân nga.
+V~ Kèn thì thổi phù phù, nghe vang xa lắm.
+T! Anh thổi thử, kèn kêu cạc cạc như vịt! [cười]
 # interact|lop_hoc|🥁 🎸 🎺|||4
 T? Bé chỉ nhạc cụ nào kêu tùng tùng nào?
 # end|lop_hoc|🥁 🎸 🎺 🎶|||0
-V. Trống, đàn, kèn cùng hát vui.
-T! Mình cùng chơi nhạc nhé.
+V! Trống tùng tùng, đàn ngân nga, kèn te te!
+T! Cả nhà thành ban nhạc rồi nè! [cười chung]
 
 === kham 11
 title: Tiếng Trống To, Tiếng Trống Nhỏ
@@ -284,19 +286,22 @@ look: party,party|flag,balloon
 tags: #ÂmThanh #Trống #KhámPháÂmNhạc
 mau: Bản tin phóng viên
 # hook|lop_hoc|🥁 🔊|||0
-V! Ôi, tiếng gì to quá vậy anh?
-T! Là tiếng trống đó em!
+V? Ôi, tiếng gì to đùng vậy anh?
+T! Là trống của anh đó! Tùng tùng!
+V! Em giật mình rớt cả dép! [cười]
 # explore|lop_hoc|🥁 🔉|||0
-T. Anh gõ thật mạnh, tùng tùng!
-V. Tiếng to quá, Vani bịt tai!
+T. Anh gõ thật mạnh nè, tùng tùng!
+V- Ui da, to quá, Vani bịt tai!
+T. Gõ mạnh thì tiếng rất to.
 # explore|lop_hoc|🥁 🔈|||0
-T. Giờ anh gõ nhẹ thôi, tùng tùng.
-V. Nghe êm quá, nhỏ xíu à!
+T~ Giờ anh gõ nhẹ, nhẹ thôi, tùng tùng.
+V. Nghe êm như tiếng mèo con! [cười]
+T. Gõ nhẹ thì tiếng nhỏ.
 # interact|lop_hoc|🥁 🔊 🔈|||4
 T? Bé vỗ tay thật to, rồi vỗ thật nhỏ nhé!
 # end|lop_hoc|🥁 🎵|||0
-V! Gõ mạnh thì to, gõ nhẹ thì nhỏ.
-T. Cùng chơi nhạc thôi nào!
+V! Gõ mạnh thì to, gõ nhẹ thì nhỏ!
+T! Bây giờ cả nhà cùng biểu diễn nào! [cười chung]
 
 === kham 12
 title: Ông Trăng Và Các Vì Sao
@@ -310,19 +315,22 @@ look: pajama,pajama|wand,flower
 tags: #MặtTrăng #NgôiSao #KhámPháBầuTrời
 mau: Kể chuyện đêm
 # hook|phong_ngu|🌙 ⭐|||0
-V? Anh ơi, trời tối rồi mà sao sáng quá?
-T? Đó là gì thế nhỉ?
+V? Anh ơi, trời tối rồi mà sao nhấp nháy hoài!
+T! Chắc mấy ngôi sao đang chớp mắt với mình đó! [cười]
 # explore|phong_ngu|🌙|||0
-T. Trên trời có ông trăng tròn tròn.
-V. Trăng sáng như cái đèn lớn!
+T. Kia là ông trăng, tròn như cái bánh.
+V! Trăng sáng như cái đèn khổng lồ!
+T? Em đi, ông trăng cũng đi theo kìa!
+V! Ông trăng chạy theo em ghê! [cười]
 # explore|phong_ngu|⭐ ⭐ ⭐ ⭐|||0
-T. Còn nhiều ngôi sao lấp lánh xung quanh.
-V! Sao nhấp nháy như đang chào mình!
+V. Xung quanh còn bao nhiêu là ngôi sao!
+T! Sao lấp lánh như đang chào mình.
+V! Sao ơi, ngủ ngon nha! [cười]
 # interact|phong_ngu|🌙 ⭐ ⭐ ☀️|||4
 T? Bé chỉ ông trăng đâu nào?
 # end|phong_ngu|🌙 ⭐ 😴|||0
 V. Ban đêm có trăng và sao.
-T. Chúc bé ngủ ngon nhé.
+T! Giờ đi ngủ thôi, kẻo trăng cũng ngáp! [cười chung]
 
 === kham 13
 title: Đồ Dùng Trong Nhà Biết Làm Gì?
@@ -336,19 +344,23 @@ look: chef,default|brush,flower
 tags: #ĐồDùng #NgôiNhà #KhámPháThếGiới
 mau: Nhà hàng gọi món
 # hook|phong_khach|🥤 🍲 🪥 🧻|||0
-V? Anh ơi, mỗi đồ vật làm gì thế?
-T! Cùng khám phá nhé!
+V? Anh ơi, sao anh đội cái nồi lên đầu?
+T! Anh làm mũ thôi! Hihi! [cười]
+V. Nồi không phải để đội mà!
 # explore|bep|🥤 🍲|||0
-T. Ca dùng để uống nước.
-V. Nồi dùng để nấu cơm, nấu canh!
+T. Nồi dùng để nấu cơm, nấu canh.
+V! Ca dùng để uống nước!
+T? Vậy anh uống nước bằng cái nồi được không?
+V! Không được, nước chảy ướt hết áo anh! [cười]
 # explore|phong_khach|🪥 🧻|||0
 T. Bàn chải dùng để đánh răng.
 V! Khăn dùng để lau tay sạch sẽ!
+T! Thế mà anh lấy bàn chải gãi lưng! [cười]
 # interact|bep|🥤 🍲 🪥|||4
 T? Bé chỉ cái nào dùng để uống nước?
 # end|bep|🥤 🍲 🪥 🧻|||0
-V. Mỗi đồ vật một việc riêng.
-T. Dùng xong nhớ cất đúng chỗ.
+V. Mỗi đồ vật có một việc riêng.
+T! Dùng xong nhớ cất đúng chỗ nhé! [cười chung]
 
 === kham 14
 title: Cầu Vồng Trong Rổ Trái Cây

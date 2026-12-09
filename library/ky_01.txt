@@ -429,8 +429,9 @@ field: Cảm xúc
 look: default,party|magnifier,flag
 tags: #CảmXúc
 # hook|lop_hoc|📺 🎤||||
-V? Bản tin đây! Anh Tôm đang cảm thấy gì?
-T? Ơ, anh cũng không biết gọi tên nữa.
+V? Bản tin nóng! Phóng viên Vani hỏi anh Tôm đang cảm thấy gì?
+T? Ơ, bụng anh kêu ùng ục, chắc là đói! [cười]
+V. Đói không phải cảm xúc đâu anh!
 # problem|lop_hoc|🎤 🤔||||
 T~ Trong bụng anh lúc thì nóng, lúc thì run.
 V. Mình cùng gọi tên nhé.
@@ -444,7 +445,7 @@ V. Gọi đúng tên thì lòng nhẹ hơn.
 # interact|lop_hoc|😄 😢 😠 😨||r|5
 T? Bé chỉ xem, khi cười toe là cảm xúc gì?
 # end|lop_hoc|😄 📺|||
-V! Là vui! Bản tin xin chào bé!
+V! Là vui! Bản tin xin chào bé, hết tin rồi! [cười chung]
 
 === ky 17
 title: Một Chiếc Xe, Hai Bạn Nhỏ
@@ -460,8 +461,8 @@ tags: #ChiaSẻ
 V? Xe của em! Đưa em đi!
 T? Không, anh cầm trước mà!
 # problem|phong_khach|🚗 😠||||
-T~ Giành nhau, xe sắp gãy mất.
-V. Hay mình không chơi nữa?
+T~ Kéo qua kéo lại, xe kêu rắc rắc kìa.
+V! Xe kêu: ái ái, đau em quá! Đừng giành nữa! [cười]
 # explore|phong_khach|🚗 ⏳ 🔄||r|
 T! Mình thay phiên nhé. Anh chơi trước ba bài hát.
 V! Rồi đến lượt em chơi.
@@ -472,7 +473,7 @@ T. Chơi một mình thì ít vui hơn.
 # interact|phong_khach|🚗||r|4
 V? Hai bạn cùng muốn chơi xe, nên làm gì?
 # end|phong_khach|🚗 😊 😊|||
-T! Thay phiên nhau! Cùng chơi thật vui!
+T! Thay phiên nhau! Xe cũng hết kêu ái ái! [cười chung]
 
 === ky 18
 title: Nước Không Phải Chỗ Chơi Một Mình
@@ -495,8 +496,9 @@ T! Đứng xa mép ao, không đi một mình.
 V! Gọi to: ông ơi, bóng rơi xuống ao!
 T. Ông sẽ giúp, bóng được cứu an toàn.
 # answer|dong_que|👴 ⚽ 😊||||
-V. Ông nhặt bóng giúp mình rồi.
-T. Gần nước thì phải có người lớn.
+V! Ông nhặt bóng giúp mình rồi.
+T. Bóng ướt nhẹp như chú vịt con! [cười]
+V. Gần nước thì phải có người lớn.
 # interact|dong_que|⚽ 🌊 👴||r|4
 T? Bóng rơi xuống ao, bé gọi ai nhỉ?
 # end|dong_que|👴 ⚽|||
@@ -514,7 +516,7 @@ look: explorer,explorer|magnifier,flower
 tags: #ChămSóc
 # hook|vuon|🥀||||
 V? Chậu cây héo hết rồi anh ơi!
-T? Chắc mình quên tưới mấy ngày!
+T! Cây buồn ngủ thôi... à không, cây khát nước! [cười]
 # problem|vuon|🪴 💧||||
 T~ Cây không tự tưới nước được.
 V. Mình phải nhớ chăm cây mỗi ngày.
@@ -528,7 +530,7 @@ V. Chăm sóc làm cây và mình đều vui.
 # interact|vuon|🪴 💧||r|4
 T? Cây cần được làm gì mỗi ngày nhỉ?
 # end|vuon|🪴 💧|||
-V! Tưới nước và chăm sóc nhé!
+V! Tưới nước đều nhé, cây reo ào ào! [cười chung]
 
 === ky 20
 title: Vi Khuẩn Sợ Bàn Chải Đánh Răng

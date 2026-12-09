@@ -182,3 +182,44 @@ if __name__ == "__main__":
     for s in THEMES:
         write_wav(os.path.join(HERE, "work", f"music_{s}.wav"), make_music(s))
     print("ok")
+
+
+# ---------------------------------------------------------------- TIẾNG CƯỜI
+def _resonate(x, f, bw):
+    r = math.exp(-math.pi * bw / SR); c = 2 * r * math.cos(2 * math.pi * f / SR); d = r * r
+    y = [0.0] * len(x); y1 = y2 = 0.0
+    for i, v in enumerate(x.tolist()):
+        y0 = v + c * y1 - d * y2
+        y[i] = y0; y2 = y1; y1 = y0
+    y = np.array(y); return y / max(1e-6, np.abs(y).max())
+
+
+def make_laugh(who="vani", variant=0):
+    """Tiếng cười khúc khích: các nhịp 'hi/ha' nối nhau, cao độ trượt xuống, rung nhẹ, có hơi thở."""
+    rng = random.Random(f"{who}{variant}")
+    kid = who == "vani"
+    base = rng.uniform(400, 470) if kid else rng.uniform(250, 290)
+    n = rng.randint(4, 7)
+    gap = rng.uniform(0.15, 0.19) if kid else rng.uniform(0.17, 0.22)
+    out = np.zeros(int((n * gap + 0.5) * SR))
+    for k in range(n):
+        dur = 0.115 + rng.uniform(-0.01, 0.015)
+        m = int(dur * SR); t = np.arange(m) / SR
+        f0 = base * (1.0 - 0.035 * k) * (1.08 - 0.22 * t / dur)  # trượt xuống trong mỗi nhịp
+        f0 = f0 * (1 + 0.012 * np.sin(2 * np.pi * 6.5 * t + k))
+        ph = 2 * np.pi * np.cumsum(f0) / SR
+        src = np.zeros(m)
+        for h in range(1, int(3600 / base) + 1):
+            src += np.sin(h * ph) / h ** 1.15
+        src += 0.35 * np.random.default_rng(k + 7).standard_normal(m)  # hơi thở "h"
+        if k % 2 == 0 or not kid:
+            fm = ((850, 110), (1450, 150), (2700, 220))  # "a"
+        else:
+            fm = ((420, 90), (2200, 160), (3000, 240))   # "i"
+        voiced = sum(_resonate(src, f, bw) * g for (f, bw), g in zip(fm, (1.0, 0.6, 0.25)))
+        env = np.minimum(1, t / 0.012) * np.exp(-t / (dur * 0.7)) * (0.55 + 0.45 * np.sin(np.pi * np.clip(t / dur, 0, 1)))
+        burst = voiced * env * (0.92 ** k)
+        put(out, burst, 0.03 + k * gap)
+    out *= np.minimum(1, np.arange(len(out)) / (0.01 * SR))
+    tail = int(0.15 * SR); out[-tail:] *= np.linspace(1, 0, tail)
+    return out / max(1e-6, np.abs(out).max()) * 0.85
