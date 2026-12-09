@@ -1,5 +1,5 @@
 {
- "n": 61,
+ "n": 62,
  "episodes": [
   {
    "code": "TV001",
@@ -884,11 +884,31 @@
    "topic": "BÉ KHÁM PHÁ — Đàn Và Trống Hát Gì Đây?",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-09"
+  },
+  {
+   "code": "TV062",
+   "series": "ky",
+   "opening": "Bản tin nóng! Phóng viên Vani hỏi anh Tôm đang cảm thấy gì?",
+   "bg": "lop_hoc",
+   "emoji": [
+    "📺",
+    "🎤",
+    "🤔",
+    "😄",
+    "😢",
+    "😠",
+    "😨",
+    "👋"
+   ],
+   "title": "Bản Tin Cảm Xúc Của Hôm Nay",
+   "topic": "BÉ HỌC KỸ NĂNG — Bản Tin Cảm Xúc Của Hôm Nay",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-09"
   }
  ],
  "series": {
   "kham": 10,
-  "ky": 15,
+  "ky": 16,
   "dem": 17,
   "chu": 4
  }
