@@ -1,5 +1,5 @@
 {
- "n": 57,
+ "n": 58,
  "episodes": [
   {
    "code": "TV001",
@@ -809,10 +809,28 @@
    "topic": "BÉ TẬP ĐẾM — Phóng Tên Lửa Đếm Ngược",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-08"
+  },
+  {
+   "code": "TV058",
+   "series": "kham",
+   "opening": "Quả bóng này chui lọt vào lỗ!",
+   "bg": "san_choi",
+   "emoji": [
+    "⚽",
+    "🏀",
+    "🐘",
+    "🐭",
+    "👋",
+    "💛"
+   ],
+   "title": "Bóng Nào To, Bóng Nào Nhỏ?",
+   "topic": "BÉ KHÁM PHÁ — Bóng Nào To, Bóng Nào Nhỏ?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-09"
   }
  ],
  "series": {
-  "kham": 7,
+  "kham": 8,
   "ky": 15,
   "dem": 17,
   "chu": 4
