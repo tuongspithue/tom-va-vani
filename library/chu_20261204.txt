@@ -19,13 +19,14 @@ V~ Ba tiếng này nghe giống nhau quá.
 T! Cờ ai cai, sắc cái. Hờ ai hai.
 V! Bờ ai bai, huyền bài. Cùng vần ai!
 T. Bé đọc theo: cái, hai, bài!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|lop_hoc|🎒 📖 😊|||
 V. Đây rồi! Bài nằm dưới cái cặp.
 T. Thám tử phá án nhờ vần ai!
 # interact|lop_hoc|📖 ✌️ 🔍||r|5
 V? Cái, hai, bài có cùng vần gì? Bé nói nhé!
 # end|lop_hoc|📖 🔍 🎉|ai||
-T! Vần ai! Giỏi lắm!
+T! Vần ai! Giỏi lắm! [cười chung]
 === chu 134
 title: Máy Bay Kìa! Tôm Vẫy Tay, Đọc Sai
 cover: Vần ay
@@ -46,13 +47,14 @@ V~ Không đúng đâu. Mình đánh vần lại nhé.
 V! Tờ ay tay. Mờ ay may, sắc máy.
 T! Bờ ay bay. Cùng vần ay!
 V. Bé đọc theo: tay, máy, bay!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|san_choi|✋ ✈️ 😊|||
 T. Anh hiểu rồi! Vẫy tay chào máy bay.
 V. Đúng rồi! Anh đọc đúng vần ay rồi.
 # interact|san_choi|✋ ✈️||r|5
 V? Tay, máy, bay cùng vần gì? Bé nói nhé!
 # end|san_choi|✋ ✈️ 🎉|ay||
-T! Vần ay! Giỏi quá!
+T! Vần ay! Giỏi quá! [cười chung]
 === chu 135
 title: Bản Tin Nóng: Cá Quẫy Trong Ao
 cover: Vần ao
@@ -73,13 +75,14 @@ T~ Phóng viên xin giải thích: cùng vần ao.
 T! A o ao. Sờ ao sao. Cờ ao cao.
 V! Ngôi sao treo cao, cá bơi dưới ao.
 T. Bé đọc theo: ao, sao, cao!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|dong_que|🐟 ⭐ 😊|||
 V. Em hiểu rồi! Ba tiếng cùng vần ao.
 T. Bản tin hôm nay đến đây thôi!
 # interact|dong_que|🐟 ⭐ 🦒||r|5
 V? Ao, sao, cao có vần gì? Bé nói nhé!
 # end|dong_que|🐟 🎤 🎉|ao||
-T! Vần ao! Phóng viên cảm ơn bé!
+T! Vần ao! Phóng viên cảm ơn bé! [cười chung]
 === chu 136
 title: Chị Bán Rau Ơi, Cho Em Mua Rau!
 cover: Vần au
@@ -100,13 +103,14 @@ T~ Ba tiếng này có điểm gì giống nhau?
 V! Rờ au rau. Sờ au sau. Mờ au mau, huyền màu.
 T! Ba tiếng cùng vần au đó!
 V. Bé đọc theo: rau, sau, màu!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|cho_que|🥬 🛒 😊|||
 T. Em đọc đúng rồi! Cho em rau xanh.
 V. Cảm ơn khách! Rau tươi lắm!
 # interact|cho_que|🥬 ➡️ 🎨||r|5
 V? Rau, sau, màu có vần gì? Bé nói nhé!
 # end|cho_que|🥬 🛒 🎉|au||
-T! Vần au! Khách giỏi quá!
+T! Vần au! Khách giỏi quá! [cười chung]
 === chu 137
 title: Hộp Quà Đang Kêu Meo Meo
 cover: Vần eo
@@ -127,13 +131,14 @@ T~ Mèo và heo có chung vần không nhỉ?
 T! Mờ eo meo, huyền mèo. Hờ eo heo.
 V! Lờ eo leo. Mèo leo lên cây!
 T. Bé đọc theo: mèo, heo, leo!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_ngu|🎁 🐱 🐷 😊|||
 V. Hộp một có mèo, hộp hai có heo.
 T. Mèo, heo, leo đều có vần eo.
 # interact|phong_ngu|🐱 🐷 🌳||r|5
 V? Mèo, heo, leo cùng vần gì? Bé nói nhé!
 # end|phong_ngu|🐱 🐷 🎉|eo||
-T! Vần eo! Giỏi lắm!
+T! Vần eo! Giỏi lắm! [cười chung]
 === chu 138
 title: Đố Vui Ba Vòng: Hai, Tay, Sao
 cover: Ôn vần ai, ay, ao
@@ -154,13 +159,14 @@ T. Hờ ai hai. Là vần ai đó!
 V. Vòng hai: Tờ ay tay. Vần ay nè!
 T. Vòng ba: Sờ ao sao. Vần ao nè!
 V. Bé đọc theo: hai, tay, sao!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|✌️ ✋ ⭐|||
 T. Hai vần ai, tay vần ay.
 V. Sao vần ao. Ba vần khác nhau nhé!
 # interact|phong_khach|✋ ⭐||r|5
 V? Tay có vần gì? Ai, ay hay ao? Bé chọn nhé!
 # end|phong_khach|✋ 🏅|ay||
-T! Là vần ay! Hai anh em nhận huy hiệu!
+T! Là vần ay! Hai anh em nhận huy hiệu! [cười chung]
 === chu 139
 title: Dã Ngoại Trên Đồi, Quên Mang Xôi
 cover: Vần ôi
@@ -181,13 +187,14 @@ V~ Có phải ba tiếng cùng vần không?
 V! Đờ ôi đôi, huyền đồi. Xờ ôi xôi.
 T! Tờ ôi tôi. Cùng vần ôi!
 V. Bé đọc theo: đồi, xôi, tôi!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|vuon|⛰️ 🍚 😊|||
 T. Tôi nhớ rồi, xôi nằm trong giỏ.
 V. Vui quá, ta ăn xôi trên đồi!
 # interact|vuon|⛰️ 🍚 🙋||r|5
 V? Đồi, xôi, tôi có vần gì? Bé nói nhé!
 # end|vuon|⛰️ 🍚 🎉|ôi||
-T! Vần ôi! Giỏi lắm!
+T! Vần ôi! Giỏi lắm! [cười chung]
 === chu 140
 title: Ra Biển Bơi, Áo Mới Phải Có Vần
 cover: Vần ơi
@@ -208,13 +215,14 @@ T~ Ba tiếng này đều có vần ơi đó.
 T! Bờ ơi bơi. Mờ ơi mơi, sắc mới.
 V! Chờ ơi chơi. Cùng vần ơi!
 T. Bé đọc theo: bơi, mới, chơi!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|bien|🏊 👕 😊|||
 V. Bé ơi, ra biển mà chơi.
 T. Bơi cùng cá nhỏ, áo mới tươi cười.
 # interact|bien|🏊 👕 🏖️||r|5
 V? Bơi, mới, chơi cùng vần gì? Bé nói nhé!
 # end|bien|🏊 🌊 🎉|ơi||
-T! Vần ơi! Giỏi quá!
+T! Vần ơi! Giỏi quá! [cười chung]
 === chu 141
 title: Máy Đọc Chữ Kêu Rè Rè, Đọc Sai Rồi!
 cover: Vần ui
@@ -235,13 +243,14 @@ T~ Phải đánh vần đúng máy mới nghe.
 T! Tờ ui tui, sắc túi. Mờ ui mui, sắc múi.
 V! Vờ ui vui. Cùng vần ui!
 T. Bé đọc theo: túi, múi, vui!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|lop_hoc|🤖 🔧 😊|||
 V. Máy kêu tinh tinh, sửa xong rồi.
 T. Máy đọc đúng: túi, múi, vui!
 # interact|lop_hoc|👜 🍊 😄||r|5
 V? Túi, múi, vui có vần gì? Bé nói nhé!
 # end|lop_hoc|🤖 🔧 🎉|ui||
-T! Vần ui! Giỏi lắm!
+T! Vần ui! Giỏi lắm! [cười chung]
 === chu 142
 title: Cô Tiên Hỏi Chú Kiến Nhỏ Ở Biển
 cover: Vần iên
@@ -262,13 +271,14 @@ T~ Nhưng chú đọc vấp mãi không được.
 T! Tờ iên tiên. Ca iên kiên, sắc kiến.
 V! Bờ iên biên, hỏi biển. Cùng vần iên!
 T. Bé đọc theo: tiên, kiến, biển!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|vuon|🧚 🐜 😊|||
 V. Cô tiên khen, chú kiến cười tươi.
 T. Chú kiến đọc đúng rồi, vui quá!
 # interact|vuon|🧚 🐜 🌊||r|5
 V? Tiên, kiến, biển có vần gì? Bé nói nhé!
 # end|vuon|🧚 ✨ 🎉|iên||
-T! Vần iên! Giỏi lắm!
+T! Vần iên! Giỏi lắm! [cười chung]
 === chu 143
 title: Vani Hỏi: Sao Vườn, Vươn, Mượn Giống Nhau?
 cover: Vần ươn
@@ -289,13 +299,14 @@ V~ Đuôi ba tiếng nghe giống nhau thật.
 T! Vờ ươn vươn, huyền vườn. Cây vươn cao.
 V! Mờ ươn mươn, nặng mượn. Em mượn bút.
 T. Bé đọc theo: vườn, vươn, mượn!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|dong_que|🏡 🌱 😊|||
 V. Em hiểu rồi! Cùng vần ươn.
 T. Cây trong vườn vươn lên đón nắng.
 # interact|dong_que|🏡 🌱 ✏️||r|5
 V? Vườn, vươn, mượn có vần gì? Bé nói nhé!
 # end|dong_que|🏡 🌱 🎉|ươn||
-T! Vần ươn! Giỏi lắm!
+T! Vần ươn! Giỏi lắm! [cười chung]
 === chu 144
 title: Chuông Reo Rồi, Bà Gọi Điện Dặn Gì?
 cover: Vần uông
@@ -316,13 +327,14 @@ T~ Ba tiếng này đều nghe có uông.
 T! Chờ uông chuông. Mờ uông muông, sắc muống.
 V! Vờ uông vuông. Cùng vần uông!
 T. Bé đọc theo: chuông, muống, vuông!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|📞 👵 😊|||
 V. Bà ơi, tụi con đọc xong rồi!
 T. Bà khen giỏi và hẹn mai gặp!
 # interact|phong_khach|🔔 🥬 🟩||r|5
 V? Chuông, muống, vuông có vần gì? Bé nói nhé!
 # end|phong_khach|📞 🔔 🎉|uông||
-T! Vần uông! Giỏi lắm!
+T! Vần uông! Giỏi lắm! [cười chung]
 === chu 145
 title: Hành Trình Bốn Trạm: Biển, Vườn, Chuông
 cover: Ôn iên, ươn, uông
@@ -343,13 +355,14 @@ T. Trạm hai: vườn, vần ươn.
 V. Trạm ba: chuông, vần uông.
 T! Bé đọc theo: biển, vườn, chuông!
 V. Trạm bốn là huy hiệu!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|san_choi|🌊 🌱 🔔|||
 T. Biển vần iên, vườn vần ươn.
 V. Chuông vần uông. Ba vần khác nhau!
 # interact|san_choi|🌊 🌱 🔔||r|5
 V? Biển có vần gì? Iên, ươn hay uông? Bé chọn nhé!
 # end|san_choi|🌊 🏅 🎉|iên||
-T! Là vần iên! Nhận huy hiệu thôi!
+T! Là vần iên! Nhận huy hiệu thôi! [cười chung]
 === chu 146
 title: Bác Sĩ Tôm Khám Chân Cho Vani
 cover: Vần ân
@@ -370,13 +383,14 @@ V~ Ba chữ này có đuôi giống nhau.
 T! Chờ ân chân. Cờ ân cân.
 V! Thờ ân thân, như thân cây. Cùng vần ân!
 T. Bé đọc theo: chân, cân, thân!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_ngu|🦶 🛏️ 😊|||
 T. Bác dặn: ăn ngon và nghỉ chân.
 V. Em cảm ơn bác sĩ ạ!
 # interact|phong_ngu|⚖️ 🦶 🌳||r|5
 V? Chân, cân, thân có vần gì? Bé nói nhé!
 # end|phong_ngu|🦶 🩺 🎉|ân||
-T! Vần ân! Giỏi lắm!
+T! Vần ân! Giỏi lắm! [cười chung]
 === chu 147
 title: Bạn Tặng Bút, Sao Anh Không Nói Gì?
 cover: Vần ơn, cảm ơn
@@ -397,13 +411,14 @@ V~ Chữ ơn nằm trong cả ba tiếng đó.
 V! Ơ nờ ơn. Sờ ơn sơn. Cờ ơn cơn.
 T! Cảm ơn cũng có vần ơn!
 V. Bé đọc theo: ơn, sơn, cơn!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|lop_hoc|🖍️ 🙏 😊|||
 T. Cảm ơn bạn đã tặng bút!
 V. Nghe lễ phép quá, bạn vui lắm.
 # interact|lop_hoc|🖌️ 🌧️ 🙏||r|5
 V? Cảm ơn có vần gì? Bé nói nhé!
 # end|lop_hoc|🙏 🖍️ 🎉|ơn||
-T! Vần ơn! Cảm ơn bé!
+T! Vần ơn! Cảm ơn bé! [cười chung]
 === chu 148
 title: Nhiệm Vụ Khẩn: Cứu Quyển Sách Bị Bẩn
 cover: Vần ach
@@ -424,13 +439,14 @@ V~ Sách, gạch, sạch. Ba tiếng cùng đuôi.
 V! Sờ ach sach, sắc sách. Gờ ach gach, nặng gạch.
 T! Sờ ach sach, nặng sạch. Cùng vần ach!
 V. Bé đọc theo: sách, gạch, sạch!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_khach|📚 🧽 😊|||
 T. Lau xong rồi, sách sạch bong!
 V. Nhiệm vụ khẩn đã hoàn thành!
 # interact|phong_khach|📚 🧱 🧽||r|5
 V? Sách, gạch, sạch có vần gì? Bé nói nhé!
 # end|phong_khach|📚 🧽 🎉|ach||
-T! Vần ach! Giỏi lắm!
+T! Vần ach! Giỏi lắm! [cười chung]
 === chu 149
 title: Đồng Dao Bên Sông: Bông, Sông, Không
 cover: Vần ông
@@ -451,13 +467,14 @@ V~ Mình đánh vần từng tiếng thử xem.
 V! Bờ ông bông. Sờ ông sông.
 T! Khờ ông không. Cùng vần ông!
 V. Bé đọc theo: bông, sông, không!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|dong_que|🌸 🏞️ 🐟 😊|||
 T. Hoa nở bên sông, đẹp biết bao.
 V. Cá bơi mãi, không dừng lại.
 # interact|dong_que|🌸 🏞️||r|5
 V? Bông, sông, không có vần gì? Bé nói nhé!
 # end|dong_que|🌸 🏞️ 🎉|ông||
-T! Vần ông! Giỏi lắm!
+T! Vần ông! Giỏi lắm! [cười chung]
 === chu 150
 title: Phóng Viên Tôm Hỏi Chú Cá Nhỏ
 cover: Đọc câu năm chữ
@@ -478,13 +495,14 @@ T~ Ta đọc từng chữ một nhé.
 T! Cá. Nhỏ. Bơi. Ở. Ao.
 V! Cá nhỏ bơi ở ao.
 T. Bé đọc theo năm chữ nhé!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|vuon|🐟 🏞️ 😊|||
 V. Chú cá nhỏ bơi ở ao.
 T. Phóng viên đã có câu trả lời.
 # interact|vuon|🐟 🏞️||r|5
 V? Cá nhỏ bơi ở đâu? Bé đọc nhé!
 # end|vuon|🐟 🎤 🎉|ao||
-T! Cá nhỏ bơi ở ao! Giỏi lắm!
+T! Cá nhỏ bơi ở ao! Giỏi lắm! [cười chung]
 === chu 151
 title: Chú Ong Nhỏ Đi Tìm Mật
 cover: Đọc đoạn ba câu
@@ -505,13 +523,14 @@ V~ Ta đọc từng câu rồi trả lời nhé.
 T! Ong nhỏ bay đi. Ong đậu trên bông hoa.
 V! Ong mang mật về tổ. Chú ong chăm chỉ ghê!
 T. Bé đọc theo ba câu nhé!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|dong_que|🐝 🌸 😊|||
 V. Ong đậu trên bông hoa đẹp.
 T. Rồi chú mang mật về tổ.
 # interact|dong_que|🐝 🌸||r|5
 V? Ong đậu trên gì? Bé trả lời nhé!
 # end|dong_que|🐝 🌸 🎉|hoa||
-T! Ong đậu trên bông hoa! Giỏi lắm!
+T! Ong đậu trên bông hoa! Giỏi lắm! [cười chung]
 === chu 152
 title: Thử Thách Leo Thang: Chân, Sách, Bông
 cover: Ôn ân, ach, ông
@@ -532,10 +551,11 @@ T. Chờ ân chân. Là vần ân!
 V. Vòng hai: Sách, vần ach.
 T. Vòng ba: Bông, vần ông.
 V. Bé đọc theo: chân, sách, bông!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|🦶 📚 🌸|||
 T. Chân vần ân, sách vần ach.
 V. Bông vần ông. Ba vần khác nhau!
 # interact|lop_hoc|🦶 📚 🌸||r|5
 V? Sách có vần gì? Ân, ach hay ông? Bé chọn nhé!
 # end|lop_hoc|📚 🏅 🎉|ach||
-T! Là vần ach! Hai anh em nhận huy hiệu!
+T! Là vần ach! Hai anh em nhận huy hiệu! [cười chung]

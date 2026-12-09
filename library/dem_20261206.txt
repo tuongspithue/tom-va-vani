@@ -19,13 +19,14 @@ V~ Mỗi bàn tay có năm ngón, mình đếm theo nhóm.
 # explore|lop_hoc|✋x4|4x5|r|
 V! Năm, mười, mười lăm, hai mươi!
 T! Bốn lần năm bằng hai mươi ngón tay!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|✋x4 🔍|4x5||
 V. Bốn bàn tay có hai mươi ngón.
 T. Đếm cách năm nhanh hơn đếm từng ngón.
 # interact|lop_hoc|✋x3|||5
 V? Ba bàn tay, mỗi bàn năm ngón. Có bao nhiêu ngón tay?
 # end|lop_hoc|✋x3|3x5||
-T! Năm, mười, mười lăm. Có mười lăm ngón tay!
+T! Năm, mười, mười lăm. Có mười lăm ngón tay! [cười chung]
 
 === dem 172
 title: Bản Tin: Ba Mươi Mốt Bông Hoa Héo Chín Bông
@@ -47,13 +48,14 @@ T~ Một trừ chín thì không đủ trừ, làm sao đây?
 # explore|vuon|🌸x9 🥀x9|31-9|r|
 V! Mượn một chục, một thành mười một.
 T! Mười một trừ chín còn hai, hai chục trừ không còn hai chục.
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|vuon|🌸x9 🌷x9|22||
 V. Ba mươi mốt trừ chín bằng hai mươi hai.
 T. Còn hai mươi hai bông hoa tươi!
 # interact|vuon|🌷x9 🥀x8|||5
 V? Bốn mươi hai bông, héo tám bông. Còn bao nhiêu bông?
 # end|vuon|🧺x3 🌷x4|34||
-T! Mười hai trừ tám bằng bốn, còn ba mươi bốn bông!
+T! Mười hai trừ tám bằng bốn, còn ba mươi bốn bông! [cười chung]
 
 === dem 173
 title: Đồng Dao Bảng Hai: Hai Lần Một Là Hai
@@ -76,13 +78,14 @@ T~ Hai chiếc thêm hai chiếc là bốn chiếc!
 V. Hai lần một là hai, hai lần hai là bốn.
 T. Hai lần ba là sáu, hai lần bốn là tám.
 V! Hai lần năm là mười, vần nghe thật vui!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_ngu|👟x10|2x5||
 T! Năm đôi giày, mười chiếc giày.
 V. Mỗi lần thêm hai, ta đếm cách hai.
 # interact|phong_ngu|👟x2 👟x2 👟x2|||5
 V? Hai lần ba bằng bao nhiêu chiếc giày?
 # end|phong_ngu|👟x6|2x3||
-T! Hai lần ba là sáu. Sáu chiếc giày!
+T! Hai lần ba là sáu. Sáu chiếc giày! [cười chung]
 
 === dem 174
 title: Hai Mươi Quả Trứng Chia Đều Năm Rổ
@@ -104,13 +107,14 @@ T~ Bỏ mãi, hết bao nhiêu lượt thì xong?
 # explore|cho_que|🧺x5 🥚x4|20÷5|r|
 V! Mỗi rổ được bốn quả thì vừa hết trứng.
 T! Năm lần bốn bằng hai mươi, đúng rồi!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|cho_que|🧺x5 🥚x4|4||
 V. Hai mươi chia năm bằng bốn.
 T. Mỗi rổ bốn quả trứng, rổ nào cũng bằng nhau!
 # interact|cho_que|🧺x4 🥚x12|||5
 V? Mười hai quả trứng chia đều bốn rổ. Mỗi rổ mấy quả?
 # end|cho_que|🧺x4 🥚x3||||
-T! Bốn lần ba bằng mười hai. Mỗi rổ ba quả!
+T! Bốn lần ba bằng mười hai. Mỗi rổ ba quả! [cười chung]
 
 === dem 175
 title: Mẹ Nhắn: Mười Lăm Phút Nữa Mẹ Về
@@ -132,13 +136,14 @@ T~ Kim phút chạy đến đâu thì mẹ về?
 # explore|phong_khach|⏰ ➡️|3||
 V! Số mười hai đến số ba là mười lăm phút.
 T! Một giờ chia bốn phần, mỗi phần mười lăm phút.
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|⏰ 🏠 👩|15||
 V. Mười lăm phút là một phần tư giờ.
 T. Kim phút chỉ số ba, mẹ về đến nhà!
 # interact|phong_khach|⏰ ❓|||5
 V? Bốn phần mười lăm phút là mấy phút?
 # end|phong_khach|⏰ 🕐||||
-T! Mười lăm, ba mươi, bốn mươi lăm, sáu mươi. Là một giờ!
+T! Mười lăm, ba mươi, bốn mươi lăm, sáu mươi. Là một giờ! [cười chung]
 
 === dem 176
 title: Bốn Tờ Năm Nghìn Đổi Được Tờ Nào?
@@ -160,13 +165,14 @@ T~ Đếm tiếp: mười lăm nghìn, hai mươi nghìn!
 # explore|cho_que|💵x4 💴|20|r|
 V! Bốn tờ năm nghìn bằng hai mươi nghìn đồng.
 T! Vậy đổi lấy một tờ hai mươi nghìn được rồi!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|cho_que|💴 🍞|||
 V. Một tờ hai mươi nghìn đủ mua bánh mì.
 T. Hai mươi nghìn bằng bốn lần năm nghìn.
 # interact|cho_que|💵x2 💴|||5
 V? Hai tờ năm nghìn là mấy nghìn đồng?
 # end|cho_que|💵x2||10||
-T! Năm nghìn cộng năm nghìn bằng mười nghìn!
+T! Năm nghìn cộng năm nghìn bằng mười nghìn! [cười chung]
 
 === dem 177
 title: Ếch Nhảy Ba Bước, Ba Bước Lại Ba Bước
@@ -188,13 +194,14 @@ T~ Ba lá thêm ba lá là sáu lá!
 # explore|san_choi|🐸 🪷x12|3 6 9||
 V! Vòng một: ba. Vòng hai: sáu. Vòng ba: chín.
 T! Thêm ba nữa là mười hai, rồi mười lăm!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|san_choi|🐸 🪷x15|15||
 V. Ba, sáu, chín, mười hai, mười lăm.
 T. Mỗi bước ếch con nhảy thêm ba lá sen.
 # interact|san_choi|🐸 🪷x9 🪷x3|||5
 V? Sau chín, ếch nhảy thêm ba thì đến số mấy?
 # end|san_choi|🐸 🪷x12|12||
-T! Chín thêm ba là mười hai. Ếch con đến nơi rồi!
+T! Chín thêm ba là mười hai. Ếch con đến nơi rồi! [cười chung]
 
 === dem 178
 title: Máy Cộng Số Tròn Trăm Chạy Sai Rồi
@@ -216,13 +223,14 @@ T~ Ba trăm là ba tờ một trăm.
 # explore|phong_khach|📄x5|2+3|c|
 V! Hai tờ cộng ba tờ là năm tờ.
 T! Mỗi tờ là một trăm, năm tờ là năm trăm!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|🤖 📄x5|500||
 V. Hai trăm cộng ba trăm bằng năm trăm.
 T. Cạch! Máy cộng chạy đúng rồi!
 # interact|phong_khach|📄x4 📄x3|||5
 V? Bốn trăm cộng ba trăm bằng bao nhiêu?
 # end|phong_khach|📄x7|700||
-T! Bốn cộng ba bằng bảy, vậy là bảy trăm!
+T! Bốn cộng ba bằng bảy, vậy là bảy trăm! [cười chung]
 
 === dem 179
 title: Ba Bạn Giơ Mười Ngón, Tôm Đếm Mãi
@@ -244,13 +252,14 @@ V~ Mỗi bạn mười ngón. Đếm nhóm mười nhanh hơn!
 # explore|san_choi|🙌x3|3x10|r|
 V! Mười, hai mươi, ba mươi!
 T! Ba bạn, mỗi bạn mười ngón, là ba mươi ngón!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|san_choi|🙌x3|30||
 V. Ba lần mười bằng ba mươi.
 T. Đếm nhóm mười nhanh hơn đếm từng ngón!
 # interact|san_choi|🙌x2|||5
 V? Hai bạn, mỗi bạn mười ngón tay. Có mấy ngón?
 # end|san_choi|🙌x2|20||
-T! Mười, hai mươi. Hai mươi ngón tay!
+T! Mười, hai mươi. Hai mươi ngón tay! [cười chung]
 
 === dem 180
 title: Bốn Cánh Cửa Bí Mật Ôn Tập Nhân Chia
@@ -272,13 +281,14 @@ T! Năm, mười, mười lăm cái bánh. Cửa mở!
 # explore|phong_khach|👟x2 👟x2 👟x2 👟x2|2x4||
 V. Cửa hai: bốn đôi giày, mấy chiếc?
 T! Hai lần bốn bằng tám chiếc giày!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_khach|🍬x12 🧺x3|12÷3||
 V. Cửa ba: mười hai kẹo chia ba hộp.
 T! Ba lần bốn bằng mười hai, mỗi hộp bốn kẹo!
 # interact|phong_khach|📄x3 📄x4|||5
 V? Cửa cuối: ba trăm cộng bốn trăm bằng bao nhiêu?
 # end|phong_khach|📄x7 🔑||700||
-T! Ba cộng bốn bằng bảy, bảy trăm. Cả bốn cửa đã mở!
+T! Ba cộng bốn bằng bảy, bảy trăm. Cả bốn cửa đã mở! [cười chung]
 
 === dem 181
 title: Chín Cộng Sáu, Vì Sao Mượn Một Cho Đủ Mười?
@@ -300,13 +310,14 @@ T~ Anh không đếm từng quả, anh làm cho đủ mười.
 # explore|bep|🥚x10 🥚x5|9+6|r|
 T! Lấy một quả từ sáu, thêm vào chín quả.
 V! Chín thành mười, sáu còn năm quả!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|bep|🥚x10 🥚x5|15||
 T. Mười cộng năm bằng mười lăm.
 V. Nên chín cộng sáu bằng mười lăm!
 # interact|bep|🥚x8 🥚x5|||5
 V? Tám cộng năm bằng bao nhiêu? Lấy hai cho đủ mười nhé!
 # end|bep|🥚x10 🥚x3|13||
-T! Lấy hai từ năm, tám thành mười, còn ba. Mười ba!
+T! Lấy hai từ năm, tám thành mười, còn ba. Mười ba! [cười chung]
 
 === dem 182
 title: Khu Vườn Hình Chữ Nhật Cần Mấy Mét Rào?
@@ -328,13 +339,14 @@ T~ Mình đi một vòng rồi cộng bốn cạnh lại!
 # explore|vuon|🚧x3 🚧x2 🚧x3 🚧x2|3+2+3+2|r|
 V! Ba cộng hai bằng năm, thêm ba là tám.
 T! Tám thêm hai bằng mười mét!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|vuon|🌻 🚧x10|10||
 V. Chu vi khu vườn là mười mét.
 T. Cần mười mét hàng rào, chú mua đủ rồi!
 # interact|vuon|🚧x4 🚧x1 🚧x4 🚧x1|||5
 V? Hình chữ nhật dài bốn mét, ngắn một mét. Chu vi bao nhiêu?
 # end|vuon|🚧x10||10||
-T! Bốn, một, bốn, một cộng lại là mười. Mười mét!
+T! Bốn, một, bốn, một cộng lại là mười. Mười mét! [cười chung]
 
 === dem 183
 title: Tôm Nói Sáu Lần Ba Bằng Hai Mươi
@@ -356,13 +368,14 @@ T~ Vậy mình đếm cách ba để kiểm tra!
 # explore|lop_hoc|🍬x3 🍬x3 🍬x3 🍬x3 🍬x3 🍬x3|6x3|r|
 V! Ba, sáu, chín, mười hai, mười lăm.
 T! Mười tám. Ơ, không phải hai mươi, anh đếm nhầm!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|🍬x18 ✅|18||
 V. Sáu lần ba bằng mười tám.
 T. Cảm ơn Vani đã bắt lỗi giúp anh!
 # interact|lop_hoc|🍬x3 🍬x3 🍬x3 🍬x3|||5
 V? Bốn lần ba bằng bao nhiêu?
 # end|lop_hoc|🍬x12|12||
-T! Ba, sáu, chín, mười hai. Bốn lần ba bằng mười hai!
+T! Ba, sáu, chín, mười hai. Bốn lần ba bằng mười hai! [cười chung]
 
 === dem 184
 title: Gần Mười Hay Gần Hai Mươi Quả Nho?
@@ -384,13 +397,14 @@ T~ Em đoán gần mười, nhìn là biết chứ!
 # explore|bep|🍇x10 🍇x7||c|
 V! Mười quả rồi đếm tiếp: mười một đến mười bảy.
 T! Có mười bảy quả nho!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|bep|🍇x10 🍇x7|17||
 V. Mười bảy gần hai mươi hơn gần mười.
 T. Vani đoán đúng rồi! Đếm lại thì chắc chắn.
 # interact|bep|🍇x10 🍇x2|||5
 V? Chùm này gần mười hay gần hai mươi?
 # end|bep|🍇x10 🍇x2|12||
-T! Mười hai gần mười hơn. Đếm xem có đúng không!
+T! Mười hai gần mười hơn. Đếm xem có đúng không! [cười chung]
 
 === dem 185
 title: Bản Tin Thể Thao: Ghi Điểm Bằng Que Gạch
@@ -412,13 +426,14 @@ T~ Bốn gạch đứng, gạch thứ năm gạch chéo!
 # explore|san_choi|⚽x5 ⚽x5 ⚽x3|5 5 3|r|
 V! Một nhóm năm, hai nhóm năm, thêm ba gạch.
 T! Năm, mười, mười một, mười hai, mười ba!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|san_choi|⚽x13 🏆|13||
 V. Đội nhà ghi mười ba bàn thắng.
 T. Đếm nhóm năm vừa nhanh vừa chính xác!
 # interact|san_choi|⚽x5 ⚽x4|||5
 V? Một nhóm năm và bốn gạch lẻ là mấy?
 # end|san_choi|⚽x9|9||
-T! Năm, sáu, bảy, tám, chín. Chín bàn thắng!
+T! Năm, sáu, bảy, tám, chín. Chín bàn thắng! [cười chung]
 
 === dem 186
 title: Còn Mấy Ngày Nữa Đến Sinh Nhật Vani?
@@ -440,13 +455,14 @@ T~ Vậy mình đếm từ ngày mười hai đến ngày hai mươi.
 # explore|phong_ngu|📅 ⭕x8|20-12|r|
 T! Mười ba, mười bốn, mười lăm, mười sáu.
 V! Mười bảy, mười tám, mười chín, hai mươi!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_ngu|📅 🎂 🎈|8||
 T. Hai mươi trừ mười hai bằng tám.
 V. Còn tám ngày nữa là sinh nhật em!
 # interact|phong_ngu|📅 ❓|||5
 V? Hôm nay ngày mười lăm, sinh nhật ngày hai mươi. Còn mấy ngày?
 # end|phong_ngu|📅 ⭕x5|5||
-T! Hai mươi trừ mười lăm bằng năm ngày!
+T! Hai mươi trừ mười lăm bằng năm ngày! [cười chung]
 
 === dem 187
 title: Mười Tờ Một Trăm Làm Thành Một Nghìn
@@ -468,13 +484,14 @@ T~ Một trăm, hai trăm, ba trăm, bốn trăm, năm trăm.
 # explore|cho_que|📄x10|1000|r|
 T! Sáu trăm, bảy trăm, tám trăm, chín trăm.
 V! Mười tờ một trăm, vậy là một nghìn!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|cho_que|📄x10 🏆|1000||
 V. Mười trăm bằng một nghìn.
 T. Một nghìn là số rất to, đếm cách trăm đến mười lần!
 # interact|cho_que|📄x10|||5
 V? Mười tờ, mỗi tờ một trăm. Tổng cộng là bao nhiêu?
 # end|cho_que|📄x10|1000||
-T! Mười trăm, vậy là một nghìn!
+T! Mười trăm, vậy là một nghìn! [cười chung]
 
 === dem 188
 title: Gấp Đôi Hay Thêm Hai, Cái Nào Nhiều Hơn?
@@ -496,13 +513,14 @@ T~ Năm cộng năm bằng mười quả!
 # explore|lop_hoc|🍎x5 🍏x2|5+2|r|
 V! Còn thêm hai thì sao? Năm thêm hai là bảy.
 T! Mười lớn hơn bảy, gấp đôi nhiều hơn!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|lop_hoc|🍎x2 🍏x2|2+2||
 V. Nhưng với số hai thì sao? Hai gấp đôi là bốn.
 T~ Hai thêm hai cũng bằng bốn, bằng nhau!
 # interact|lop_hoc|🍎x3 🍏x2|||5
 V? Số ba, gấp đôi hay thêm hai, cái nào nhiều hơn?
 # end|lop_hoc|🍎x3 🍎x3||6||
-T! Gấp đôi là sáu, thêm hai là năm. Gấp đôi nhiều hơn!
+T! Gấp đôi là sáu, thêm hai là năm. Gấp đôi nhiều hơn! [cười chung]
 
 === dem 189
 title: Thang Máy Lên Bốn Tầng, Xuống Ba Tầng
@@ -524,13 +542,14 @@ T! Là tầng chín!
 # explore|phong_khach|🛗 ⬇️ 🏢|9-3|r|
 V! Giờ thang máy xuống ba tầng, chín trừ ba.
 T! Chín trừ ba bằng sáu, đến tầng sáu!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_khach|🛗 🏢|6||
 V. Năm cộng bốn bằng chín, chín trừ ba bằng sáu.
 T. Thang máy dừng ở tầng sáu, bước ra thôi!
 # interact|phong_khach|🛗 ⬆️ 🏢|||5
 V? Đang ở tầng sáu, lên hai tầng. Đến tầng mấy?
 # end|phong_khach|🛗 🏢||8||
-T! Sáu cộng hai bằng tám, đến tầng tám!
+T! Sáu cộng hai bằng tám, đến tầng tám! [cười chung]
 
 === dem 190
 title: Thủ Quỹ Nhí Thu Tiền, Chia Quà, Đếm Nhanh
@@ -552,10 +571,11 @@ T! Chín cộng sáu bằng mười lăm nghìn!
 # explore|lop_hoc|🍬x5 🍬x5 🍬x5 🍬x5|4x5|r|
 V. Câu hai: bốn bạn, mỗi bạn năm cái kẹo.
 T! Bốn lần năm bằng hai mươi cái kẹo!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|lop_hoc|🍬x10 🧺x2|10÷2||
 V. Câu ba: mười kẹo chia đều hai hộp.
 T! Hai lần năm bằng mười, mỗi hộp năm kẹo!
 # interact|lop_hoc|📅 ⭕x6|||5
 V? Câu cuối: từ ngày mười bốn đến ngày hai mươi còn mấy ngày?
 # end|lop_hoc|📅 ⭕x6|6||
-T! Hai mươi trừ mười bốn bằng sáu. Đúng cả bốn câu rồi!
+T! Hai mươi trừ mười bốn bằng sáu. Đúng cả bốn câu rồi! [cười chung]

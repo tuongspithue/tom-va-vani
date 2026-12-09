@@ -20,13 +20,14 @@ V~ Mình đi tìm còi, rồi đọc ba tiếng nhé.
 T! Vờ oi voi. Cờ oi coi, huyền còi.
 V! Nờ oi noi, sắc nói. Cùng vần oi!
 T. Bé đọc theo: voi, còi, nói!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|vuon|🐘 📯 🌿|||
 V. Còi nằm trong bụi cỏ kìa!
 T. Voi con thổi còi, nói to rồi. Vui quá!
 # interact|vuon|🐘 📯 💬||r|5
 V? Voi, còi, nói cùng vần gì? Bé nói nhé!
 # end|vuon|🐘 📯 🎉|oi||
-T! Vần oi! Bé giỏi lắm!
+T! Vần oi! Bé giỏi lắm! [cười chung]
 
 === chu 174
 title: Thám Tử Tìm Mây Mắc Trên Cây
@@ -48,13 +49,14 @@ V~ Ba manh mối là ba tiếng. Đọc nhé!
 T! Cờ ây cây. Mờ ây mây.
 V! Đờ ây đây, huyền đầy. Cùng vần ây!
 T. Bé đọc theo: cây, mây, đầy!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|dong_que|🌳 🍎 🌤️|||
 V. Đó là hoa gòn trắng đầy trên cây.
 T. Còn mây thật thì bay trên trời cao.
 # interact|dong_que|🌳 ☁️ 🍎||r|5
 V? Cây, mây, đầy cùng vần gì? Bé nói nhé!
 # end|dong_que|🌳 ☁️ 🎉|ây||
-T! Vần ây! Thám tử giỏi lắm!
+T! Vần ây! Thám tử giỏi lắm! [cười chung]
 
 === chu 175
 title: Tôm Đọc Nhầm: Sâu Hay Sao Bò Trên Lá?
@@ -76,13 +78,14 @@ T~ Ồ, đó là con sâu! Em đọc giúp anh nhé.
 V! Sờ âu sâu. Cờ âu câu, huyền cầu.
 T! Đờ âu đâu, huyền đầu. Cùng vần âu!
 V. Bé đọc theo: sâu, cầu, đầu!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|🐛 🌉 🧒|||
 T. Sâu bò qua cầu nhỏ. Sâu ngẩng đầu chào.
 V. Ba tiếng sâu, cầu, đầu cùng vần âu.
 # interact|lop_hoc|🐛 🌉 🧒||r|5
 V? Tiếng sâu có vần gì? Bé nói nhé!
 # end|lop_hoc|🐛 🌉 🎉|âu||
-T! Vần âu! Anh nhớ rồi, cảm ơn bé!
+T! Vần âu! Anh nhớ rồi, cảm ơn bé! [cười chung]
 
 === chu 176
 title: Bản Tin Sáng: Voi, Mây, Sâu Lạc Vần
@@ -104,13 +107,14 @@ T~ Bản tin hôm nay có ba bạn: voi, mây, sâu.
 T! Voi vần oi. Vờ oi voi.
 V! Mây vần ây. Mờ ây mây.
 T. Sâu vần âu. Bé đọc theo: voi, mây, sâu!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|🐘 ☁️ 🐛 🎤|||
 V. Voi về với vần oi. Mây về với vần ây.
 T. Sâu về với vần âu. Xong bản tin rồi!
 # interact|phong_khach|☁️ 🐘 🐛||r|5
 V? Mây có vần gì? Oi, ây hay âu? Bé chọn nhé!
 # end|phong_khach|☁️ 🎤 🎉|ây||
-T! Mây vần ây! Hết bản tin, bé giỏi quá!
+T! Mây vần ây! Hết bản tin, bé giỏi quá! [cười chung]
 
 === chu 177
 title: Bác Sĩ Tôm Nghe Tim Chú Chim Nhỏ
@@ -132,13 +136,14 @@ V~ Sao chim lại nằm im thế nhỉ?
 T! Tờ im tim. Chờ im chim.
 V! Nhờ im nhim, sắc nhím. Cùng vần im!
 T. Bé đọc theo: tim, chim, nhím!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_ngu|🐦 🦔 😊|||
 V. Chú nhím nhỏ đang đến làm quen.
 T. Chim hết sợ rồi. Chim bay lên thôi!
 # interact|phong_ngu|❤️ 🐦 🦔||r|5
 V? Tim, chim, nhím cùng vần gì? Bé nói nhé!
 # end|phong_ngu|🐦 ❤️ 🎉|im||
-T! Vần im! Bác sĩ Tôm cảm ơn bé!
+T! Vần im! Bác sĩ Tôm cảm ơn bé! [cười chung]
 
 === chu 178
 title: Quán Của Tôm Mở Vung: Bụng Vani Đói
@@ -160,13 +165,14 @@ V~ Em muốn ăn, nhưng phải đọc ba tiếng đã!
 T! Bờ ung bung, nặng bụng. Thờ ung thung, huyền thùng.
 V! Vờ ung vung. Cùng vần ung!
 T. Bé đọc theo: bụng, thùng, vung!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|bep|🍲 😋 🍽️|||
 V. Tôm mở vung, mùi canh thơm bay ra.
 T. Vani ăn no, bụng hết kêu rồi!
 # interact|bep|🍲 🪣 😋||r|5
 V? Bụng, thùng, vung cùng vần gì? Bé nói nhé!
 # end|bep|🍲 😋 🎉|ung||
-T! Vần ung! Khách no bụng rồi!
+T! Vần ung! Khách no bụng rồi! [cười chung]
 
 === chu 179
 title: Quả Bóng Bay Hay Hòn Đá, Cái Nào Nặng?
@@ -188,13 +194,14 @@ T~ Bên nào sẽ chúi xuống nhỉ? Đoán nào!
 V! Bên đá chúi xuống. Đá nặng!
 T! Bên bóng bay lên cao. Bóng nhẹ!
 V. Bé đọc theo: nặng, nhẹ!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|san_choi|🪨 🎈 😊|||
 T. Anh nhầm rồi. Hòn đá nặng hơn.
 V. Bóng bay nhẹ hơn hòn đá nhiều.
 # interact|san_choi|🪨 🎈||r|5
 V? Cái nào nhẹ? Bóng bay hay hòn đá? Bé chọn nhé!
 # end|san_choi|🎈 ⚖️ 🎉|nhẹ||
-T! Bóng bay nhẹ! Bé giỏi lắm!
+T! Bóng bay nhẹ! Bé giỏi lắm! [cười chung]
 
 === chu 180
 title: Bức Thư Năm Chữ Gửi Từ Ngoài Đồng
@@ -216,13 +223,14 @@ V~ Mình đọc từng chữ, thật chậm rãi nhé.
 T! Gà. Mẹ. Dẫn. Gà. Con.
 V! Gà mẹ dẫn gà con.
 T. Bé đọc theo năm chữ nhé!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|dong_que|🐔 🐥 🌾|||
 V. Gà mẹ dẫn gà con đi kiếm thóc.
 T. Bác nông dân gửi thư khoe đàn gà đó!
 # interact|dong_que|🐔 🐥||r|5
 V? Ai dẫn gà con đi? Bé trả lời nhé!
 # end|dong_que|🐔 🐥 🎉|mẹ||
-T! Gà mẹ dẫn gà con! Giỏi lắm!
+T! Gà mẹ dẫn gà con! Giỏi lắm! [cười chung]
 
 === chu 181
 title: Kể Chuyện Chú Thỏ: Thỏ Ngủ Ở Đâu?
@@ -244,13 +252,14 @@ V~ Đọc xong mới biết thỏ ở đâu đó!
 T! Thỏ ăn cà rốt. Thỏ nhảy rất nhanh.
 V! Thỏ ngủ trong hang.
 T. Bé đọc theo ba câu nhé!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|vuon|🐰 🥕 💨|||
 V. Thỏ ăn cà rốt xong là nhảy tung tăng.
 T. Đến tối, thỏ ngủ ngon trong hang ấm.
 # interact|vuon|🐰 🕳️||r|5
 V? Thỏ ngủ ở đâu? Bé trả lời nhé!
 # end|vuon|🐰 🕳️ 🎉|hang||
-T! Thỏ ngủ trong hang! Giỏi lắm!
+T! Thỏ ngủ trong hang! Giỏi lắm! [cười chung]
 
 === chu 182
 title: Phi Hành Gia Tôm Bay Qua Ba Vần
@@ -273,13 +282,14 @@ T! Trạm một: chim. Chờ im chim.
 V! Trạm hai: thùng. Thờ ung thung, huyền thùng.
 T! Trạm ba: voi. Vờ oi voi.
 V. Bé đọc theo: chim, thùng, voi!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|bien|🚀 🐦 🐘 😊|||
 V. Qua ba trạm rồi! Tàu bay vút lên.
 T. Chim vần im, thùng vần ung, voi vần oi.
 # interact|bien|🐦 🪣 🐘||r|5
 V? Thùng có vần gì? Im, ung hay oi? Bé chọn nhé!
 # end|bien|🪣 🚀 🎉|ung||
-T! Thùng vần ung! Tàu đã về đích!
+T! Thùng vần ung! Tàu đã về đích! [cười chung]
 
 === chu 183
 title: Alô Má Ơi! Mẹ Với Má Khác Nhau Sao?
@@ -301,13 +311,14 @@ V~ Vậy mẹ với má có khác nhau không?
 T! Mẹ là người sinh ra mình. Má cũng thế.
 V! Hai tiếng khác nhau, nhưng cùng nghĩa.
 T. Bé đọc theo: mẹ, má!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_khach|👩 📞 😊|||
 V. Mỗi nơi gọi một kiểu khác nhau.
 T. Mẹ hay má đều là người mình thương nhất.
 # interact|phong_khach|👩 📞 ❓||r|5
 V? Mẹ và má có cùng nghĩa không? Có hay không? Bé chọn nhé!
 # end|phong_khach|👩 💕 🎉|má||
-T! Có! Mẹ và má cùng nghĩa!
+T! Có! Mẹ và má cùng nghĩa! [cười chung]
 
 === chu 184
 title: Tôm Đòi Đi Ngủ Lúc Mặt Trời Mọc
@@ -329,13 +340,14 @@ V~ Vậy phải chào buổi gì mới đúng?
 T! Sáng: mặt trời mọc. Trưa: nắng cao.
 V! Chiều: nắng nhạt. Tối: trăng sao lên.
 T. Bé đọc theo: sáng, trưa, chiều, tối!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_ngu|🌅 🪥 😊|||
 V. Anh vừa dậy, trời sáng rồi.
 T. Chào buổi sáng! Anh đánh răng đây.
 # interact|phong_ngu|🌅 ☀️ 🌇 🌙||r|5
 V? Mặt trời mọc là buổi nào? Bé chọn nhé!
 # end|phong_ngu|🌅 🪥 🎉|sáng||
-T! Buổi sáng! Bé giỏi lắm!
+T! Buổi sáng! Bé giỏi lắm! [cười chung]
 
 === chu 185
 title: Chợ Quê Có Quả Gì Vàng, Gì Đỏ, Gì Xanh?
@@ -356,13 +368,14 @@ V~ Mình đọc từng biển rồi tìm đúng nhé.
 # explore|cho_que|🍌 🍅 🥬|vàng|r|
 T! Quả chuối vàng. Quả cà chua đỏ.
 V! Rau cải xanh. Bé đọc theo: vàng, đỏ, xanh!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|cho_que|🍌 🍅 🥬|||
 V. Chuối vàng, cà chua đỏ, rau xanh.
 T. Chợ quê nhiều màu đẹp quá!
 # interact|cho_que|🍌 🍅 🥬||r|5
 V? Quả cà chua màu gì? Bé trả lời nhé!
 # end|cho_que|🍅 🛒 🎉|đỏ||
-T! Cà chua màu đỏ! Giỏi lắm!
+T! Cà chua màu đỏ! Giỏi lắm! [cười chung]
 
 === chu 186
 title: Diều Bay Cùng Bé: Đọc Thơ Vần Ay
@@ -384,13 +397,14 @@ V~ Tiếng cuối câu nghe giống nhau lắm!
 T! Em vẫy tay. Diều lên bay.
 V! Ngày vui này. Em múa may.
 T. Tay, bay, này, may cùng vần ay!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|san_choi|🪁 🖐️ 🎶|||
 V. Tay, bay, này, may nghe giống nhau.
 T. Vì cả bốn tiếng cùng vần ay đó!
 # interact|san_choi|🪁 🖐️||r|5
 V? Tay và bay cùng vần gì? Bé nói nhé!
 # end|san_choi|🪁 🖐️ 🎉|ay||
-T! Vần ay! Bé đọc thơ hay quá!
+T! Vần ay! Bé đọc thơ hay quá! [cười chung]
 
 === chu 187
 title: Chuyến Tàu Đi Quảng Trị, Hà Nội, Huế
@@ -412,13 +426,14 @@ T~ Viết hoa chữ đầu của mỗi tiếng đó!
 T! Quảng Trị: chữ cu và chữ tờ viết hoa.
 V! Hà Nội: chữ hờ và chữ nờ viết hoa. Huế: chữ hờ.
 T. Bé đọc theo: Quảng Trị, Hà Nội, Huế!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|🎫 🚂 😊|||
 V. Vé ghi đúng rồi. Tàu chạy thôi!
 T. Chuyến này đi qua Quảng Trị trước nhé.
 # interact|lop_hoc|🎫 🗺️ 🚂||r|5
 V? Tên Quảng Trị viết hoa hay viết thường? Bé chọn nhé!
 # end|lop_hoc|🚂 🗺️ 🎉|Trị||
-T! Viết hoa! Tàu đến Quảng Trị rồi!
+T! Viết hoa! Tàu đến Quảng Trị rồi! [cười chung]
 
 === chu 188
 title: Vani Hỏi Mãi: Con Gì? Cái Gì?
@@ -440,13 +455,14 @@ V~ Anh nghĩ đi rồi trả lời nhé!
 T! Con gì? Hỏi về con vật. Là con mèo.
 V! Cái gì? Hỏi về đồ vật. Là cái bút.
 T. Bé đọc theo: con gì, cái gì!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|bep|🐱 ✏️ 😊|||
 V. Con mèo kêu meo meo. Cái bút để viết.
 T. Con gì hỏi con vật. Cái gì hỏi đồ vật.
 # interact|bep|🐶 🥄 ❓||r|5
 V? Con chó trả lời cho câu con gì hay cái gì? Bé chọn nhé!
 # end|bep|🐶 ✏️ 🎉|con||
-T! Con gì! Bé giỏi lắm!
+T! Con gì! Bé giỏi lắm! [cười chung]
 
 === chu 189
 title: Máy In Làm Rơi Mất Chữ Trong Câu
@@ -468,13 +484,14 @@ T~ Chữ nào vừa với bé và sách nhỉ?
 T! Bé ăn sách? Nghe lạ quá!
 V! Bé chạy sách? Cũng không hợp!
 T. Bé đọc sách! Bé đọc theo nhé!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_khach|👧 📖 😊|||
 V. Chữ còn thiếu là chữ đọc.
 T. Bé đọc sách. Câu đã trọn nghĩa rồi!
 # interact|phong_khach|👧 🍚 📖||r|5
 V? Bé, chỗ trống, cơm. Điền ăn hay đọc? Bé chọn nhé!
 # end|phong_khach|👧 🍚 🎉|ăn||
-T! Bé ăn cơm! Giỏi lắm!
+T! Bé ăn cơm! Giỏi lắm! [cười chung]
 
 === chu 190
 title: Rùa Và Thỏ: Ai Nhanh, Ai Chậm?
@@ -496,13 +513,14 @@ V~ Thế ai tới đích trước nhỉ?
 T! Thỏ nhanh, chạy vèo qua. Rồi thỏ nằm ngủ!
 V! Rùa chậm, cứ bò mãi. Rùa tới đích!
 T. Bé đọc theo: nhanh, chậm!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|dong_que|🐢 🐰 😴 🏁|||
 V. Rùa chậm mà không bỏ cuộc.
 T. Rùa kiên trì nên thắng thỏ hay ngủ.
 # interact|dong_que|🐰 🐢||r|5
 V? Ai chậm? Thỏ hay rùa? Bé chọn nhé!
 # end|dong_que|🐢 🏁 🎉|chậm||
-T! Rùa chậm! Bé giỏi lắm!
+T! Rùa chậm! Bé giỏi lắm! [cười chung]
 
 === chu 191
 title: Tôm Viết Nhầm: Uống Sữa Hay Uống Sửa?
@@ -524,13 +542,14 @@ T~ Hai chữ giống nhau mà dấu khác nhau!
 V! Sờ ưa sưa, ngã sữa. Bé uống sữa.
 T! Sờ ưa sưa, hỏi sửa. Bố sửa xe đạp.
 V. Bé đọc theo: sữa, sửa!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|lop_hoc|🥛 🔧 🚲|||
 T. Anh sửa lại rồi. Bố sửa xe đạp.
 V. Còn sữa thì để bé uống ngon!
 # interact|lop_hoc|🥛 🔧 🚲||r|5
 V? Xe hỏng thì sữa hay sửa? Bé chọn nhé!
 # end|lop_hoc|🔧 🚲 🎉|sửa||
-T! Sửa, dấu hỏi! Xe hỏng thì sửa!
+T! Sửa, dấu hỏi! Xe hỏng thì sửa! [cười chung]
 
 === chu 192
 title: Hành Trình Bốn Trạm Ôn Bài Cũ Nè
@@ -553,10 +572,11 @@ T! Trạm một: voi vần oi.
 V! Trạm hai: nhanh và chậm là hai từ trái nghĩa.
 T! Trạm ba: cà chua màu đỏ. Trạm bốn: Quảng Trị viết hoa!
 V. Bé đọc theo: voi, chậm, đỏ!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|san_choi|🗺️ ⭐ 😊|||
 V. Bốn trạm xong rồi!
 T. Bé trả lời đúng cả bốn trạm đó!
 # interact|san_choi|🐢 💨 ❓||r|5
 V? Rùa bò nhanh hay chậm? Bé chọn nhé!
 # end|san_choi|🐢 ⭐ 🎉|chậm||
-T! Rùa bò chậm! Bé nhận bốn ngôi sao!
+T! Rùa bò chậm! Bé nhận bốn ngôi sao! [cười chung]

@@ -22,11 +22,12 @@ T? Nhiều nước vậy, mà mình chỉ cần một cốc thôi.
 # explore|bep|🥛 🪥 🚰 🌱|||0
 T. Lấy một cốc nước, rồi khóa vòi lại.
 V. Nước còn nhiều, để dành tưới cây nè.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|bep|🚰 🪥 🥛 🙋|||5
 T? Lúc chải răng, bé làm gì với vòi?
 # end|bep|🚰 ✅ 🌱 😊|||0
 V. Chải răng thì khóa vòi lại.
-T! Tiết kiệm nước cho cây nữa.
+T! Tiết kiệm nước cho cây nữa. [cười chung]
 
 === ky 121
 title: Tự Pha Cốc Nước Chanh Mát Lạnh
@@ -51,11 +52,12 @@ T. Bước ba, thêm chút đường và nước mát.
 # explore|bep|🥄 🥛 🧽|||0
 T! Bước bốn, khuấy đều rồi lau bàn gọn gàng.
 V. Nước chanh mát lạnh, uống ngon ghê!
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|bep|🍋 🧼 🥄 🥛 🙋|||5
 T? Bước đầu tiên khi pha nước là gì?
 # end|bep|🧼 🍋 🥤 😊|||0
 V. Rửa tay, vắt chanh, thêm nước, khuấy đều.
-T. Nhớ lau bàn sạch sẽ nữa nhé.
+T. Nhớ lau bàn sạch sẽ nữa nhé. [cười chung]
 
 === ky 122
 title: Ba Số Gọi Khi Có Chuyện Khẩn
@@ -80,11 +82,12 @@ V. Một một bốn, gọi chú cứu hỏa khi có cháy.
 # explore|phong_khach|🚑 👩 📞|||0
 V! Một một năm, gọi cấp cứu khi có người bị thương.
 T. Nói rõ nhà ở đâu, nói bình tĩnh nhé.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|👮 🚒 🚑 🙋|||5
 T? Có cháy, bé nhờ gọi số nào?
 # end|phong_khach|🚒 📞 🏠 😊|||0
 V. Có cháy thì gọi một một bốn.
-T! Nhờ người lớn gọi cùng con.
+T! Nhờ người lớn gọi cùng con. [cười chung]
 
 === ky 123
 title: Bạn Trêu Tôm Mãi, Tôm Kể Với Cô
@@ -109,11 +112,12 @@ T. Cô nghe anh kể, cô thương anh lắm.
 # explore|lop_hoc|👩 🤝 😊|||0
 V. Cô nói chuyện với bạn, bạn xin lỗi anh.
 T. Anh thấy nhẹ hẳn, vui lên rồi.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|lop_hoc|👩 🛑 😔 🙋|||5
 T? Bị trêu mãi, bé nhờ ai giúp?
 # end|lop_hoc|👩 🛑 😊|||0
 V. Nói dừng lại, rồi kể với cô.
-T! Kể với người lớn không phải là mách.
+T! Kể với người lớn không phải là mách. [cười chung]
 
 === ky 124
 title: Bài Kiểm Tra Chưa Cao, Buồn Quá
@@ -138,11 +142,12 @@ T. Đúng rồi, buồn một chút rồi thử lại.
 # explore|phong_khach|✏️ 📖 💪|||0
 T. Mỗi ngày làm thêm một bài nhỏ thôi.
 V! Lần sau em sẽ làm tốt hơn.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|lop_hoc|📝 😞 💪 🙋|||5
 T? Làm chưa tốt, bé nên làm gì?
 # end|lop_hoc|📝 💪 😊|||0
 V. Buồn một chút, rồi thử lại.
-T! Cố gắng là điều quý nhất.
+T! Cố gắng là điều quý nhất. [cười chung]
 
 === ky 125
 title: Cái Bóng Lạ Trong Phòng Tối
@@ -167,11 +172,12 @@ V? Ủa, cái bóng đó là gì vậy?
 # explore|phong_ngu|🧥 🧸 😄|||0
 T! Là cái áo khoác treo trên móc.
 V. Em cười rồi, hết sợ rồi nè.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_ngu|🔦 🧥 😨 🙋|||5
 T? Sợ bóng tối, bé làm gì đầu tiên?
 # end|phong_ngu|💡 👩 😊|||0
 V. Bật đèn ngủ, nhìn thật kỹ.
-T. Còn sợ thì gọi mẹ đến ngay.
+T. Còn sợ thì gọi mẹ đến ngay. [cười chung]
 
 === ky 126
 title: Mẹ Nói Không Mua, Con Làm Gì?
@@ -196,11 +202,12 @@ T. Mẹ ơi, con thích xe này lắm.
 # explore|cho_que|👩 📝 🐷|||0
 V. Mẹ nói: con để dành tiền, mua sau nhé.
 T! Vậy anh bỏ tiền vào heo đất để dành.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|cho_que|🚗 👩 😭 🙋|||5
 T? Mẹ không mua, bé nên làm gì?
 # end|cho_que|🚗 🐷 😊|||0
 V. Hít sâu, nói nhẹ, rồi để dành tiền.
-T! Chờ đợi cũng là một cách lớn lên.
+T! Chờ đợi cũng là một cách lớn lên. [cười chung]
 
 === ky 127
 title: Lịch Tuần Của Tôm Và Vani
@@ -225,11 +232,12 @@ T. Thứ sáu dọn phòng, thứ bảy đi chơi.
 # explore|phong_khach|📅 👵 👴|||0
 T! Chủ nhật về thăm ông bà.
 V. Vậy là đủ bảy ngày, mỗi ngày một việc.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_khach|📅 🏊 🙋|||5
 T? Bé học bơi vào thứ mấy?
 # end|phong_khach|📅 🏊 😊|||0
 V. Thứ tư học bơi, nhớ mang đồ nhé.
-T! Có lịch, mình không quên việc.
+T! Có lịch, mình không quên việc. [cười chung]
 
 === ky 128
 title: Hẹn Bạn Mà Đến Muộn Rồi
@@ -254,11 +262,12 @@ T. Chuông reo, anh tắt tivi ngay.
 # explore|san_choi|👟 🎒 ✅|||0
 T! Anh mang giày, xách cặp, đi sớm luôn.
 V. Em và anh gặp nhau thật vui.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|san_choi|⏰ 😔 🙋|||5
 T? Đúng giờ giúp bạn thấy thế nào?
 # end|san_choi|⏰ 🤝 😊|||0
 V. Đúng giờ là biết tôn trọng bạn.
-T. Lỡ đến muộn thì xin lỗi nhé.
+T. Lỡ đến muộn thì xin lỗi nhé. [cười chung]
 
 === ky 129
 title: Bạn Mới Nói Giọng Khác Mình
@@ -283,11 +292,12 @@ T. Mỗi nơi nói một giọng, đều hay cả.
 # explore|lop_hoc|🧒 🎒 😊|||0
 T! Anh mời bạn chơi chung, bạn cười tươi rồi.
 V. Giọng khác nhau, mình vẫn là bạn.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|lop_hoc|🧒 🗣️ 🤝 🙋|||5
 T? Bạn nói giọng lạ, bé làm gì?
 # end|lop_hoc|🧒 🤝 😊|||0
 V. Không cười chê, mà làm quen bạn.
-T! Ai cũng cần được tôn trọng.
+T! Ai cũng cần được tôn trọng. [cười chung]
 
 === ky 130
 title: Chụp Ảnh Bạn Phải Hỏi Trước
@@ -312,11 +322,12 @@ T. Bạn gật đầu thì mới được chụp.
 # explore|phong_khach|📱 👩 🌐|||0
 V. Gửi ảnh lên mạng, anh nhờ mẹ xem trước.
 T! Mẹ giúp anh gửi cho an toàn.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|vuon|📸 🧒 🙋|||5
 T? Chụp ảnh bạn, bé cần làm gì trước?
 # end|vuon|📸 🧒 😊|||0
 V. Hỏi bạn có đồng ý không.
-T. Gửi ảnh lên mạng, nhờ mẹ nhé.
+T. Gửi ảnh lên mạng, nhờ mẹ nhé. [cười chung]
 
 === ky 131
 title: Đầu Bé Là Cái Máy Bị Nhiễu
@@ -341,11 +352,12 @@ V. Bước hai, dọn bàn chỉ còn sách vở.
 # explore|phong_ngu|📖 ✏️ ⏰|||0
 T! Bước ba, học một lúc, rồi nghỉ ít phút.
 V. Em nghe rõ bài rồi, hết nhiễu rồi.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_ngu|📺 📖 ✏️ 🙋|||5
 T? Muốn học tập trung, bé tắt gì trước?
 # end|phong_ngu|📖 ✅ 😊|||0
 V. Tắt tivi, dọn bàn, rồi mới học.
-T. Học tập trung, bài xong thật nhanh.
+T. Học tập trung, bài xong thật nhanh. [cười chung]
 
 === ky 132
 title: Chảy Máu Cam, Bé Đừng Hoảng
@@ -370,11 +382,12 @@ T. Anh bóp nhẹ cái mũi, bằng khăn giấy.
 # explore|phong_khach|👩 🤝 😌|||0
 V! Anh gọi mẹ đến giúp ngay nhé.
 T. Một lúc sau, máu ngừng chảy rồi.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|👃 🪑 👩 🙋|||5
 T? Chảy máu cam, bé nhớ gọi ai?
 # end|phong_khach|👃 🪑 👩 😊|||0
 V. Ngồi xuống, bóp nhẹ mũi.
-T. Rồi gọi người lớn đến ngay.
+T. Rồi gọi người lớn đến ngay. [cười chung]
 
 === ky 133
 title: Nắng Gắt Thì Nhớ Gì Nhỉ?
@@ -399,11 +412,12 @@ V. Vòng hai: nóng thì uống gì?
 # explore|dong_que|🥤 💧 🌳|||0
 T! Uống nước lọc, đừng uống nước ngọt.
 V. Vòng ba: đứng chỗ nào mát?
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|dong_que|☀️ 🌳 🏠 🙋|||5
 T? Nắng gắt, bé nên đứng ở đâu?
 # end|dong_que|👒 💧 🌳 😊|||0
 V. Đội mũ, uống nước, ngồi dưới bóng cây.
-T! Ra nắng nhớ giữ gìn sức khỏe.
+T! Ra nắng nhớ giữ gìn sức khỏe. [cười chung]
 
 === ky 134
 title: Thiệp Gửi Bạn Ốm Mau Khỏe
@@ -428,11 +442,12 @@ T. Anh vẽ hoa, em viết: Chúc bạn mau khỏe.
 # explore|phong_khach|💌 👩 📮|||0
 T. Anh nhờ mẹ gửi thiệp đến bạn.
 V! Bạn nhận thiệp, bạn cười rất vui.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|lop_hoc|🤒 💌 🙋|||5
 T? Bạn ốm, bé làm gì để giúp bạn vui?
 # end|lop_hoc|💌 🌸 😊|||0
 V. Gửi thiệp, hỏi thăm bạn.
-T! Quan tâm bạn làm bạn mau khỏe.
+T! Quan tâm bạn làm bạn mau khỏe. [cười chung]
 
 === ky 135
 title: Ba Điều Biết Ơn Trong Hộp Bí Mật
@@ -457,11 +472,12 @@ V. Thẻ hai: bạn cho em mượn bút màu.
 # explore|phong_ngu|✏️ 🌳 🧸|||0
 V! Thẻ ba: hôm nay trời đẹp, em vui.
 T. Mình cảm ơn mẹ, cảm ơn bạn nữa.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_ngu|🎁 📝 💛 🙋|||5
 T? Hôm nay bé biết ơn điều gì?
 # end|phong_ngu|🎁 💛 😊|||0
 V. Mỗi tối nhớ ba điều tốt.
-T. Nói cảm ơn làm lòng ấm áp.
+T. Nói cảm ơn làm lòng ấm áp. [cười chung]
 
 === ky 136
 title: Chú Rùa Xấu Hổ Chui Vào Mai
@@ -486,11 +502,12 @@ T. Bạn nhỏ kể mình cũng từng nói sai nè.
 # explore|vuon|🐢 😊 🌳|||0
 T! Rùa thò đầu ra, cười một cái.
 V. Rùa nói lại thật to, và đúng rồi!
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|vuon|🐢 😳 🙋|||5
 T? Nói sai rồi xấu hổ, bé nên làm gì?
 # end|vuon|🐢 😊 💪|||0
 V. Xấu hổ là chuyện bình thường.
-T! Thử lại, bạn sẽ giỏi hơn.
+T! Thử lại, bạn sẽ giỏi hơn. [cười chung]
 
 === ky 137
 title: Bạn Nói Không Chơi, Mình Làm Sao?
@@ -515,11 +532,12 @@ T. Anh hỏi lại: bạn muốn chơi gì?
 # explore|san_choi|🧩 ⚽ 😊|||0
 V! Bạn chọn chơi xếp hình, anh đồng ý.
 T. Anh chơi bóng sau, vui cả hai.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|san_choi|⚽ 🧒 🙅 🙋|||5
 T? Bạn nói không, bé làm gì?
 # end|san_choi|🧒 🤝 😊|||0
 V. Nghe bạn nói không, mình dừng lại.
-T! Hỏi bạn muốn chơi gì nhé.
+T! Hỏi bạn muốn chơi gì nhé. [cười chung]
 
 === ky 138
 title: Việc Nhà Cuối Tuần Có Vần Có Điệu
@@ -544,11 +562,12 @@ T. Anh quét nhà, nhà sạch bong bong.
 # explore|phong_khach|🧺 👕 🧸|||0
 T! Em xếp áo gọn, anh xếp đồ chơi.
 V. Làm xong cả nhà ngồi ăn cơm vui.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|🧹 🪴 🧺 🙋|||5
 T? Cuối tuần bé giúp nhà việc gì?
 # end|phong_khach|🏠 👨 👩 😊|||0
 V. Cả nhà chung tay, việc nhẹ như không.
-T! Việc nhà là việc của mình.
+T! Việc nhà là việc của mình. [cười chung]
 
 === ky 139
 title: Thử Thách Ba Vòng Bình Tĩnh Và An Toàn
@@ -573,8 +592,9 @@ T! Chạy ra ngoài, gọi một một bốn.
 # explore|lop_hoc|📝 😞 💪|||0
 V. Vòng ba: bài chưa tốt thì sao?
 T. Buồn một chút, rồi thử lại.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|lop_hoc|🛑 📞 💪 🙋|||5
 T? Ba vòng ôn gồm những việc gì?
 # end|lop_hoc|🛑 📞 💪 🏆|||0
 V. Nói dừng lại, gọi số khẩn cấp, thử lại.
-T! Mình làm đúng cả ba, giỏi quá!
+T! Mình làm đúng cả ba, giỏi quá! [cười chung]

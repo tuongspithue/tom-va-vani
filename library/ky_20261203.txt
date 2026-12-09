@@ -22,11 +22,12 @@ T. Thêm khăn quàng và găng tay nữa.
 # explore|phong_ngu|☀️ 👕 🩳|||0
 T. Còn trời nắng thì mặc áo mỏng.
 V! Nhìn trời rồi mới chọn áo nhé.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_ngu|🌬️ 🧥 👕 🙋|||5
 T? Trời lạnh, bé chọn áo nào?
 # end|phong_ngu|🧥 👕 😊|||0
 V. Trời lạnh thì mặc áo ấm.
-T! Anh ấm áp rồi, hết run luôn.
+T! Anh ấm áp rồi, hết run luôn. [cười chung]
 
 === ky 141
 title: Bàn Học Như Cơn Bão Vừa Qua
@@ -52,11 +53,12 @@ V. Ngăn sách nhìn đẹp quá.
 # explore|lop_hoc|✏️ 🖍️ 🖇️||r|0
 T. Bút nằm gọn trong hộp bút.
 V! Thấy chưa, bút đây rồi!
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|lop_hoc|📚 ✏️ 🧺 🙋|||5
 V? Học xong, bé cất bút ở đâu?
 # end|lop_hoc|✏️ 📚 😊|||0
 T. Học xong thì cất đồ gọn gàng.
-V! Lần sau tìm là thấy ngay.
+V! Lần sau tìm là thấy ngay. [cười chung]
 
 === ky 142
 title: Tinh Tinh! Đồng Hồ Gọi Tôm Dậy
@@ -81,11 +83,12 @@ T. Rồi anh vươn vai thật to.
 # explore|phong_ngu|🛏️ 🪥 🌞||r|0
 V! Gấp chăn, đánh răng, chào ngày mới.
 T. Anh tỉnh như sáo luôn rồi.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_ngu|⏰ 🛏️ 🌞 🙋|||5
 T? Chuông reo, bé làm gì đầu tiên?
 # end|phong_ngu|⏰ 🌞 😊|||0
 V. Chuông reo thì mở mắt, ngồi dậy.
-T! Tự dậy là bé giỏi lắm.
+T! Tự dậy là bé giỏi lắm. [cười chung]
 
 === ky 143
 title: Bữa Cơm Nhà Hàng Của Hai Anh Em
@@ -110,11 +113,12 @@ T. Anh bưng ra hai món liền.
 # explore|bep|🥦 🥕 🍊 🍌||r|0
 T! Thêm rau xanh và trái cây ngọt mát.
 V. Bữa ăn đủ màu, bé mau lớn.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|bep|🍚 🍗 🥦 🍊 🙋|||5
 V? Bé muốn thêm món nào cho đủ?
 # end|bep|🍚 🍗 🥦 🍊 😊|||0
 T. Ăn đủ cơm, đạm, rau, trái cây.
-V! Khỏe mạnh, lớn nhanh nhé bé.
+V! Khỏe mạnh, lớn nhanh nhé bé. [cười chung]
 
 === ky 144
 title: Nhà Tắm Ướt, Tôm Trượt Chân
@@ -139,11 +143,12 @@ T. Anh bước từng bước nhỏ thôi.
 # explore|bep|👩 🧽 🧹|||0
 T. Gọi mẹ ra lau sàn cho khô.
 V! Sàn khô rồi mình đi thoải mái.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|bep|💦 🦶 🐢 🙋|||5
 V? Thấy sàn ướt, bé đi thế nào?
 # end|bep|💦 🐢 😊|||0
 T. Sàn ướt thì đi chậm lại.
-V! Rồi nhờ người lớn lau khô nhé.
+V! Rồi nhờ người lớn lau khô nhé. [cười chung]
 
 === ky 145
 title: Hắt Hơi Nhiều, Có Nên Đeo Khẩu Trang?
@@ -168,11 +173,12 @@ V. Vì bạn khỏe sẽ không bị ốm theo.
 # explore|phong_khach|🌫️ 😷 🧼||r|0
 V! Nơi nhiều bụi cũng nên đeo.
 T. Tháo ra xong nhớ rửa tay sạch.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|🤧 😷 🧼 🙋|||5
 T? Bị ho, bé nên làm gì?
 # end|phong_khach|😷 🧼 😊|||0
 V. Ho thì đeo khẩu trang nhé.
-T! Rồi rửa tay để giữ sạch cho cả nhà.
+T! Rồi rửa tay để giữ sạch cho cả nhà. [cười chung]
 
 === ky 146
 title: Quên Túi Vải, Mẹ Nhận Cả Núi Túi Nilon
@@ -197,11 +203,12 @@ T. Một túi vải dùng được nhiều lần.
 # explore|cho_que|👜 🌍 💚||r|0
 T. Mình xách túi vải đi chợ cùng mẹ.
 V. Trái Đất sẽ xanh và sạch hơn.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|cho_que|👜 🛍️ 🌍 🙋|||5
 V? Đi chợ, bé mang túi gì?
 # end|cho_que|👜 🌍 😊|||0
 T. Đi chợ nhớ mang túi vải.
-V! Ít rác nhựa, Trái Đất vui.
+V! Ít rác nhựa, Trái Đất vui. [cười chung]
 
 === ky 147
 title: Quạt Quay Mà Phòng Trống Không
@@ -226,11 +233,12 @@ T. Và tốn cả năng lượng của Trái Đất.
 # explore|phong_khach|🚪 💡 🌀||r|0
 T! Ra khỏi phòng nhớ tắt đèn quạt.
 V. Bé bấm công tắc, nhẹ như không.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|💡 🌀 🚪 🙋|||5
 V? Ra khỏi phòng, bé tắt gì?
 # end|phong_khach|💡 🌀 😊|||0
 T. Ra khỏi phòng thì tắt đèn, tắt quạt.
-V! Nhà mình tiết kiệm điện rồi.
+V! Nhà mình tiết kiệm điện rồi. [cười chung]
 
 === ky 148
 title: Chưa Biết Làm, Chứ Không Phải Không Biết
@@ -255,11 +263,12 @@ T. Chưa thì mình tập cho tới khi được.
 # explore|san_choi|👟 🎀 🏆||r|0
 V. Anh thử một lần, sai thì thử nữa.
 T! Mỗi lần thử, tay anh khéo hơn.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|👟 🎀 💪 🙋|||5
 V? Chưa làm được, bé nói gì nhỉ?
 # end|san_choi|👟 🎀 😊|||0
 T. Con chưa làm được, nhưng con sẽ thử.
-V! Thử mãi rồi sẽ giỏi thôi.
+V! Thử mãi rồi sẽ giỏi thôi. [cười chung]
 
 === ky 149
 title: Bạn Thân Đi Chơi Với Bạn Khác
@@ -284,11 +293,12 @@ V. Bạn thân vẫn là bạn thân của em.
 # explore|san_choi|🧒 🧒 🧒 🎈||r|0
 V! Rồi ba bạn chơi chung thật vui.
 T. Bạn mới cũng thành bạn của em.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|san_choi|🧒 🧒 😢 🙋|||5
 T? Bạn chơi với người khác, bé nói gì?
 # end|san_choi|🧒 🧒 🧒 😊|||0
 V. Mình nói: cho mình chơi cùng nhé.
-T! Bạn bè càng đông càng vui.
+T! Bạn bè càng đông càng vui. [cười chung]
 
 === ky 150
 title: Bạn Làm Em Buồn, Em Nói Thế Nào?
@@ -313,11 +323,12 @@ V. Vì đó là gấu bông của mình.
 # explore|lop_hoc|🧒 🤝 🧸||r|0
 V! Bạn nghe xong, bạn xin lỗi em.
 T. Hai bạn chơi chung vui vẻ rồi.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|lop_hoc|🧸 😢 💬 🙋|||5
 T? Bạn làm bé buồn, bé nói gì?
 # end|lop_hoc|💬 🧸 😊|||0
 V. Mình nói: mình buồn khi bạn giật đồ.
-T! Nói bình tĩnh, bạn sẽ hiểu.
+T! Nói bình tĩnh, bạn sẽ hiểu. [cười chung]
 
 === ky 151
 title: Cổ Vũ Bạn Chạy Về Cuối
@@ -342,11 +353,12 @@ V. Bạn đã chạy hết quãng đường rồi.
 # explore|san_choi|🏃 🤝 😊||r|0
 V. Mình khen bạn chạy rất cố gắng.
 T. Bạn Nam cười tươi trở lại ngay.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|🏃 🏁 👏 🙋|||5
 T? Bạn về cuối, bé nói gì?
 # end|san_choi|🏃 👏 😊|||0
 V. Bạn về cuối, mình vẫn cổ vũ.
-T! Cố lên bạn, bạn giỏi lắm.
+T! Cố lên bạn, bạn giỏi lắm. [cười chung]
 
 === ky 152
 title: Cô Giảng Mà Con Chưa Hiểu Bài
@@ -371,11 +383,12 @@ T. Cô ơi, con chưa hiểu, cô giảng lại ạ.
 # explore|lop_hoc|👩 📖 💡||r|0
 V. Cô giảng lại thật chậm rãi.
 T! Anh hiểu bài rồi, vui quá.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|lop_hoc|👩 📖 🙋 ❓|||5
 V? Chưa hiểu bài, bé nói gì với cô?
 # end|lop_hoc|🙋 👩 💡|||0
 T. Chưa hiểu thì giơ tay hỏi cô.
-V! Hỏi là cách để học giỏi.
+V! Hỏi là cách để học giỏi. [cười chung]
 
 === ky 153
 title: Chú Hàng Xóm Muốn Ôm, Con Không Thích
@@ -400,11 +413,12 @@ V. Hoặc cúi chào, hoặc bắt tay.
 # explore|phong_khach|🙅 👩 💬||r|0
 V. Em nói: con không muốn ôm ạ.
 T. Rồi kể với mẹ, mẹ sẽ nghe em.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|👋 🙇 🤝 🙋|||5
 T? Bé không muốn ôm, bé chọn cách nào?
 # end|phong_khach|👋 🙅 👩 😊|||0
 V. Con được chọn cách chào của mình.
-T! Không thích thì nói và kể mẹ.
+T! Không thích thì nói và kể mẹ. [cười chung]
 
 === ky 154
 title: Tiền Lì Xì Chia Làm Ba Phần
@@ -429,11 +443,12 @@ T. Hộp thứ nhất để dành cho sau này.
 # explore|phong_khach|📦 🛒 ❤️||r|0
 V. Hộp hai để tiêu, hộp ba để cho.
 T! Cho người cần giúp là vui lắm.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|📦 💰 🐷 🙋|||5
 V? Bé muốn bỏ tiền vào hộp nào trước?
 # end|phong_khach|📦 💰 😊|||0
 T. Chia tiền: để dành, để tiêu, để cho.
-V! Tiền khôn ngoan, bé vui nhiều.
+V! Tiền khôn ngoan, bé vui nhiều. [cười chung]
 
 === ky 155
 title: Hai Mươi Nghìn Mua Được Những Gì?
@@ -458,11 +473,12 @@ T. Rồi mua thêm một quả táo.
 # explore|cho_que|🧸 💵 🏠||r|0
 T. Gấu bông muốn mua, để dành sau.
 V! Mình mua đủ cần trước, thích sau.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|cho_que|💵 🍎 🍞 🧸 🙋|||5
 V? Tiền có ít, bé mua món nào trước?
 # end|cho_que|💵 🍞 🍎 😊|||0
 T. Có bao nhiêu tiền, mua vừa bấy nhiêu.
-V! Mua món cần trước, món thích sau.
+V! Mua món cần trước, món thích sau. [cười chung]
 
 === ky 156
 title: Việc Này Làm Mất Bao Lâu?
@@ -487,11 +503,12 @@ T. Hết một đoạn nhạc ngắn là xong.
 # explore|phong_khach|⏱️ 🧸 🧺||r|0
 T! Dọn đồ chơi mất năm phút đó.
 V. Biết thời gian, mình không bị muộn.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|⏱️ 🪥 🧸 🙋|||5
 V? Việc nào mất ít thời gian hơn?
 # end|phong_khach|⏱️ 🪥 😊|||0
 T. Đánh răng ít phút, dọn đồ nhiều hơn.
-V! Biết giờ làm việc thì không muộn.
+V! Biết giờ làm việc thì không muộn. [cười chung]
 
 === ky 157
 title: Chờ Một Chút, Có Hai Viên Kẹo
@@ -516,11 +533,12 @@ T. Hoặc nhìn đi chỗ khác cho đỡ thèm.
 # explore|bep|🍬 🍬 😊||r|0
 T! Chờ xong, anh có hai viên kẹo.
 V. Biết chờ là biết kiên nhẫn đó.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|bep|🍬 ⏳ 🍬 🙋|||5
 T? Bé chọn một viên ngay hay hai viên sau?
 # end|bep|⏳ 🍬 🍬 😊|||0
 V. Biết chờ thì được phần lớn hơn.
-T! Chờ đợi cũng là một sức mạnh.
+T! Chờ đợi cũng là một sức mạnh. [cười chung]
 
 === ky 158
 title: Chuẩn Bị Đi Biển, Tôm Quên Gì Rồi?
@@ -545,11 +563,12 @@ T. Bước hai, mình bỏ từng món vào ba lô.
 # explore|bien|👒 🧴 🥤 🪣||r|0
 T! Mũ, kem chống nắng, nước, xẻng.
 V. Bước ba, bước bốn: đánh dấu từng món.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|bien|📝 🎒 ✅ 🙋|||5
 V? Trước khi đi, bé làm gì với danh sách?
 # end|bien|📝 🎒 ✅ 😊|||0
 T. Viết danh sách rồi kiểm từng món.
-V! Chuẩn bị kỹ, chuyến đi thật vui.
+V! Chuẩn bị kỹ, chuyến đi thật vui. [cười chung]
 
 === ky 159
 title: Thử Thách Ba Vòng Tiền, Giờ Và Giúp Bạn
@@ -574,8 +593,9 @@ V. Em đoán năm phút, rồi bấm giờ.
 # explore|lop_hoc|🏃 👏 😊|||0
 V. Vòng ba, bạn chạy về cuối buồn bã.
 T! Mình vỗ tay và nói: cố lên bạn!
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|lop_hoc|💰 ⏱️ 👏 🙋|||5
 T? Bé thích chọn vòng nào nhất?
 # end|lop_hoc|🏆 💰 ⏱️ 👏|||0
 V. Chia tiền khôn, biết giờ, biết cổ vũ.
-T! Bé thắng cả ba vòng rồi.
+T! Bé thắng cả ba vòng rồi. [cười chung]

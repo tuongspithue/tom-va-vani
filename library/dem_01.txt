@@ -18,13 +18,14 @@ V! Anh ơi, chú kia kìa!
 T! Chú nấp sau bụi cỏ. Mình đếm nhé!
 V! Một chú vịt. Hai chú vịt!
 T. Một chú, thêm một chú nữa là hai.
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|dong_que|🦆 🦆|2||
 V. Hai chú vịt, em giơ hai ngón tay.
 T. Số một có một chú. Số hai có hai chú.
 # interact|dong_que|🦆 🦆 🦆|||4
 T? Vịt mẹ vừa có thêm một chú. Bây giờ có mấy chú?
 # end|dong_que|🦆 🦆 🦆|3||
-V! Ba chú! Vịt mẹ vui quá!
+V! Ba chú! Vịt mẹ vui quá! [cười chung]
 
 === dem 02
 title: Ba Chú Gà Con Chạy Đua
@@ -46,13 +47,14 @@ T! Dậy đi nào! Mình đếm nhé.
 V! Một, hai, ba chú gà con!
 T. Chú nào cũng chỉ đếm một lần thôi.
 V. Em vỗ tay ba cái nè!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|san_choi|🐥 🐥 🐥|3||
 T. Có ba chú. Số ba là một, hai, ba.
 V! Ba chú gà con xuất phát!
 # interact|san_choi|🐥 🐥 🐥|||4
 T? Nào, các bạn nhỏ, vỗ tay cùng Tôm. Mình vỗ mấy cái?
 # end|san_choi|🐥 🐥 🐥|3||
-V! Ba cái! Một, hai, ba!
+V! Ba cái! Một, hai, ba! [cười chung]
 
 === dem 03
 title: Bánh Quy Của Ai Nhiều Hơn?
@@ -73,13 +75,14 @@ V~ Mẹ dặn có tất cả mấy cái nhỉ?
 T! Một. Hai. Ba!
 V! Em chỉ vào từng cái nè. Một, hai, ba!
 T. Số cuối cùng là ba. Vậy có tất cả ba cái.
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|bep|🍪 🍪 🍪|3||
 V. Đếm xong nói số cuối là biết có tất cả.
 T. Đúng rồi, có tất cả ba cái bánh.
 # interact|bep|🍪 🍪|||4
 T? Vani ăn một cái rồi. Hỏi bé nhé, còn lại mấy cái bánh?
 # end|bep|🍪 🍪|2||
-V! Còn hai cái. Mình chia nhau nhé!
+V! Còn hai cái. Mình chia nhau nhé! [cười chung]
 
 === dem 04
 title: Bốn Cái Chân Của Chú Chó
@@ -100,13 +103,14 @@ V. Mình đi hỏi chú chó nhé.
 V! Chân chú chó nè. Một, hai, ba, bốn!
 T! Chú có bốn chân nên đứng rất vững.
 V. Ghế cũng cần bốn chân.
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_khach|🐶 🐶 🐶 🐶|4||
 T. Ghế mới đếm được một, hai, ba chân.
 V! Thêm một chân nữa là bốn. Ghế đứng vững rồi!
 # interact|phong_khach|🐱 🐱 🐱 🐱|||4
 T? Chú mèo cũng có bốn chân. Bé đếm thử xem nhé!
 # end|phong_khach|🐱 🐱 🐱 🐱|4||
-V! Một, hai, ba, bốn chân!
+V! Một, hai, ba, bốn chân! [cười chung]
 
 === dem 05
 title: Bàn Tay Có Năm Ngón
@@ -128,12 +132,13 @@ T! Ngón cái là một. Ngón trỏ là hai.
 V! Ngón giữa ba. Ngón nhẫn bốn!
 T. Ngón út là năm. Cả bàn tay có năm ngón.
 V! Năm viên kẹo. Vừa đủ năm ngón!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_khach|🍬 🍬 🍬 🍬 🍬|5||
 T. Một bàn tay có năm ngón. Số năm đó.
 # interact|phong_khach|🍬 🍬 🍬 🍬 🍬|||4
 V? Bé xòe tay ra. Mình đếm năm ngón cùng nhau nhé!
 # end|phong_khach|🍬 🍬 🍬 🍬 🍬|5||
-T! Một, hai, ba, bốn, năm. Giỏi quá!
+T! Một, hai, ba, bốn, năm. Giỏi quá! [cười chung]
 
 === dem 06
 title: Đồ Chơi Chạy Mất Rồi
@@ -155,13 +160,14 @@ V! Gấu bông là một. Xe hơi là hai.
 T! Diều là ba. Bóng bay là bốn.
 V! Xếp hình là năm!
 T. Mỗi món đếm một lần thôi nhé.
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_ngu|🧸 🚗 🪁 🎈 🧩|5||
 V. Có tất cả năm món đồ chơi!
 T. Cất vào hộp, mỗi lần một món.
 # interact|phong_ngu|🧸 🚗 🪁 🎈 🧩|||4
 T? Bé giúp Tôm đếm lại nhé. Có mấy món đồ chơi?
 # end|phong_ngu|🧸 🚗 🪁 🎈 🧩|5||
-V! Năm món! Phòng gọn gàng rồi!
+V! Năm món! Phòng gọn gàng rồi! [cười chung]
 
 === dem 07
 title: Hồ Cá Trống Không
@@ -182,13 +188,14 @@ V. Mèo đang ngồi rình kìa!
 T. Hai chú, rồi một chú.
 V? Một chú cũng bơi đi mất rồi!
 T. Bây giờ không còn chú cá nào nữa.
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|vuon||0||
 V. Không còn chú nào là số không.
 T! Số không giống một cái vòng tròn trống rỗng.
 # interact|vuon||0||4
 T? Có chú cá nào trong hồ không? Bé trả lời bằng một con số nhé!
 # end|vuon|🐟 🐟 🐟|3||
-V! Số không! Ồ, cá về lại rồi, ba chú!
+V! Số không! Ồ, cá về lại rồi, ba chú! [cười chung]
 
 === dem 08
 title: Sáu Quả Trứng Của Gà Mẹ
@@ -209,13 +216,14 @@ V. Em thấy ba quả thôi!
 T! Anh tìm thấy thêm ba quả trong ổ rơm!
 V! Một, hai, ba, bốn, năm, sáu!
 T. Ba quả với ba quả là sáu quả.
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|dong_que|🥚 🥚 🥚 🥚 🥚 🥚|6||
 V. Số sáu là năm thêm một nữa.
 T. Gà mẹ đủ sáu quả trứng rồi!
 # interact|dong_que|🥚 🥚 🥚 🥚 🥚|||4
 V? Một quả nở thành gà con rồi. Còn mấy quả trứng?
 # end|dong_que|🥚 🥚 🥚 🥚 🥚|5||
-T! Còn năm quả! Còn một chú gà con!
+T! Còn năm quả! Còn một chú gà con! [cười chung]
 
 === dem 09
 title: Bảy Sắc Cầu Vồng Biến Mất
@@ -236,13 +244,14 @@ V. Anh đếm thử đi, em xem.
 T! Đỏ một, cam hai, vàng ba.
 V! Lục bốn, lam năm, tím sáu!
 T? Mới sáu màu. Thiếu mất một màu!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|troi_mua|🔴 🟠 🟡 🟢 🔵 🟦 🟣|7||
 V! Màu chàm nằm giữa lam và tím nè!
 T. Đủ bảy màu rồi. Cũng như bảy ngày trong tuần.
 # interact|troi_mua|🌈|||4
 V? Bé nào đếm được bảy ngón tay, giơ lên nào?
 # end|troi_mua|🌈|7||
-T! Một tuần có bảy ngày. Tuyệt quá!
+T! Một tuần có bảy ngày. Tuyệt quá! [cười chung]
 
 === dem 10
 title: Con Nhện Có Mấy Chân?
@@ -263,13 +272,14 @@ V~ Thế nhện có mấy chân mới đủ?
 T! Bên trái bốn chân. Bên phải bốn chân.
 V! Một, hai, ba, bốn. Năm, sáu, bảy, tám!
 T. Bốn cộng bốn là tám. Vậy là tám chân.
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|vuon|🕷️|8||
 V. Số tám giống hai vòng tròn xếp chồng.
 T. Chọn tám chân, nhện vẽ xong rồi.
 # interact|vuon|🕷️|||4
 V? Bé nào đếm thử, nhện có mấy chân?
 # end|vuon|🕷️|8||
-T! Tám chân. Bé đếm giỏi lắm!
+T! Tám chân. Bé đếm giỏi lắm! [cười chung]
 
 === dem 11
 title: Sáu Hay Chín? Lật Ngược Thẻ
@@ -290,13 +300,14 @@ T. Anh nhìn nhầm vì hai số gần giống nhau.
 V! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín!
 T. Số chín có cái bụng ở trên, đuôi cong xuống.
 V. Số sáu thì bụng ở dưới đó!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|🍒 🍒 🍒 🍒 🍒 🍒|6|c|
 T. Xoay ngược số sáu thành số chín.
 V! Hay quá, em nhớ rồi!
 # interact|lop_hoc|🍒 🍒 🍒 🍒 🍒 🍒 🍒 🍒 🍒|||4
 T? Bé đếm xem có mấy quả anh đào? Chín hay sáu?
 # end|lop_hoc|🍒 🍒 🍒 🍒 🍒 🍒 🍒 🍒 🍒|9||
-V! Chín quả. Bụng ở trên, đuôi xuống!
+V! Chín quả. Bụng ở trên, đuôi xuống! [cười chung]
 
 === dem 12
 title: Mười Ngón Tay Siêu Nhân
@@ -317,13 +328,14 @@ T~ Một bàn có năm ngón... cả hai bàn thì sao?
 V! Em xòe tay trái. Một, hai, ba, bốn, năm.
 T! Em xòe tay phải. Sáu, bảy, tám, chín, mười!
 V. Năm ngón thêm năm ngón là mười ngón.
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|san_choi|🖐️ 🖐️|10||
 T. Số mười có số một và số không.
 V! Hai bàn tay là mười ngón. Hoan hô!
 # interact|san_choi|🖐️ 🖐️|||4
 T? Bé xòe hai bàn tay ra. Đếm xem có mấy ngón?
 # end|san_choi|🖐️ 🖐️|10||
-V! Mười ngón! Mình vỗ tay mười cái nhé!
+V! Mười ngón! Mình vỗ tay mười cái nhé! [cười chung]
 
 === dem 13
 title: Đếm Đến Mười Cùng Cánh Diều
@@ -344,13 +356,14 @@ V~ Em sợ đếm quên mất số.
 T! Một, hai, ba, bốn, năm!
 V! Sáu, bảy, tám, chín, mười!
 T. Mười bước. Mình bắt được diều rồi!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|dong_que|🪁||10||
 V. Đếm thứ tự: không bỏ, không nhảy số.
 T. Từ một đến mười, trôi chảy lắm.
 # interact|dong_que|🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁|||5
 V? Bé đếm cùng em nhé, từ một đến mười!
 # end|dong_que|🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁 🪁|10||
-T! Giỏi quá! Diều bay cao mười mét!
+T! Giỏi quá! Diều bay cao mười mét! [cười chung]
 
 === dem 14
 title: Đếm Bước Chân Đến Nhà Bà
@@ -371,13 +384,14 @@ V. Nếu em quên số thì sao?
 T! Một, hai, ba, bốn, năm!
 V! Sáu, bảy, tám, chín, mười!
 T. Mười bước! Nhà bà gần rồi!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|dong_que|👣||||
 V. Vừa đi vừa đếm, em hết mệt.
 T. Bước chân cũng đếm được đó.
 # interact|dong_que|👣 👣 👣|||4
 V? Bé nhảy ba cái, đếm cùng em nhé!
 # end|dong_que|🏠 💖||||
-T! Tới nhà bà rồi! Bà ơi, tụi con đây!
+T! Tới nhà bà rồi! Bà ơi, tụi con đây! [cười chung]
 
 === dem 15
 title: Tôm Đếm Sót Một Quả Táo
@@ -398,13 +412,14 @@ V. Hay anh đếm quả nào hai lần?
 V! Em chỉ vào từng quả, dời sang bên.
 T! Một, hai, ba, bốn, năm. Không sót, không lặp!
 V. Quả nào đếm rồi thì dời đi.
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|cho_que|🍎 🍎 🍎 🍎 🍎|5||
 T. Đúng rồi, có năm quả táo.
 V. Đếm chậm, chỉ từng quả, là đúng.
 # interact|cho_que|🍊 🍊 🍊 🍊|||4
 T? Bé thử đếm mấy quả cam này. Nhớ đếm từng quả nhé!
 # end|cho_que|🍊 🍊 🍊 🍊|4||
-V! Bốn quả cam. Bé đếm đúng rồi!
+V! Bốn quả cam. Bé đếm đúng rồi! [cười chung]
 
 === dem 16
 title: Bên Nào Nhiều Bánh Hơn?
@@ -425,13 +440,14 @@ V. Mình ghép đôi từng cái bánh nhé!
 T! Đĩa anh có bảy bánh, đĩa em có bốn bánh.
 V! Ghép đôi từng cặp, hết bốn cặp thì anh còn dư.
 T. Anh dư ba cái, nên đĩa anh nhiều hơn.
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|bep|🍩 🍩 🍩 🍩|4||
 V. Nếu không dư, hai đĩa bằng nhau.
 T. Anh chia bớt ba cái cho em nhé.
 # interact|bep|🍩 🍩 🍩 🍩 🍩 🍩|||4
 V? Bé nhìn xem, đĩa nào nhiều bánh hơn?
 # end|bep|🍩 🍩 🍩 🍩 🍩|5||
-T! Chia xong, hai đĩa bằng nhau rồi!
+T! Chia xong, hai đĩa bằng nhau rồi! [cười chung]
 
 === dem 17
 title: Phóng Tên Lửa Đếm Ngược
@@ -452,13 +468,14 @@ V. Em chưa biết đếm ngược đâu.
 T! Anh đếm trước nhé. Năm.
 V! Bốn. Ba. Hai. Một!
 T! Mỗi lần giảm một số, tên lửa chuẩn bị bay.
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_khach|🚀|1||
 V. Đếm ngược là năm, bốn, ba, hai, một.
 T. Hết số một thì phóng!
 # interact|phong_khach|🚀|||5
 T? Bé đếm ngược cùng Tôm nào: năm, bốn...
 # end|phong_khach|🚀 ⭐ ✨||||
-V! Phóng! Tên lửa bay lên trời rồi!
+V! Phóng! Tên lửa bay lên trời rồi! [cười chung]
 
 === dem 18
 title: Ai Về Nhất, Ai Về Nhì?
@@ -594,13 +611,14 @@ V. Còn nhóm sao kia nữa.
 T! Mười một, mười hai, mười ba.
 V! Mười bốn, mười lăm!
 T. Mười lăm ngôi sao, còn nhiều nữa kìa.
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_ngu|⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐||c|
 V! Mười sáu, mười bảy, mười tám, mười chín, hai mươi!
 T. Hai nhóm mười là hai mươi ngôi sao.
 # interact|phong_ngu|⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐|||4
 V? Sau số mười chín là số mấy nhỉ?
 # end|phong_ngu|⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐|20||
-T! Hai mươi! Chúc bé ngủ ngon!
+T! Hai mươi! Chúc bé ngủ ngon! [cười chung]
 
 === dem 23
 title: Đếm Nhanh Bằng Nhóm Năm
@@ -621,13 +639,14 @@ V. Em biết, chia thành nhóm năm!
 T! Một nhóm năm viên.
 V! Nhóm hai là mười viên. Nhóm ba là mười lăm.
 T. Năm, mười, mười lăm. Nhanh quá!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_khach|🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬||||
 V. Ba nhóm năm là mười lăm viên.
 T. Chia nhóm giúp đếm nhanh và không sót.
 # interact|phong_khach|🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬|||4
 V? Hai nhóm năm. Là mấy viên kẹo?
 # end|phong_khach|🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬 🍬|10||
-T! Mười viên! Chia nhóm là mẹo hay!
+T! Mười viên! Chia nhóm là mẹo hay! [cười chung]
 
 === dem 24
 title: Giày Đi Đôi, Tất Đi Đôi
@@ -648,13 +667,14 @@ V. Mình ghép thành từng đôi nhé!
 T! Một đôi là hai chiếc. Hai đôi là bốn chiếc.
 V! Ba đôi là sáu chiếc. Đủ rồi!
 T. Đếm theo đôi: hai, bốn, sáu.
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|👟 👟 👟 👟 👟 👟|6||
 V. Đếm theo đôi nhanh hơn đếm từng chiếc.
 T. Ba đôi giày, sáu chiếc.
 # interact|phong_khach|🧦 🧦 🧦 🧦|||4
 T? Hai đôi tất. Bé đếm theo đôi xem, có mấy chiếc?
 # end|phong_khach|🧦 🧦 🧦 🧦|4||
-V! Hai, bốn. Bốn chiếc tất!
+V! Hai, bốn. Bốn chiếc tất! [cười chung]
 
 === dem 25
 title: Số Nào Biến Mất Trên Đường?
@@ -675,13 +695,14 @@ V. Nhưng em thấy một, hai, bốn, năm.
 T! Sau hai là số mấy?
 V! Là số ba! Số ba bị rơi mất!
 T. Đếm lại một, hai, ba, bốn, năm. Đủ rồi!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|san_choi|🔢||||
 V. Đếm đúng thứ tự thì biết số nào thiếu.
 T. Số ba nằm giữa số hai và số bốn.
 # interact|san_choi|🔢|||4
 V? Dãy này: một, hai, ba, bốn, sáu. Thiếu số mấy?
 # end|san_choi|🔢||||
-T! Số năm! Con đường thông rồi!
+T! Số năm! Con đường thông rồi! [cười chung]
 
 === dem 26
 title: Rổ Nào Nhiều Nhất?
@@ -702,13 +723,14 @@ V. Rồi so sánh mấy trái với nhau.
 T! Rổ dâu có hai quả.
 V! Rổ nho có ba chùm. Rổ chuối có bốn quả!
 T. Hai, ba, bốn. Bốn là lớn nhất.
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|cho_que|🍓 🍓 🍇 🍇 🍇 🍌 🍌 🍌 🍌|4||
 V. Rổ chuối có nhiều nhất.
 T. Rổ dâu có ít nhất.
 # interact|cho_que|🍓 🍓 🍇 🍇 🍇 🍌 🍌 🍌 🍌|||4
 T? Bé nhớ không, rổ nào ít nhất?
 # end|cho_que|🍓 🍓|2||
-V! Rổ dâu! Chỉ có hai quả!
+V! Rổ dâu! Chỉ có hai quả! [cười chung]
 
 === dem 27
 title: Đếm Bằng Tai: Tiếng Gõ Cửa
@@ -729,13 +751,14 @@ T. Anh gõ thật chậm, em đếm nhé.
 T! Cốc, cốc, cốc.
 V! Một, hai, ba tiếng!
 T. Đúng rồi! Em đếm giỏi lắm.
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|🔔 🔔 🔔|3||
 V. Không nhìn cũng đếm được, bằng tai.
 T. Có thể đếm cả tiếng trống, tiếng chuông.
 # interact|phong_khach|🥁|||5
 T? Bé nhắm mắt nhé. Cốc, cốc, cốc, cốc. Mấy tiếng?
 # end|phong_khach|🥁 🥁 🥁 🥁|4||
-V! Bốn tiếng! Bé có đôi tai giỏi quá!
+V! Bốn tiếng! Bé có đôi tai giỏi quá! [cười chung]
 
 === dem 28
 title: Chia Kẹo Cho Hai Bạn Gấu
@@ -756,13 +779,14 @@ V. Làm sao chia cho công bằng?
 T! Một viên cho gấu nâu, một cho gấu trắng.
 V! Cứ thế, mỗi lần mỗi bạn một viên.
 T. Hết kẹo, mỗi bạn được ba viên.
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_khach|🍬 🍬 🍬|3||
 V. Chia đều là hai bạn bằng nhau.
 T. Sáu viên chia hai bạn, mỗi bạn ba viên.
 # interact|phong_khach|🍬 🍬 🍬 🍬|||4
 V? Bốn viên chia hai bạn, mỗi bạn mấy viên?
 # end|phong_khach|🍬 🍬|2||
-T! Mỗi bạn hai viên! Các bạn vui rồi!
+T! Mỗi bạn hai viên! Các bạn vui rồi! [cười chung]
 
 === dem 29
 title: Thử Thách Đếm Giỏi Nhất
@@ -783,13 +807,14 @@ V. Câu hai: thêm bớt. Câu ba: đếm ngược.
 V! Một, hai, ba, bốn, năm, sáu, bảy!
 T! Bảy ngôi sao! Câu hai: bảy bớt hai?
 V. Em bớt hai ngôi sao, còn năm!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|san_choi|⭐ ⭐ ⭐ ⭐ ⭐|5||
 T. Đúng! Câu ba: đếm ngược từ năm.
 V! Năm, bốn, ba, hai, một!
 # interact|san_choi|🏆|||5
 T? Còn thử thách cho bé: năm cộng hai là mấy?
 # end|san_choi|🏆 ⭐ ✨||||
-V! Là bảy! Chúc mừng, bé là nhà vô địch!
+V! Là bảy! Chúc mừng, bé là nhà vô địch! [cười chung]
 
 === dem 30
 title: Kho Báu Mười Viên Ngọc
@@ -810,11 +835,12 @@ V. Còn thiếu mấy viên nữa nhỉ?
 V! Em tìm thêm bốn viên nữa. Ba thêm bốn là bảy.
 T! Còn thiếu ba viên. Mười trừ bảy là ba.
 V. Em thấy một viên trên cát!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|bien|💎 💎 💎 💎 💎 💎 💎 💎 💎 💎|10||
 T. Thêm ba viên, đủ mười viên!
 V! Đếm lại một lần: một đến mười!
 # interact|bien|💎 💎 💎 💎 💎|||4
 T? Nếu còn năm viên, thì thiếu mấy viên mới đủ mười?
 # end|bien|💎 💎 💎 💎 💎 💎 💎 💎 💎 💎|10||
-V! Thiếu năm viên! Bé giỏi như nhà toán học!
+V! Thiếu năm viên! Bé giỏi như nhà toán học! [cười chung]
 

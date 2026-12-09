@@ -20,6 +20,7 @@ T? Vậy mình rửa những chỗ nào?
 # explore|phong_ngu|💧 👀 👃 👄||r|0
 V! Vốc nước, rửa mắt, mũi, má, cằm.
 T! Nhẹ nhàng thôi, không dụi mạnh.
+V! Hihi, em cười đau cả bụng! [cười]
 # answer|phong_ngu|🧻 😊 ✨|||0
 V. Xong rồi, lau khô bằng khăn sạch.
 T! Mặt anh sáng bóng luôn này!
@@ -27,7 +28,7 @@ T! Mặt anh sáng bóng luôn này!
 V? Bé thử chỉ xem rửa mắt ở đâu?
 # end|phong_ngu|💦 😊 ✨|||0
 T. Rửa mặt sạch, ngày mới thật vui.
-V! Mắt mũi má cằm đều sạch bong rồi.
+V! Mắt mũi má cằm đều sạch bong rồi. [cười chung]
 
 === ky 161
 title: Sợi Dây Giày Rối Như Tổ Chim
@@ -52,11 +53,12 @@ T! Bước hai, luồn dây qua rồi kéo chặt.
 # explore|san_choi|👟 🎀 🐰||r|0
 V. Bước ba, làm hai vòng như tai thỏ.
 T! Bước bốn, thắt hai vòng lại, thành nơ!
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|👟 🎀 🐰 🙋|||5
 V? Hai vòng dây giống cái gì nhỉ?
 # end|san_choi|👟 🎀 🐰 😊|||0
 T. Giống tai thỏ, và giày buộc xong rồi.
-V! Chậm mà chắc, bé buộc được ngay.
+V! Chậm mà chắc, bé buộc được ngay. [cười chung]
 
 === ky 162
 title: Nuốt Vội Hay Nhai Kỹ?
@@ -78,13 +80,14 @@ V. Vì anh chưa nhai kỹ đấy.
 # explore|bep|🦷 🍚 😋||r|0
 V! Cắn miếng nhỏ, nhai chậm bằng răng.
 T! Nhai thật nhỏ rồi mới nuốt nhé.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # answer|bep|🍚 😊 💪|||0
 T. Ồ, ăn chậm bụng thấy dễ chịu.
 V! Thức ăn nhỏ, bụng làm việc nhẹ hơn.
 # interact|bep|🦷 🍚 🐢 🙋|||5
 V? Bé ăn nhanh hay ăn chậm như rùa?
 # end|bep|🐢 🍚 🦷 😊|||0
-T. Ăn chậm như rùa, bụng khỏe vui vẻ.
+T. Ăn chậm như rùa, bụng khỏe vui vẻ. [cười chung]
 
 === ky 163
 title: Cái Lưng Cong Như Con Tôm
@@ -109,11 +112,12 @@ T! Hai chân chạm sàn, vững vàng.
 # explore|lop_hoc|📖 👀 ✋||r|0
 V. Sách cách mắt một gang tay thôi.
 T! Mắt không mỏi, lưng không đau.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|lop_hoc|🪑 📖 🦶 🙋|||5
 V? Bé chỉ xem chân đặt ở đâu?
 # end|lop_hoc|🪑 🦶 😊|||0
 T. Chân chạm sàn, lưng thẳng, mắt xa sách.
-V! Học bài thật thoải mái.
+V! Học bài thật thoải mái. [cười chung]
 
 === ky 164
 title: Kẹo Ngọt Có Vui Mãi Được Không?
@@ -138,11 +142,12 @@ T. Cơm, rau và trái cây đó.
 # explore|phong_khach|🍬 🪥 😁||r|0
 V. Vòng ba, ăn kẹo một viên thôi.
 T! Rồi súc miệng, đánh răng sạch sẽ.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|🍬 🍎 🥦 🙋|||5
 V? Bé chọn món nào ăn nhiều hơn?
 # end|phong_khach|🍎 🥦 🍬 😊|||0
 T. Rau trái ăn nhiều, kẹo ăn vừa thôi.
-V! Răng chắc, bé khỏe mạnh.
+V! Răng chắc, bé khỏe mạnh. [cười chung]
 
 === ky 165
 title: Phòng Khám Ghé Chơi Nhẹ Nhàng
@@ -167,11 +172,12 @@ T! Bác sĩ nghe tim anh bằng ống nghe.
 # explore|phong_khach|😮 🌬️ 💓||r|0
 V. Lo thì hít vào thật chậm, thở ra từ từ.
 T! Anh hỏi bác sĩ khi chưa hiểu.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_khach|🩺 🌬️ 🙋|||5
 V? Bé thử hít thở thật chậm cùng anh nhé?
 # end|phong_khach|🏥 😊 💓|||0
 T. Bớt lo rồi, tim đập chậm lại.
-V! Có mẹ bên cạnh, bé thật dũng cảm.
+V! Có mẹ bên cạnh, bé thật dũng cảm. [cười chung]
 
 === ky 166
 title: Đêm Ở Nhà Bà, Nhớ Mẹ Quá
@@ -196,11 +202,12 @@ T. Alô mẹ, con nhớ mẹ nhiều lắm.
 # explore|phong_ngu|🧸 ⭐ 😊||r|0
 V. Ôm gấu bông và nghĩ điều vui nhé.
 T! Mai mẹ đón, mình kể chuyện cho mẹ.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_ngu|📞 🧸 🌙 🙋|||5
 V? Bé nhớ mẹ thì làm gì đây?
 # end|phong_ngu|📞 🧸 😴|||0
 T. Gọi mẹ, ôm gấu, nghĩ điều vui.
-V! Chúc bé ngủ thật ngon.
+V! Chúc bé ngủ thật ngon. [cười chung]
 
 === ky 167
 title: Cục Giận Chạy Vào Chiếc Gối
@@ -225,11 +232,12 @@ T! Rồi hét to vào gối, hít thở thật sâu.
 # explore|dong_que|🖍️ 🎨 😊||r|0
 V. Sói còn vẽ cơn giận ra giấy.
 T. Giận dần tan, sói kể với mẹ.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|dong_que|🛏️ 🖍️ 🗣️ 🙋|||5
 V? Bé giận thì chọn gối, vẽ hay kể?
 # end|dong_que|🐺 🛏️ 🖍️ 😊|||0
 T. Ôm gối, vẽ tranh, hoặc kể cho mẹ.
-V! Cơn giận nhỏ lại, sói thấy nhẹ lòng.
+V! Cơn giận nhỏ lại, sói thấy nhẹ lòng. [cười chung]
 
 === ky 168
 title: Khách Đến Nhà, Tôm Làm Gì?
@@ -254,11 +262,12 @@ T. Con chào bác, bác vào nhà chơi.
 # explore|phong_khach|🍵 🍊 😊||r|0
 V. Rồi anh mời bác uống nước, ăn quả.
 T! Mời bác dùng nước ạ.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_khach|🍵 🪑 🙇 🙋|||5
 V? Khách đến, bé nói gì đầu tiên?
 # end|phong_khach|🙇 🍵 😊|||0
 T. Chào bác, mời bác ngồi, mời bác uống nước.
-V! Khách vui, nhà ấm áp.
+V! Khách vui, nhà ấm áp. [cười chung]
 
 === ky 169
 title: Luật Chơi Là Của Tất Cả Mọi Người
@@ -283,11 +292,12 @@ T. Chia hai đội đều nhau, ai cũng được chơi.
 # explore|san_choi|⚽ 🏁 👏||r|0
 V. Rồi cùng chơi theo luật, không gian lận.
 T! Thắng thua cũng bắt tay nhau.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|san_choi|📜 ⚽ 🤝 🙋|||5
 V? Trước khi chơi, bé làm gì đầu tiên?
 # end|san_choi|📜 ⚽ 😊|||0
 T. Nói luật chơi và cùng đồng ý.
-V! Chơi công bằng, ai cũng vui.
+V! Chơi công bằng, ai cũng vui. [cười chung]
 
 === ky 170
 title: Ly Nước Đổ Rồi, Ai Làm Đổ?
@@ -312,11 +322,12 @@ T. Vậy anh nói không sao đâu bạn.
 # explore|lop_hoc|🧻 🧽 🤝||r|0
 V. Rồi hai bạn cùng lau bàn nhé.
 T! Vở ướt, mình hong khô là được.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|lop_hoc|🥛 🧻 🤝 🙋|||5
 V? Bạn vô ý làm đổ, bé nói gì?
 # end|lop_hoc|🥛 🧻 😊|||0
 T. Không sao đâu, mình cùng lau nhé.
-V! Tha thứ làm bạn bè thêm gần.
+V! Tha thứ làm bạn bè thêm gần. [cười chung]
 
 === ky 171
 title: Nói Sau Lưng Bạn Có Đúng Không?
@@ -341,11 +352,12 @@ T. Vậy anh nói lại cho đúng nhé.
 # explore|san_choi|🎨 👍 😊||r|0
 T! Bạn vẽ có màu đẹp, mình khen nhé.
 V. Nếu chưa vui, nói nhẹ nhàng với bạn hoặc kể với cô.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|san_choi|🗣️ 👦 ❌ 🙋|||5
 V? Nói xấu sau lưng bạn, đúng hay sai?
 # end|san_choi|❌ 🎨 😊|||0
 T. Sai rồi, mình nói tốt hoặc nói thẳng.
-V! Bạn bè tin nhau thì chơi vui.
+V! Bạn bè tin nhau thì chơi vui. [cười chung]
 
 === ky 172
 title: Cửa Sổ Cao Không Phải Chỗ Trèo
@@ -370,11 +382,12 @@ T. Mẹ ơi, bóng sát cửa sổ rồi!
 # explore|phong_khach|🏞️ 🏀 😊||r|0
 V. Chơi bóng ở sân, ở nơi thoáng.
 T! Chơi gần người lớn thật an toàn.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|🪟 👩 🙋|||5
 V? Bóng sát cửa sổ cao, bé làm gì?
 # end|phong_khach|👩 🏀 😊|||0
 T. Không trèo, gọi người lớn giúp.
-V! Chơi ở nơi an toàn, bé nhớ nhé.
+V! Chơi ở nơi an toàn, bé nhớ nhé. [cười chung]
 
 === ky 173
 title: Hạt Nhỏ Không Bỏ Vào Mũi
@@ -399,11 +412,12 @@ T~ Nếu lỡ bỏ vào rồi thì sao?
 # explore|phong_khach|👩 🆘 😊||r|0
 V! Báo ngay cho mẹ, mẹ sẽ giúp.
 T. Chỉ chơi hạt đậu trên bàn thôi.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|⚪ 👃 ❌ 🙋|||5
 V? Hạt nhỏ, bé bỏ vào đâu?
 # end|phong_khach|⚪ 🎁 😊|||0
 T. Không bỏ vào mũi, tai, miệng.
-V! Chơi trên bàn là an toàn.
+V! Chơi trên bàn là an toàn. [cười chung]
 
 === ky 174
 title: Một Mình Ở Nhà, Có Tiếng Gõ Cửa
@@ -428,11 +442,12 @@ T! Mẹ ơi, có người gõ cửa ạ.
 # explore|phong_khach|🔒 🚪 😊||r|0
 V. Mẹ dặn đợi ở trong, đóng cửa chắc chắn.
 T. Khi mẹ về mình mở cửa, thật an toàn.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_khach|🚪 🔒 📞 🙋|||5
 V? Có người gõ cửa, bé mở cửa không?
 # end|phong_khach|🔒 📞 😊|||0
 T. Không mở, gọi báo bố mẹ ngay.
-V! Ở nhà thật an toàn.
+V! Ở nhà thật an toàn. [cười chung]
 
 === ky 175
 title: Video Lạ Làm Con Sợ Quá
@@ -457,11 +472,12 @@ T. Bước hai, hít thở thật chậm.
 # explore|phong_khach|👩 🗣️ ❤️||r|0
 V. Bước ba, chạy đến kể với mẹ.
 T! Mẹ ôm em và nói không sao.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|📱 📴 👩 🙋|||5
 V? Thấy video làm sợ, bé làm gì?
 # end|phong_khach|📴 👩 😊|||0
 T. Tắt đi rồi kể với mẹ.
-V! Bé không có lỗi, mẹ luôn giúp bé.
+V! Bé không có lỗi, mẹ luôn giúp bé. [cười chung]
 
 === ky 176
 title: Kim Dài Chỉ Số Sáu Là Giờ Rưỡi
@@ -486,11 +502,12 @@ T. Kim ngắn ở giữa hai số, anh nhớ rồi.
 # explore|lop_hoc|🕧 🍞 😊||r|0
 V. Bảy giờ rưỡi là giờ ăn sáng đó.
 T! Kim dài số sáu, giờ rưỡi, vui thay!
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|lop_hoc|🕧 6️⃣ ⏰ 🙋|||5
 V? Kim dài chỉ số sáu là giờ gì?
 # end|lop_hoc|🕧 6️⃣ 😊|||0
 T. Kim dài số sáu là giờ rưỡi.
-V! Bé đọc giờ rưỡi giỏi quá.
+V! Bé đọc giờ rưỡi giỏi quá. [cười chung]
 
 === ky 177
 title: Một Bó Rau Giá Bao Nhiêu Ạ?
@@ -515,11 +532,12 @@ V. Cô bán hàng cười và nói giá cho anh nghe.
 # explore|cho_que|🥬 💰 🙏||r|0
 V! Nếu mẹ nói chưa mua, mình không đòi.
 T. Cháu cảm ơn cô, hôm khác cháu mua.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|cho_que|🥬 💰 💬 🙋|||5
 V? Trước khi mua, bé hỏi gì?
 # end|cho_que|🥬 💰 😊|||0
 T. Hỏi giá, nói cảm ơn thật lễ phép.
-V! Đi chợ cùng mẹ vui ghê.
+V! Đi chợ cùng mẹ vui ghê. [cười chung]
 
 === ky 178
 title: Phụ Mẹ Nhặt Rau Từng Bước
@@ -544,11 +562,12 @@ T! Bước hai, ngắt từng cọng rau non.
 # explore|bep|🚰 🥬 🧺||r|0
 V. Bước ba, rửa rau dưới nước sạch.
 T. Bước bốn, xếp rau vào rổ cho mẹ.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|bep|🍂 🥬 🧺 🙋|||5
 V? Lá úa bé bỏ đi hay giữ lại?
 # end|bep|🥬 🧺 👩 😊|||0
 T. Bỏ lá úa, giữ rau tươi.
-V! Phụ mẹ nhặt rau, mẹ vui lắm.
+V! Phụ mẹ nhặt rau, mẹ vui lắm. [cười chung]
 
 === ky 179
 title: Thử Thách Ba Vòng Tự Lập Và An Toàn
@@ -573,8 +592,9 @@ V. Tắt đi rồi kể ngay với mẹ.
 # explore|san_choi|🥛 🧻 🤝||r|0
 V. Vòng ba, bạn vô ý làm đổ nước.
 T! Anh nói không sao, cùng lau nhé.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|👟 📴 🤝 🙋|||5
 T? Bé thích vòng nào nhất, một, hai hay ba?
 # end|san_choi|🏆 👟 📴 🤝|||0
 V. Buộc giày, tắt video, tha thứ bạn.
-T! Bé thắng cả ba vòng rồi.
+T! Bé thắng cả ba vòng rồi. [cười chung]

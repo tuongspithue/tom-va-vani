@@ -23,11 +23,12 @@ T? Trong quả trứng có gì thế em?
 # explore|vuon|🥚 🐣 🐥|||0
 V! Gà con lớn dần, rồi mổ vỏ chui ra.
 T! Cạch cạch, gà con ra đời rồi!
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|vuon|🌱 🥚 🐥|||5
 V? Bé nói xem, gà con chui ra từ hạt hay từ trứng?
 # end|vuon|🥚 🐣 🐥|||0
 T. Gà con chui ra từ quả trứng.
-V! Anh sửa lại đúng rồi nhé.
+V! Anh sửa lại đúng rồi nhé. [cười chung]
 
 === kham 123
 title: Tắt Đèn Rồi, Sao Chẳng Thấy Gì?
@@ -52,11 +53,12 @@ V. Ánh sáng chiếu vào đồ vật, rồi vào mắt mình.
 # explore|phong_ngu|🌑 🙈 😴|||0
 T. Nhắm mắt lại cũng tối đen.
 V. Vì mắt không nhận được ánh sáng nào.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_ngu|🌑 🧸 👀|||5
 V? Bé đoán xem, trời tối đen thì mắt nhìn rõ không?
 # end|phong_ngu|💡 👀|||0
 T. Phải có ánh sáng, mắt mới nhìn rõ.
-V! Mắt giúp bé ngắm cả thế giới.
+V! Mắt giúp bé ngắm cả thế giới. [cười chung]
 
 === kham 124
 title: Hộp Sữa Này Từ Đâu Mà Ra?
@@ -81,11 +83,12 @@ T. Bò mẹ cho sữa nuôi bê con và cả nhà mình.
 # explore|dong_que|🚚 🏭 🏪|||0
 T~ Manh mối ba: xe chở sữa đến nhà máy.
 V. Sữa đóng hộp rồi mang ra cửa hàng.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|dong_que|🐄 🐔 🐟 🥛|||5
 V? Bé đoán xem, sữa này lấy từ con gì?
 # end|dong_que|🐄 🥛|||0
 T. Sữa này lấy từ bò sữa.
-V! Giải xong vụ án, ta uống sữa nhé.
+V! Giải xong vụ án, ta uống sữa nhé. [cười chung]
 
 === kham 125
 title: Hoa Hướng Dương Nhìn Về Đâu?
@@ -110,11 +113,12 @@ V! Nhờ vậy hoa đón được nhiều ánh sáng để lớn.
 # explore|vuon|🌻 🌰 🐦|||0
 V. Hoa lớn rồi sẽ kết thật nhiều hạt.
 T. Chim thích ăn hạt, bé cũng ăn được hạt đã rang.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|vuon|🌻 ☀️ 🌙|||5
 V? Bé chỉ xem, hoa hướng dương non quay về phía gì?
 # end|vuon|🌻 ☀️|||0
 T. Hoa hướng dương quay về Mặt Trời.
-V! Bản tin kết thúc, hẹn gặp lại bé.
+V! Bản tin kết thúc, hẹn gặp lại bé. [cười chung]
 
 === kham 126
 title: Thử Thách Ôn Tập: Ba Vòng Đời Sống
@@ -139,11 +143,12 @@ V. Từ bò sữa, bò mẹ cho sữa.
 # explore|lop_hoc|🌻 ☀️ 🌱|||0
 V! Vòng ba: hoa hướng dương non nhìn ai?
 T. Hoa non xoay theo Mặt Trời.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|lop_hoc|🥚 🌱 🐥|||5
 V? Bé chọn xem, gà con chui ra từ trứng hay từ hạt?
 # end|lop_hoc|🥚 ✅|||0
 T. Từ quả trứng nhé.
-V! Bé giỏi quá, qua cả ba vòng.
+V! Bé giỏi quá, qua cả ba vòng. [cười chung]
 
 === kham 127
 title: Con Nhện Có Phải Côn Trùng Không?
@@ -168,11 +173,12 @@ T. Nhện thuộc một nhóm khác với kiến và ong.
 # explore|san_choi|🕸️ 🪰 🕷️|||0
 T! Nhện giăng tơ để bắt ruồi ăn.
 V. Ta chỉ đứng nhìn, không chạm vào nhện lạ.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|🕷️ 🕸️ 🔍|||5
 V? Bé nói xem, nhện có mấy chân?
 # end|san_choi|🕷️ ✅|||0
 T. Nhện có tám chân, không phải côn trùng.
-V! Anh đếm đúng rồi, giỏi lắm.
+V! Anh đếm đúng rồi, giỏi lắm. [cười chung]
 
 === kham 128
 title: Soi Gương, Tay Nào Giơ Lên?
@@ -197,11 +203,12 @@ T? Bạn trong gương lại giơ tay phải!
 # explore|phong_khach|🪞 💇 🎀|||0
 V! Gương cho hình giống hệt mình.
 T. Nhưng bên trái và bên phải đổi chỗ nhau.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_khach|🪞 ✋ 🙋|||5
 V? Bé giơ tay phải lên, gương giơ tay bên nào?
 # end|phong_khach|🪞 ✅|||0
 T. Tay phải của mình thành tay trái trong gương.
-V! Gương không sai đâu anh.
+V! Gương không sai đâu anh. [cười chung]
 
 === kham 129
 title: Bản Đồ Kho Báu Chỉ Lối Nào?
@@ -226,11 +233,12 @@ V. Rồi rẽ phải, đi hết bờ hồ.
 # explore|san_choi|🌳 💎 ⛏️|||0
 V! Cây to kia rồi, dưới gốc có dấu chữ thập.
 T. Mình đào nhẹ thôi nhé.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|san_choi|🌳 🏠 🏞️|||5
 V? Bé nói xem, kho báu nằm dưới gốc gì?
 # end|san_choi|🌳 💎|||0
 T. Kho báu nằm dưới gốc cây to.
-V! Bản đồ giúp ta tìm đường nhé.
+V! Bản đồ giúp ta tìm đường nhé. [cười chung]
 
 === kham 130
 title: Ly Nước Nào Kêu Cao, Ly Nào Trầm?
@@ -255,11 +263,12 @@ T. Tiếng kêu trầm, nghe thật ấm.
 # explore|bep|🥛 🎵 🥄|||0
 T. Ly vơi kêu cao, ly đầy kêu trầm.
 V. Ta gõ nhẹ thôi, kẻo vỡ ly.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|bep|🥛 🥄 🎵|||5
 V? Bé đoán xem, ly đầy nước kêu cao hay trầm?
 # end|bep|🥛 🎵|||0
 T. Ly đầy nước kêu trầm.
-V! Ly ít nước kêu cao vút.
+V! Ly ít nước kêu cao vút. [cười chung]
 
 === kham 131
 title: Cá Voi Có Phải Là Cá Không?
@@ -284,11 +293,12 @@ V. Nên cá voi phải nổi lên hít không khí.
 # explore|bien|🐋 🍼 🐟|||0
 V. Cá voi mẹ còn nuôi con bằng sữa nữa.
 T. Cá voi là thú lớn sống dưới biển.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|bien|🐋 💨 🐟|||5
 V? Bé nói xem, cá voi thở bằng mang hay phổi?
 # end|bien|🐋 💨 🐟|||0
 T. Cá voi thở bằng phổi.
-V! Cá voi phải lên mặt nước để thở.
+V! Cá voi phải lên mặt nước để thở. [cười chung]
 
 === kham 132
 title: Gấu Trắng Với Chim Cánh Cụt Có Gặp Nhau?
@@ -313,11 +323,12 @@ T. Còn Nam Cực ở tận đầu dưới.
 # explore|phong_khach|🐧 🌊 🐟|||0
 V! Chim cánh cụt không bay được nhưng bơi giỏi.
 T. Vậy hai bạn ở xa nhau thật xa.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|🐻 🐧 🌍|||5
 V? Bé nói xem, gấu trắng sống ở Bắc Cực hay Nam Cực?
 # end|phong_khach|🐻 ❄️ 🐧|||0
 T. Gấu trắng sống ở Bắc Cực.
-V! Chim cánh cụt sống ở vùng Nam Cực.
+V! Chim cánh cụt sống ở vùng Nam Cực. [cười chung]
 
 === kham 133
 title: Túi Trống Không Sao Phồng Lên Được?
@@ -342,11 +353,12 @@ T. Ta không thấy nhưng vẫn hít thở được.
 # explore|san_choi|💨 🍃 🪁|||0
 T. Không khí chuyển động thì thành gió.
 V. Gió thổi lá bay, thả diều bay cao.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|🎈 💨 ❓|||5
 V? Bé nói xem, trong bóng bay có gì?
 # end|san_choi|🎈 💨|||0
 T. Trong bóng bay là không khí.
-V! Không khí không thấy nhưng có thật.
+V! Không khí không thấy nhưng có thật. [cười chung]
 
 === kham 134
 title: Bác Sĩ Tôm Khám Bắp Tay Cứng
@@ -371,11 +383,12 @@ V. Nhờ vậy em nâng được cái cặp sách.
 # explore|lop_hoc|🏃 🦵 🥚|||0
 V! Khi chạy nhảy, cơ chân cũng làm việc.
 T. Cơ cần ăn đủ chất và vận động mỗi ngày.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|lop_hoc|💪 🦴 🏃|||5
 V? Bé gồng tay xem, tay cứng lên nhờ cái gì?
 # end|lop_hoc|💪 🩺|||0
 T. Nhờ cơ bắp co lại.
-V! Cơ giúp bé cử động đó.
+V! Cơ giúp bé cử động đó. [cười chung]
 
 === kham 135
 title: Hũ Muối Hết Rồi, Muối Từ Đâu Ra?
@@ -400,11 +413,12 @@ T. Nước bay hơi, còn muối ở lại.
 # explore|bien|🧂 🧑 🛒|||0
 T! Bước ba: muối kết thành hạt trắng.
 V. Bác làm muối gom lại, mang đi bán.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|bien|☀️ 💧 🧂|||5
 V? Bé đoán xem, nắng làm nước ruộng muối thế nào?
 # end|bien|☀️ 🧂|||0
 T. Nắng làm nước bay đi.
-V! Muối trắng ở lại cho mình nấu ăn.
+V! Muối trắng ở lại cho mình nấu ăn. [cười chung]
 
 === kham 136
 title: Thi Đố Vui: Biển, Gió Và Muối
@@ -429,11 +443,12 @@ V. Là không khí, vẫn có thật đó.
 # explore|phong_khach|🌊 ☀️ 🧂|||0
 V! Câu ba: nước biển ngoài nắng thành gì?
 T. Nước bay đi, còn lại muối trắng.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|🐋 🎈 🧂|||5
 V? Bé chọn xem, muối làm từ nước biển hay từ nước mưa?
 # end|phong_khach|🧂 🏆|||0
 T. Muối làm từ nước biển.
-V! Bé thắng cuộc thi rồi.
+V! Bé thắng cuộc thi rồi. [cười chung]
 
 === kham 137
 title: Ngôi Chùa Nở Như Hoa Sen Ở Đâu?
@@ -458,11 +473,12 @@ T. Sen là loài hoa quen của người Việt.
 # explore|vuon|🛕 📅 👥|||0
 V. Chùa được xây từ rất lâu rồi.
 T! Gần một nghìn năm trước, ai cũng thích ngắm.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|vuon|🛕 🪷 🌹|||5
 V? Bé nói xem, chùa này giống hoa gì?
 # end|vuon|🛕 🪷|||0
 T. Chùa Một Cột giống hoa sen.
-V! Chùa nằm ở Hà Nội đó anh.
+V! Chùa nằm ở Hà Nội đó anh. [cười chung]
 
 === kham 138
 title: Ai Làm Rồng Nổi Trên Mặt Nước?
@@ -487,11 +503,12 @@ T. Rối nổi lên, trông như đang bơi.
 # explore|san_choi|🎭 🎋 🧑|||0
 T~ Manh mối ba: ai điều khiển rối nhỉ?
 V. Nghệ nhân đứng sau tấm mành, dùng sào tre.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|san_choi|🎭 💧 🧑|||5
 V? Bé đoán xem, ai làm rối chuyển động?
 # end|san_choi|🎭 🧑|||0
 T. Là nghệ nhân đứng sau tấm mành.
-V! Múa rối nước là nét đẹp của Việt Nam.
+V! Múa rối nước là nét đẹp của Việt Nam. [cười chung]
 
 === kham 139
 title: Dòng Sông Nào Chảy Qua Nhiều Nước?
@@ -516,11 +533,12 @@ T. Người ta còn gọi là sông Cửu Long.
 # explore|dong_que|🏞️ 🌊 🌾|||0
 T. Bước bốn: sông mang phù sa ra biển.
 V. Phù sa làm đất tốt, lúa mọc xanh.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|dong_que|🏞️ 🗺️ 🌾|||5
 V? Bé nhớ không, sông chảy qua một nước hay nhiều nước?
 # end|dong_que|🏞️ 🌾|||0
 T. Sông chảy qua nhiều nước.
-V! Nhờ phù sa, lúa tươi tốt lắm.
+V! Nhờ phù sa, lúa tươi tốt lắm. [cười chung]
 
 === kham 140
 title: Ngôi Làng Nằm Sâu Dưới Lòng Đất
@@ -545,11 +563,12 @@ T. Có cả em bé chào đời trong hầm nữa.
 # explore|bien|🇻🇳 🌹 🕊️|||0
 T. Bước bốn: nay là di tích để ta thăm.
 V. Ta nhớ ơn và giữ gìn hòa bình nhé.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|bien|🕳️ 🏘️ 🕊️|||5
 V? Bé nói xem, bà con đào hầm để làm gì?
 # end|bien|🕳️ 🕊️|||0
 T. Để tránh bom, giữ bình yên.
-V! Địa đạo Vịnh Mốc ở Quảng Trị đó.
+V! Địa đạo Vịnh Mốc ở Quảng Trị đó. [cười chung]
 
 === kham 141
 title: Đố Vui Ôn Tập: Sen, Rối Và Dòng Sông
@@ -574,8 +593,9 @@ V. Ngay trên mặt nước đó anh.
 # explore|lop_hoc|🏞️ 🗺️ 🌾|||0
 V! Vòng ba: sông Mê Công chảy qua mấy nước?
 T. Sông chảy qua nhiều nước bạn.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|lop_hoc|🛕 🎭 🏞️|||5
 V? Bé chọn xem, rối nước biểu diễn trên mặt nước hay trên cạn?
 # end|lop_hoc|🎭 ✅|||0
 T. Rối nước biểu diễn trên mặt nước.
-V! Bé giỏi quá, qua cả ba vòng.
+V! Bé giỏi quá, qua cả ba vòng. [cười chung]

@@ -19,13 +19,14 @@ T~ Sách để đọc, còn xách là cầm đồ.
 V! Sờ, ach, sách. Quyển sách có chữ s!
 T! Em đọc to lên cho anh nghe nhé!
 V. Bé đọc theo: sờ, sách, sách!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|san_choi|🧺 👜|xách||
 T. Xờ, ach, xách. Xách giỏ có chữ x!
 V. Anh xách giỏ, em cầm sách nhé.
 # interact|san_choi|📚 🧺||r|5
 V? Bé nghe nhé: xách giỏ. Chữ đầu là sờ hay xờ?
 # end|san_choi|🧺 🎉|x||
-T! Là xờ! Xách giỏ, xách giỏ!
+T! Là xờ! Xách giỏ, xách giỏ! [cười chung]
 === chu 94
 title: Thẻ Chữ Rơi Lộn Xộn, Xếp Lại Thành Câu
 cover: Đọc câu sáu chữ
@@ -46,13 +47,14 @@ T~ Mình xếp theo thứ tự cho đúng nhé.
 V! Bé. Lan. Hái. Hoa. Cho. Mẹ.
 T! Bé Lan hái hoa cho mẹ!
 V. Bé đọc theo từng chữ nhé!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|vuon|👧 🌸 👩|||
 V. Câu có sáu chữ, mình đọc trôi chảy rồi!
 T. Bé Lan thương mẹ quá đi.
 # interact|vuon|👧 🌸||r|5
 V? Bé Lan hái gì cho mẹ? Bé đọc to nhé!
 # end|vuon|🌸 👩 🎉|||
-T! Hoa! Bé Lan hái hoa cho mẹ!
+T! Hoa! Bé Lan hái hoa cho mẹ! [cười chung]
 === chu 95
 title: Bản Tin Nóng: Con Dế Hay Cái Rế?
 cover: Phân biệt d và r
@@ -73,13 +75,14 @@ T~ Rế là cái lót nồi trong bếp.
 V! Dờ, ê, dê, sắc thành dế!
 T! Con dế nhảy trong bụi cỏ kìa!
 V. Bé đọc theo: dờ, dế, dế!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|dong_que|🍲|rế||
 T. Rờ, ê, rê, sắc thành rế!
 V. Rế lót nồi cho bàn khỏi nóng.
 # interact|dong_que|🦗 🍲||r|5
 V? Bé nghe nhé: dế. Chữ đầu là dờ hay rờ?
 # end|dong_que|🦗 🎉|dế||
-T! Là dờ! Con dế, con dế!
+T! Là dờ! Con dế, con dế! [cười chung]
 === chu 96
 title: Hai Hộp Quà: Hộp Nào To, Hộp Nào Nhỏ?
 cover: Từ trái nghĩa to nhỏ
@@ -100,13 +103,14 @@ V~ Khoan, mình đọc hai chữ trước đã.
 V! Tờ, o, to. Voi to quá trời!
 T! Hộp to đựng chú voi bông to.
 V. Bé đọc theo: to, to, to!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_ngu|🐭|nhỏ||
 T. Nhờ, o, nho, hỏi nhỏ. Chuột nhỏ xíu!
 V. To và nhỏ nghĩa ngược nhau đó.
 # interact|phong_ngu|🐘^1.9 🐭^0.5||r|5
 V? Voi to hay nhỏ? Chuột to hay nhỏ?
 # end|phong_ngu|🐘 🐭 🎉|to||
-T! Voi to, chuột nhỏ! Trái nghĩa nhau!
+T! Voi to, chuột nhỏ! Trái nghĩa nhau! [cười chung]
 === chu 97
 title: Ăn No Rồi Sao Anh Nói Lo?
 cover: Phân biệt n và l
@@ -127,13 +131,14 @@ T~ Còn no là ăn đủ rồi, hết đói.
 T! Nờ, o, no. Ăn no thì vui!
 V! Bụng no, bé khỏi đói nữa.
 T. Bé đọc theo: nờ, no, no!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|bep|😟|lo||
 V. Lờ, o, lo. Lo là mặt buồn buồn.
 T. Anh no, không lo gì hết!
 # interact|bep|😋 😟||r|5
 V? Ăn xong bụng đầy là no hay lo?
 # end|bep|😋 🍚 🎉|no||
-T! Là no! Ăn no, không lo!
+T! Là no! Ăn no, không lo! [cười chung]
 === chu 98
 title: Nhà Bà Có Gà, Gà Đẻ Trứng
 cover: Đọc đoạn hai câu
@@ -154,13 +159,14 @@ V~ Mình đọc câu một, rồi câu hai nhé.
 V! Câu một: Bà. Có. Gà.
 T! Câu hai: Gà. Đẻ. Trứng.
 V. Bé đọc theo cả hai câu nhé!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|vuon|🐔 🥚|||
 T. Bà có gà, gà đẻ trứng!
 V. Trứng nhiều quá, mình làm bánh!
 # interact|vuon|🐔 🥚||r|5
 V? Gà đẻ gì? Bé đọc câu hai nhé!
 # end|vuon|🥚 🎉|||
-T! Gà đẻ trứng! Giỏi lắm!
+T! Gà đẻ trứng! Giỏi lắm! [cười chung]
 === chu 99
 title: Bình Nước Bị Dán Sai Nhãn Nóng Lạnh
 cover: Từ trái nghĩa nóng lạnh
@@ -181,13 +187,14 @@ T~ Nước nóng thì phải nhờ người lớn nhé.
 T! Nờ, ong, nong, sắc nóng. Lửa nóng!
 V! Cháo nóng, phải thổi cho nguội.
 T. Bé đọc theo: nóng, nóng, nóng!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_khach|🧊|lạnh||
 V. Lờ, anh, lanh, nặng lạnh. Đá lạnh!
 T. Nóng và lạnh là hai từ ngược nhau.
 # interact|phong_khach|🔥 🧊||r|5
 V? Cục đá nóng hay lạnh? Bé trả lời nhé!
 # end|phong_khach|🧊 🎉|lạnh||
-T! Đá lạnh, lửa nóng! Dán đúng rồi!
+T! Đá lạnh, lửa nóng! Dán đúng rồi! [cười chung]
 === chu 100
 title: Tại Sao Nghe Lại Viết Là Ngh?
 cover: Luật viết ngh
@@ -208,13 +215,14 @@ T~ Ng đi với a, o, ô, u. Ngh đi với e, ê, i.
 T! Ngờ, e, nghe. Nghe bằng đôi tai!
 V! Còn nghé là con trâu con.
 T. Bé đọc theo: nghe, nghé, nghỉ!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|vuon|😴 🐃|nghỉ||
 V. Nghỉ là ngủ cho khỏe, nghỉ ngơi.
 T. Nghe, nghé, nghỉ đều có ngh!
 # interact|vuon|👂 🐃 😴||r|5
 V? Nghỉ viết ng hay ngh? Bé chọn nhé!
 # end|vuon|😴 🎉|ngh||
-T! Là ngh! Vì sau ngh có chữ i!
+T! Là ngh! Vì sau ngh có chữ i! [cười chung]
 === chu 101
 title: Anh Tôm Đọc Một Hơi, Không Nghỉ!
 cover: Dấu chấm cuối câu
@@ -235,13 +243,14 @@ T~ Đọc đến dấu chấm thì nghỉ một chút.
 V! Bé ăn cơm. Dừng. Mẹ khen bé.
 T! Mình dừng ở mỗi dấu chấm nhé!
 V. Bé đọc theo, nhớ dừng lại nha!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|lop_hoc|👩 👧|||
 T. Chữ đầu câu cũng viết hoa nữa.
 V. Bé, Mẹ, hai chữ này viết hoa đó.
 # interact|lop_hoc|👧 🍚 👩||r|5
 V? Hết câu thì có dấu gì? Bé chỉ thử nhé!
 # end|lop_hoc|🛑 🎉|||
-T! Là dấu chấm! Đọc xong thì nghỉ!
+T! Là dấu chấm! Đọc xong thì nghỉ! [cười chung]
 === chu 102
 title: Thử Thách Ba Vòng: Sách, Dế, No
 cover: Ôn s/x, d/r, n/l
@@ -262,13 +271,14 @@ T. Vòng hai: dế hay rế? Dờ hay rờ?
 V. Vòng ba: no hay lo? Nờ hay lờ?
 T! Sách, dế, no. Ba đáp án nè!
 V. Bé đọc theo ba tiếng nhé!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|san_choi|📚 🦗 😋|||
 T. Sách có sờ, dế có dờ, no có nờ.
 V. Hai anh em giành huy chương rồi!
 # interact|san_choi|📚 🦗 😋||r|5
 V? Quyển sách bắt đầu bằng sờ hay xờ?
 # end|san_choi|📚 🏅 🎉|sách||
-T! Là sờ! Sách, sách, sách!
+T! Là sờ! Sách, sách, sách! [cười chung]
 === chu 103
 title: Ba, Bố, Cha Có Giống Nhau Không?
 cover: Từ cùng nghĩa
@@ -289,13 +299,14 @@ T~ Mình hỏi bạn Bông cho rõ nhé.
 V! Bờ, a, ba. Bờ, ô, bô, sắc bố!
 T! Cả hai đều là cách gọi người cha.
 V. Bé đọc theo: ba, bố, cha!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|👨 👧|cha||
 T. Chờ, a, cha. Cha cũng là ba đó!
 V. Mỗi nhà gọi một kiểu, đều thương con.
 # interact|phong_khach|👨 👧 👦||r|5
 V? Ba và bố có cùng nghĩa không? Bé nói nhé!
 # end|phong_khach|👨 🎉|||
-T! Có! Ba, bố, cha cùng nghĩa!
+T! Có! Ba, bố, cha cùng nghĩa! [cười chung]
 === chu 104
 title: Gà Viết G, Sao Ghế Viết Gh?
 cover: Luật viết g và gh
@@ -316,13 +327,14 @@ T~ Có! G đi với a, o, ô, u.
 T! Gờ, a, ga, huyền gà. Gờ, ô, gô, ngã gỗ.
 V! Gà và gỗ đều viết g thôi!
 V. Bé đọc theo: gà, gỗ, gà, gỗ!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|cho_que|🪑|gh||
 T. Còn gh đi với e, ê, i.
 V. Gờ, ê, ghê, sắc ghế. Viết gh!
 # interact|cho_que|🐔 🪑||r|5
 V? Ghế viết g hay gh? Bé chọn nhé!
 # end|cho_que|🪑 🎉|gh||
-T! Là gh! Ghế có chữ ê đứng sau!
+T! Là gh! Ghế có chữ ê đứng sau! [cười chung]
 === chu 105
 title: Phỏng Vấn Em Vani: Vì Sao Em Vui?
 cover: Đặt câu với từ vui
@@ -343,13 +355,14 @@ T~ Câu phải có từ vui ở trong.
 V! Vờ, ui, vui. Em vui vì được đi chơi!
 T! Anh cũng vui vì có em đi cùng!
 T. Bé đọc theo: vui, vui, vui!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|dong_que|😄 👩|||
 T. Mình đặt thêm một câu nữa nhé.
 V. Mẹ vui vì bé ngoan!
 # interact|dong_que|😄 🎈||r|5
 V? Bé đặt một câu có từ vui nhé!
 # end|dong_que|😄 🎉|vui||
-T! Câu của bé hay quá! Cả nhà vui!
+T! Câu của bé hay quá! Cả nhà vui! [cười chung]
 === chu 106
 title: Hai Câu Thơ Tặng Chú Chim Sáng Nay
 cover: Đọc thơ vần anh
@@ -370,13 +383,14 @@ V~ Hai tiếng cuối nghe giống nhau đó!
 T! Chim ca trên ngọn cây xanh.
 V! Em chào buổi sáng, bước nhanh ra vườn.
 T. Bé đọc theo hai câu thơ nhé!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_ngu|🌳 🏃|nhanh||
 V. Xanh và nhanh, cùng vần anh nè!
 T. Xờ, anh, xanh. Nhờ, anh, nhanh!
 # interact|phong_ngu|🌳 🏃||r|5
 V? Xanh vần với nhanh hay với vườn?
 # end|phong_ngu|🌳 🎉|||
-T! Xanh vần với nhanh! Thơ hay quá!
+T! Xanh vần với nhanh! Thơ hay quá! [cười chung]
 === chu 107
 title: Dừa Cao Chạm Trời, Cây Con Thì Sao?
 cover: Từ trái nghĩa cao thấp
@@ -397,13 +411,14 @@ T~ Mình tìm từ ngược lại với cao.
 T! Cờ, ao, cao. Cây dừa cao vút!
 V! Cao là lên rất nhiều so với mặt đất.
 T. Bé đọc theo: cao, cao, cao!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|bien|🌱|thấp||
 V. Thờ, âp, thâp, sắc thấp. Cây con thấp!
 T. Cao và thấp nghĩa ngược nhau.
 # interact|bien|🌴^1.9 🌱^0.5||r|5
 V? Cây dừa cao hay thấp? Bé trả lời nhé!
 # end|bien|🌴 🌱 🎉|cao||
-T! Dừa cao, cây con thấp! Trái nghĩa nhé!
+T! Dừa cao, cây con thấp! Trái nghĩa nhé! [cười chung]
 === chu 108
 title: Thám Tử Sửa Nhãn: Céo Hay Kéo?
 cover: Luật viết k và c
@@ -424,13 +439,14 @@ V~ Chữ cờ hay chữ ca đứng trước e?
 T! Ca, eo, keo, sắc kéo. Viết bằng k!
 V! K đi với e, ê, i, còn c đi với a, o, u.
 T. Bé đọc theo: kéo, kéo, kéo!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|🍬|kẹo||
 V. Ca, eo, keo, nặng kẹo. Cũng viết k!
 T. Kéo và kẹo đều bắt đầu bằng k.
 # interact|lop_hoc|✂️ 🍬||r|5
 V? Kéo viết bằng c hay k? Bé chọn nhé!
 # end|lop_hoc|✂️ 🍬 🎉|kéo||
-T! Là k! Kéo, kẹo, cùng chữ k!
+T! Là k! Kéo, kẹo, cùng chữ k! [cười chung]
 === chu 109
 title: Chuyện Nhỏ Của Mèo Con Đói Bụng
 cover: Đọc truyện ba câu
@@ -451,13 +467,14 @@ T~ Đọc chậm, đọc từng câu một.
 T! Mèo con đói. Mèo tìm cá. Mèo ăn no.
 V! Ba câu liền nhau thành chuyện nhỏ.
 T. Bé đọc theo ba câu nhé!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|bep|🐱 🐟 😋|||
 V. Mèo ăn no rồi, mèo vui lắm!
 T. Chuyện có đầu có cuối hay ghê!
 # interact|bep|🐱 🐟||r|5
 V? Mèo tìm gì để ăn? Bé đọc to nhé!
 # end|bep|🐱 🐟 🎉|cá||
-T! Mèo tìm cá! Cá, cá, cá!
+T! Mèo tìm cá! Cá, cá, cá! [cười chung]
 === chu 110
 title: Thẻ Bí Mật: Bé Na Ở Đâu, Làm Gì?
 cover: Hiểu bài đọc
@@ -478,13 +495,14 @@ V~ Mình hỏi: ai, ở đâu, làm gì?
 V! Ai? Là bé Na.
 T! Ở đâu? Ở trong vườn.
 V! Làm gì? Tưới hoa!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|vuon|👧 🌷 💦|||
 T. Bé Na tưới hoa cho hoa mau lớn.
 V. Thám tử nhí trả lời đúng hết!
 # interact|vuon|👧 🌷 🌳||r|5
 V? Bé Na ở đâu? Bé trả lời nhé!
 # end|vuon|🌷 🌳 🎉|||
-T! Bé Na ở vườn! Giỏi lắm!
+T! Bé Na ở vườn! Giỏi lắm! [cười chung]
 === chu 111
 title: Thư Của Bà Có Dấu Gì Lạ Thế?
 cover: Dấu chấm hỏi
@@ -505,13 +523,14 @@ T~ Cuối câu có dấu chấm hỏi đó.
 T! Câu hỏi thì cuối câu có dấu chấm hỏi.
 V! Đọc lên giọng một chút cho vui.
 T. Bé đọc theo: Cháu có khỏe không?
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|dong_que|👵 😊|||
 V. Em trả lời: Cháu khỏe, cảm ơn bà!
 T. Câu trả lời thì có dấu chấm.
 # interact|dong_que|✉️ ❓||r|5
 V? Câu hỏi cuối có dấu gì? Bé nói nhé!
 # end|dong_que|❓ 🎉|||
-T! Dấu chấm hỏi! Giỏi lắm!
+T! Dấu chấm hỏi! Giỏi lắm! [cười chung]
 === chu 112
 title: Đố Vui Ba Vòng: Nghe, Ghế, Kéo
 cover: Ôn luật ngh, gh, k
@@ -532,10 +551,11 @@ T. Vòng hai: ghế, viết gh hay g?
 V. Vòng ba: kéo, viết k hay c?
 T! Nghe, ghế, kéo! Ba chữ nè!
 V. Bé đọc theo ba tiếng nhé!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|san_choi|👂 🪑 ✂️|||
 T. Nghe viết ngh, ghế viết gh.
 V. Kéo viết k, vì sau k có chữ e!
 # interact|san_choi|👂 🪑 ✂️||r|5
 V? Ghế bắt đầu bằng g hay gh? Bé chọn nhé!
 # end|san_choi|🪑 🏆|gh||
-T! Là gh! Hai anh em được huy chương!
+T! Là gh! Hai anh em được huy chương! [cười chung]

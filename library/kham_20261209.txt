@@ -23,11 +23,12 @@ T. Mặt trời cao thì bóng ngắn lại.
 # explore|vuon|🌇 🌳 🧒|||0
 T. Chiều nắng xuống thấp, bóng lại dài ra.
 V! Nhớ nhé, mặt trời thấp thì bóng dài.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|☀️ 🧒 👣|||5
 V? Bé đoán xem, buổi trưa bóng dài hay ngắn?
 # end|san_choi|☀️ 🧒 👣|||0
 T. Buổi trưa bóng ngắn.
-V! Sáng và chiều mặt trời thấp nên bóng dài.
+V! Sáng và chiều mặt trời thấp nên bóng dài. [cười chung]
 
 === kham 223
 title: Nam Châm Hút Được Những Gì?
@@ -52,11 +53,12 @@ T. Chẳng dính chút nào cả.
 # explore|bep|🧲 🔩 📎|||0
 V! Nam châm hút những đồ có sắt.
 T. Nhưng mình không đưa nam châm lên miệng nhé.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_khach|🧲 📎 🍃|||5
 V? Bé chọn giúp Tôm, nam châm hút kẹp giấy hay chiếc lá?
 # end|phong_khach|🧲 📎 🔩|||0
 T. Nam châm hút kẹp giấy.
-V! Đồ có sắt thì nam châm hút.
+V! Đồ có sắt thì nam châm hút. [cười chung]
 
 === kham 224
 title: Sâu Bướm Ăn Hết Lá Rồi!
@@ -81,11 +83,12 @@ T. Bên trong nhộng, sâu đang thay đổi.
 # explore|vuon|🦋 🌸 ✨|||0
 V! Vài hôm sau, nhộng nứt ra.
 T. Một chú bướm xinh bay lên.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|vuon|🐛 🦋 🌿|||5
 V? Bé đoán xem, sâu bướm lớn lên sẽ thành con gì?
 # end|vuon|🐛 🦋 🌸|||0
 T. Sâu bướm thành bướm xinh.
-V! Sâu, rồi nhộng, rồi bướm nhé.
+V! Sâu, rồi nhộng, rồi bướm nhé. [cười chung]
 
 === kham 225
 title: Cờ Tổ Quốc Nền Xanh Sao Đỏ?
@@ -110,11 +113,12 @@ T. Mình cùng đếm: một, hai, ba, bốn, năm.
 # explore|san_choi|🇻🇳 🏫 🎉|||0
 V. Ngày lễ lớn, trường mình kéo cờ lên.
 T! Chào cờ thật trang nghiêm.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|lop_hoc|🚩 🟥 ⭐|||5
 V? Bé nói xem, cờ nước mình có ngôi sao màu gì?
 # end|lop_hoc|🚩 🟥 ⭐|||0
 T. Cờ nền đỏ, sao vàng năm cánh.
-V! Đó là lá cờ Tổ quốc mình.
+V! Đó là lá cờ Tổ quốc mình. [cười chung]
 
 === kham 226
 title: Phố Nào Treo Đèn Lồng Rực Rỡ?
@@ -139,11 +143,12 @@ V. Tối đến, đèn thắp lên đẹp như cổ tích.
 # explore|dong_que|🏮 🛶 💧|||0
 V. Người ta còn thả đèn hoa đăng trên sông.
 T! Đèn trôi nhè nhẹ, lung linh ghê.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|cho_que|🏮 🏠 🌙|||5
 V? Bé đoán xem, phố cổ này treo nhiều gì?
 # end|cho_que|🏮 🏠 ✨|||0
 T. Phố cổ Hội An treo nhiều đèn lồng.
-V! Đèn đủ màu, đẹp lắm.
+V! Đèn đủ màu, đẹp lắm. [cười chung]
 
 === kham 227
 title: Thuyền Gì Mà Tròn Như Cái Rổ?
@@ -168,11 +173,12 @@ T! Ngư dân dùng thuyền thúng ra biển bắt cá.
 # explore|bien|🛶 🐟 🦺|||0
 V. Ra biển phải mặc áo phao nhé.
 T! Có áo phao, ai cũng an toàn.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|bien|🛶 🧺 🌊|||5
 V? Bé đoán xem, thuyền thúng có hình gì?
 # end|bien|🛶 🧺 🐟|||0
 T. Thuyền thúng hình tròn.
-V! Tròn như cái rổ, xoay trở dễ dàng.
+V! Tròn như cái rổ, xoay trở dễ dàng. [cười chung]
 
 === kham 228
 title: Bác Sĩ Tôm Nghe Tiếng Tim Đập
@@ -197,11 +203,12 @@ T. Máu đưa chất bổ nuôi tay và chân.
 # explore|san_choi|🏃 💓 ⏰|||0
 V. Vani chạy một vòng nhé.
 T! Chạy nhanh thì tim đập nhanh hơn.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|💓 🏃 🧒|||5
 V? Bé nhảy ba cái, tim đập nhanh hay chậm?
 # end|phong_khach|💓 🏃 😴|||0
 T. Nhảy nhiều, tim đập nhanh.
-V! Nghỉ ngơi rồi, tim chậm lại.
+V! Nghỉ ngơi rồi, tim chậm lại. [cười chung]
 
 === kham 229
 title: Bướu Lạc Đà Chứa Nước Phải Không?
@@ -226,11 +233,12 @@ T. Mỡ là kho dự trữ, giúp lạc đà đỡ đói.
 # explore|lop_hoc|🐪 🚰 💧|||0
 V. Gặp nước, lạc đà uống rất nhiều một lần.
 T! Nhờ vậy lạc đà chịu khát được lâu.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|lop_hoc|🐪 💧 ⚡|||5
 V? Bé đoán xem, trong bướu lạc đà chứa nước hay mỡ?
 # end|lop_hoc|🐪 🏜️ ⚡|||0
 T. Trong bướu là mỡ.
-V! Bướu mỡ giúp lạc đà đi xa.
+V! Bướu mỡ giúp lạc đà đi xa. [cười chung]
 
 === kham 230
 title: Bản Tin Vườn Chuối: Chuối Con Ở Đâu?
@@ -255,11 +263,12 @@ V. Chồi nhỏ lớn lên thành cây chuối con.
 # explore|vuon|🍌 ⛏️ 🌱|||0
 T. Bác tách chồi ra, đem trồng chỗ khác.
 V! Thêm một cây chuối mới rồi.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|vuon|🌳 🌱 🍌|||5
 V? Bé đoán xem, chuối con mọc cạnh gốc hay trên ngọn?
 # end|vuon|🌳 🌱 🍌|||0
 T. Chuối con mọc cạnh gốc mẹ.
-V! Cây chuối không cần hạt vẫn nhân lên được.
+V! Cây chuối không cần hạt vẫn nhân lên được. [cười chung]
 
 === kham 231
 title: Bà Gọi Điện: Ngoài Này Lạnh Lắm!
@@ -284,11 +293,12 @@ T! Mùa mưa nước nhiều, mùa nắng trời nóng.
 # explore|dong_que|🌧️ ☀️ 🌳|||0
 V. Miền Nam cũng có mùa mưa và mùa nắng.
 T. Mỗi nơi có thời tiết riêng.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_ngu|📞 🌸 ☀️ 🍂 ❄️|||5
 V? Bé nhớ không, miền Bắc có mấy mùa?
 # end|phong_ngu|📞 🌸 ☀️ 🍂 ❄️|||0
 T. Miền Bắc có bốn mùa.
-V! Quê mình có mùa mưa và mùa nắng.
+V! Quê mình có mùa mưa và mùa nắng. [cười chung]
 
 === kham 232
 title: Điện Về Nhà Từ Cánh Quạt Gió
@@ -313,11 +323,12 @@ T. Bước hai, cánh quạt quay máy phát điện.
 # explore|phong_khach|⚡ 🏠 💡|||0
 V. Bước ba, điện chạy theo dây về nhà.
 T! Bước bốn, đèn bàn sáng lên.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|dong_que|💨 🌀 ⚡|||5
 V? Bé đoán xem, cái gì làm cánh quạt quay?
 # end|dong_que|💨 🌀 💡|||0
 T. Gió làm cánh quạt quay.
-V! Gió quay, máy làm ra điện.
+V! Gió quay, máy làm ra điện. [cười chung]
 
 === kham 233
 title: Nhà Sàn Xây Cao Cho Đẹp Thôi?
@@ -342,11 +353,12 @@ T. Gió luồn dưới sàn, nhà mát rượi.
 # explore|vuon|🏠 🐔 🪵|||0
 T. Dưới gầm sàn, bà con cất củi, nuôi gà.
 V! Thật là khéo léo.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|dong_que|🏠 🏔️ ⬆️|||5
 V? Bé đoán xem, nhà sàn nằm sát đất hay trên cột cao?
 # end|dong_que|🏠 💧 🌿|||0
 T. Nhà sàn đứng trên cột cao.
-V! Cao ráo, thoáng mát, tránh ẩm.
+V! Cao ráo, thoáng mát, tránh ẩm. [cười chung]
 
 === kham 234
 title: Quả Cam Nổi, Bóc Vỏ Lại Chìm?
@@ -371,11 +383,12 @@ V. Lạ ghê, cùng một quả cam mà.
 # explore|bep|🍊 💨 ✨|||0
 V. Vỏ cam có nhiều túi khí nhỏ li ti.
 T! Khí nhẹ nên giúp quả cam nổi.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|bep|🍊 🥣 💧|||5
 V? Bé đoán xem, cam bóc vỏ nổi hay chìm?
 # end|bep|🍊 🥣 💨|||0
 T. Cam bóc vỏ thì chìm.
-V! Vỏ chứa khí nên cam còn vỏ nổi.
+V! Vỏ chứa khí nên cam còn vỏ nổi. [cười chung]
 
 === kham 235
 title: Ôi, Ống Hút Bị Gãy Rồi!
@@ -400,11 +413,12 @@ T. Nên mắt ta thấy ống hút như bị gãy.
 # explore|phong_khach|🥄 💧 👀|||0
 T! Đó là trò đánh lừa mắt vui thôi.
 V. Cái thìa trong ly nước cũng nhìn cong thế.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_khach|🥤 💧 👀|||5
 V? Bé đoán xem, ống hút trong nước có thật sự gãy không?
 # end|phong_khach|🥤 💧 ✨|||0
 T. Ống hút không hề gãy.
-V! Nước làm hình nhìn bị lệch.
+V! Nước làm hình nhìn bị lệch. [cười chung]
 
 === kham 236
 title: Mái Nhà Sao Lại Hình Tam Giác?
@@ -429,11 +443,12 @@ T. Đặt sách lên, giấy vẫn đứng vững.
 # explore|dong_que|🌉 🔺 🏠|||0
 V. Giàn cầu, mái nhà hay dùng tam giác.
 T! Ba cạnh nối nhau nên rất vững.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|troi_mua|🏠 🔺 🌧️|||5
 V? Bé đoán xem, mái nhà có hình gì để nước trượt xuống?
 # end|troi_mua|🏠 🔺 💧|||0
 T. Mái dốc hình tam giác.
-V! Tam giác đứng vững, mưa trượt nhanh.
+V! Tam giác đứng vững, mưa trượt nhanh. [cười chung]
 
 === kham 237
 title: Sao Rơi Xuống Kìa! Ước Đi!
@@ -458,11 +473,12 @@ T. Nó lao vào không khí quanh Trái Đất.
 # explore|vuon|🌠 🔥 ✨|||0
 V. Nó cọ mạnh vào không khí nên nóng và sáng lên.
 T! Nó cháy gần hết trước khi chạm đất.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|vuon|🌠 🪨 ⭐|||5
 V? Bé đoán xem, sao băng là ngôi sao hay mảnh đá?
 # end|vuon|🌠 ⭐ 🪨|||0
 T. Sao băng là mảnh đá nhỏ.
-V! Nó sáng lên khi bay vào không khí.
+V! Nó sáng lên khi bay vào không khí. [cười chung]
 
 === kham 238
 title: Thư Của Chim Én Từ Xứ Lạnh
@@ -487,11 +503,12 @@ T. Bay xa, nhưng én vẫn tìm được đường.
 # explore|vuon|🐦 🌸 🏠|||0
 V. Xuân đến, én lại bay về làm tổ.
 T! Người ta gọi là én báo xuân.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|dong_que|🐦 ❄️ ☀️|||5
 V? Bé đoán xem, trời rét én bay đến nơi ấm hay lạnh hơn?
 # end|dong_que|🐦 ☀️ 🌸|||0
 T. Én bay đến nơi ấm hơn.
-V! Xuân đến, én lại bay về.
+V! Xuân đến, én lại bay về. [cười chung]
 
 === kham 239
 title: Nhà Hàng Quảng Trị Có Bánh Lọc
@@ -516,11 +533,12 @@ T. Bánh gói lá chuối rồi đem hấp chín.
 # explore|bep|🥣 🍽️ 😋|||0
 T! Bánh chấm nước mắm chua ngọt thơm ngon.
 V. Đây là món ngon của Quảng Trị.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|bep|🌿 🍌 🍽️|||5
 V? Bé đoán xem, bánh lọc gói bằng lá gì?
 # end|bep|🌿 🍌 🍽️|||0
 T. Bánh lọc gói bằng lá chuối.
-V! Món ngon của quê mình.
+V! Món ngon của quê mình. [cười chung]
 
 === kham 240
 title: Khinh Khí Cầu Bay Lên Nhờ Gì?
@@ -545,11 +563,12 @@ T. Nên quả bóng nổi lên cao.
 # explore|bien|🎈 ☁️ 🌊|||0
 T! Tôm thấy cả biển xanh bên dưới.
 V. Muốn xuống thì làm khí nguội đi.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|🎈 🔥 ❓|||5
 V? Bé đoán xem, khí nóng nhẹ hay nặng hơn khí lạnh?
 # end|san_choi|🎈 ☁️ ⬆️|||0
 T. Khí nóng nhẹ hơn.
-V! Nên khinh khí cầu bay lên cao.
+V! Nên khinh khí cầu bay lên cao. [cười chung]
 
 === kham 241
 title: Thử Thách Ôn Tập: Bóng, Nam Châm, Cam

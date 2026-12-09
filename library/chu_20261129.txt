@@ -17,13 +17,14 @@ V. Em chỉ cách phân biệt cho anh nhé.
 # explore|bep|🥣 ⚽ 🩴 🍉|b|r|
 T! Chữ bờ: gậy bên trái, bụng bên phải. Bát, bóng.
 V! Chữ dờ: bụng bên trái, gậy bên phải. Dép, dưa hấu.
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|bep|🥣|b||
 T. Bát bắt đầu bằng bờ. Anh dán lại nhãn rồi!
 V. Chữ bờ, gậy đứng trước, bụng theo sau.
 # interact|bep|🩴||r|5
 V? Bé nghe nhé: dép. Bắt đầu bằng bờ hay dờ?
 # end|bep|🥣 🩴|d||
-T! Dép bắt đầu bằng dờ! Nhãn đúng hết rồi!
+T! Dép bắt đầu bằng dờ! Nhãn đúng hết rồi! [cười chung]
 
 === chu 34
 title: Hai Tem Bí Mật Trên Hộp Quà
@@ -44,13 +45,14 @@ V. Gậy chui xuống dưới, bụng quay đi đâu?
 T! Chữ pờ: bụng quay sang phải. Pin, pi-a-nô.
 V! Chữ cu: bụng quay sang trái. Quần, quà.
 T. Chữ q luôn đi với chữ u nhé.
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|🔋 👖|q||
 V. Tem bên phải là pờ, tem bên trái là cu.
 T. Mở hộp ra nào, có quần mới nè!
 # interact|phong_khach|🔋 👖||r|5
 T? Bé nhìn nhé: pin. Là chữ pờ hay chữ cu?
 # end|phong_khach|🔋 🎹|p||
-V! Pin là chữ pờ! Thám tử giỏi quá!
+V! Pin là chữ pờ! Thám tử giỏi quá! [cười chung]
 
 === chu 35
 title: Bảng Giá Ở Chợ Quê Bị Nhòe
@@ -71,13 +73,14 @@ V. Mình nhìn chữ đầu của từng cái.
 T! Chữ mờ có hai cái cầu. Mũ, mèo.
 V! Chữ nờ chỉ có một cái cầu. Nón, nơ.
 T. Hai cầu là mờ, một cầu là nờ.
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|cho_que|🧢 👒|m||
 V. Mũ bắt đầu bằng mờ, nón bắt đầu bằng nờ.
 T. Mình mua đủ cả hai nhé!
 # interact|cho_que|🎀||r|5
 V? Bé nghe nhé: nơ. Có hai cầu hay một cầu?
 # end|cho_que|🎀 👒|n||
-T! Một cầu, là nờ! Nơ xinh quá!
+T! Một cầu, là nờ! Nơ xinh quá! [cười chung]
 
 === chu 36
 title: Con Cưa Bò Ngang Ở Bãi Biển
@@ -98,13 +101,14 @@ V. Khác ở chữ u và chữ ư đó anh.
 V! Chữ u không có râu. Cua, vịt, đu đủ.
 T! Chữ ư có thêm cái râu. Cưa, sư tử.
 V. Cua bò ngang, cưa dùng để cắt gỗ.
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|bien|🦀 🪚|ư||
 T. Cua không râu, cưa có râu. Anh nhớ rồi!
 V. Cái cưa này của chú thợ mộc đó.
 # interact|bien|🦀||r|5
 V? Bé nhìn nhé: con cua. Có râu hay không râu?
 # end|bien|🦀 🪚|u||
-T! Không râu, là chữ u! Con cua ngộ nghĩnh!
+T! Không râu, là chữ u! Con cua ngộ nghĩnh! [cười chung]
 
 === chu 37
 title: Ếch Bắt Đầu Bằng Chữ E? Sai Rồi!
@@ -125,13 +129,14 @@ T. Thế thì mình xem lại từng chữ nhé.
 V! Chữ e trơn, không mũ. Xe, e dè.
 T! Chữ ê có mũ trên đầu. Ếch, bê, ghế.
 V. Con ếch đội mũ, nên là chữ ê.
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_ngu|🐸|ê||
 T. Anh nói sai rồi. Ếch bắt đầu bằng ê!
 V. Chữ ê có mũ, đọc là ê.
 # interact|phong_ngu|🚗||r|5
 T? Bé nghe nhé: xe. Có mũ hay không có mũ?
 # end|phong_ngu|🚗 🐸|e||
-V! Xe không mũ, là chữ e! Bé giỏi lắm!
+V! Xe không mũ, là chữ e! Bé giỏi lắm! [cười chung]
 
 === chu 38
 title: Thư Gửi Bạn Bông, Sao Chữ Đầu To Thế?
@@ -152,13 +157,14 @@ V. Chữ hoa dùng khi nào hả anh?
 T! Chữ hoa đứng đầu tên người, như Bông.
 V! Chữ thường ở giữa: ô, ng. Bờ hoa, bờ thường.
 T. Tên bạn nào cũng bắt đầu bằng chữ hoa.
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_khach|✉️|B||
 V. Thư đã viết đúng. Mình bỏ vào hòm thư nhé!
 T. Bạn Bông nhận thư sẽ vui lắm.
 # interact|phong_khach|✉️||r|5
 T? Bé nghĩ xem, chữ đầu tên người to hay nhỏ?
 # end|phong_khach|✉️ 📮 🌸|B||
-V! Chữ to, chữ hoa! Thư bay đến nhà bạn Bông!
+V! Chữ to, chữ hoa! Thư bay đến nhà bạn Bông! [cười chung]
 
 === chu 39
 title: Cô Giáo Vani Điểm Danh, Tôm Quên Tên
@@ -179,13 +185,14 @@ T. Anh nghe: tờ, tờ, Tôm. Là chữ tờ!
 V! Tôm bắt đầu bằng chữ tờ, hoa là T.
 T! Vani bắt đầu bằng chữ vờ, hoa là V.
 V. Tên mình luôn bắt đầu bằng chữ hoa.
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|📋 👩|T||
 T. Cô điểm danh được rồi. Có Tôm, có Vani!
 V. Mỗi bạn có một chữ cái đầu tên riêng.
 # interact|lop_hoc|📋||r|5
 V? Bé ơi, tên bé bắt đầu bằng chữ gì? Nói to nhé!
 # end|lop_hoc|📋 🔤 🎉|||
-T! Bé nói đúng rồi! Cô khen cả lớp!
+T! Bé nói đúng rồi! Cô khen cả lớp! [cười chung]
 
 === chu 40
 title: Vani Đi Chợ Mua Đồ Bắt Đầu Bằng Sờ
@@ -206,13 +213,14 @@ V. Táo, tờ. Sữa, sờ. Sữa bắt đầu bằng sờ!
 T! Sữa, sách, sô-cô-la. Cùng bắt đầu bằng sờ!
 V! Còn táo thì bắt đầu bằng tờ. Không mua nhé.
 T. Mình bỏ vào giỏ đủ ba món rồi.
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|cho_que|🛒 🥛 📚 🍫|s||
 V. Giỏ có sữa, sách, sô-cô-la. Đủ rồi!
 T. Chúng mình về nhà thôi.
 # interact|cho_que|🥛 🍎 🍫||r|5
 V? Bé chọn món nào bắt đầu bằng sờ nhé!
 # end|cho_que|🥛 🍫|s||
-T! Sữa và sô-cô-la bắt đầu bằng sờ! Giỏi quá!
+T! Sữa và sô-cô-la bắt đầu bằng sờ! Giỏi quá! [cười chung]
 
 === chu 41
 title: Ba Ơi, Con Gọi Mà Ba Không Nghe
@@ -234,13 +242,14 @@ T! Bờ, a, ba. Hai chữ bắt tay nhau!
 V! Bờ a ba. Ba, ba, ba!
 T. Đọc bờ trước, a sau, rồi ghép lại thật nhanh.
 V. Chữ a đi sau chữ bờ, nghe êm tai lắm.
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_khach|👨 ❤️|ba||
 V. Ba ơi! Ba đã nghe thấy rồi!
 T. Ba chạy đến ôm hai anh em kìa.
 # interact|phong_khach|👨||r|5
 V? Bé đọc theo nhé: bờ a ba. Ba!
 # end|phong_khach|👨 ❤️|ba||
-T! Bé đọc giỏi lắm! Ba rất vui!
+T! Bé đọc giỏi lắm! Ba rất vui! [cười chung]
 
 === chu 42
 title: Máy Ghép Tiếng Kêu Cờ A Mà Không Ra Tiếng
@@ -262,13 +271,14 @@ T! Cờ, a, ca. Cái ca nước đây rồi!
 V! Cờ a ca. Ca, ca, ca!
 T. Ghép cờ với a thì ra tiếng ca.
 V. Bé nào đọc to, máy chạy nhanh hơn!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|🤖 🥤 ✨|ca||
 V. Máy kêu ca rồi! Máy chạy được rồi!
 T. Cái ca nước cũng sáng lấp lánh.
 # interact|lop_hoc|🥤||r|5
 T? Bé đọc theo máy nhé: cờ a ca!
 # end|lop_hoc|🤖 🥤 🎉|ca||
-V! Máy cảm ơn bé! Ca nước sẵn sàng rồi!
+V! Máy cảm ơn bé! Ca nước sẵn sàng rồi! [cười chung]
 
 === chu 43
 title: Lạc Đường Giữa Đồng, Cần Cái Gì Đây?
@@ -290,13 +300,14 @@ T! Lờ, a, la. La bàn đây rồi!
 V! Lờ a la. La, la, la!
 T. Kim la bàn luôn chỉ về phía bắc.
 V. Nhờ kim chỉ hướng, mình không sợ lạc nữa.
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|dong_que|🧭 🏠|la||
 V. Có la bàn, mình tìm được hướng về nhà.
 T. Nhà thám hiểm nào cũng cần la bàn.
 # interact|dong_que|🧭||r|5
 V? Bé đọc theo nhé: lờ a la. La bàn!
 # end|dong_que|🧭 🏠 🎉|la||
-T! Mình về đến nhà rồi! Cảm ơn bé!
+T! Mình về đến nhà rồi! Cảm ơn bé! [cười chung]
 
 === chu 44
 title: Nấp Dưới Gốc Cây Đa Chờ Mưa Tạnh
@@ -318,13 +329,14 @@ T! Đờ, a, đa. Cây đa đây rồi!
 V! Đờ a đa. Đa, đa, đa!
 T. Chữ đờ có gạch ngang, nhớ nhé.
 V. Đa là cây lớn, có nhiều tán lá xanh.
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|troi_mua|🌳 ☀️|đa||
 V. Mưa tạnh rồi, nắng lên rồi!
 T. Cây đa che mưa cho hai anh em.
 # interact|troi_mua|🌳||r|5
 T? Bé đọc theo nhé: đờ a đa. Cây đa!
 # end|troi_mua|🌳 ☀️ 🌈|đa||
-V! Cầu vồng hiện lên rồi! Đẹp quá!
+V! Cầu vồng hiện lên rồi! Đẹp quá! [cười chung]
 
 === chu 45
 title: Cô Giáo Gọi Tên Mà Tôm Đọc Sai
@@ -345,13 +357,14 @@ T. Em ghép với chữ ô mới đúng hả?
 V! Cờ, ô, cô. Cờ ô cô!
 T! Cờ a ca. Cờ ô cô. Khác nhau ở chữ sau.
 V. Cô, cô, cô. Em chào cô ạ!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|👩 🌸|cô||
 T. Em chào cô ạ! Anh nói đúng rồi!
 V. Cô giáo mỉm cười khen hai anh em.
 # interact|lop_hoc|👩||r|5
 V? Bé đọc theo nhé: cờ ô cô. Chào cô!
 # end|lop_hoc|👩 🌸 🎉|cô||
-T! Bé chào cô thật lễ phép!
+T! Bé chào cô thật lễ phép! [cười chung]
 
 === chu 46
 title: Quả Bơ Béo Ngậy Trong Hộp Bí Mật
@@ -373,13 +386,14 @@ V! Bờ, ơ, bơ. Bờ ơ bơ!
 T! Bơ, bơ, bơ. Mở khóa được rồi!
 V. Hộp mở ra, có quả bơ béo ngậy.
 T. Quả bơ xanh xanh, nhìn ngon ghê!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|bep|🥑 ✨|bơ||
 T. Quả bơ! Mình làm sinh tố bơ thôi!
 V. Bờ ơ bơ, ghép chữ đúng rồi.
 # interact|bep|🥑||r|5
 V? Bé đọc theo nhé: bờ ơ bơ. Quả bơ!
 # end|bep|🥑 🎉|bơ||
-T! Bé mở được hộp bí mật rồi!
+T! Bé mở được hộp bí mật rồi! [cười chung]
 
 === chu 47
 title: Ba Vòng Thi Ghép Chữ Thành Tiếng
@@ -401,13 +415,14 @@ T! Vòng hai: cờ ô cô. Cờ a ca.
 V! Vòng ba: lờ a la. La bàn!
 T. Chúng ta qua cả ba vòng rồi!
 V. Tay em cầm cờ, em vui quá!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|san_choi|🏆 🥇|||
 V. Mình ghép được ba, ca, la, cô!
 T. Cuối cùng là bờ ơ bơ. Giỏi quá!
 # interact|san_choi|🥑||r|5
 V? Bé ghép nốt nhé: bờ ơ... bơ. Đọc to lên!
 # end|san_choi|🏆 🥇 🎉|||
-T! Bé giành giải nhất cuộc thi ghép chữ!
+T! Bé giành giải nhất cuộc thi ghép chữ! [cười chung]
 
 === chu 48
 title: Em Gọi Bà, Sao Ba Chạy Ra?
@@ -429,13 +444,14 @@ T! Dấu huyền như cái dốc đi xuống. Bà, bà.
 V! Ba, giọng đều. Bà, giọng đi xuống.
 T. Em đọc đi xuống như trượt cầu trượt.
 V. Bà, bà, bà. Giọng trầm xuống thật êm!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_khach|👵 ❤️|bà||
 V. Bà ơi! Bà nghe thấy rồi!
 T. Có dấu huyền, ba thành bà.
 # interact|phong_khach|👵||r|5
 V? Bé nghe nhé: bà. Có dấu huyền không?
 # end|phong_khach|👵 ❤️|bà||
-T! Có dấu huyền! Bà ôm hai anh em nè!
+T! Có dấu huyền! Bà ôm hai anh em nè! [cười chung]
 
 === chu 49
 title: Mẹ Bảo Mua Ca, Sao Anh Mua Cá?
@@ -456,13 +472,14 @@ T. Cá là con cá, có dấu sắc!
 V! Dấu sắc nét xiên lên, như mũi tên đi lên.
 T! Ca, giọng đều. Cá, giọng đi lên.
 V. Cá có dấu sắc, ca không có dấu.
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|cho_que|🥤 🐟|ca||
 T. Anh đổi cá lấy cái ca nước cho mẹ.
 V. Còn con cá, mình mua thêm nấu canh.
 # interact|cho_que|🐟||r|5
 T? Bé nghe nhé: cá. Có dấu sắc không?
 # end|cho_que|🐟 🥤|cá||
-V! Có dấu sắc! Hôm nay có cả ca lẫn cá!
+V! Có dấu sắc! Hôm nay có cả ca lẫn cá! [cười chung]
 
 === chu 50
 title: Bể Cá Hay Bé Cá? Tôm Viết Sai Rồi
@@ -484,13 +501,14 @@ V! Dấu hỏi như cái móc câu nhỏ.
 T! Bé, giọng đều. Bể, giọng cong xuống rồi lên.
 V. Bể cá có dấu hỏi, nhớ nhé!
 T. Dấu hỏi nằm trên đầu chữ ê.
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_khach|🐠 🪧|bể||
 T. Anh sửa bảng rồi: bể cá!
 V. Cá vàng bơi vui trong bể.
 # interact|phong_khach|🐠||r|5
 V? Bé nghe nhé: bể. Có dấu hỏi không?
 # end|phong_khach|🐠 🪧 🎉|bể||
-T! Có dấu hỏi! Bé viết bảng đúng rồi!
+T! Có dấu hỏi! Bé viết bảng đúng rồi! [cười chung]
 
 === chu 51
 title: Vẽ Tranh Hay Ve Sầu? Hai Tiếng Khác Nhau
@@ -512,13 +530,14 @@ V! Dấu ngã như con sóng nhỏ lượn lên lượn xuống.
 T! Ve, giọng đều. Vẽ, giọng gãy rồi lên.
 V. Vẽ tranh có dấu ngã nhé!
 T. Cầm cọ vẽ cho đẹp thôi!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|vuon|🎨 🖌️ 🌸|vẽ||
 T. Anh vẽ một bông hoa thật đẹp.
 V. Vẽ xong rồi, em khen anh nhé!
 # interact|vuon|🎨||r|5
 T? Bé nghe nhé: vẽ. Có dấu ngã không?
 # end|vuon|🎨 🌸 🎉|vẽ||
-V! Có dấu ngã! Bức tranh thật đẹp!
+V! Có dấu ngã! Bức tranh thật đẹp! [cười chung]
 
 === chu 52
 title: Mẹ Đâu Rồi? Dấu Nặng Và Sáu Dấu Thanh
@@ -540,10 +559,11 @@ T! Dấu nặng là chấm tròn nhỏ dưới chữ.
 V! Ba, bà, bá, bả, bã, bạ. Sáu giọng khác nhau!
 T. Ngang, huyền, sắc, hỏi, ngã, nặng.
 V. Sáu dấu thanh làm tiếng đổi nghĩa luôn!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|👩 ❤️|mẹ||
 V. Mẹ ơi! Mẹ nghe thấy rồi!
 T. Mẹ ôm hai anh em thật chặt.
 # interact|phong_khach|🔤||r|5
 V? Bé đọc theo nhé: ba, bà, bá, bả, bã, bạ!
 # end|phong_khach|👩 🔤 🎉|mẹ||
-T! Bé đọc đủ sáu dấu thanh! Giỏi quá!
+T! Bé đọc đủ sáu dấu thanh! Giỏi quá! [cười chung]

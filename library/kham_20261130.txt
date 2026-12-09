@@ -22,11 +22,12 @@ T! Rễ bám chặt vào đất như bàn tay nắm chặt!
 # explore|dong_que|🌱 💧 🟫|||0
 V. Rễ còn hút nước trong đất nuôi cây.
 T. Thì ra cây uống nước bằng rễ!
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|vuon|🌳 🌱 💧|||4
 T? Bé chỉ xem, cây uống nước bằng bộ phận nào?
 # end|vuon|🌳 🌱 💧|||0
 V. Rễ giữ cho cây đứng vững.
-T! Rễ cũng hút nước cho cây uống.
+T! Rễ cũng hút nước cho cây uống. [cười chung]
 
 === kham 43
 title: Nòng Nọc Biến Thành Ai Đây?
@@ -48,11 +49,12 @@ V. Nòng nọc sinh ra từ trứng ếch dưới nước.
 # explore|dong_que|🐟 🦵 🐸|||0
 T! Nòng nọc lớn dần thì mọc chân ra.
 V. Rồi cái đuôi rụng đi, thành ếch con!
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|dong_que|🥚 🐟 🐸|||4
 V? Bé chỉ xem, ếch con nhảy trên cạn là con nào?
 # end|dong_que|🥚 🐟 🐸|||0
 T. Trứng nở thành nòng nọc, nòng nọc mọc chân.
-V! Đuôi rụng đi, ếch con nhảy ra!
+V! Đuôi rụng đi, ếch con nhảy ra! [cười chung]
 
 === kham 44
 title: Kiến Nhỏ Xíu Thấy Rõ Bằng Gì?
@@ -74,6 +76,7 @@ V. Thám tử phải tìm bảo bối thôi!
 # explore|lop_hoc|🔍 🍃|||0
 V! Em có kính lúp đây. Em soi thử nhé!
 T. Ồ, lá cây nhìn to hơn nhiều!
+V! Hihi, em cười đau cả bụng! [cười]
 # answer|lop_hoc|🔍 🐜|||0
 T! Là con kiến, có sáu cái chân nhỏ xíu!
 V. Kính lúp làm vật bé trông to ra.
@@ -81,7 +84,7 @@ V. Kính lúp làm vật bé trông to ra.
 V? Bé chỉ xem, đồ nào giúp nhìn rõ vật nhỏ?
 # end|lop_hoc|🔍 🐜|||0
 T. Kính lúp giúp ta nhìn vật nhỏ thật rõ.
-V! Thám tử nhí giải được bí ẩn rồi!
+V! Thám tử nhí giải được bí ẩn rồi! [cười chung]
 
 === kham 45
 title: Hít Vào, Thở Ra Có Gì Lạ?
@@ -106,11 +109,12 @@ V. Vòng hai: thở ra, ngực xẹp xuống.
 # explore|san_choi|🧍 🎈 💨|||0
 T. Vòng ba: mình thở đều, nhẹ nhàng nhé.
 V. Phổi giúp ta thở cả ngày lẫn đêm.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|🧍 ⬆️ 💨|||5
 T? Bé hít vào, ngực phồng lên hay xẹp xuống?
 # end|san_choi|🧍 💨|||0
 V. Hít vào thì ngực phồng lên.
-T! Thở ra thì ngực xẹp xuống!
+T! Thở ra thì ngực xẹp xuống! [cười chung]
 
 === kham 46
 title: Vì Sao Người Không Mềm Như Bông?
@@ -132,11 +136,12 @@ V. Đó là xương đó anh. Trong người có rất nhiều xương.
 # explore|phong_ngu|💀 🧍|||0
 V. Xương giữ cho người đứng thẳng được.
 T! Xương còn che chở cho tim và não nữa!
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_ngu|🦴 🧸 🦵|||4
 V? Bé sờ đầu gối đi, thấy cứng hay mềm?
 # end|phong_ngu|🦴 💀 🧍|||0
 T. Trong người ta có bộ xương cứng.
-V! Xương giúp người đứng vững và che chở bên trong.
+V! Xương giúp người đứng vững và che chở bên trong. [cười chung]
 
 === kham 47
 title: Đường Biến Đi Đâu Mất Rồi?
@@ -161,11 +166,12 @@ T. Đường không mất, nó hòa vào nước.
 # explore|bep|🥛 🏖️ 🥄|||0
 T? Thử với cát nhé. Anh khuấy mãi!
 V. Cát vẫn nằm dưới đáy cốc, không tan.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|bep|🥛 🍬 🏖️|||4
 V? Bé đoán xem, đường hay cát tan trong nước?
 # end|bep|🍬 🥛 🏖️|||0
 T. Đường tan trong nước, nước thành ngọt.
-V! Còn cát thì không tan đâu!
+V! Còn cát thì không tan đâu! [cười chung]
 
 === kham 48
 title: Hạt Mưa Trên Núi Đi Về Đâu?
@@ -190,11 +196,12 @@ T. Bước ba: sông uốn lượn chảy qua làng.
 # explore|bien|🌊 🏖️|||0
 T! Bước bốn: sông chảy ra biển rộng.
 V. Nước biển bốc hơi, lại thành mây rồi mưa.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|bien|⛰️ 🏞️ 🌊|||4
 V? Bé nghĩ xem, nước sông chảy ra đâu?
 # end|bien|⛰️ 🏞️ 🌊|||0
 T. Nước chảy từ núi xuống suối, xuống sông.
-V! Cuối cùng sông chảy ra biển!
+V! Cuối cùng sông chảy ra biển! [cười chung]
 
 === kham 49
 title: Rừng Xanh Là Nhà Của Ai?
@@ -219,11 +226,12 @@ V. Rừng là nhà của nhiều con vật!
 # explore|vuon|🌲 🍃 💨|||0
 V. Cây cho bóng mát, giữ không khí trong lành.
 T. Hít một hơi, thấy mát quá!
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|vuon|🌲 🐦 🐿️|||4
 T? Bé chỉ xem, con vật nào sống trong rừng?
 # end|vuon|🌲 🐿️ 🦌|||0
 V. Rừng xanh là nhà của nhiều con vật.
-T! Rừng còn giúp không khí trong lành!
+T! Rừng còn giúp không khí trong lành! [cười chung]
 
 === kham 50
 title: Cá Bơi Bằng Gì Mà Nhanh Thế?
@@ -245,11 +253,12 @@ V. Cá vẫy đuôi và vây để bơi tới trước!
 # explore|bien|🐟 💧|||0
 V! Cá còn có mang ở hai bên đầu.
 T. Mang giúp cá thở được dưới nước đó.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|bien|🐠 🐟 🐙|||4
 V? Bé chỉ xem, cái đuôi của cá nằm ở đâu?
 # end|bien|🐠 🐟 💧|||0
 T. Cá bơi nhờ vây và đuôi.
-V! Cá thở bằng mang dưới nước!
+V! Cá thở bằng mang dưới nước! [cười chung]
 
 === kham 51
 title: Nồi Nước Sôi Bay Đi Đâu?
@@ -271,11 +280,12 @@ V. Hơi nước bay lên, mình thấy khói trắng.
 # explore|bep|🍲 💧|||0
 V! Hơi gặp nắp vung mát thì thành giọt nước.
 T. Giọt nước lại rơi xuống nồi đó.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|bep|🍲 🔥 🧑|||5
 V? Bé đứng xa hay lại gần nồi đang nóng?
 # end|bep|🍲 💨 💧|||0
 T. Nước nóng bốc hơi bay lên.
-V! Nồi đang nóng thì bé đứng xa nhé!
+V! Nồi đang nóng thì bé đứng xa nhé! [cười chung]
 
 === kham 52
 title: Ai Kêu Ọc Ọc Trong Bụng Thế?
@@ -300,11 +310,12 @@ T. Dạ dày trống nên kêu ọc ọc đó.
 # explore|bep|🍚 🍲 🥛|||0
 V. Đó là cách bụng nhắc anh đi ăn.
 T! Ăn xong thì dạ dày no, hết kêu liền.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|bep|🍚 🍲 🥛|||4
 V? Bé nghe bụng kêu ọc ọc, bé cần làm gì?
 # end|bep|🍚 🍲 😋|||0
 T. Bụng đói thì kêu ọc ọc.
-V! Đó là lúc cơ thể cần ăn.
+V! Đó là lúc cơ thể cần ăn. [cười chung]
 
 === kham 53
 title: Hoa Rụng Rồi, Quả Từ Đâu Ra?
@@ -329,11 +340,12 @@ T. Nắng mưa nuôi quả lớn lên.
 # explore|vuon|🍎 🌰|||0
 T. Quả chín thơm ngọt, bên trong có hạt.
 V! Hạt rơi xuống đất sẽ mọc cây mới!
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|vuon|🌸 🍏 🍎|||4
 V? Bé chỉ xem, cái gì có trước, hoa hay quả?
 # end|vuon|🌸 🍏 🍎|||0
 T. Hoa tàn rồi kết thành quả.
-V! Quả chín có hạt để mọc cây mới!
+V! Quả chín có hạt để mọc cây mới! [cười chung]
 
 === kham 54
 title: Anh Vẽ Kiến Có Mấy Cái Chân?
@@ -358,11 +370,12 @@ T. Kiến có sáu chân và hai cái râu.
 # explore|vuon|🐜 🍚 🍪|||0
 V. Kiến đi thành hàng, cùng tha mồi về tổ.
 T! Kiến chăm chỉ ghê, mình học theo nhé!
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|vuon|🐜 🦵 🖍️|||4
 V? Bé giúp anh Tôm: kiến có mấy cái chân?
 # end|vuon|🐜 🦵 🍚|||0
 T. Kiến có sáu cái chân.
-V! Kiến sống thành đàn, chăm chỉ tha mồi!
+V! Kiến sống thành đàn, chăm chỉ tha mồi! [cười chung]
 
 === kham 55
 title: Khối Nào Lăn Được, Khối Nào Không?
@@ -387,11 +400,12 @@ V. Hộp có góc nhọn nên chỉ trượt thôi.
 # explore|phong_khach|🥫 ➡️|||0
 V! Vòng ba: lon sữa. Em đẩy nhẹ, lon lăn tròn!
 T. Vậy vật tròn thì lăn, vật vuông thì không.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_khach|⚽ 📦 🥫|||4
 V? Bé đoán xem, quả bóng hay cái hộp lăn được?
 # end|phong_khach|⚽ 🥫 📦|||0
 T. Bóng và lon tròn thì lăn được.
-V! Hộp vuông thì không lăn nhé!
+V! Hộp vuông thì không lăn nhé! [cười chung]
 
 === kham 56
 title: Đi Chợ Quê Có Gì Vui?
@@ -416,11 +430,12 @@ T. Mình mua một con cá cho bữa trưa.
 # explore|cho_que|🍎 🍊 💰|||0
 T! Rồi mua thêm táo, cam cho cả nhà.
 V. Mình đưa tiền cho cô bán hàng nhé.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|cho_que|🥬 🐟 🍎|||4
 V? Bé chỉ xem, mình mua rau ở đâu?
 # end|cho_que|🛒 🥬 🐟 🍎|||0
 T. Chợ bán rau, cá, thịt, trái cây.
-V! Mua đồ thì mình trả tiền cho người bán!
+V! Mua đồ thì mình trả tiền cho người bán! [cười chung]
 
 === kham 57
 title: Căn Nhà Mới Được Xây Thế Nào?
@@ -445,11 +460,12 @@ V. Từng viên một, tường cao dần lên!
 # explore|san_choi|🏠 🎨|||0
 V. Bước ba: lợp mái. Bước bốn: sơn tường thật đẹp.
 T! Thế là có ngôi nhà mới xinh xắn!
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|🧱 🏠 🎨|||4
 V? Bé chỉ xem, tường nhà được xây bằng gì?
 # end|san_choi|🧱 🏠 👷|||0
 T. Nhà được xây bằng gạch.
-V! Chú thợ xây làm ra những ngôi nhà!
+V! Chú thợ xây làm ra những ngôi nhà! [cười chung]
 
 === kham 58
 title: Tờ Giấy Này Từ Đâu Mà Ra?
@@ -474,11 +490,12 @@ V! Sợi ấy lấy từ gỗ cây đó anh.
 # explore|vuon|🌲 🏭 📄|||0
 V. Người ta cắt cây, nghiền gỗ ở nhà máy.
 T. Rồi ép thành những tờ giấy mỏng.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|lop_hoc|📄 🌲 🏭|||4
 V? Bé đoán xem, giấy làm từ cái gì?
 # end|lop_hoc|📄 🌲 ✏️|||0
 T. Giấy được làm từ gỗ cây.
-V! Mình vẽ cả hai mặt để quý giấy nhé!
+V! Mình vẽ cả hai mặt để quý giấy nhé! [cười chung]
 
 === kham 59
 title: Phở Thơm Nóng Có Những Gì?
@@ -500,11 +517,12 @@ V. Nước dùng nấu từ xương, hầm thật lâu.
 # explore|bep|🍜 🥩|||0
 V! Rồi đến bánh phở trắng mềm và thịt bò.
 T. Thêm hành lá và rau thơm cho xanh tô.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|bep|🍜 🥩 🧅|||4
 T? Bé chọn xem, thịt có trong tô phở không?
 # end|bep|🍜 🥩 🧅|||0
 V. Phở là món ngon của người Việt.
-T! Tô phở nóng nên mình chờ nguội bớt nhé!
+T! Tô phở nóng nên mình chờ nguội bớt nhé! [cười chung]
 
 === kham 60
 title: Áo Dài Việt Nam Đẹp Thế Nào?
@@ -529,11 +547,12 @@ T. Màu áo tươi sáng, thêu hoa thật xinh.
 # explore|phong_khach|🎉 🌸|||0
 T. Mọi người mặc áo dài dịp Tết và lễ hội.
 V! Ai mặc áo dài cũng thật duyên dáng!
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|🎁 🌸 🎀|||4
 V? Bé nhớ xem, áo dài mặc vào dịp nào?
 # end|phong_khach|🎁 🌸 🎉|||0
 T. Áo dài là trang phục của người Việt.
-V! Mình mặc vào ngày Tết và lễ hội!
+V! Mình mặc vào ngày Tết và lễ hội! [cười chung]
 
 === kham 61
 title: Giọt Nước Đi Vòng Quanh Thế Nào?
@@ -558,8 +577,9 @@ T. Giọt nước nằm cùng nước biển.
 # explore|bien|☀️ 💨 ☁️|||0
 T! Vòng ba: nắng làm nước bốc hơi bay lên.
 V. Hơi nước gặp nhau thành mây trên trời.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|bien|☁️ 🌧️ 🌊|||5
 V? Bé nhớ không, mây sẽ làm gì nữa?
 # end|troi_mua|☁️ 🌧️ 🌊|||0
 T. Mây nặng thì lại rơi thành mưa.
-V! Giọt nước cứ đi vòng quanh như thế!
+V! Giọt nước cứ đi vòng quanh như thế! [cười chung]

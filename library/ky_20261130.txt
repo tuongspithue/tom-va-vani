@@ -22,11 +22,12 @@ T! Em nói thử đi: cho mình chơi với nhé!
 # explore|san_choi|⚽ 🤝 😊|||0
 V! Các bạn đáp: vào đây chơi cùng nào!
 T. Nói lời xin đẹp thì bạn vui lòng cho vào.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|san_choi|🧒 👧 ⚽ 🙋|||4
 T? Bé nói thử câu xin vào chơi nào!
 # end|san_choi|⚽ 🤝 😊|||0
 V! Em xin được rồi, vui quá!
-T. Biết nói lời xin, em có thêm bạn.
+T. Biết nói lời xin, em có thêm bạn. [cười chung]
 
 === ky 81
 title: Tóc Rối Như Tổ Chim
@@ -51,11 +52,12 @@ T. Chải nhẹ nhẹ, tóc không đau nữa.
 # explore|phong_ngu|🪞 😊|||0
 T! Anh soi gương xem, tóc gọn rồi!
 V. Em cũng tự chải được nữa.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_ngu|🪮 🪞 💇|||4
 T? Bé chọn xem, đồ nào dùng để chải tóc?
 # end|phong_ngu|🪮 🪞 😊|||0
 V. Cái lược dùng để chải tóc.
-T! Tóc gọn gàng, mình thật xinh!
+T! Tóc gọn gàng, mình thật xinh! [cười chung]
 
 === ky 82
 title: Giường Biến Hình Trong Bốn Bước
@@ -77,6 +79,7 @@ T. Bước hai: xếp gối ngay ngắn.
 # explore|phong_ngu|🛏️ 🛌 🧸|||0
 V. Bước ba: gấp chăn lại một nửa.
 T! Bước bốn: đặt gấu bông lên giường!
+V! Ha ha, em thấy vui ghê! [cười]
 # problem|phong_ngu|🛏️ 🧸|||0
 T~ Anh quên bước nào nhỉ?
 V. Anh nhớ lại theo thứ tự nhé.
@@ -84,7 +87,7 @@ V. Anh nhớ lại theo thứ tự nhé.
 T? Bé đoán, bước một là gì nào?
 # end|phong_ngu|🛏️ 🧸 ✨|||0
 V! Giường gọn gàng, em thích quá!
-T. Bốn bước nhỏ, ngày mới vui hơn.
+T. Bốn bước nhỏ, ngày mới vui hơn. [cười chung]
 
 === ky 83
 title: Đi Chợ Cùng Mẹ Trả Tiền Làm Sao?
@@ -106,6 +109,7 @@ V. Bác nói: rau này mười nghìn đồng.
 # explore|cho_que|💵 💴 🥬|||0
 T! Anh đưa bác hai mươi nghìn đồng.
 V. Bác thối lại mười nghìn đồng cho mình.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # problem|cho_que|🥬 💵 😊|||0
 V! Mình nói cảm ơn bác nhé!
 T. Cảm ơn bác ạ, bác bán rau ngon quá!
@@ -113,7 +117,7 @@ T. Cảm ơn bác ạ, bác bán rau ngon quá!
 T? Bé nói xem, mua xong mình nói gì với bác?
 # end|cho_que|🥬 🧺 🙏|||0
 V. Mua đồ phải trả tiền và nhận tiền thừa.
-T! Nhớ nói cảm ơn người bán nhé.
+T! Nhớ nói cảm ơn người bán nhé. [cười chung]
 
 === ky 84
 title: Hắt Xì Bay Khắp Nơi
@@ -138,11 +142,12 @@ T. Anh hắt xì vào khuỷu tay thử xem.
 # explore|phong_khach|🧻 🗑️ 🧼|||0
 T! Khăn giấy dùng xong bỏ vào thùng rác.
 V. Rồi rửa tay bằng xà phòng sạch sẽ.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|🤧 💪 🧻|||4
 T? Bé chỉ xem, hắt xì thì che bằng gì?
 # end|phong_khach|💪 🧻 🧼|||0
 V! Che miệng và rửa tay nhé!
-T. Mình khỏe, bạn bè cũng khỏe.
+T. Mình khỏe, bạn bè cũng khỏe. [cười chung]
 
 === ky 85
 title: Môi Khô Rồi, Cơ Thể Cần Gì?
@@ -167,11 +172,12 @@ T. Anh uống từng ngụm nhỏ nhé.
 # explore|san_choi|🥤 😊 🏃|||0
 T! Ôi, uống nước xong khỏe hẳn!
 V. Chơi nhiều, trời nóng thì uống nước đều nhé.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|🥤 🥵 ☀️|||4
 T? Bé đoán, khát thì mình nên uống gì?
 # end|san_choi|🥤 😊 💧|||0
 V. Khát thì uống nước lọc.
-T! Uống đủ nước, cơ thể khỏe ghê.
+T! Uống đủ nước, cơ thể khỏe ghê. [cười chung]
 
 === ky 86
 title: Hai Thùng Rác Hai Màu
@@ -196,11 +202,12 @@ T! Chai và giấy bỏ thùng vàng nhé!
 # explore|vuon|🥫 🥤 🟡|||0
 V. Vòng ba: lon nước, ly nhựa.
 T~ Mấy thứ này sạch, bỏ thùng vàng.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|vuon|🍌 🍼 🟢 🟡|||4
 T? Bé chọn xem, vỏ chuối bỏ thùng màu gì?
 # end|vuon|🍌 🟢 🍼 🟡|||0
 V! Vỏ chuối bỏ thùng xanh.
-T. Chai nhựa bỏ thùng vàng, đúng rồi!
+T. Chai nhựa bỏ thùng vàng, đúng rồi! [cười chung]
 
 === ky 87
 title: Người Lạ Nhắn Tin Cho Con
@@ -225,11 +232,12 @@ T! Đúng rồi, việc đó cần đợi mẹ biết.
 # explore|phong_khach|📱 👩 🤗|||0
 V. Em đưa điện thoại cho mẹ xem nhé.
 T. Mẹ sẽ giúp mình xử lý an toàn.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|📱 👩 🙅|||4
 T? Bé nghĩ, người lạ nhắn tin thì kể với ai?
 # end|phong_khach|📱 👩 💛|||0
 V. Người lạ nhắn thì báo mẹ ngay.
-T! Báo người lớn là em giỏi lắm.
+T! Báo người lớn là em giỏi lắm. [cười chung]
 
 === ky 88
 title: Lá Thư Kế Hoạch Của Một Ngày
@@ -254,11 +262,12 @@ T! Buổi chiều đọc sách nữa nhé!
 # explore|lop_hoc|🌙 🛁 🛏️|||0
 V. Buổi tối: tắm, đọc truyện, đi ngủ.
 T. Có kế hoạch, mình không quên việc nào.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|lop_hoc|📋 🌅 🌙|||4
 T? Bé nói xem, đánh răng buổi sáng hay buổi tối?
 # end|lop_hoc|📋 ✅ 😊|||0
 V! Kế hoạch giúp mình làm đủ việc.
-T. Làm xong là mình tự hào ghê!
+T. Làm xong là mình tự hào ghê! [cười chung]
 
 === ky 89
 title: Chú Chó Lạ Ngoài Cổng
@@ -283,11 +292,12 @@ T! Chó lạ chưa quen mình, có thể sợ.
 # explore|dong_que|👩 🏠|||0
 T. Bước ba: gọi mẹ hoặc người lớn.
 V. Rồi mình đi vào nhà thật nhẹ.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|dong_que|🐕 🧍 👩|||4
 T? Bé chọn xem, thấy chó lạ thì chạy hay đứng yên?
 # end|dong_que|🐕 🧍 👩|||0
 V! Đứng yên và gọi người lớn.
-T. Mình bình tĩnh là mình an toàn.
+T. Mình bình tĩnh là mình an toàn. [cười chung]
 
 === ky 90
 title: Thấy Bạn Bị Đẩy, Mình Làm Gì?
@@ -312,11 +322,12 @@ T! Anh đến hỏi thăm: bạn có sao không?
 # explore|lop_hoc|🏫 💬|||0
 V. Rồi mình đi kể với cô giáo.
 T. Cô sẽ giúp cả lớp được an toàn.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|lop_hoc|😢 🤝 🧑|||4
 T? Bé chọn xem, thấy bạn bị đẩy thì nên làm gì?
 # end|lop_hoc|🤝 🧑 💛|||0
 V! Hỏi thăm bạn và kể với cô.
-T. Mình giúp bạn là mình tốt bụng.
+T. Mình giúp bạn là mình tốt bụng. [cười chung]
 
 === ky 91
 title: Alô, Ông Ơi! Con Nhớ Ông
@@ -338,6 +349,7 @@ V. Ông ơi, ông có khỏe không ạ?
 # explore|phong_khach|📞 😊 🌸|||0
 T! Ông ơi, hôm nay con tập vẽ hoa!
 V. Con nói chậm để ông nghe rõ nhé.
+T! Ha ha, em thấy vui ghê! [cười]
 # problem|phong_khach|📞 👴 🤗|||0
 T. Ông khen con giỏi, ông vui lắm!
 V. Mình còn phải chào ông trước khi tắt máy.
@@ -345,7 +357,7 @@ V. Mình còn phải chào ông trước khi tắt máy.
 T? Bé nói thử câu chào ông trước khi tắt máy nào!
 # end|phong_khach|📞 👴 💛|||0
 V. Con chào ông ạ, hẹn gặp ông nhé!
-T! Gọi cho ông bà, ông bà vui lắm.
+T! Gọi cho ông bà, ông bà vui lắm. [cười chung]
 
 === ky 92
 title: Bà Xách Nặng Quá, Giúp Nhé?
@@ -367,6 +379,7 @@ V. Con chào bà ạ, bà đi từ từ nhé!
 # explore|dong_que|👵 🪑 🌳|||0
 V. Vòng hai: mời bà ngồi nghỉ dưới cây.
 T. Mời bà ngồi nghỉ, bà mỏi chân rồi.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # problem|dong_que|🧺 🍎 👵|||0
 T~ Vòng ba: giỏ nặng, mình xách giúp được không?
 V. Mình hỏi bà trước, rồi gọi mẹ cùng giúp.
@@ -374,7 +387,7 @@ V. Mình hỏi bà trước, rồi gọi mẹ cùng giúp.
 T? Bé chọn xem, giúp bà bằng cách nào?
 # end|dong_que|👵 🙏 💛|||0
 V! Mở cửa, mời bà ngồi nghỉ.
-T. Giúp người già là em ngoan.
+T. Giúp người già là em ngoan. [cười chung]
 
 === ky 93
 title: Em Bé Khóc Òa, Anh Làm Gì?
@@ -396,6 +409,7 @@ V. Em bé thích gấu bông lắm!
 # explore|phong_ngu|👶 🎵 🤗|||0
 V. Mình hát nhỏ cho em nghe đi anh.
 T! Ru em ngủ, em đừng khóc nữa nhé!
+V! Hihi, em cười đau cả bụng! [cười]
 # problem|phong_ngu|👶 😭 👩|||0
 T~ Em vẫn khóc, hay là em đói rồi?
 V. Mình gọi mẹ giúp, không bế em một mình.
@@ -403,7 +417,7 @@ V. Mình gọi mẹ giúp, không bế em một mình.
 T? Bé nghĩ, em khóc mãi thì gọi ai?
 # end|phong_ngu|👶 👩 💛|||0
 V. Em đã cười rồi, mẹ ơi!
-T! Anh giúp mẹ chăm em là ngoan nhất.
+T! Anh giúp mẹ chăm em là ngoan nhất. [cười chung]
 
 === ky 94
 title: Hộp Bút Màu Chung Của Lớp
@@ -428,11 +442,12 @@ V! Vẽ thì phải cầm nhẹ nhàng thôi!
 # explore|lop_hoc|🖍️ 🧰 ✅|||0
 V. Dùng xong thì đậy nắp, cất vào hộp.
 T. Đồ chung là của cả lớp nên mình giữ gìn.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|lop_hoc|🖍️ 🧰 💥|||4
 T? Bé nghĩ, dùng bút xong mình phải làm gì?
 # end|lop_hoc|🖍️ 🧰 😊|||0
 V! Dùng nhẹ tay, cất đúng chỗ.
-T. Đồ chung của lớp, cả lớp giữ gìn.
+T. Đồ chung của lớp, cả lớp giữ gìn. [cười chung]
 
 === ky 95
 title: Vẽ Hỏng Rồi, Mình Vẽ Lại Nhé!
@@ -457,11 +472,12 @@ V. Vòng hai: lấy tờ giấy mới nhé.
 # explore|phong_khach|🖌️ 🌈 🌻|||0
 T. Vòng ba: vẽ lại, lần này đẹp hơn!
 V! Ơ, em vẽ được bông hoa rồi!
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_khach|🎨 🌻 🙋|||4
 T? Bé nói, vẽ hỏng thì mình làm gì?
 # end|phong_khach|🎨 🌻 🎉|||0
 V! Em thử lại và em làm được!
-T. Sai rồi làm lại, em càng giỏi.
+T. Sai rồi làm lại, em càng giỏi. [cười chung]
 
 === ky 96
 title: Bạn Không Ăn Được Món Này
@@ -486,11 +502,12 @@ T. Anh hiểu rồi, mình không ép bạn nữa.
 # explore|bep|👩 🍪 ❓|||0
 V! Trước khi chia đồ ăn, mình hỏi mẹ trước.
 T. Và mình mời bạn món khác bạn ăn được!
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|bep|🍪 🙅 👩 🍎|||4
 T? Bé nghĩ, bạn nói không ăn được thì mình có ép không?
 # end|bep|🍎 🤝 💛|||0
 V. Không ép bạn, và hỏi mẹ trước.
-T! Mình quan tâm bạn thật nhiều.
+T! Mình quan tâm bạn thật nhiều. [cười chung]
 
 === ky 97
 title: Trưa Nắng Cần Nghỉ Một Chút
@@ -515,11 +532,12 @@ T. Chiều dậy anh khỏe hơn nhỉ?
 # explore|phong_ngu|😊 🏃 ⚽ 🧸|||0
 V! Dậy rồi chơi bóng vui hơn nhiều.
 T. Anh ngủ trưa nhé, em ôm gấu bông.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_ngu|😴 🧸 ☀️|||4
 T? Bé nói, trưa mình nên chơi hay nghỉ?
 # end|phong_ngu|😴 🧸 😊|||0
 V. Ngủ trưa giúp cơ thể khỏe.
-T! Dậy rồi mình vui hơn.
+T! Dậy rồi mình vui hơn. [cười chung]
 
 === ky 98
 title: Xin Lỗi Bằng Một Việc Làm
@@ -541,6 +559,7 @@ T. Xin lỗi bạn, mình lỡ làm đổ bi.
 # explore|san_choi|🔴 🔵 🧺|||0
 V. Bước hai: giúp bạn nhặt bi lên.
 T! Bước ba: nhặt đủ vào hộp, không sót viên nào.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # problem|san_choi|🔴 🔵 ✅|||0
 V. Bước bốn: nhớ cẩn thận lần sau.
 T. Anh sẽ đi chậm, không chạy gần bạn.
@@ -548,7 +567,7 @@ T. Anh sẽ đi chậm, không chạy gần bạn.
 T? Bé nghĩ, ngoài lời xin lỗi, mình làm gì nữa?
 # end|san_choi|🔴 🔵 🤝|||0
 V! Xin lỗi và nhặt giúp bạn.
-T. Làm đúng, bạn vui lòng tha thứ.
+T. Làm đúng, bạn vui lòng tha thứ. [cười chung]
 
 === ky 99
 title: Thử Thách Bé Tự Lập Ba Vòng
@@ -573,8 +592,9 @@ T! Soi gương xem, tóc gọn rồi!
 # explore|phong_khach|🎒 📚 ✏️|||0
 T. Vòng ba: bỏ sách vở vào cặp.
 V~ Em kiểm tra lại, đủ rồi chưa nhỉ?
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|🛏️ 🪮 🎒 ⏰|||5
 T? Bé nói xem, ba vòng gồm những việc gì?
 # end|phong_khach|🛏️ 🪮 🎒 🏆|||0
 V! Dọn giường, chải tóc, soạn cặp.
-T. Mình tự làm được hết, giỏi quá!
+T. Mình tự làm được hết, giỏi quá! [cười chung]

@@ -22,11 +22,12 @@ V. Mặt Trời cho ta ánh sáng và hơi ấm.
 # explore|vuon|🌱 ☀️ 🕶️|||0
 T. Nhờ nắng, cây xanh lớn lên được.
 V! Nhưng đừng nhìn thẳng vào Mặt Trời nhé, hại mắt đó!
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|san_choi|☀️ 🌱 💡 🕶️|||5
 V? Bé nhớ không, Mặt Trời cho ta những gì?
 # end|san_choi|☀️ 🌱 💡|||0
 T. Mặt Trời cho ánh sáng và hơi ấm.
-V! Mình cảm ơn Mặt Trời nhé!
+V! Mình cảm ơn Mặt Trời nhé! [cười chung]
 
 === kham 63
 title: Anh Cầm Bản Đồ Ngược Rồi!
@@ -51,11 +52,12 @@ V. Chuyện xưa kể có rùa vàng đòi lại gươm thần.
 # explore|san_choi|🚲 🌸 🏛️|||0
 T! Phố cổ có nhiều xe đạp và hàng hoa.
 V. Còn Văn Miếu là ngôi trường rất xưa của nước mình.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|san_choi|🐢 🌸 🏛️|||5
 V? Bé nhớ hồ nào nằm giữa thành phố Hà Nội?
 # end|san_choi|🐢 🏙️ 🇻🇳|||0
 T. Hà Nội là thủ đô, có Hồ Gươm đẹp.
-V! Việt Nam mình thật đáng yêu!
+V! Việt Nam mình thật đáng yêu! [cười chung]
 
 === kham 64
 title: Trăng Có Tự Bật Đèn Không?
@@ -80,11 +82,12 @@ V. Mặt Trăng cũng vậy, nhận ánh sáng từ Mặt Trời.
 # explore|phong_ngu|🌙 ☀️ 🔦|||0
 V. Mặt Trăng không tự sáng đâu anh.
 T! Trăng chỉ phản chiếu ánh sáng Mặt Trời thôi!
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_ngu|🌙 ☀️ ⚽ 🔦|||5
 V? Bé đoán xem, trăng sáng nhờ đâu?
 # end|phong_ngu|🌙 ☀️ ✨|||0
 T. Trăng sáng nhờ ánh sáng Mặt Trời.
-V! Trăng giống tấm gương nhỏ trên trời!
+V! Trăng giống tấm gương nhỏ trên trời! [cười chung]
 
 === kham 65
 title: Ba Xô Lẫn Lộn: Đất, Cát Hay Đá?
@@ -109,11 +112,12 @@ V. Đá không bóp mềm được đâu.
 # explore|vuon|🟫 💧 🪴|||0
 V! Vòng ba: đất. Đất ẩm, mềm, dễ nặn.
 T. Cây trồng trong đất sẽ lớn lên.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|vuon|🟫 🏖️ 🪨 🪴|||5
 V? Bé nhớ không, trồng cây thì dùng gì?
 # end|vuon|🟫 🪴 🌱|||0
 T. Trồng cây dùng đất mềm và ẩm.
-V! Cát thì rơi, đá thì cứng!
+V! Cát thì rơi, đá thì cứng! [cười chung]
 
 === kham 66
 title: Hộp Quà Tròn Tròn Có Gì Thế?
@@ -138,11 +142,12 @@ T. Màu xanh là biển, biển rộng hơn đất liền.
 # explore|lop_hoc|🌏 🇻🇳 🔍|||0
 T! Nước Việt Nam mình đây, nhỏ xíu à!
 V. Nhỏ mà thân thương, là nhà của mình.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|lop_hoc|🌍 🌊 ⚽|||5
 V? Bé đoán xem, Trái Đất hình gì?
 # end|lop_hoc|🌍 🌊 🇻🇳|||0
 T. Trái Đất có hình tròn.
-V! Trên đó có biển xanh và nước mình!
+V! Trên đó có biển xanh và nước mình! [cười chung]
 
 === kham 67
 title: Vặn Vòi Nước Sao Chẳng Thấy Gì?
@@ -167,11 +172,12 @@ V. Bước ba: nước theo ống đi dưới đất.
 # explore|bep|🔧 🚰 🏠|||0
 V! Bước bốn: nước tới vòi nhà mình.
 T! Vặn vòi là nước chảy ra rồi!
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|bep|🏞️ 🏭 🔧 🚰|||5
 V? Bé nhớ không, nước đi qua đâu để được lọc sạch?
 # end|bep|🏭 💧 🚰|||0
 T. Nước được lọc sạch ở nhà máy.
-V. Nước sạch đi theo ống tới vòi nhà mình.
+V. Nước sạch đi theo ống tới vòi nhà mình. [cười chung]
 
 === kham 68
 title: Mặt Trời Chạy Mất, Trời Tối Thui!
@@ -196,11 +202,12 @@ T. Phía hướng về Mặt Trời thì sáng, là ban ngày.
 # explore|phong_ngu|🌍 🌙 ⭐|||0
 V. Phía quay đi khỏi Mặt Trời thì tối, là ban đêm.
 T! Trái Đất xoay mãi nên ngày đêm cứ đến!
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|phong_ngu|🌍 🔦 🌙 ☀️|||5
 V? Bé đoán xem, phía quay lưng Mặt Trời là ban gì?
 # end|phong_ngu|🌍 🌙 ⭐|||0
 T. Phía quay đi khỏi Mặt Trời là ban đêm.
-V! Trái Đất xoay nên có ngày và đêm!
+V! Trái Đất xoay nên có ngày và đêm! [cười chung]
 
 === kham 69
 title: Đảo Gì Mà Nhiều Không Đếm Xuể?
@@ -225,11 +232,12 @@ V. Mỗi đảo có hình dáng riêng, thật kỳ lạ.
 # explore|bien|⛵ 🐟 🌅|||0
 V. Thuyền buồm đi giữa các đảo thật đẹp.
 T. Hạ Long là di sản thiên nhiên của thế giới!
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|bien|🏝️ ⛵ 🌊|||5
 V? Giữa Vịnh Hạ Long có rất nhiều gì nhỉ?
 # end|bien|🏝️ ⛵ 🌅|||0
 T. Hạ Long có rất nhiều đảo đá.
-V! Quê hương mình đẹp quá!
+V! Quê hương mình đẹp quá! [cười chung]
 
 === kham 70
 title: Mô Hình Hành Tinh Bị Rơi Lộn Xộn
@@ -254,11 +262,12 @@ V! Sao Hỏa màu đỏ, Trái Đất xanh xinh đẹp.
 # explore|phong_ngu|🪐 💍 🌍|||0
 V. Sao Thổ có vành đai như chiếc nhẫn.
 T! Trái Đất là hành tinh thứ ba, nhà của mình!
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_ngu|🌍 🪐 ☀️ 🔴|||5
 V? Bé nhớ không, nhà mình là hành tinh nào?
 # end|phong_ngu|🌍 ☀️ 🪐|||0
 T. Nhà mình là hành tinh Trái Đất.
-V! Trái Đất quay quanh Mặt Trời!
+V! Trái Đất quay quanh Mặt Trời! [cười chung]
 
 === kham 71
 title: Chợ Gì Bán Hàng Trên Sông?
@@ -283,11 +292,12 @@ T! Chị bán hàng treo hàng lên cây sào cho dễ thấy!
 # explore|cho_que|🛶 💰 🍌|||0
 T. Anh lấy một nải chuối nhé.
 V. Mua xong, anh chèo thuyền đi tiếp thôi.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|cho_que|🛶 🍍 🍌 🍉|||5
 V? Bé nhớ không, chợ nổi họp ở đâu?
 # end|cho_que|🛶 🌊 🍍|||0
 T. Chợ nổi họp ở trên sông.
-V! Người ta mua bán ngay trên thuyền!
+V! Người ta mua bán ngay trên thuyền! [cười chung]
 
 === kham 72
 title: Núi Gì Mà Phun Khói Thế?
@@ -312,11 +322,12 @@ T. Đá nóng chảy phun lên gọi là dung nham.
 # explore|dong_que|🪨 ❄️ 🔭|||0
 T! Dung nham nguội đi thì hóa thành đá cứng.
 V. Núi lửa nóng lắm, mình chỉ ngắm từ xa thôi.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|dong_que|🌋 🪨 🔥|||5
 V? Bé đoán xem, dung nham nguội thành gì?
 # end|dong_que|🌋 🪨 🔭|||0
 T. Dung nham nguội thành đá cứng.
-V! Núi lửa chỉ ngắm từ xa thôi nhé!
+V! Núi lửa chỉ ngắm từ xa thôi nhé! [cười chung]
 
 === kham 73
 title: Đàn Bầu Có Mấy Dây Thế Nhỉ?
@@ -341,11 +352,12 @@ V. Thổi hơi vào, tiếng sáo bay xa xa.
 # explore|phong_khach|🎵 🌳 🎶|||0
 V. Đàn t'rưng ở Tây Nguyên làm từ ống nứa.
 T! Gõ lên là kêu, vui như suối chảy.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|🎼 🎋 🎶|||5
 V? Bé nhớ không, đàn bầu có mấy dây?
 # end|phong_khach|🎼 🎵 🎶|||0
 T. Đàn bầu chỉ có một dây.
-V! Nhạc cụ nước mình thật hay!
+V! Nhạc cụ nước mình thật hay! [cười chung]
 
 === kham 74
 title: Quạt Nhỏ Hết Pin, Làm Sao Đây?
@@ -370,11 +382,12 @@ T! Quạt quay vù vù rồi!
 # explore|vuon|💨 ⚡ 🌬️|||0
 T. Gió mạnh cũng làm quay cánh quạt khổng lồ.
 V. Quay như thế cũng làm ra điện, không có khói.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|vuon|☀️ 🔋 💨 ⚡|||5
 V? Bé nhớ không, pin mặt trời cần gì để làm điện?
 # end|vuon|☀️ ⚡ 🔋|||0
 T. Pin mặt trời cần ánh nắng.
-V! Nắng và gió đều làm ra điện!
+V! Nắng và gió đều làm ra điện! [cười chung]
 
 === kham 75
 title: Bản Đồ Bị Cắt Làm Ba Mảnh Rồi!
@@ -399,11 +412,12 @@ T. Phần dưới là miền Nam, có Cần Thơ.
 # explore|lop_hoc|🗺️ 🧩 🇻🇳|||0
 T! Ba mảnh ghép lại thành một nước!
 V. Ba miền cùng là một nhà.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|lop_hoc|🗺️ 🧩 🇻🇳|||5
 V? Bé đoán xem, Quảng Trị thuộc miền nào?
 # end|lop_hoc|🗺️ 🇻🇳|||0
 T. Quảng Trị thuộc miền Trung.
-V! Việt Nam mình có ba miền, một nhà!
+V! Việt Nam mình có ba miền, một nhà! [cười chung]
 
 === kham 76
 title: Chai Cũ Nằm Đầy Góc Nhà!
@@ -428,11 +442,12 @@ V. Sợi ấy dệt thành áo mới đó anh.
 # explore|phong_khach|♻️ 📰 📄|||0
 V. Manh mối hai: giấy cũ được nghiền ra.
 T. Rồi làm thành giấy mới dùng lại được.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|♻️ 📰 🧴 📄|||5
 V? Bé nhớ không, giấy cũ làm lại thành gì?
 # end|phong_khach|♻️ 📄 👕|||0
 T. Giấy cũ làm lại thành giấy mới.
-V! Đồ cũ cũng thành đồ mới được!
+V! Đồ cũ cũng thành đồ mới được! [cười chung]
 
 === kham 77
 title: Vì Sao Cả Nước Cùng Nghỉ Lễ?
@@ -457,11 +472,12 @@ V. Đền Hùng ở Phú Thọ thờ các vua.
 # explore|dong_que|🕯️ 🌸 🇻🇳|||0
 V! Bước hai: người Việt là con cháu Rồng Cháu Tiên.
 T. Mọi người thắp hương để nhớ nguồn cội.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|dong_que|📅 🕯️ 🌸|||5
 V? Bé nhớ không, Giỗ Tổ vào ngày mùng mấy?
 # end|dong_que|📅 👑 🌸|||0
 T. Giỗ Tổ là ngày mùng mười tháng ba.
-V! Mình nhớ ơn các Vua Hùng!
+V! Mình nhớ ơn các Vua Hùng! [cười chung]
 
 === kham 78
 title: Bức Thư Từ Quảng Trị Gửi Bé
@@ -486,11 +502,12 @@ T. Nước biển trong xanh, sóng vỗ rì rào.
 # explore|bien|🏝️ ☕ 🌿|||0
 T! Giữa biển có đảo Cồn Cỏ xanh mướt.
 V. Vùng Khe Sanh nổi tiếng với cà phê thơm.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|bien|🏖️ 🏝️ ☕ ✉️|||5
 V? Bé nhớ tên bãi biển cát vàng ở Quảng Trị không?
 # end|bien|🏖️ 🌊 ✉️|||0
 T. Đó là biển Cửa Tùng.
-V! Quảng Trị quê mình thật đẹp!
+V! Quảng Trị quê mình thật đẹp! [cười chung]
 
 === kham 79
 title: Hai Chị Em Cưỡi Voi Là Ai Thế?
@@ -515,11 +532,12 @@ V! Hai bà thương dân, muốn giữ yên đất nước.
 # explore|vuon|🐘 🚩 🌸|||0
 T. Hai bà cưỡi voi, cùng nhau đứng lên.
 V. Mọi người kính trọng và nhớ ơn hai bà.
+T! Ha ha, em thấy vui ghê! [cười]
 # interact|vuon|🐘 👸 🚩|||5
 V? Bé nhớ không, Hai Bà Trưng cưỡi con gì?
 # end|vuon|🐘 👸 🇻🇳|||0
 T. Hai Bà Trưng cưỡi voi.
-V! Mình nhớ ơn hai bà!
+V! Mình nhớ ơn hai bà! [cười chung]
 
 === kham 80
 title: Ảnh Ai Treo Trên Tường Lớp Mình?
@@ -544,11 +562,12 @@ V. Bác thường viết thư và thăm các cháu.
 # explore|lop_hoc|📖 🇻🇳 🏫|||0
 T! Bác dạy: yêu Tổ quốc, yêu đồng bào.
 V. Bác cũng dặn các cháu học tập thật tốt.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|lop_hoc|🧒 ❤️ 📖|||5
 V? Bé nhớ không, Bác Hồ rất yêu ai?
 # end|lop_hoc|🧒 ❤️ 🇻🇳|||0
 T. Bác Hồ rất yêu các cháu thiếu nhi.
-V! Cháu ngoan học giỏi để Bác vui!
+V! Cháu ngoan học giỏi để Bác vui! [cười chung]
 
 === kham 81
 title: Thử Thách Ôn Tập: Ba Bạn Trên Trời
@@ -573,8 +592,9 @@ T. Trăng sáng nhờ ánh sáng Mặt Trời.
 # explore|san_choi|🌍 🔄 🌃|||0
 T. Vòng ba: Trái Đất tự xoay quanh mình.
 V! Xoay nên có ngày và có đêm.
+T! Hihi, em cười đau cả bụng! [cười]
 # interact|san_choi|☀️ 🌙 🌍|||5
 V? Bé nhớ không, trăng sáng nhờ ai?
 # end|san_choi|☀️ 🌙 🌍|||0
 T. Trăng sáng nhờ Mặt Trời.
-V! Bé giỏi quá, qua ba vòng rồi!
+V! Bé giỏi quá, qua ba vòng rồi! [cười chung]

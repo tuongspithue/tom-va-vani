@@ -22,11 +22,12 @@ T. Cú mèo ngủ cả ngày, đêm mới thức dậy.
 # explore|vuon|🦉 👀 🐭|||0
 V. Cú có đôi mắt to để nhìn trong tối.
 T! Nhờ vậy cú tìm được chú chuột nhỏ.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|vuon|🦉 🌞 🌙|||5
 V? Bé chỉ xem, cú mèo thức dậy ban ngày hay ban đêm?
 # end|vuon|🦉 🌙 👀|||0
 T. Cú mèo thức dậy ban đêm.
-V! Mỗi bạn thú có giờ ngủ riêng.
+V! Mỗi bạn thú có giờ ngủ riêng. [cười chung]
 
 === kham 203
 title: Xoa Hai Tay, Sao Nóng Lên?
@@ -51,11 +52,12 @@ T! Cọ càng nhanh, tay càng nóng.
 # explore|phong_ngu|🛷 🪵 ❓|||0
 V. Cọ hai vật vào nhau cũng làm nóng đấy.
 T. Nhưng chỉ thử bằng tay thôi nhé.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|🖐️ 🏃 🥶|||5
 V? Bé xoa tay nhanh nào. Tay bé nóng lên hay lạnh đi?
 # end|phong_khach|🖐️ 😊 🔥|||0
 T. Xoa nhanh thì tay nóng lên.
-V! Cọ vào nhau sinh ra hơi ấm đó.
+V! Cọ vào nhau sinh ra hơi ấm đó. [cười chung]
 
 === kham 204
 title: Sao Bầu Trời Lại Màu Xanh?
@@ -80,11 +82,12 @@ V. Màu xanh bị hắt ra khắp bầu trời nhiều nhất.
 # explore|dong_que|🌅 🟠 ☁️|||0
 T. Lúc hoàng hôn, ánh sáng đi xa hơn.
 V! Nên trời nhuộm màu cam và đỏ đẹp lắm.
+T! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|dong_que|☀️ 🔵 🟠|||5
 V? Bé chỉ xem, ban ngày bầu trời màu gì?
 # end|dong_que|🔵 ☁️ 🌅|||0
 T. Ban ngày trời màu xanh.
-V! Màu xanh hắt ra khắp nơi đó.
+V! Màu xanh hắt ra khắp nơi đó. [cười chung]
 
 === kham 205
 title: Bác Sĩ Tôm Nghe Chiếc Lồng Xương
@@ -109,11 +112,12 @@ T. Xương sườn xếp quanh như một chiếc lồng.
 # explore|phong_khach|🦴 ❤️ 🫁|||0
 V. Lồng xương che chắn cho tim và phổi.
 T! Nhờ vậy tim và phổi khó bị đau.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|🦴 ❤️ 🫁|||5
 V? Bé sờ ngực xem, xương sườn bảo vệ tim hay bảo vệ bàn chân?
 # end|phong_khach|🦴 ❤️ 🫁|||0
 T. Xương sườn bảo vệ tim và phổi.
-V! Cơ thể bé có lồng xương thật khéo.
+V! Cơ thể bé có lồng xương thật khéo. [cười chung]
 
 === kham 206
 title: Hộp Quà Này Có Mấy Mặt Vuông?
@@ -138,11 +142,12 @@ T. Trước, sau, trái, phải, đủ sáu mặt vuông.
 # explore|phong_ngu|🎲 🎁 📦|||0
 V. Con xúc xắc cũng có sáu mặt vuông bằng nhau.
 T! Hình này gọi là khối lập phương.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|🎁 🎲 ⚽|||5
 V? Bé chỉ xem, vật nào là khối lập phương, hộp quà hay quả bóng?
 # end|phong_khach|🎁 🎲 🟦|||0
 T. Hộp quà có sáu mặt vuông.
-V! Đó là khối lập phương, đúng rồi.
+V! Đó là khối lập phương, đúng rồi. [cười chung]
 
 === kham 207
 title: Cành Rau Nhỏ Mọc Thành Cây Mới
@@ -167,11 +172,12 @@ T. Bước hai, đặt cốc chỗ sáng, đừng để nắng gắt.
 # explore|vuon|🌱 🥤 ☀️|||0
 V. Vài ngày sau, rễ trắng nhỏ mọc ra.
 T! Bước ba, đem trồng xuống đất, thành cây mới.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|vuon|🌿 🥤 💧|||5
 V? Bé đoán xem, cành cắm trong nước sẽ mọc gì ra?
 # end|vuon|🌱 🌿 💧|||0
 T. Cành mọc rễ rồi thành cây mới.
-V! Có cây nhờ cành mà sinh ra đấy.
+V! Có cây nhờ cành mà sinh ra đấy. [cười chung]
 
 === kham 208
 title: Cân Đĩa Nghiêng Về Bên Nào?
@@ -196,11 +202,12 @@ T. Bên nào hạ xuống là bên đó nặng hơn.
 # explore|cho_que|⚖️ 🍊 ⬆️|||0
 V. Đĩa cam nhẹ hơn nên bay lên cao.
 T! Cân giúp mình biết vật nào nặng, vật nào nhẹ.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|cho_que|⚖️ 🍊 🍉|||5
 V? Bé chỉ xem, quả nào nhẹ hơn, cam hay dưa hấu?
 # end|cho_que|⚖️ 🍊^0.7 🍉^1.6|||0
 T. Quả cam nhẹ hơn.
-V! Bên nào thấp hơn là bên nặng hơn.
+V! Bên nào thấp hơn là bên nặng hơn. [cười chung]
 
 === kham 209
 title: Rùa Đá Cõng Gì Ở Văn Miếu?
@@ -225,11 +232,12 @@ T. Người xưa muốn mọi người nhớ mãi họ.
 # explore|lop_hoc|📚 🐢 🪨|||0
 V. Rùa sống rất lâu, nên chọn làm chú rùa cõng bia.
 T! Bia đá nhắc chúng mình chăm chỉ học hành.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|lop_hoc|🐢 🪨 📚|||5
 V? Bé chỉ xem, rùa đá ở Văn Miếu cõng gì trên lưng?
 # end|lop_hoc|🐢 🪨 📚|||0
 T. Rùa đá cõng tấm bia.
-V! Bia ghi tên người học giỏi, giỏi lắm.
+V! Bia ghi tên người học giỏi, giỏi lắm. [cười chung]
 
 === kham 210
 title: Bản Tin Đêm: Đom Đóm Phát Sáng
@@ -254,11 +262,12 @@ T. Đom đóm là côn trùng nhỏ, tự phát sáng được.
 # explore|dong_que|🐞 ✨ 🌙|||0
 V. Ánh sáng ở cuối bụng, nhấp nháy như tín hiệu.
 T! Chúng gọi bạn đến chơi trong đêm tối.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|dong_que|🐞 ✨ 💡|||5
 V? Bé chỉ xem, đom đóm phát sáng từ đâu, từ bóng đèn hay từ người nó?
 # end|dong_que|🐞 ✨ 🌙|||0
 T. Đom đóm tự phát sáng.
-V! Ngắm từ xa thôi, đừng bắt bạn nhé.
+V! Ngắm từ xa thôi, đừng bắt bạn nhé. [cười chung]
 
 === kham 211
 title: Thử Thách Ôn Tập: Cú, Tay Và Trời
@@ -312,11 +321,12 @@ V. Kính trong cho ánh sáng đi qua hết, gọi là trong suốt.
 # explore|phong_khach|📄 📖 💡|||0
 V. Giấy mỏng thì thấy mờ mờ.
 T. Còn quyển sách thì chắn hết, không thấy gì.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|phong_khach|🪟 📄 📖|||5
 V? Bé chỉ xem, vật nào nhìn xuyên qua rõ nhất?
 # end|phong_khach|🪟 💡 👀|||0
 T. Tấm kính trong là rõ nhất.
-V! Vật trong suốt cho ánh sáng đi qua.
+V! Vật trong suốt cho ánh sáng đi qua. [cười chung]
 
 === kham 213
 title: Dấu Tay Ai Lưu Trên Ly Sữa?
@@ -341,11 +351,12 @@ T. Đường vân xoắn xoắn, giúp ta cầm nắm chắc hơn.
 # explore|bep|🖐️ 👪 🔍|||0
 V. Mỗi người có vân tay riêng.
 T! Không ai có vân tay giống ai, kể cả anh em.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|bep|🖐️ 🔍 🥛|||5
 V? Bé giơ ngón tay lên xem, đầu ngón tay bé có gì?
 # end|bep|🖐️ 🔍 🌀|||0
 T. Đầu ngón tay có đường vân.
-V! Vân tay của bé là của riêng bé thôi.
+V! Vân tay của bé là của riêng bé thôi. [cười chung]
 
 === kham 214
 title: Phi Hành Gia Sao Bay Lơ Lửng?
@@ -370,11 +381,12 @@ T. Trên tàu, mọi thứ cùng bay nên thấy nhẹ bỗng.
 # explore|phong_khach|🚀 🛰️ ⭐|||0
 V. Phi hành gia ngủ cũng phải buộc dây vào tường.
 T! Không buộc thì bay đi lơ lửng khắp tàu.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|🚀 🍎 🥤|||5
 V? Bé chỉ xem, trong tàu vũ trụ quả táo rơi xuống hay bay lơ lửng?
 # end|phong_khach|🚀 🍎 🌍|||0
 T. Quả táo bay lơ lửng.
-V! Trong vũ trụ mọi thứ nhẹ bỗng.
+V! Trong vũ trụ mọi thứ nhẹ bỗng. [cười chung]
 
 === kham 215
 title: Dòng Sông Nào Qua Thành Cổ?
@@ -399,11 +411,12 @@ T. Chặng ba, sông đi qua Thành Cổ Quảng Trị.
 # explore|bien|🌊 🚣 🌅|||0
 V. Chặng bốn, sông ra biển ở cửa Việt.
 T! Sông về biển, hết một chuyến đi dài.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|bien|🌊 ⛰️ 🏯|||5
 V? Bé chỉ xem, sông Thạch Hãn chảy qua Thành Cổ đúng không?
 # end|bien|🌊 🏯 🌅|||0
 T. Đúng rồi, sông chảy qua Thành Cổ.
-V! Rồi sông đổ ra biển, thật là đẹp.
+V! Rồi sông đổ ra biển, thật là đẹp. [cười chung]
 
 === kham 216
 title: Đất Nước Mình Hình Chữ Gì?
@@ -428,11 +441,12 @@ T. Mình vẽ chữ S theo hình đất nước nhé.
 # explore|bien|🌊 🇻🇳 🗺️|||0
 V. Một bên của chữ S là biển xanh.
 T! Quảng Trị nằm ở giữa chữ S đó.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|lop_hoc|🗺️ 🇻🇳 ✏️|||5
 V? Bé đoán xem, đất nước mình giống chữ S hay chữ O?
 # end|lop_hoc|🗺️ 🇻🇳 🌊|||0
 T. Đất nước mình hình chữ S.
-V! Dài và cong, có biển xanh bên cạnh.
+V! Dài và cong, có biển xanh bên cạnh. [cười chung]
 
 === kham 217
 title: Ống Tre Thành Đàn T'rưng
@@ -457,11 +471,12 @@ T. Ống dài thì kêu trầm, nghe ồm ồm vang xa.
 # explore|vuon|🎋 🎶 ⛰️|||0
 V. Đàn t'rưng của bà con Tây Nguyên.
 T! Gõ vào tre nứa, núi rừng cũng hát theo.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|vuon|🎋 🎶 🔔|||5
 V? Bé chỉ xem, ống tre ngắn kêu cao hay kêu trầm?
 # end|vuon|🎋 🎶 ⛰️|||0
 T. Ống ngắn kêu cao.
-V! Ống dài kêu trầm, đàn t'rưng thật vui.
+V! Ống dài kêu trầm, đàn t'rưng thật vui. [cười chung]
 
 === kham 218
 title: Cậu Bé Làng Phù Đổng Lớn Nhanh
@@ -486,11 +501,12 @@ T. Dân làng góp cơm góp áo nuôi cậu.
 # explore|dong_que|🐴 🌳 ☁️|||0
 V. Cậu cưỡi ngựa sắt đuổi giặc đi.
 T! Xong việc, cậu bay lên trời, người ta gọi là Thánh Gióng.
+V! Ha ha, em thấy vui ghê! [cười]
 # interact|dong_que|👦 🐴 🍚|||5
 V? Bé đoán xem, cậu bé ăn thật nhiều để làm gì?
 # end|dong_que|👦 🐴 🇻🇳|||0
 T. Để lớn nhanh giúp dân.
-V! Cả nước nhớ ơn Thánh Gióng.
+V! Cả nước nhớ ơn Thánh Gióng. [cười chung]
 
 === kham 219
 title: Rau Muống Nổi Trên Nước Nhờ Gì?
@@ -515,11 +531,12 @@ T. Bên trong thân rau rỗng, chứa đầy không khí.
 # explore|vuon|🥬 💧 💨|||0
 V. Không khí làm thân rau nhẹ bỗng.
 T! Nhờ vậy rau nổi trên mặt nước.
+V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|vuon|🥬 💧 🔍|||5
 V? Bé đoán xem, thân rau muống rỗng bên trong hay đặc?
 # end|vuon|🥬 💨 💧|||0
 T. Thân rau muống rỗng bên trong.
-V! Rỗng nhẹ nên rau nổi trên nước.
+V! Rỗng nhẹ nên rau nổi trên nước. [cười chung]
 
 === kham 220
 title: Râu Mèo Dùng Để Làm Gì?
@@ -544,11 +561,12 @@ T. Râu giúp mèo biết mình chui lọt hay không.
 # explore|phong_ngu|🐱 🌙 ✨|||0
 V. Ban đêm, râu giúp mèo cảm nhận đồ vật quanh mình.
 T! Râu mèo rất nhạy, ta không kéo râu mèo nhé.
+V! Hihi, em cười đau cả bụng! [cười]
 # interact|phong_khach|🐱 🕳️ 👀|||5
 V? Bé đoán xem, râu mèo giúp mèo làm gì?
 # end|phong_khach|🐱 🕳️ ✨|||0
 T. Râu giúp mèo cảm nhận khe hẹp.
-V! Râu mèo không chỉ để làm đẹp đâu.
+V! Râu mèo không chỉ để làm đẹp đâu. [cười chung]
 
 === kham 221
 title: Thi Đố Vui: Đom Đóm, Gióng, Đàn T'rưng

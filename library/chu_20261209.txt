@@ -20,13 +20,14 @@ V~ Đọc đúng thì tìm lại được dép.
 T! E pờ ep. Đờ ep đep, sắc dép.
 V! Ca ep kep, nặng kẹp. Xờ ep xep, nặng xẹp.
 T. Bé đọc theo: dép, kẹp, xẹp!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_khach|🩴 ⚽ 😊|||
 V. Chiếc dép nằm dưới ghế nè!
 T. Anh bơm bóng lên là hết xẹp!
 # interact|phong_khach|🩴 📎 ⚽||r|5
 V? Dép, kẹp, xẹp cùng vần gì? Bé nói nhé!
 # end|phong_khach|🩴 ⚽ 🎉|ep||
-T! Vần ep! Nhiệm vụ xong rồi!
+T! Vần ep! Nhiệm vụ xong rồi! [cười chung]
 
 === chu 214
 title: Xe Đạp Xì Hơi, Hộp Đồ Nghề Khóa Chặt
@@ -48,13 +49,14 @@ T~ Đọc đúng ba tiếng thì hộp mở.
 T! Hờ ôp hôp, nặng hộp. Lờ ôp lôp, sắc lốp.
 V! Xờ ôp xôp, sắc xốp. Cùng vần ôp!
 T. Bé đọc theo: hộp, lốp, xốp!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|san_choi|🧰 🔧 🚲|||
 V. Hộp mở rồi! Có bơm với miếng xốp.
 T. Bơm lốp lên là đi được!
 # interact|san_choi|🧰 🚲 🧽||r|5
 V? Hộp, lốp, xốp cùng vần gì? Bé nói nhé!
 # end|san_choi|🧰 🚲 🎉|ôp||
-T! Vần ôp! Xe đạp chạy được rồi!
+T! Vần ôp! Xe đạp chạy được rồi! [cười chung]
 
 === chu 215
 title: Tin Nóng: Búp Bê Giành Cúp Vàng
@@ -76,13 +78,14 @@ V~ Nhưng phải đọc đúng ba tiếng đã.
 V! Bờ up bup, sắc búp. Cờ up cup, sắc cúp.
 T! Chờ up chup, nặng chụp. Cùng vần up!
 V. Bé đọc theo: búp, cúp, chụp!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|lop_hoc|🪆 🏆 📷|||
 T. Tách! Anh chụp được ảnh búp bê rồi.
 V. Búp bê ôm cúp trông vui ghê!
 # interact|lop_hoc|🪆 🏆 📷||r|5
 V? Búp, cúp, chụp cùng vần gì? Bé nói nhé!
 # end|lop_hoc|🪆 🏆 🎉|up||
-T! Vần up! Bản tin xong rồi!
+T! Vần up! Bản tin xong rồi! [cười chung]
 
 === chu 216
 title: Đố Vui Ba Vòng: Dép, Hộp, Cúp
@@ -104,13 +107,14 @@ T~ Bé nói vần của tiếng đó nhé!
 T! Vòng một: dép. Vòng hai: hộp.
 V! Vòng ba: cúp. Dép vần ep, hộp vần ôp, cúp vần up.
 T. Bé đọc theo: dép, hộp, cúp!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_khach|🩴 🧰 🏆|||
 V. Mỗi tiếng có một vần riêng.
 T. Nghe kỹ cuối tiếng là biết ngay!
 # interact|phong_khach|🧰 🩴 🏆||r|5
 V? Hộp vần ep, ôp hay up? Bé chọn nhé!
 # end|phong_khach|🧰 🏆 🎉|ôp||
-T! Vần ôp! Bé nhận cúp rồi!
+T! Vần ôp! Bé nhận cúp rồi! [cười chung]
 
 === chu 217
 title: Tập Vở Bị Gập Góc, Ai Ngồi Lên Đây?
@@ -132,13 +136,14 @@ V~ Đọc đúng thì thấy thủ phạm ngay.
 T! Tờ âp tâp, nặng tập. Gờ âp gâp, nặng gập.
 V! Mờ âp mâp, nặng mập. Cùng vần âp!
 T. Bé đọc theo: tập, gập, mập!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_ngu|🧸 📓 😊|||
 V. Chú gấu bông mập ngồi lên tập nè!
 T. Mình vuốt phẳng tập, bế gấu ra.
 # interact|phong_ngu|📓 🧸 ❓||r|5
 V? Tập, gập, mập cùng vần gì? Bé nói nhé!
 # end|phong_ngu|📓 🧸 🎉|âp||
-T! Vần âp! Thám tử giỏi lắm!
+T! Vần âp! Thám tử giỏi lắm! [cười chung]
 
 === chu 218
 title: Cô Sóc Con Muốn Đi Học, Tóc Rối Bù
@@ -160,13 +165,14 @@ T~ Nhưng không đọc được ba tiếng trên cổng.
 V! Hờ oc hoc, nặng học. Sờ oc soc, sắc sóc.
 T! Tờ oc toc, sắc tóc. Cùng vần oc!
 V. Bé đọc theo: học, sóc, tóc!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|vuon|🐿️ 🏫 😊|||
 T. Sóc con vui rồi, buộc nơ lên tóc.
 V. Sóc con đi học thôi!
 # interact|vuon|🐿️ 🏫 🎀||r|5
 V? Học, sóc, tóc cùng vần gì? Bé nói nhé!
 # end|vuon|🐿️ 🏫 🎉|oc||
-T! Vần oc! Sóc con đi học rồi!
+T! Vần oc! Sóc con đi học rồi! [cười chung]
 
 === chu 219
 title: Cúc Áo Rơi Mất, Bục Giảng Đang Chờ
@@ -188,13 +194,14 @@ T~ Đọc ba tiếng thì cúc hiện ra.
 T! Cờ uc cuc, sắc cúc. Bờ uc buc, nặng bục.
 V! Chờ uc chuc, nặng chục. Cùng vần uc!
 T. Bé đọc theo: cúc, bục, chục!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|🔘 👕 😊|||
 V. Cúc áo lăn dưới bục kìa!
 T. Anh cài lại rồi lên bục giảng!
 # interact|lop_hoc|🔘 👕 ❓||r|5
 V? Cúc, bục, chục cùng vần gì? Bé nói nhé!
 # end|lop_hoc|🔘 👕 🎉|uc||
-T! Vần uc! Anh lên bục giảng đây!
+T! Vần uc! Anh lên bục giảng đây! [cười chung]
 
 === chu 220
 title: Lọ Mực Đổ Rồi! Sức Ai Lau Được?
@@ -216,13 +223,14 @@ T~ Ừ, hai anh em cùng lau vậy.
 V! Mờ ưc mưc, nặng mực. Sờ ưc sưc, sắc sức.
 T! Thờ ưc thưc, sắc thức. Cùng vần ưc!
 V. Bé đọc theo: mực, sức, thức!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|bep|🧽 🖋️ 😊|||
 T. Cả hai cùng góp sức lau nè.
 V. Bàn sạch rồi, hai anh em vui ghê!
 # interact|bep|🖋️ 💪 ⏰||r|5
 V? Mực, sức, thức cùng vần gì? Bé nói nhé!
 # end|bep|🖋️ 💪 🎉|ưc||
-T! Vần ưc! Cùng góp sức nhé!
+T! Vần ưc! Cùng góp sức nhé! [cười chung]
 
 === chu 221
 title: Canh Nóng Quá, Nước Đá Lạnh Quá
@@ -244,13 +252,14 @@ T~ Hai từ này trái nghĩa nhau đó.
 T! Nóng như canh mới nấu, phải thổi mới ăn.
 V! Lạnh như nước đá, cầm nghe buốt tay.
 T. Bé nói theo: nóng, lạnh!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|bep|🍲 🧊 😊|||
 V. Chờ canh bớt nóng rồi ăn nhé.
 T. Nước đá thì uống từ từ thôi!
 # interact|bep|🍲 🧊 ❓||r|5
 V? Nước đá nóng hay lạnh? Bé trả lời nhé!
 # end|bep|🧊 ❄️ 🎉|lạnh||
-T! Nước đá lạnh! Bé giỏi quá!
+T! Nước đá lạnh! Bé giỏi quá! [cười chung]
 
 === chu 222
 title: Thử Thách Leo Thang: Học, Cúc, Mực
@@ -272,13 +281,14 @@ T~ Đọc đúng mới leo lên được.
 T! Bậc một: học vần oc. Bậc hai: cúc vần uc.
 V! Bậc ba: mực vần ưc. Leo đến nơi rồi!
 T. Bé đọc theo: học, cúc, mực!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|san_choi|🪜 ⭐ 😊|||
 V. Anh em leo hết ba bậc rồi!
 T. Mỗi vần một cách đọc riêng đó.
 # interact|san_choi|📚 🔘 🖋️||r|5
 V? Mực vần oc, uc hay ưc? Bé chọn nhé!
 # end|san_choi|🖋️ ⭐ 🎉|ưc||
-T! Vần ưc! Bé leo lên đỉnh rồi!
+T! Vần ưc! Bé leo lên đỉnh rồi! [cười chung]
 
 === chu 223
 title: Cô Giáo Dặn Viết Bài, Tôm Không Biết Viết
@@ -300,13 +310,14 @@ V~ Mình đọc ba tiếng, rồi viết thử nhé.
 V! Vờ iêt viêt, sắc viết. Bờ iêt biêt, sắc biết.
 T! Tờ iêt tiêt, sắc tiết. Cùng vần iêt!
 V. Bé đọc theo: viết, biết, tiết!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|lop_hoc|✏️ 📓 😊|||
 T. Anh biết viết rồi, viết chậm thôi.
 V. Chữ anh ngay ngắn đẹp ghê!
 # interact|lop_hoc|✏️ 📓 ❓||r|5
 V? Viết, biết, tiết cùng vần gì? Bé nói nhé!
 # end|lop_hoc|✏️ 📓 🎉|iêt||
-T! Vần iêt! Bé viết bài giỏi lắm!
+T! Vần iêt! Bé viết bài giỏi lắm! [cười chung]
 
 === chu 224
 title: Alô, Chuột Nhắt Chạy Tuột Khỏi Hang
@@ -328,13 +339,14 @@ T~ Bà dặn đọc đúng ba tiếng mới thấy.
 T! Chờ uôt chuôt, nặng chuột. Sờ uôt suôt, sắc suốt.
 V! Tờ uôt tuôt, nặng tuột. Cùng vần uôt!
 T. Bé đọc theo: chuột, suốt, tuột!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|cho_que|🐭 🧀 😊|||
 V. Chuột nhắt đang ăn miếng phô mai!
 T. Chạy suốt buổi chắc đói lắm.
 # interact|cho_que|🐭 🕳️ ⏰||r|5
 V? Chuột, suốt, tuột cùng vần gì? Bé nói nhé!
 # end|cho_que|🐭 📞 🎉|uôt||
-T! Vần uôt! Bà vui lắm rồi!
+T! Vần uôt! Bà vui lắm rồi! [cười chung]
 
 === chu 225
 title: Mưa Rơi Ướt Sân, Tôm Trượt Té Rồi
@@ -356,13 +368,14 @@ T~ Mình đọc ba tiếng rồi đi nhé.
 V! Ớ ươt ướt, sắc ướt. Mờ ươt mượt, nặng mượt.
 T! Trờ ươt trượt, nặng trượt. Cùng vần ươt!
 V. Bé đọc theo: ướt, mượt, trượt!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|troi_mua|☔ 🌧️ 😊|||
 T. Có ô thì không bị ướt tóc.
 V. Đi chậm thì không trượt đâu!
 # interact|troi_mua|☔ 🌧️ ❓||r|5
 V? Ướt, mượt, trượt cùng vần gì? Bé nói nhé!
 # end|troi_mua|☔ 🌧️ 🎉|ươt||
-T! Vần ươt! Đi chậm là an toàn!
+T! Vần ươt! Đi chậm là an toàn! [cười chung]
 
 === chu 226
 title: Hộp Quà Bí Mật Có Ba Tiếng Lạ
@@ -384,13 +397,14 @@ T~ Đọc đúng vần thì hộp mở ra.
 T! Viết vần iêt. Chuột vần uôt.
 V! Ướt vần ươt. Mỗi tiếng một vần riêng!
 T. Bé đọc theo: viết, chuột, ướt!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|🎁 🔓 😊|||
 V. Tách! Hộp mở ra rồi!
 T. Trong hộp có chiếc cúp nhỏ!
 # interact|phong_khach|🐭 ✏️ 💧||r|5
 V? Chuột vần iêt, uôt hay ươt? Bé chọn nhé!
 # end|phong_khach|🎁 🐭 🎉|uôt||
-T! Vần uôt! Bé mở được hộp rồi!
+T! Vần uôt! Bé mở được hộp rồi! [cười chung]
 
 === chu 227
 title: Thư Gửi Bà: Mua Quả Hay Mua Trái?
@@ -412,13 +426,14 @@ V~ Hai từ này khác nhau hay giống?
 V! Ở Quảng Trị nói quả cam, quả táo.
 T! Ở miền Nam nói trái cam, trái táo.
 V. Bé đọc theo: quả, trái!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|cho_que|🍊 🍎 😊|||
 T. Quả và trái là cùng nghĩa.
 V. Cam của anh mua đúng rồi!
 # interact|cho_que|🍊 🍎 ❓||r|5
 V? Quả cam và trái cam có giống nhau không?
 # end|cho_que|🍊 🍎 🎉|trái||
-T! Giống nhau! Quả và trái cùng nghĩa!
+T! Giống nhau! Quả và trái cùng nghĩa! [cười chung]
 
 === chu 228
 title: Gà Mừng Quả Trứng, Đừng Đụng Vào Nhé
@@ -440,13 +455,14 @@ V~ Mình đọc đồng dao rồi đứng nhìn thôi.
 T! Trờ ưng trưng, sắc trứng. Mờ ưng mưng, huyền mừng.
 V! Đờ ưng đưng, huyền đừng. Cùng vần ưng!
 T. Bé đọc theo: trứng, mừng, đừng!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|dong_que|🐔 🥚 😊|||
 V. Gà mẹ mừng vì trứng còn nguyên.
 T. Mình đứng xa nhìn là giỏi rồi!
 # interact|dong_que|🥚 🐔 ❓||r|5
 V? Trứng, mừng, đừng cùng vần gì? Bé nói nhé!
 # end|dong_que|🥚 🐔 🎉|ưng||
-T! Vần ưng! Gà mẹ mừng lắm!
+T! Vần ưng! Gà mẹ mừng lắm! [cười chung]
 
 === chu 229
 title: Ngược Đời: Vani Xinh Hay Vani Xấu?
@@ -468,13 +484,14 @@ T~ Ừ, anh sai. Bé bắt lỗi giúp anh nhé!
 V! Xờ inh xinh, xinh xắn. Bờ inh binh, huyền bình.
 T! Mờ inh minh, huyền mình. Cùng vần inh!
 V. Bé đọc theo: xinh, bình, mình!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_khach|🏺 🌸 😊|||
 T. Bình hoa xinh thật, anh xin lỗi.
 V. Mình cắm hoa vào bình cho đẹp!
 # interact|phong_khach|🏺 🌸 ❓||r|5
 V? Xinh, bình, mình cùng vần gì? Bé nói nhé!
 # end|phong_khach|🏺 🌸 🎉|inh||
-T! Vần inh! Bé bắt lỗi giỏi quá!
+T! Vần inh! Bé bắt lỗi giỏi quá! [cười chung]
 
 === chu 230
 title: Phóng Viên Hỏi: Lịch Có Gì Thích Nhất?
@@ -496,13 +513,14 @@ T~ Anh thích ngày xem kịch ở trường.
 T! Lờ ich lich, nặng lịch. Thờ ich thich, sắc thích.
 V! Ca ich kich, nặng kịch. Cùng vần ich!
 T. Bé đọc theo: lịch, thích, kịch!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_ngu|📅 🎭 😊|||
 V. Ngày xem kịch đã khoanh đỏ trên lịch.
 T. Anh thích lắm, chờ mãi mới tới!
 # interact|phong_ngu|📅 🎭 ❓||r|5
 V? Lịch, thích, kịch cùng vần gì? Bé nói nhé!
 # end|phong_ngu|📅 🎭 🎉|ich||
-T! Vần ich! Bé trả lời hay quá!
+T! Vần ich! Bé trả lời hay quá! [cười chung]
 
 === chu 231
 title: Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi
@@ -524,13 +542,14 @@ V~ Mình đọc to rồi trả lời nhé.
 V! Xuân đến. Hoa mai nở.
 T! Cả nhà vui Tết.
 V. Bé đọc theo từng câu nhé!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|vuon|🌸 🏡 😊|||
 T. Câu hai nói hoa mai nở.
 V. Câu ba nói cả nhà vui Tết.
 # interact|vuon|🌸 🏡 ❓||r|5
 V? Trong đoạn văn, hoa gì nở? Bé nói nhé!
 # end|vuon|🌸 🧧 🎉|mai||
-T! Hoa mai! Bé đọc hiểu giỏi quá!
+T! Hoa mai! Bé đọc hiểu giỏi quá! [cười chung]
 
 === chu 232
 title: Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng
@@ -552,10 +571,11 @@ T~ Bé cùng trả lời với anh em nhé!
 T! Trạm một: cúp vần up. Trạm hai: chuột vần uôt.
 V! Trạm ba: nóng và lạnh trái nghĩa. Trạm bốn: mừng vần ưng.
 T. Bé đọc theo: cúp, chuột, nóng, mừng!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|dong_que|🗺️ ⭐ 😊|||
 V. Bốn trạm xong rồi!
 T. Bé trả lời đúng cả bốn đó!
 # interact|dong_que|🔥 🧊 ❓||r|5
 V? Nóng trái nghĩa với từ nào? Bé chọn nhé!
 # end|dong_que|🧊 ⭐ 🎉|lạnh||
-T! Lạnh! Bé nhận bốn ngôi sao!
+T! Lạnh! Bé nhận bốn ngôi sao! [cười chung]

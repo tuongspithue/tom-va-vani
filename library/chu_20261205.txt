@@ -19,13 +19,14 @@ V~ Ba tiếng này nghe giống nhau quá.
 T! Ăn. Lờ ăn lăn. Khờ ăn khăn.
 V! Ba tiếng này cùng vần ăn đấy!
 T. Bé đọc theo: ăn, lăn, khăn!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_khach|⚽ 🧣 😊|||
 V. Đây rồi! Bóng lăn vào dưới khăn.
 T. Thám tử phá án nhờ vần ăn!
 # interact|phong_khach|⚽ 🧣 🍚||r|5
 V? Ăn, lăn, khăn cùng vần gì? Bé nói nhé!
 # end|phong_khach|⚽ 🔍 🎉|ăn||
-T! Vần ăn! Giỏi lắm!
+T! Vần ăn! Giỏi lắm! [cười chung]
 === chu 154
 title: Bản Tin Sinh Nhật: Nến Bên Bánh
 cover: Vần ên
@@ -46,13 +47,14 @@ V~ Là nến, bên, lên. Đọc sao đây?
 T! Nờ ên nên, sắc nến. Bờ ên bên.
 V! Lờ ên lên. Ba tiếng cùng vần ên!
 T. Bé đọc theo: nến, bên, lên!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|san_choi|🎂 🕯️ 😊|||
 V. Cây nến để bên cạnh chiếc bánh.
 T. Phóng viên đưa tin xong nhờ vần ên!
 # interact|san_choi|🎂 🕯️ 🎈||r|5
 V? Nến, bên, lên cùng vần gì? Bé nói nhé!
 # end|san_choi|🎂 🕯️ 🎉|ên||
-T! Vần ên! Giỏi quá!
+T! Vần ên! Giỏi quá! [cười chung]
 === chu 155
 title: Tin Nhắn Của Mẹ Bị Nhòe Chữ
 cover: Vần in
@@ -73,13 +75,14 @@ T~ Anh chưa biết đọc tiếng nào cả.
 V! Xờ in xin. Chờ in chin, sắc chín.
 T! Tờ in tin. Cùng vần in!
 V. Bé đọc theo: xin, chín, tin!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|phong_ngu|📱 🍊x9 😊|||
 V. Mẹ nhắn con mua chín quả cam.
 T. Hai anh em đọc được tin nhờ vần in!
 # interact|phong_ngu|📱 🍊 ✉️||r|5
 V? Xin, chín, tin cùng vần gì? Bé nói nhé!
 # end|phong_ngu|📱 🍊 🎉|in||
-T! Vần in! Giỏi lắm!
+T! Vần in! Giỏi lắm! [cười chung]
 === chu 156
 title: Quán Bún Của Tôm Có Khách Lạ
 cover: Vần un
@@ -100,13 +103,14 @@ V~ Là bún, cún, phùn. Mình đánh vần nhé.
 T! Bờ un bun, sắc bún. Cờ un cun, sắc cún.
 V! Phờ un phun, huyền phùn. Cùng vần un!
 T. Bé đọc theo: bún, cún, phùn!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|cho_que|🍜 🐶 😊|||
 T. Bát bún để trên bàn đây rồi!
 V. Chú cún ngồi chờ ngoan ghê!
 # interact|cho_que|🍜 🐶 🌧️||r|5
 V? Bún, cún, phùn cùng vần gì? Bé nói nhé!
 # end|cho_que|🍜 🐶 🎉|un||
-T! Vần un! Quán đông vui quá!
+T! Vần un! Quán đông vui quá! [cười chung]
 === chu 157
 title: Đố Vui Ba Vòng: Khăn, Nến, Chín
 cover: Ôn ăn, ên, in
@@ -127,13 +131,14 @@ T. Khờ ăn khăn. Là vần ăn!
 V. Vòng hai: Nến, vần ên.
 T. Vòng ba: Chín, vần in.
 V. Bé đọc theo: khăn, nến, chín!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|lop_hoc|🧣 🕯️ 🍊|||
 T. Khăn vần ăn, nến vần ên.
 V. Chín vần in. Ba vần khác nhau!
 # interact|lop_hoc|🧣 🕯️ 🍊||r|5
 V? Nến có vần gì? Ăn, ên hay in? Bé chọn nhé!
 # end|lop_hoc|🕯️ 🏆 🎉|ên||
-T! Là vần ên! Hai anh em nhận cúp!
+T! Là vần ên! Hai anh em nhận cúp! [cười chung]
 === chu 158
 title: Nước Cam Mát Lạnh: Mắt, Cắt, Vắt
 cover: Vần ăt
@@ -154,13 +159,14 @@ T~ Mình đánh vần rồi làm theo nhé.
 V! Mờ ăt mat, sắc mắt. Cờ ăt cat, sắc cắt.
 T! Vờ ăt vat, sắc vắt. Cùng vần ăt!
 V. Bé đọc theo: mắt, cắt, vắt!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|bep|🍊 🥤 👀|||
 T. Mẹ cắt đôi quả cam giúp con.
 V. Vani vắt nước, Tôm mở to mắt xem.
 # interact|bep|👀 ✂️ 🍊||r|5
 V? Mắt, cắt, vắt cùng vần gì? Bé nói nhé!
 # end|bep|🥤 🍊 🎉|ăt||
-T! Vần ăt! Nước cam xong rồi!
+T! Vần ăt! Nước cam xong rồi! [cười chung]
 === chu 159
 title: Sao Hạt Nhỏ Mọc Được Từ Đất?
 cover: Vần ât
@@ -181,13 +187,14 @@ T~ Trả lời cần ba tiếng: đất, thật, nhất.
 T! Đờ ât đât, sắc đất. Thờ ât thât, nặng thật.
 V! Nhờ ât nhât, sắc nhất. Cùng vần ât!
 T. Bé đọc theo: đất, thật, nhất!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|vuon|🌱 💧 ☀️|||
 T. Đất giữ nước, nắng sưởi ấm cho hạt.
 V. Thật kỳ diệu! Hạt nảy mầm xanh.
 # interact|vuon|🪴 ✅ 🥇||r|5
 V? Đất, thật, nhất cùng vần gì? Bé nói nhé!
 # end|vuon|🌱 🪴 🎉|ât||
-T! Vần ât! Giỏi nhất luôn!
+T! Vần ât! Giỏi nhất luôn! [cười chung]
 === chu 160
 title: Vịt Con Kêu To, Tôm Bịt Tai
 cover: Vần it
@@ -208,13 +215,14 @@ T~ Ba tiếng nghe giống nhau nhỉ.
 T! Vờ it vit, nặng vịt. Bờ it bit, nặng bịt.
 V! Thờ it thit, nặng thịt. Cùng vần it!
 T. Bé đọc theo: vịt, bịt, thịt!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|dong_que|🦆 🍚 🍖|||
 V. Vịt con thôi kêu rồi.
 T. Mẹ gọi ăn cơm có thịt kìa!
 # interact|dong_que|🦆 🙉 🍖||r|5
 V? Vịt, bịt, thịt cùng vần gì? Bé nói nhé!
 # end|dong_que|🦆 🍖 🎉|it||
-T! Vần it! Giỏi lắm!
+T! Vần it! Giỏi lắm! [cười chung]
 === chu 161
 title: Sút Bóng Ghi Bàn, Bút Ghi Điểm
 cover: Vần ut
@@ -235,13 +243,14 @@ T~ Là sút, bút, rút. Mình đánh vần nhé.
 V! Sờ ut sut, sắc sút. Bờ ut but, sắc bút.
 T! Rờ ut rut, sắc rút. Cùng vần ut!
 V. Bé đọc theo: sút, bút, rút!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|san_choi|⚽ ✏️ 🎁|||
 T. Tôm sút bóng ghi bàn.
 V. Vani cầm bút ghi điểm, rút thăm nhận quà!
 # interact|san_choi|⚽ ✏️ 🎴||r|5
 V? Sút, bút, rút cùng vần gì? Bé nói nhé!
 # end|san_choi|⚽ ✏️ 🎉|ut||
-T! Vần ut! Cả đội thắng rồi!
+T! Vần ut! Cả đội thắng rồi! [cười chung]
 === chu 162
 title: Đi Tìm Kho Báu: Mắt, Vịt, Bút
 cover: Ôn ăt, it, ut
@@ -262,13 +271,14 @@ T. Trạm hai: Vịt, vần it.
 V. Trạm ba: Bút, vần ut.
 T. Còn trạm cuối là câu đố!
 V. Bé đọc theo: mắt, vịt, bút!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|dong_que|👀 🦆 ✏️|||
 T. Mắt vần ăt, vịt vần it.
 V. Bút vần ut. Ba vần khác nhau!
 # interact|dong_que|👀 🦆 ✏️||r|5
 V? Vịt có vần gì? Ăt, it hay ut? Bé chọn nhé!
 # end|dong_que|🦆 💎 🎉|it||
-T! Là vần it! Kho báu đây rồi!
+T! Là vần it! Kho báu đây rồi! [cười chung]
 === chu 163
 title: Tiếng Lạ Trong Lớp, Ai Đang Nói?
 cover: Vần iêng
@@ -289,13 +299,14 @@ T~ Mình đánh vần rồi tìm nhé.
 V! Tờ iêng tiêng, sắc tiếng. Mờ iêng miêng, nặng miệng.
 T! Sờ iêng siêng. Cùng vần iêng!
 V. Bé đọc theo: tiếng, miệng, siêng!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|lop_hoc|📖 🔊 👄|||
 V. Đây rồi! Bạn Na siêng đọc bài.
 T. Tiếng đọc vang ra từ miệng bạn!
 # interact|lop_hoc|🔊 👄 💪||r|5
 V? Tiếng, miệng, siêng cùng vần gì? Bé nói nhé!
 # end|lop_hoc|🔍 🔊 🎉|iêng||
-T! Vần iêng! Thám tử giỏi quá!
+T! Vần iêng! Thám tử giỏi quá! [cười chung]
 === chu 164
 title: Nhiệm Vụ Khẩn: Đến Trường Trong Sương
 cover: Vần ương
@@ -316,13 +327,14 @@ T~ Là đường, trường, sương. Đọc sao đây?
 T! Đờ ương đương, huyền đường. Trờ ương trương, huyền trường.
 V! Sờ ương sương. Cùng vần ương!
 T. Bé đọc theo: đường, trường, sương!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|vuon|👩 🛣️ 🏫|||
 T. Đi theo mẹ trên đường này là tới trường.
 V. Sương tan rồi, mình kịp giờ học!
 # interact|vuon|🛣️ 🏫 🌫️||r|5
 V? Đường, trường, sương cùng vần gì? Bé nói nhé!
 # end|vuon|🏫 🛣️ 🎉|ương||
-T! Vần ương! Tới trường rồi!
+T! Vần ương! Tới trường rồi! [cười chung]
 === chu 165
 title: Anh Muốn Đọc, Sao Lại Buồn?
 cover: Vần uôn
@@ -343,13 +355,14 @@ V~ Thế là anh nhầm hai tiếng rồi. Mình đánh vần nhé.
 V! Mờ uôn muôn, sắc muốn. Bờ uôn buôn, huyền buồn.
 T! Cờ uôn cuôn, sắc cuốn. Cùng vần uôn!
 V. Bé đọc theo: muốn, buồn, cuốn!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|phong_khach|📖 🙏 😊|||
 T. Anh muốn đọc cuốn truyện, không buồn đâu!
 V. Anh nói đúng rồi. Hai anh em cùng đọc nhé!
 # interact|phong_khach|📖 😢 🙏||r|5
 V? Muốn, buồn, cuốn cùng vần gì? Bé nói nhé!
 # end|phong_khach|📖 😊 🎉|uôn||
-T! Vần uôn! Giỏi lắm!
+T! Vần uôn! Giỏi lắm! [cười chung]
 === chu 166
 title: Mười Bông Hoa Nở Thật Tươi
 cover: Vần ươi
@@ -370,13 +383,14 @@ T~ Mình đánh vần rồi đọc thơ nhé.
 V! Cờ ươi cươi, huyền cười. Tờ ươi tươi.
 T! Mờ ươi mươi, huyền mười. Cùng vần ươi!
 V. Bé đọc theo: cười, tươi, mười!
+T! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|vuon|🌼x10 🌸 😊|||
 V. Mười bông hoa nở thật tươi.
 T. Bé nhìn hoa, bé mỉm cười.
 # interact|vuon|🌼 😄 📖||r|5
 V? Cười, tươi, mười cùng vần gì? Bé nói nhé!
 # end|vuon|🌼 😄 🎉|ươi||
-T! Vần ươi! Giỏi lắm!
+T! Vần ươi! Giỏi lắm! [cười chung]
 === chu 167
 title: Khỉ Ăn Chuối Bằng Đuôi? Ngược Đời!
 cover: Vần uôi
@@ -397,13 +411,14 @@ T~ Anh nhầm rồi. Mình đọc ba tiếng nhé.
 V! Chờ uôi chuôi, sắc chuối. Đờ uôi đuôi.
 T! Bờ uôi buôi, hỏi buổi. Cùng vần uôi!
 V. Bé đọc theo: chuối, đuôi, buổi!
+T! Ôi, buồn cười quá đi mất! [cười]
 # answer|san_choi|🐒 🍌 🌅|||
 T. Khỉ ăn chuối bằng miệng. Đuôi dài để đu cành.
 V. Buổi sáng khỉ ăn chuối ngon lành.
 # interact|san_choi|🍌 🐒 🌅||r|5
 V? Chuối, đuôi, buổi cùng vần gì? Bé nói nhé!
 # end|san_choi|🐒 🍌 🎉|uôi||
-T! Vần uôi! Bé bắt lỗi giỏi lắm!
+T! Vần uôi! Bé bắt lỗi giỏi lắm! [cười chung]
 === chu 168
 title: Thử Thách Leo Thang: Đường, Buồn, Đuôi
 cover: Ôn ương, uôn, uôi
@@ -424,13 +439,14 @@ T. Đờ ương đương, huyền đường. Là vần ương!
 V. Vòng hai: Buồn, vần uôn.
 T. Vòng ba: Đuôi, vần uôi.
 V. Bé đọc theo: đường, buồn, đuôi!
+T! Ha ha, vui như đi chơi vậy! [cười]
 # answer|bien|🛣️ 😢 🐒|||
 T. Đường vần ương, buồn vần uôn.
 V. Đuôi vần uôi. Ba vần khác nhau!
 # interact|bien|🛣️ 😢 🐒||r|5
 V? Buồn có vần gì? Ương, uôn hay uôi? Bé chọn nhé!
 # end|bien|😢 🏅 🎉|uôn||
-T! Là vần uôn! Hai anh em nhận huy hiệu!
+T! Là vần uôn! Hai anh em nhận huy hiệu! [cười chung]
 === chu 169
 title: Tôm Đọc Biển Trước Sân: Bé An Và Cún
 cover: Đọc câu sáu chữ
@@ -451,13 +467,14 @@ V~ Chữ nào trước, chữ nào sau nhỉ?
 T! Bé. An. Chơi. Với. Cún. Con.
 V! Bé An chơi với cún con.
 T. Bé đọc theo sáu chữ nhé!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|san_choi|👧 🐶 😊|||
 V. Bé An chơi với cún con.
 T. Hai anh em đọc xong cả câu rồi!
 # interact|san_choi|👧 🐶||r|5
 V? Bé An chơi với ai? Bé trả lời nhé!
 # end|san_choi|👧 🐶 🎉|cún||
-T! Bé An chơi với cún con! Giỏi lắm!
+T! Bé An chơi với cún con! Giỏi lắm! [cười chung]
 === chu 170
 title: Phóng Viên Hỏi: Ai Rửa Rau Giúp Mẹ?
 cover: Đọc đoạn ba câu
@@ -478,13 +495,14 @@ T~ Ta đọc từng câu rồi hỏi nhé.
 T! Mẹ nấu cơm. Bé rửa rau.
 V! Cả nhà ăn ngon.
 T. Bé đọc theo ba câu nhé!
+V! Ôi, buồn cười quá đi mất! [cười]
 # answer|bep|👩 🥬 💧|||
 V. Mẹ nấu cơm. Bé rửa rau.
 T. Cả nhà ăn bữa cơm ngon.
 # interact|bep|👩 🍚 🥬||r|5
 V? Ai rửa rau giúp mẹ? Bé trả lời nhé!
 # end|bep|🥬 🎤 🎉|bé||
-T! Bé rửa rau! Giỏi lắm!
+T! Bé rửa rau! Giỏi lắm! [cười chung]
 === chu 171
 title: Sợi Dây Nào Dài, Sợi Nào Ngắn?
 cover: Dài và ngắn
@@ -505,13 +523,14 @@ V~ Mình đặt hai sợi cạnh nhau thử!
 T! Đặt hai đầu bằng nhau nhé.
 V! Dây xanh dài hơn. Dây đỏ ngắn hơn.
 T. Bé đọc theo: dài, ngắn!
+V! Ha ha, vui như đi chơi vậy! [cười]
 # answer|lop_hoc|🔴^0.8 🔵^1.8 😊|||
 T. Anh nhầm rồi. Dây xanh dài.
 V. Dây đỏ ngắn hơn dây xanh.
 # interact|lop_hoc|🔴^0.8 🔵^1.8 📏||r|5
 V? Dây nào ngắn? Dây xanh hay dây đỏ? Bé chọn nhé!
 # end|lop_hoc|🔴 📏 🎉|ngắn||
-T! Dây đỏ ngắn! Giỏi lắm!
+T! Dây đỏ ngắn! Giỏi lắm! [cười chung]
 === chu 172
 title: Hộp Quà Chữ: Cún Con Ăn Bún
 cover: Đọc câu bốn chữ
@@ -532,10 +551,11 @@ T~ Mình đọc từng thẻ rồi sắp lại thành câu nhé.
 T! Cún. Con. Ăn. Bún.
 V! Cún con ăn bún.
 T. Bé đọc theo bốn chữ nhé!
+V! Hihi, anh nói nghe ngộ quá! [cười]
 # answer|phong_ngu|🐶 🍜 😊|||
 V. Cún con ăn bún. Nghe vui quá!
 T. Câu đọc xuôi tai, ai cũng hiểu ngay!
 # interact|phong_ngu|🐶 🍜||r|5
 V? Cún con ăn gì? Bé đọc to cả câu nhé!
 # end|phong_ngu|🐶 🍜 🎉|bún||
-T! Cún con ăn bún! Giỏi lắm!
+T! Cún con ăn bún! Giỏi lắm! [cười chung]
