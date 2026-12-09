@@ -1,0 +1,4 @@
+Thả vào thư mục này các file tiếng cười em bé / trẻ nhỏ thật (.mp3 .wav .ogg .m4a), mỗi file một tràng cười ngắn (1-4 giây).
+Chương trình tự cắt khoảng lặng, chuẩn hoá âm lượng, chọn ngẫu nhiên từng lần và đổi cao độ nhẹ cho Tôm (trầm hơn) và Vani (cao hơn).
+Nếu thư mục không có file nào, chương trình dùng tiếng cười tổng hợp (kém tự nhiên).
+Chỉ dùng file miễn phí được dùng thương mại (CC0, Pixabay License...). Ghi nguồn vào file NGUON.txt.

@@ -194,7 +194,53 @@ def _resonate(x, f, bw):
     y = np.array(y); return y / max(1e-6, np.abs(y).max())
 
 
+_LAUGH_CACHE = {}
+
+
+def _laugh_files():
+    d = os.path.join(HERE, "laugh")
+    if not os.path.isdir(d):
+        return []
+    return [os.path.join(d, f) for f in sorted(os.listdir(d)) if f.lower().endswith((".mp3", ".wav", ".ogg", ".m4a", ".flac"))]
+
+
+def _clip(path):
+    """Đọc một file tiếng cười thật: cắt lặng đầu cuối, tối đa 4s, chuẩn hoá âm lượng."""
+    if path in _LAUGH_CACHE:
+        return _LAUGH_CACHE[path]
+    tmp = os.path.join(HERE, "work", "laugh_tmp.wav"); os.makedirs(os.path.dirname(tmp), exist_ok=True)
+    subprocess.run(["ffmpeg", "-y", "-i", path, "-t", "8", "-ar", str(SR), "-ac", "1", "-af",
+                    "silenceremove=start_periods=1:start_threshold=-40dB:stop_periods=1:stop_threshold=-40dB:stop_duration=0.4",
+                    "-sample_fmt", "s16", tmp], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    a = read_wav_array(tmp)
+    if len(a) > int(4.0 * SR):
+        a = a[: int(4.0 * SR)]
+    if len(a) < int(0.3 * SR):
+        raise ValueError("clip quá ngắn")
+    f = min(len(a) // 4, int(0.12 * SR)); a = a.copy()
+    a[:int(0.01 * SR)] *= np.linspace(0, 1, int(0.01 * SR)); a[-f:] *= np.linspace(1, 0, f)
+    a = a / max(1e-6, np.abs(a).max()) * 0.9
+    _LAUGH_CACHE[path] = a
+    return a
+
+
 def make_laugh(who="vani", variant=0):
+    """Ưu tiên tiếng cười thật trong thư mục laugh/; không có thì dùng bản tổng hợp."""
+    files = _laugh_files()
+    if files:
+        rng = random.Random(f"{who}{variant}")
+        for path in rng.sample(files, len(files)):
+            try:
+                a = _clip(path)
+            except Exception:
+                continue
+            r = (1.10 if who == "vani" else 0.90) * rng.uniform(0.97, 1.03)  # đổi cao độ/tốc độ nhẹ
+            idx = np.arange(0, len(a) - 1, r)
+            return np.interp(idx, np.arange(len(a)), a).astype(np.float32)
+    return _synth_laugh(who, variant)
+
+
+def _synth_laugh(who="vani", variant=0):
     """Tiếng cười khúc khích: các nhịp 'hi/ha' nối nhau, cao độ trượt xuống, rung nhẹ, có hơi thở."""
     rng = random.Random(f"{who}{variant}")
     kid = who == "vani"
