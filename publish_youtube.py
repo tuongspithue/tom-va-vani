@@ -1,5 +1,5 @@
 """Đăng out/latest.mp4 lên YouTube (Shorts) bằng YouTube Data API v3 — miễn phí.
-Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Tuỳ chọn YT_PRIVACY (private|unlisted|public, mặc định private)."""
+Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Tuỳ chọn YT_PRIVACY (private|unlisted|public, mặc định public)."""
 import json, os, sys, requests
 
 env = os.environ
@@ -17,7 +17,7 @@ desc = (f"{meta.get('description', '')}\n\nGợi ý cho ba mẹ: {meta.get('pare
         + " ".join(meta.get("hashtags") or []) + " #Shorts")
 body = {"snippet": {"title": (f'{meta.get("series_label", "")}{" · Tập " + str(meta["ep_no"]) if meta.get("ep_no") else ""} | {meta["title"]}'.strip(" |") + " #Shorts")[:100], "description": desc[:4900], "tags": tags,
                     "categoryId": "27", "defaultLanguage": "vi", "defaultAudioLanguage": "vi"},
-        "status": {"privacyStatus": env.get("YT_PRIVACY") or "private", "selfDeclaredMadeForKids": False,
+        "status": {"privacyStatus": env.get("YT_PRIVACY") or "public", "selfDeclaredMadeForKids": False,
                    "embeddable": True, "publicStatsViewable": True}}
 size = os.path.getsize(path)
 init = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
