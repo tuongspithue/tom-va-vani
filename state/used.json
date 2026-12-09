@@ -1,5 +1,5 @@
 {
- "n": 60,
+ "n": 61,
  "episodes": [
   {
    "code": "TV001",
@@ -865,10 +865,29 @@
    "topic": "BÉ KHÁM PHÁ — Xe Nào Chạy Ở Đâu?",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-09"
+  },
+  {
+   "code": "TV061",
+   "series": "kham",
+   "opening": "Ôi, ai gõ cửa nhà mình ầm ầm thế?",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🎵",
+    "🎶",
+    "🥁",
+    "🎸",
+    "🎺",
+    "👋",
+    "💛"
+   ],
+   "title": "Đàn Và Trống Hát Gì Đây?",
+   "topic": "BÉ KHÁM PHÁ — Đàn Và Trống Hát Gì Đây?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-09"
   }
  ],
  "series": {
-  "kham": 9,
+  "kham": 10,
   "ky": 15,
   "dem": 17,
   "chu": 4
