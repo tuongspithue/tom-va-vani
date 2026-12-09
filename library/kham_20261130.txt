@@ -15,19 +15,19 @@ T? Ơ, gió to thế mà cây không ngã!
 V? Sao cây đứng vững được nhỉ?
 # problem|vuon|🌳 🧦|||0
 T~ Chắc dưới đất cây đi tất dày!
-V. Anh Tôm lại nói đùa rồi.
+V. Anh Tôm lại nói đùa rồi. Cây đâu có chân! [cười]
 # explore|dong_que|🌱 🟫|||0
 V. Dưới đất có rễ cây đó anh.
 T! Rễ bám chặt vào đất như bàn tay nắm chặt!
 # explore|dong_que|🌱 💧 🟫|||0
 V. Rễ còn hút nước trong đất nuôi cây.
 T. Thì ra cây uống nước bằng rễ!
-V! Ha ha, em thấy vui ghê! [cười]
+V! Cây uống nước bằng rễ, như dùng ống hút! [cười]
 # interact|vuon|🌳 🌱 💧|||4
 T? Bé chỉ xem, cây uống nước bằng bộ phận nào?
 # end|vuon|🌳 🌱 💧|||0
 V. Rễ giữ cho cây đứng vững.
-T! Rễ cũng hút nước cho cây uống. [cười chung]
+T! Rễ hút nước, cây no tròn bụng! [cười chung]
 
 === kham 43
 title: Nòng Nọc Biến Thành Ai Đây?
@@ -41,7 +41,7 @@ look: rain,pajama|umbrella,flower
 tags: #NòngNọc #VòngĐờiẾch #KhámPháĐộngVật
 mau: Câu chuyện có vần
 # hook|dong_que|🐟 🌊|||0
-V? Ơ, cá con này có đuôi to lạ!
+V? Ơ, cá con đầu tròn đuôi to lạ! [cười]
 T? Sao nó không giống cá nào cả?
 # explore|dong_que|🥚 🐸 🌊|||0
 T. Anh biết rồi, đây là nòng nọc.
@@ -49,12 +49,12 @@ V. Nòng nọc sinh ra từ trứng ếch dưới nước.
 # explore|dong_que|🐟 🦵 🐸|||0
 T! Nòng nọc lớn dần thì mọc chân ra.
 V. Rồi cái đuôi rụng đi, thành ếch con!
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Nòng nọc mọc chân, tập đi chập chững! [cười]
 # interact|dong_que|🥚 🐟 🐸|||4
 V? Bé chỉ xem, ếch con nhảy trên cạn là con nào?
 # end|dong_que|🥚 🐟 🐸|||0
 T. Trứng nở thành nòng nọc, nòng nọc mọc chân.
-V! Đuôi rụng đi, ếch con nhảy ra! [cười chung]
+V! Đuôi rụng, ếch con nhảy tưng tưng! [cười chung]
 
 === kham 44
 title: Kiến Nhỏ Xíu Thấy Rõ Bằng Gì?

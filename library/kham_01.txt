@@ -677,19 +677,19 @@ tags: #BóngĐổ #ÁnhSáng #KhámPháKhoaHọc
 mau: Thám tử tìm manh mối
 # hook|san_choi|🧒 ☀️|||0
 V? Ơ, cái bóng cứ đi theo Vani!
-T? Ai đang đi theo em thế nhỉ?
+T? Ai đi theo em thế? Đòi tiền vé chưa? [cười]
 # explore|san_choi|☀️ 🧒 🌑|||0
 T~ Nắng chiếu vào người, bị chặn lại.
 V. Phía sau mình tối lại, thành cái bóng!
 # explore|phong_ngu|🔦 🖐️ 🐰|||0
 T! Anh dùng đèn pin chiếu bàn tay.
 V! Bóng thỏ trên tường kìa!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ối, thỏ biết nhảy trên tường nè!
 # interact|phong_ngu|🔦 🖐️ 🌑|||4
 T? Bé thử đưa tay trước đèn xem sao?
 # end|phong_ngu|🔦 🌑 🐰|||0
 V. Vật chắn ánh sáng thì có bóng.
-T! Bóng biến thành trò chơi vui! [cười chung]
+T! Anh làm voi, bóng to bằng cả tường! [cười chung]
 
 === kham 25
 title: Gió Ơi, Gió Ở Đâu?
@@ -704,19 +704,19 @@ tags: #Gió #KhámPháThiênNhiên #BéHọc
 mau: Thám tử tìm manh mối
 # hook|san_choi|🍃 🪁|||0
 V? Anh ơi, gió ở đâu nhỉ?
-T! Thám tử Tôm đi tìm gió đây!
+T! Thám tử Tôm đi bắt gió đây! Nắm đâu rồi? [cười]
 # explore|san_choi|🍃 🌳|||0
 T~ Anh thấy lá cây đang lay lay.
 V. Là gió thổi qua đó anh!
 # explore|san_choi|🚩 🪁 💨|||0
 T. Lá cờ bay phấp phới nữa kìa.
 V! Diều bay cao cũng nhờ gió!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Diều bay vù vù, như muốn đi du lịch! [cười]
 # interact|san_choi|🍃 🚩 🪁|||4
 T? Bé thử thổi hơi xem tóc bay không?
 # end|san_choi|💨 🍃 🪁|||0
 V. Không nhìn thấy gió, nhưng thấy lá bay.
-T! Gió làm mọi thứ chuyển động. [cười chung]
+T! Gió thổi tóc anh dựng như chổi! [cười chung]
 
 === kham 26
 title: Phép Màu Trộn Màu Nước
@@ -730,7 +730,7 @@ look: default,default|brush,brush
 tags: #TrộnMàu
 # hook|phong_khach|🎨||||
 V? Ôi! Hết màu xanh lá rồi!
-T? Cây cỏ trong tranh chưa tô xong!
+T? Cây cỏ trong tranh sắp thành cây cỏ trắng! [cười]
 # problem|phong_khach|🟡 🔵||||
 T~ Còn màu vàng và màu xanh dương.
 V. Hai màu đó làm sao thành xanh lá?
@@ -738,14 +738,14 @@ V. Hai màu đó làm sao thành xanh lá?
 T! Trộn một chút vàng với một chút xanh dương.
 V! Ôi, màu xanh lá hiện ra rồi!
 T. Phép màu của hai màu trộn lại.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Tèn ten! Cỏ hết bị đói màu rồi! [cười]
 # answer|phong_khach|🟡 🔵 🟢||||
 V. Vàng với xanh dương thành xanh lá.
 T. Giờ tô cỏ và lá cây thôi.
 # interact|phong_khach|🟡 🔵||r|4
 V? Bé đoán xem, vàng trộn xanh dương ra màu gì?
 # end|phong_khach|🟢 🌳 🌿|||
-T! Màu xanh lá! Cây cỏ xanh tươi rồi! [cười chung]
+T! Xanh lá! Anh lỡ tô cả mũi mình luôn! [cười chung]
 
 === kham 27
 title: Đèn Lồng Rước Trung Thu
@@ -759,7 +759,7 @@ look: party,party|balloon,wand
 tags: #TrungThu #VănHóaViệt
 # hook|dong_que|🏮||||
 V? Anh ơi! Đèn của em tắt rồi!
-T? Nến hết rồi, mình thay đèn mới!
+T? Nến hết sáng rồi, đèn ngủ gật mất! [cười]
 # problem|dong_que|🏮 🌕||||
 T~ Đêm nay trăng tròn, đẹp quá!
 V. Trung thu có gì vui hả anh?
@@ -767,14 +767,14 @@ V. Trung thu có gì vui hả anh?
 T! Mình rước đèn lồng đi chơi.
 V! Có bánh trung thu thơm thơm.
 T. Ông trăng tròn như cái đĩa vàng.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Anh ơi, trăng trông giống bánh trung thu to! [cười]
 # answer|dong_que|🌕 🥮 🏮||||
 V. Trung thu là tết của các bạn nhỏ.
 T. Cả nhà quây quần ngắm trăng.
 # interact|dong_que|🏮 🥮 🌕||r|4
 V? Bé thích nhất thứ nào ở Trung thu?
 # end|dong_que|🏮 🌕|||
-T! Rước đèn dưới trăng! Vui quá! [cười chung]
+T! Anh ăn bánh, trăng ngó thèm kìa! [cười chung]
 
 === kham 28
 title: Hàm Răng Nhỏ Làm Gì Đây?
@@ -789,19 +789,19 @@ tags: #RăngMiệng #CơThể #KhámPháCơThể
 mau: Bác sĩ nhập vai
 # hook|bep|🍎 🦷|||0
 V? Anh ơi, răng để làm gì vậy?
-T! Bác sĩ Tôm giải thích nhé!
+T! Bác sĩ Tôm khám răng! Há miệng to nào! [cười]
 # explore|bep|🍎 🦷|||0
 T. Răng cắn táo, nhai nhỏ thức ăn.
 V. Thức ăn nhỏ rồi mới nuốt vào bụng!
 # explore|phong_khach|🦷 🪥 ✨|||0
 T. Răng sạch thì răng khỏe, không bị sâu.
 V! Em đánh răng sáng và tối nè.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Răng anh nói: Cho tớ tắm bọt nào! [cười]
 # interact|bep|🍎 🥕 🦷|||4
 T? Bé thử cắn miếng táo, nhai thật kỹ nhé!
 # end|bep|🦷 🪥 ✨|||0
 V. Răng giúp mình nhai thức ăn.
-T. Nhớ đánh răng sạch mỗi ngày. [cười chung]
+T. Răng sạch bóng, cười tươi như hoa! [cười chung]
 
 === kham 29
 title: Cục Đá Đang Khóc
@@ -816,19 +816,19 @@ tags: #NướcĐá #ThíNghiệmVui #KhámPháKhoaHọc
 mau: Thí nghiệm dự đoán
 # hook|bep|🧊 🥣|||0
 V? Ơ, cục đá bé lại rồi anh ơi!
-T? Cục đá đang khóc à?
+T? Cục đá khóc ròng ròng à? Huhu! [cười]
 # explore|bep|🧊 ☀️ 💧|||0
 T~ Trời nóng, đá chảy thành nước.
 V. Đá tan rồi, còn lại nước thôi!
 # explore|bep|💧 ❄️ 🧊|||0
 T! Cho nước vào ngăn lạnh thì sao nhỉ?
 V! Nước đóng lại thành đá cứng!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ôi, đá thành nước rồi lại thành đá, ảo thuật gia! [cười]
 # interact|bep|🧊 ☀️ 💧|||4
 T? Bé đoán đá để ngoài nắng sẽ thế nào?
 # end|bep|🧊 💧 ❄️|||0
 V. Nóng thì đá tan thành nước.
-T. Lạnh thì nước đóng thành đá. [cười chung]
+T. Lạnh thì nước đóng thành đá. Brừ, lạnh run! [cười chung]
 
 === kham 30
 title: Biển Có Những Gì?
@@ -846,16 +846,16 @@ V! Ôi, sóng chạy đến chân Vani rồi!
 T! Chào mừng đến chuyến đi biển!
 # explore|bien|🌊 🧂|||0
 T. Nước biển mặn lắm, em đừng uống nhé.
-V. Mặn như muối đó anh!
+V. Mặn như muối đó anh! Em le lưỡi ra nè! [cười]
 # explore|bien|🐚 🦀 🐟|||0
 V! Em nhặt được vỏ sò xinh này.
 T. Dưới nước còn có cua và cá nữa.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Cua kẹp dép anh chạy mất tiêu rồi! [cười]
 # interact|bien|🌊 🐚 🐟|||4
 T? Bé thấy dưới biển có những bạn nào?
 # end|bien|🌊 👪|||0
 V. Chơi biển phải nắm tay mẹ nhé.
-T! Biển đẹp, nhưng phải an toàn. [cười chung]
+T! Sóng đuổi theo, mình chạy vù! [cười chung]
 
 === kham 31
 title: Lá Cờ Đỏ Sao Vàng
@@ -870,11 +870,11 @@ tags: #LáCờTổQuốc #ViệtNam #KhámPháQuêHương
 mau: Bản tin phóng viên
 # hook|lop_hoc|🚩 ⭐|||0
 V? Anh ơi, lá cờ này là cờ gì vậy?
-T! Cờ Tổ quốc đó em!
+T! Cờ Tổ quốc đó em! Nghiêm nào!
 # explore|lop_hoc|🟥 ⭐|||0
 T. Cờ có nền màu đỏ, giữa có ngôi sao vàng.
 V. Ngôi sao có năm cánh nhọn nhọn!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ôi, sao vàng năm cánh như bàn tay Tôm! [cười]
 # answer|lop_hoc|🚩 🏫|||0
 T. Đây là lá cờ của đất nước Việt Nam mình.
 V! Mình đứng nghiêm chào cờ thật trang nghiêm.
@@ -882,7 +882,7 @@ V! Mình đứng nghiêm chào cờ thật trang nghiêm.
 V? Bé chỉ ngôi sao vàng trên lá cờ nào?
 # end|lop_hoc|🚩 ⭐|||0
 T. Cờ đỏ sao vàng là cờ Việt Nam.
-V! Mình yêu đất nước Việt Nam! [cười chung]
+V! Mình yêu Việt Nam! Hoan hô! [cười chung]
 
 === kham 32
 title: Hạt Đậu Biết Làm Phép
@@ -895,7 +895,7 @@ field: Thực vật
 look: explorer,explorer|magnifier,flower
 tags: #HạtNảyMầm
 # hook|vuon|🫘||||
-V? Hạt đậu này nhỏ xíu à anh?
+V? Hạt đậu nhỏ xíu à anh? Bằng hạt bụi! [cười]
 T? Nhưng nó biết làm phép đấy!
 # problem|vuon|🫘 🪴||||
 V~ Phép gì thế ạ?
@@ -904,14 +904,14 @@ T. Biến thành cây đậu xanh cao lớn!
 T! Cho hạt vào đất, tưới nước.
 V! Có nắng nữa. Hạt nảy ra mầm nhỏ.
 T. Ngày qua ngày, mầm thành cây.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ối, mầm thò đầu ra chào anh kìa! [cười]
 # answer|vuon|🌱 🌿 🌳||||
 V. Cây lớn nhờ đất, nước và ánh nắng.
 T. Chăm sóc cây, cây sẽ lớn.
 # interact|vuon|🫘 💧 ☀️||r|4
 V? Hạt đậu cần gì để thành cây?
 # end|vuon|🌱 🌿|||
-T! Nước, đất và nắng! Cây lớn rồi! [cười chung]
+T! Nước, đất và nắng! Cây lớn bự rồi! [cười chung]
 
 === kham 33
 title: Quả Trứng Biến Thành Bướm Thế Nào?
@@ -926,21 +926,21 @@ tags: #Bướm #VòngĐời #KhámPháThiênNhiên
 mau: Kể chuyện từng bước
 # hook|vuon|🐛 🍃|||0
 V? Ơ, con sâu đâu rồi anh ơi?
-T? Có ai thấy con sâu không nhỉ?
-# explore|vuon|🥚 🐛|||0
+T? Sâu mập ú đi đâu rồi? Trốn đi ngủ à? [cười]
+# explore|vuon|🥚^0.5 🐛|||0
 T. Bướm mẹ đẻ trứng nhỏ xíu trên lá.
 V. Trứng nở ra sâu, sâu ăn lá thật nhiều!
 # explore|vuon|🐛 🛌|||0
 T~ Sâu lớn rồi làm kén, nằm ngủ trong đó.
 V! Ngủ xong thì sao hả anh?
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ngủ trong kén, như đắp chăn tròn xoe! [cười]
 # answer|vuon|🦋 🌸|||0
 T! Kén mở ra, bướm xinh bay lên trời!
 # interact|vuon|🥚 🐛 🛌 🦋|||4
 V? Bé thử chỉ xem bướm là bước cuối cùng nào?
 # end|vuon|🥚 🐛 🛌 🦋|||0
 T. Trứng, sâu, kén, rồi bướm!
-V! Phép màu của thiên nhiên đó. [cười chung]
+V! Sâu ú ú thành bướm bay lượn! Oa! [cười chung]
 
 === kham 34
 title: Thình Thịch, Tim Đang Đập
@@ -954,7 +954,7 @@ look: doctor,doctor|magnifier,flower
 tags: #TráiTim #CơThể #KhámPháCơThể
 mau: Bác sĩ nhập vai
 # hook|phong_khach|🩺 ❤️|||0
-V? Ơ, ngực Vani cứ thình thịch!
+V? Ơ, ngực Vani cứ thình thịch, như trống! [cười]
 T! Bác sĩ Tôm khám cho em nhé!
 # explore|phong_khach|❤️ 🩺|||0
 T. Đó là tim của em đang đập đó.
@@ -962,12 +962,12 @@ V. Tim ở trong ngực, đập suốt cả ngày!
 # explore|san_choi|🏃 ❤️|||0
 V. Em chạy một vòng rồi nè!
 T! Tim em đập nhanh hơn rồi đó.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Phù phù! Tim em chạy đua với em! [cười]
 # interact|phong_khach|❤️ 😴 🏃|||4
 T? Bé đặt tay lên ngực, nghe tim đập nhé!
 # end|phong_khach|❤️ 🏃 😴|||0
 V. Chạy nhiều tim đập nhanh.
-T! Nghỉ ngơi thì tim đập chậm lại. [cười chung]
+T! Nghỉ ngơi thì tim đập chậm lại. Thình, thịch, từ từ! [cười chung]
 
 === kham 35
 title: Nam Châm Hút Được Gì?
@@ -985,16 +985,16 @@ T? Ơ, kẹp giấy tự nhảy lên rồi!
 V? Phép thuật à anh Tôm?
 # explore|lop_hoc|🧲 📎 📌|||0
 T. Là nam châm đó em. Nó hút kẹp giấy sắt.
-V! Nó dính chặt luôn kìa!
+V! Nó dính chặt như keo luôn kìa! [cười]
 # explore|lop_hoc|🧲 📄 🧸|||0
 T~ Thử với tờ giấy nhé. Không hút!
 V. Gấu bông cũng không bị hút.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Gấu bông chê nam châm: Tớ không ham! [cười]
 # interact|lop_hoc|🧲 📎 📄 🧸|||4
 T? Bé đoán nam châm hút được món nào?
 # end|lop_hoc|🧲 📎 🧸|||0
 V! Nam châm hút đồ bằng sắt.
-T. Giấy và gấu bông thì không. [cười chung]
+T. Giấy và gấu bông thì không. Nam châm kén ăn! [cười chung]
 
 === kham 36
 title: Mưa Từ Đâu Rơi Xuống?
@@ -1008,7 +1008,7 @@ look: rain,rain|umbrella,wand
 tags: #MưaTừĐâu
 # hook|troi_mua|🌧️||||
 V? Ơ! Mưa ở đâu rơi xuống thế?
-T? Mới nãy còn nắng mà!
+T? Mới nãy còn nắng mà! Mây khóc nhanh thế! [cười]
 # problem|troi_mua|☁️||||
 T~ Anh biết mưa đến từ mây.
 V. Thế nước trong mây từ đâu ra?
@@ -1016,14 +1016,14 @@ V. Thế nước trong mây từ đâu ra?
 T! Nắng làm nước dưới đất bay hơi lên trời.
 V! Hơi nước lên cao thì lạnh và thành mây.
 T. Mây nặng quá thì nước rơi xuống thành mưa.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Mây nặng như ăn no, rơi bụp bụp! [cười]
 # answer|troi_mua|🌧️ 🌱||||
 V. Nước đi lên trời rồi lại rơi xuống.
 T. Mưa tưới cho cây cối lớn lên.
 # interact|troi_mua|☁️||r|4
 V? Bé nhớ không, mưa rơi từ đâu xuống?
 # end|troi_mua|☁️ 🌧️|||
-T! Từ đám mây! Bé giỏi quá! [cười chung]
+T! Từ đám mây! Mây hết nước, nhẹ tênh! [cười chung]
 
 === kham 37
 title: Hạt Gạo Từ Đâu Mà Có?
@@ -1038,19 +1038,19 @@ tags: #NguồnGốcThứcĂn #KhámPháThếGiới #BéHọc
 mau: Thám tử tìm manh mối
 # hook|bep|🍚 🥛 🥚|||0
 V? Cơm này từ đâu ra vậy anh?
-T! Thám tử Tôm lần theo dấu nhé!
+T! Thám tử Tôm lần theo dấu cơm nhé! Hít hít! [cười]
 # explore|dong_que|🌾 🌱|||0
 T. Cơm làm từ gạo, gạo lấy từ cây lúa.
 V. Bác nông dân gặt lúa ngoài đồng!
 # explore|dong_que|🐔 🥚 🐄 🥛|||0
 T. Gà đẻ ra trứng, bò cho mình sữa.
 V! Mình phải biết ơn những người làm ra thức ăn.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Gà cục tác, bò ọ ọ, như dàn nhạc! [cười]
 # interact|dong_que|🌾 🥚 🥛|||4
 T? Bé đoán trứng đến từ con vật nào?
 # end|bep|🍚 🌾 🥚 🐔 🥛 🐄|||0
 V! Trứng từ gà, sữa từ bò.
-T. Bé nhớ ăn hết cơm nhé. [cười chung]
+T. Ăn hết cơm, bụng kêu cảm ơn! [cười chung]
 
 === kham 38
 title: Cây Cầu Bên Dòng Sông Quê Em
@@ -1065,11 +1065,11 @@ tags: #QuảngTrị #QuêHương #KhámPháQuêHương
 mau: Chuyến đi nhập vai
 # hook|dong_que|🌉 🌊|||0
 V? Anh ơi, cây cầu này tên là gì?
-T! Cầu Hiền Lương đó em!
+T! Cầu Hiền Lương đó em! Dài ơi là dài! [cười]
 # explore|dong_que|🌉 🌊|||0
 T. Cầu bắc qua dòng sông Bến Hải.
 V. Cầu ở Quảng Trị quê mình phải không anh?
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Đúng rồi! Quê mình có cây cầu nổi tiếng nè! [cười]
 # answer|dong_que|🚩 🕊️|||0
 T! Đúng rồi, cầu nằm ở Quảng Trị.
 V. Nơi ấy nhắc mình yêu hòa bình!
@@ -1077,7 +1077,7 @@ V. Nơi ấy nhắc mình yêu hòa bình!
 T? Bé thử kể tên quê hương mình nào?
 # end|dong_que|🌉 🚩 🕊️|||0
 V! Quảng Trị có cầu Hiền Lương.
-T. Mình yêu quê hương nhé. [cười chung]
+T. Mình yêu quê hương! Anh còn muốn đi qua cầu nữa! [cười chung]
 
 === kham 39
 title: Cây Để Trong Tối Sao Vàng Lá?
@@ -1092,19 +1092,19 @@ tags: #CâyCối #ÁnhNắng #KhámPháThiênNhiên
 mau: Thí nghiệm dự đoán
 # hook|phong_khach|🪴 🍂|||0
 V? Ôi, cây của Vani vàng lá rồi!
-T? Sao cây lại ủ rũ vậy nhỉ?
+T? Sao cây ủ rũ vậy? Buồn vì thiếu nắng à? [cười]
 # problem|phong_ngu|🪴 🌑|||0
 T~ Chậu này để trong góc tối cả tuần.
 V~ Còn chậu kia ở cạnh cửa sổ nắng.
 # explore|vuon|🌱 ☀️ 💧|||0
 T. Cây cần nắng và nước để lớn lên.
 V! Nắng giúp lá xanh tươi, khỏe mạnh!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Cây ở góc tối, mặt nhăn như khỉ! [cười]
 # interact|phong_khach|🪴 ☀️ 🌑|||4
 T? Bé nghĩ nên đặt cây ở chỗ nắng hay chỗ tối?
 # end|phong_khach|🪴 ☀️ 💧 🌱|||0
 V! Chỗ có nắng! Cây vui lắm.
-T. Nắng và nước giúp cây xanh tốt. [cười chung]
+T. Cây đòi tắm nắng, xếp hàng đi nào! [cười chung]
 
 === kham 40
 title: Quả Táo Rơi Xuống Đâu?
@@ -1118,7 +1118,7 @@ look: explorer,default|magnifier,flower
 tags: #VậtRơi #ThíNghiệmVui #KhámPháKhoaHọc
 mau: Tranh luận Tôm sai Vani sửa
 # hook|vuon|🍎 🌳|||0
-T? Anh thả quả táo, nó sẽ bay lên chứ?
+T? Táo thả ra, bay lên trăng chứ? [cười]
 V? Không đâu anh Tôm ơi!
 # explore|vuon|🍎 ⬇️|||0
 V. Em thả thử nhé… Táo rơi xuống đất!
@@ -1126,12 +1126,12 @@ T! Ôi, đúng rồi, rơi xuống thật!
 # explore|vuon|🍃 🧸 ⬇️|||0
 T~ Thử với lá và gấu bông xem.
 V. Lá bay chậm, nhưng cũng rơi xuống.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Gấu bông rơi bịch, như ngã vào chăn! [cười]
 # interact|vuon|🍎 🍃 🧸|||4
 V? Bé thả đồ chơi ra, nó rơi lên hay xuống?
 # end|vuon|🍎 ⬇️ 🌍|||0
 T. Trái Đất kéo mọi vật xuống.
-V! Vật gì thả ra cũng rơi xuống! [cười chung]
+V! Vật gì thả ra cũng rơi xuống! Anh nhảy cũng rơi! [cười chung]
 
 === kham 41
 title: Sau Cơn Mưa Có Gì Đẹp?
@@ -1144,13 +1144,13 @@ field: Trái Đất & thời tiết
 look: rain,rain|umbrella,umbrella
 tags: #CầuVồng #ThờiTiết #KhámPháThiênNhiên
 mau: Bản tin phóng viên
-# hook|troi_mua|☔ 🌧️|||0
+# hook|troi_mua|☔ 🌧️^1.8|||0
 V! Mưa to quá, Vani ướt hết rồi!
-T? Mưa mãi thế này à?
+T? Mưa mãi à? Vani thành cá con rồi! [cười]
 # explore|troi_mua|🌧️ ☀️|||0
 T! Nhìn kìa! Mưa tạnh, nắng lên rồi!
 V! Có dải màu trên trời kìa anh!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ô, trời mặc áo bảy sắc kìa! [cười]
 # answer|san_choi|🌈|||0
 T. Đó là cầu vồng. Có nắng và hạt mưa mới có.
 V. Cầu vồng có đỏ, cam, vàng, xanh lá, xanh dương, chàm, tím!
@@ -1158,5 +1158,5 @@ V. Cầu vồng có đỏ, cam, vàng, xanh lá, xanh dương, chàm, tím!
 T? Bé chỉ màu đỏ trên cầu vồng nào?
 # end|san_choi|🌈 ☀️|||0
 V! Mưa gặp nắng, cầu vồng hiện ra.
-T. Đẹp quá, mình cùng ngắm nhé. [cười chung]
+T. Cầu vồng cong cong như cái cầu trượt! [cười chung]
 
