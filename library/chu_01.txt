@@ -299,10 +299,10 @@ V. Bờ, bóng! Bờ, bờ!
 T! Bóng, bò, bánh. Cùng bắt đầu bằng bờ!
 V! Chữ b có một cái bụng tròn và một cây gậy.
 T. Cây gậy đứng bên trái, bụng nằm bên phải.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Bóng lăn, anh Tôm chạy bịch bịch! [cười]
 # answer|san_choi|⚽ 🐄 🍰|b||
 V. Chữ b, đọc là bờ. Bờ, bờ, bờ!
-T. Bờ, bóng. Bờ, bò. Bờ, bánh.
+T. Bờ, bóng. Bờ, bò. Bờ, bánh. Ơ, bò ăn bánh à? [cười]
 # interact|san_choi|🍰 🍎 ⚽||r|4
 V? Bé tìm giúp: cái nào bắt đầu bằng bờ?
 # end|san_choi|🍰 ⚽|b||
@@ -327,10 +327,10 @@ V. Âm dờ nghe giống bờ nhưng khác.
 T! Dê, dép, dưa hấu. Cùng bắt đầu bằng dờ!
 V! Chữ d có bụng tròn bên trái, gậy bên phải.
 T. Bụng bên trái là d, bụng bên phải là b.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Dê xỏ dép lên sừng! Ngộ ghê! [cười]
 # answer|dong_que|🐐 🩴 🍉|d||
 V. Chữ d, đọc là dờ. Dờ, dờ, dờ!
-T. Dờ, dê. Dờ, dép. Dờ, dưa hấu.
+T. Dờ, dê. Dờ, dép. Dờ, dưa hấu. Be he be he! [cười]
 # interact|dong_que|🍉 🍎 🐐||r|4
 V? Bé chọn giúp dê con: cái nào bắt đầu bằng dờ?
 # end|dong_que|🍉 🐐|d||
@@ -347,7 +347,7 @@ look: pajama,pajama|wand,book
 tags: #ChữĐ
 # hook|phong_ngu|💡||||
 V? Đèn sáng lên rồi! Ai bật đèn thế?
-T? Đèn nói gì kìa, nghe không?
+T? Đèn nháy mắt với mình nè! [cười]
 # problem|phong_ngu|💡||||
 T~ Đèn nói: đờ, đèn. Giống tiếng dờ không?
 V. Hình như hơi khác. Lưỡi đưa lên cao.
@@ -355,7 +355,7 @@ V. Hình như hơi khác. Lưỡi đưa lên cao.
 T! Đèn, đào, đồng hồ. Cùng bắt đầu bằng đờ!
 V! Chữ đ là chữ d có thêm một gạch ngang.
 T. Gạch ngang ở trên cây gậy.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Đèn đội cái mũ gạch ngang nè! [cười]
 # answer|phong_ngu|💡|đ||
 V. Chữ đ, đọc là đờ. Đờ, đờ, đờ!
 T. Có gạch là đ, không gạch là d.
@@ -375,7 +375,7 @@ look: default,default|book,wand
 tags: #PhânBiệtDĐ
 # hook|lop_hoc|💡||||
 T? Anh đọc: dờ, dèn, đúng không?
-V? Không đúng, anh Tôm ơi!
+V? Không đúng, anh Tôm ơi! Đèn đâu có dờ! [cười]
 # problem|lop_hoc|💡 🐐||||
 V~ Đèn và dê, hai chữ gần giống.
 T. Làm sao nhìn ra hả em?
@@ -383,10 +383,10 @@ T. Làm sao nhìn ra hả em?
 V! Đèn, đào, chữ đ có gạch ngang.
 T! Dê, dép, chữ d không có gạch!
 V. Có gạch là đờ, không gạch là dờ.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh đọc dèn thì đèn tắt luôn! [cười]
 # answer|lop_hoc|🐐 💡|d||
 T. Chữ d và đ giống nhau cái bụng.
-V. Chỉ khác một gạch ngang bé xíu.
+V. Chỉ khác một gạch ngang thôi.
 # interact|lop_hoc|🍑||r|4
 V? Bé nhìn xem: đào có gạch ngang không?
 # end|lop_hoc|🍑 💡|đ||
@@ -411,10 +411,10 @@ V. Anh nghĩ ra rồi: chữ i!
 V! Ti vi. Bi. Lì xì. Có tiếng i!
 T! Chữ i có một nét thẳng, một chấm tròn.
 V. Giống một bạn nhỏ đội nón tròn.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Bạn nhỏ đứng một chân luôn! [cười]
 # answer|phong_khach|📺|i||
 T. Chữ i, đọc là i. I, i, i!
-V. Ti vi sáng rồi, có đủ chấm.
+V. Ti vi sáng rồi, chấm tròn nhảy về! [cười]
 # interact|phong_khach|🔵||r|4
 T? Bé đọc thử: bi. Có tiếng i không?
 # end|phong_khach|📺 🔵 🧧|i||
@@ -439,10 +439,10 @@ V. Nghe giống tiếng u phải không?
 T! Cú, mũ, bút. Đều có tiếng u!
 V! Chữ u là cái bát hay cái nụ cười.
 T. Chữ u có một cái đuôi thẳng bên phải.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Cú đội mũ úp ngược, như cái bát! [cười]
 # answer|phong_ngu|🦉|u||
 V. Chữ u, đọc là u. U, u, u!
-T. Cú mèo đã có mũ, cười tươi.
+T. Cú đội mũ rồi, cười tít mắt! [cười]
 # interact|phong_ngu|✏️||r|4
 V? Bé nghe nhé: bút. Có tiếng u không?
 # end|phong_ngu|🦉 🧢 ✏️|u||
@@ -467,10 +467,10 @@ V. Nghe lạ quá, chữ gì thế?
 T! Sư tử, thư, cừu. Đều có tiếng ư!
 V! Chữ ư giống chữ u nhưng có thêm râu.
 T. Râu nhỏ bên phải, như chữ ơ.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Sư tử đưa thư, râu rung rung! [cười]
 # answer|dong_que|🦁|ư||
 V. Chữ ư, đọc là ư. Ư, ư, ư!
-T. Chữ u không râu, chữ ư có râu.
+T. Chữ u không râu, chữ ư có râu. Cừu sờ thử: nhột! [cười]
 # interact|dong_que|✉️||r|4
 V? Bé nghe nhé: thư. Có tiếng ư không?
 # end|dong_que|🦁 ✉️ 🐑|ư||
@@ -487,7 +487,7 @@ look: chef,chef|book,flower
 tags: #ChữT
 # hook|bien|🦐||||
 V? Anh Tôm ơi! Tên anh bắt đầu bằng chữ gì?
-T? Ơ! Anh cũng không biết nữa!
+T? Ơ! Tên mình mà anh quên mất! [cười]
 # problem|bien|🦐||||
 T~ Mình nghe thử nhé: tờ, tôm.
 V. Tờ, tôm! Đầu tên anh là tờ!
@@ -495,7 +495,7 @@ V. Tờ, tôm! Đầu tên anh là tờ!
 T! Tôm, táo, tàu thủy. Cùng bắt đầu bằng tờ!
 V! Chữ t giống cây thánh giá có thêm cái ngang.
 T. Một nét đứng, một nét ngang.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Anh Tôm cong cong, cũng giống chữ t! [cười]
 # answer|bien|🦐|t||
 V. Chữ t, đọc là tờ. Tờ, tờ, tờ!
 T. Tên anh bắt đầu bằng chữ t!
@@ -515,15 +515,15 @@ look: explorer,explorer|magnifier,flower
 tags: #ChữL
 # hook|vuon|🍃||||
 V? Ôi! Lá bay khắp nơi rồi!
-T? Mình nhặt hết lá thôi!
+T? Lá bay dính lên đầu anh nè! [cười]
 # problem|vuon|🍃||||
 T~ Nhặt lá nhớ đọc nhé: lờ, lá.
 V. Còn gì bắt đầu bằng lờ nữa?
 # explore|vuon|🍃 🍐 🐷|l|r|
 V! Lá, lê, lợn. Cùng bắt đầu bằng lờ!
 T! Chữ l là một cây gậy dài, thẳng đứng.
-V. Gậy dài hơn các chữ khác.
-T! Ôi, buồn cười quá đi mất! [cười]
+V. Gậy đứng thẳng, không cong.
+T! Gậy dài như cây sào, hái lá cũng tới! [cười]
 # answer|vuon|🍃|l||
 T. Chữ l, đọc là lờ. Lờ, lờ, lờ!
 V. Lờ, lá. Lờ, lê. Lờ, lợn.
@@ -546,12 +546,12 @@ V? Hộp quà này bị khoá rồi!
 T? Phải nói đúng âm hờ mới mở!
 # problem|phong_khach|🎁||||
 T~ Thở ra nhẹ nhẹ: hờ, hờ.
-V. Hờ! Em nói đúng chưa?
+V. Hờ hờ! Em hà hơi mệt luôn! [cười]
 # explore|phong_khach|🎁 🌸 🐯|h|r|
 T! Hộp, hoa, hổ. Cùng bắt đầu bằng hờ!
 V! Chữ h có gậy dài và một cái vòm.
 T. Giống một cái ghế có lưng cao.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ghế cao vậy, hổ ngồi vừa luôn! [cười]
 # answer|phong_khach|🎁 🌸|h||
 V. Chữ h, đọc là hờ. Hờ, hờ, hờ!
 T. Quà mở ra rồi, có hoa nữa.
@@ -571,7 +571,7 @@ look: chef,chef|book,flower
 tags: #ChữK
 # hook|bep|🍬 🍦||||
 V? Kẹo và kem đâu rồi anh ơi?
-T? Bị khóa trong tủ lạnh rồi!
+T? Tủ lạnh khóa rồi! Kem ơi, đừng tan! [cười]
 # problem|bep|🍬 🍦||||
 T~ Mật khẩu là chữ cái đầu của kẹo.
 V. Chữ k! Em đoán là chữ k!
@@ -579,7 +579,7 @@ V. Chữ k! Em đoán là chữ k!
 T! Kẹo, kem, kéo. Cùng bắt đầu bằng chữ k!
 V! Chữ k có một gậy đứng và hai chân dang ra.
 T. Chữ k đọc là ca.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Chữ k dang chân, như đang tập thể dục! [cười]
 # answer|bep|🍬|k||
 V. Chữ k, đọc là ca. Ca, ca, ca!
 T. Tủ lạnh mở rồi, có kẹo và kem.
@@ -599,7 +599,7 @@ look: rain,rain|umbrella,flower
 tags: #ChữM
 # hook|troi_mua|🐱||||
 V? Mèo ơi, sao con ướt hết thế?
-T? Mưa to quá, mèo không có mũ!
+T? Mèo ướt như chuột lột, meo meo! [cười]
 # problem|troi_mua|🌧️||||
 T~ Mèo kêu: mờ meo. Mờ, mèo.
 V. Mờ, mưa! Mờ, mũ!
@@ -607,7 +607,7 @@ V. Mờ, mưa! Mờ, mũ!
 T! Mèo, mưa, mũ. Cùng bắt đầu bằng mờ!
 V! Chữ m có hai cái vòm, như hai ngọn núi nhỏ.
 T. Môi khép lại khi nói mờ.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Hai ngọn núi, mèo leo chắc mệt! [cười]
 # answer|troi_mua|🐱|m||
 V. Chữ m, đọc là mờ. Mờ, mờ, mờ!
 T. Mèo đội mũ rồi, hết ướt.
@@ -627,7 +627,7 @@ look: default,default|book,wand
 tags: #ChữN
 # hook|cho_que|🍇||||
 T? Anh bán mho, mho tươi đây!
-V? Ơ, mho là gì vậy anh?
+V? Ơ, mho là gì? Nghe lạ ghê! [cười]
 # problem|cho_que|🍇||||
 V~ Là nho chứ! Bắt đầu bằng nờ.
 T. Anh đọc nhầm rồi, cảm ơn em.
@@ -635,7 +635,7 @@ T. Anh đọc nhầm rồi, cảm ơn em.
 V! Nho, nón, nến. Cùng bắt đầu bằng nờ!
 T! Chữ n có một vòm, chữ m có hai vòm.
 V. Lưỡi chạm vào sau răng khi nói nờ.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Nho đội một mũ là n, hai mũ là m! [cười]
 # answer|cho_que|🍇|n||
 T. Chữ n, đọc là nờ. Nờ, nờ, nờ!
 V. Một vòm là n, hai vòm là m.
@@ -663,10 +663,10 @@ V. Chữ đầu tên gà là chữ gì ạ?
 T! Gà, gấu, gạo. Cùng bắt đầu bằng gờ!
 V! Chữ g có một vòng tròn và cái đuôi cong.
 T. Giống số chín có cái đuôi dài.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Gà gáy ò ó o, vịt cũng giật mình! [cười]
 # answer|dong_que|🐔|g||
 V. Chữ g, đọc là gờ. Gờ, gờ, gờ!
-T. Gà trống cảm ơn, gáy tiếp nè.
+T. Gà cảm ơn! Ò ó o, vang cả vườn! [cười]
 # interact|dong_que|🐻 🍎 🐔||r|4
 V? Bé tìm giúp: cái nào bắt đầu bằng gờ?
 # end|dong_que|🐻 🐔|g||
@@ -683,7 +683,7 @@ look: sport,sport|flag,balloon
 tags: #ChữR
 # hook|dong_que|🐢||||
 V? Rùa con thi chạy với rồng kìa!
-T? Rùa chạy chậm quá, sao đây?
+T? Rùa bước một, rồng đã tới đích! [cười]
 # problem|dong_que|🐢 🐉||||
 T~ Rùa ơi, nói: rờ, rùa. Rờ, rồng.
 V. Có chữ nào giống nhau không?
@@ -691,7 +691,7 @@ V. Có chữ nào giống nhau không?
 V! Rùa, rồng, rau. Cùng bắt đầu bằng rờ!
 T! Chữ r có một gậy đứng và một cái móc nhỏ.
 V. Móc nhỏ nằm ở trên cao.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Rùa mà chạy, rồng cũng ngồi chờ! [cười]
 # answer|dong_que|🐢|r||
 T. Chữ r, đọc là rờ. Rờ, rờ, rờ!
 V. Rùa chạy chậm mà đến đích!
@@ -713,13 +713,13 @@ tags: #ChữS
 V? Ngôi sao rơi xuống vườn rồi!
 T? Nó đang kêu: sờ, sờ!
 # problem|phong_ngu|⭐ 🐛||||
-T~ Sâu và sao đang cãi nhau.
+T~ Sâu và sao cãi nhau chí chóe! [cười]
 V. Cãi chuyện chữ cái đầu tiên.
 # explore|phong_ngu|⭐ 🐛 🦁|s|r|
 T! Sao, sâu, sư tử. Cùng bắt đầu bằng sờ!
 V! Chữ s uốn éo như một con rắn nhỏ.
 T. Chữ s cong qua rồi cong lại.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Em uốn éo như sâu luôn nè! [cười]
 # answer|phong_ngu|⭐|s||
 V. Chữ s, đọc là sờ. Sờ, sờ, sờ!
 T. Sao, sâu, sư tử là bạn của chữ s.
@@ -739,7 +739,7 @@ look: explorer,explorer|magnifier,flag
 tags: #ChữV
 # hook|dong_que|🦆 🐘||||
 V? Vịt và voi đòi đi du lịch!
-T? Mà chưa biết xếp gì vào va li!
+T? Voi nhét cả vòi vào va li! [cười]
 # problem|dong_que|🧳||||
 T~ Chỉ chọn đồ bắt đầu bằng vờ.
 V. Vờ, vịt! Vờ, voi!
@@ -747,7 +747,7 @@ V. Vờ, vịt! Vờ, voi!
 T! Vịt, voi, va li. Cùng bắt đầu bằng vờ!
 V! Chữ v như cái ly, hay hai nét chạm nhau.
 T. Răng trên chạm môi dưới khi nói vờ.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Voi xếp va li, vịt đòi xếp cả ao! [cười]
 # answer|dong_que|🦆|v||
 V. Chữ v, đọc là vờ. Vờ, vờ, vờ!
 T. Va li đã xếp xong, lên đường!
@@ -767,7 +767,7 @@ look: chef,chef|book,flower
 tags: #ChữX
 # hook|cho_que|🚗||||
 V? Xe chở xoài bị đổ kìa!
-T? Xoài lăn khắp nơi rồi!
+T? Xoài lăn lông lốc, xe chạy theo! [cười]
 # problem|cho_que|🥭||||
 T~ Nhặt xoài bỏ vào xô nhé.
 V. Xe, xoài, xô giống nhau chỗ nào?
@@ -775,7 +775,7 @@ V. Xe, xoài, xô giống nhau chỗ nào?
 V! Xe, xoài, xô. Cùng bắt đầu bằng xờ!
 T! Chữ x là hai nét chéo nhau.
 V. Em khoanh tay làm chữ x nè!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Anh khoanh tay, xoài rơi bịch! [cười]
 # answer|cho_que|🚗|x||
 T. Chữ x, đọc là xờ. Xờ, xờ, xờ!
 V. Nhặt xong xoài rồi, đi thôi!
@@ -803,10 +803,10 @@ V. Em đọc: pờ, pin. Pờ, pin.
 T! Pin, pizza, pi-a-nô. Cùng bắt đầu bằng pờ!
 V! Chữ p có bụng ở trên, gậy chui xuống dưới.
 T. Chữ b có gậy ở trên, bụng ở dưới.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Chữ p với chữ b, một bạn lộn ngược! [cười]
 # answer|phong_ngu|🔋|p||
 V. Chữ p, đọc là pờ. Pờ, pờ, pờ!
-T. Thay pin mới, đèn sáng rồi.
+T. Thay pin mới, đèn tỉnh dậy! [cười]
 # interact|phong_ngu|🍕||r|4
 V? Bé nghe nhé: pizza. Bắt đầu bằng pờ không?
 # end|phong_ngu|🔋 🍕 🎹|p||
@@ -823,7 +823,7 @@ look: party,party|balloon,flag
 tags: #ChữQ
 # hook|phong_khach|🎁||||
 V? Quà sinh nhật của em đến rồi!
-T? Mở ra xem có gì nào!
+T? Quà rung rung, có gì nhảy trong đó! [cười]
 # problem|phong_khach|🎁||||
 T~ Ơ, mật mã là chữ q.
 V. Chữ q hình gì hả anh?
@@ -831,7 +831,7 @@ V. Chữ q hình gì hả anh?
 T! Quà, quần, quả cam. Có chữ q đi với u!
 V! Chữ q có vòng tròn và cái đuôi ở dưới.
 T. Q và u luôn đi cùng nhau. Q đọc là cu.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Chữ q có đuôi, như con nòng nọc! [cười]
 # answer|phong_khach|🎁 🍊|q||
 V. Chữ q, đọc là cu. Cu, cu, cu!
 T. Quà mở ra rồi, có quả cam nữa.
