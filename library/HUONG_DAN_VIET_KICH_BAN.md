@@ -90,3 +90,4 @@ Trước khi viết bài mới, đọc `DANH_SACH_KICH_BAN.md` (cột Tiêu đ�
 - `python3 library/audit.py` báo "SO SÁNH KÍCH THƯỚC" khi cảnh có lời so sánh mà không có tỉ lệ: PHẢI sửa hết trước khi đẩy lên.
 
 - Thán từ cảm xúc: chương trình tự chèn "Ô!", "Oa!", "Woa!", "Ồ!", "Hay ghê!" từ người còn lại sau các câu hào hứng/ngạc nhiên (tối đa 3 lần/tập). Khi viết kịch bản, cứ mở đầu câu bằng thán từ ("Ôi!", "Oa!", "Ồ!") ở những chỗ bất ngờ; không viết thêm thán từ đứng riêng sau câu của bạn kia.
+- Tiếng cười: chương trình tự thêm tràng cười vui ("Hi hi hi hi!", "Ha ha ha ha!") giữa tập và ở cuối tập. Kịch bản nên có chỗ vui, hài hước nhẹ (nhầm lẫn đáng yêu, tiếng kêu ngộ nghĩnh) để tràng cười hợp lý, không viết riêng tiếng cười.
