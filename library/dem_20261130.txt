@@ -9,7 +9,7 @@ age: B
 look: chef,default|flower,book
 tags: #BàiToánGộpLại
 # hook|cho_que|🧺 🥚 🥚 🥚 🧺 🥚 🥚||||
-V? Ơ! Bà có hai giỏ trứng nhỏ!
+V? Ơ! Bà có hai giỏ trứng nhỏ! Trứng tròn lăn lóc! [cười]
 T? Giỏ này ba quả, giỏ kia hai quả!
 # problem|cho_que|🧺 🥚 🥚 🥚 🥚 🥚||||
 T~ Giỏ nhỏ quá, bà muốn gộp vào một giỏ.
@@ -17,7 +17,7 @@ V. Gộp lại thì có tất cả mấy quả trứng?
 # explore|cho_que|🥚x5|3+2|c|
 V! Ba quả với hai quả, mình đếm hết nhé.
 T! Một, hai, ba, bốn, năm quả trứng!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Anh Tôm đừng làm vỡ trứng nhé! [cười]
 # answer|cho_que|🥚x5|3+2||
 T. Bài toán nói gộp lại, thì làm phép cộng.
 V. Ba cộng hai bằng năm quả trứng.
@@ -36,7 +36,7 @@ age: B
 look: default,sport|magnifier,balloon
 tags: #NhiềuHơnBaoNhiêu
 # hook|phong_khach|🔵x6 🟡x4||||
-T! Anh có nhiều bi hơn em!
+T! Anh có nhiều bi hơn em! Anh giàu nhất xóm! [cười]
 V? Không đúng! Em cũng có nhiều mà!
 # problem|phong_khach|🔵x6 🟡x4||||
 T~ Anh có sáu viên bi xanh.
@@ -44,7 +44,7 @@ V. Em có bốn viên bi vàng. Anh nhiều hơn mấy viên?
 # explore|phong_khach|🔵x6 🟡x4|||
 V! Mình ghép mỗi viên xanh với một viên vàng.
 T. Ghép được bốn cặp, anh còn thừa hai viên xanh.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Anh còn thừa hai viên, giấu túi nhé! [cười]
 # answer|phong_khach|🔵x6 🟡x4|6-4||
 V. Nhiều hơn bao nhiêu thì làm phép trừ.
 T. Sáu trừ bốn bằng hai. Anh nhiều hơn hai viên.
@@ -63,7 +63,7 @@ age: B
 look: explorer,party|flag,wand
 tags: #ÍtHơnBaoNhiêu
 # hook|san_choi|📺 🎤||||
-V? Ôi! Gian hàng nào bán ít hơn đây?
+V? Ôi! Gian hàng nào bán ít hơn đây? Micro to ghê! [cười]
 T? Phóng viên Vani đi đưa tin nào!
 # problem|san_choi|🍦x8 🍭x5||||
 V. Gian hàng kem bán được tám cây kem.
@@ -71,7 +71,7 @@ T~ Gian hàng kẹo mút bán năm cây kẹo.
 # explore|san_choi|🍦x8 🍭x5|||
 V? Bên nào bán ít hơn, ít hơn mấy cây?
 T. Ghép cặp thì năm cặp, kem còn thừa ba cây.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Oa, kem bán đắt như tôm tươi! [cười]
 # answer|san_choi|🍦x8 🍭x5|8-5||
 V! Kẹo mút ít hơn kem. Tám trừ năm bằng ba.
 T. Kẹo mút bán ít hơn ba cây.
@@ -90,7 +90,7 @@ age: B
 look: default,explorer|magnifier,book
 tags: #HìnhHọc #ĐếmCạnh
 # hook|lop_hoc|🎁 ❓||||
-V? Ơ! Hộp quà bí mật này có gì thế?
+V? Ơ! Hộp quà bí mật này có gì thế? Có cắn tay không? [cười]
 T! Em đưa tay vào sờ thử nhé!
 # problem|lop_hoc|🎁 🔺||||
 T~ Em sờ thấy một, hai, ba cạnh thẳng!
@@ -98,7 +98,7 @@ V? Hình có ba cạnh là hình gì nhỉ?
 # explore|lop_hoc|🔺|3||
 T! Đây là hình tam giác. Ba cạnh, ba góc.
 V. Hộp nữa có bốn cạnh bằng nhau.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ối, hình vuông có bốn cạnh, anh sờ nhột tay! [cười]
 # answer|lop_hoc|🟦|4||
 T. Đó là hình vuông. Một, hai, ba, bốn cạnh.
 V! Tam giác ba cạnh, hình vuông bốn cạnh.
@@ -117,7 +117,7 @@ age: B
 look: pajama,default|book,flower
 tags: #ĐếmGóc #HìnhHọc
 # hook|phong_ngu|🪟||||
-T! Cái cửa sổ này có ba góc!
+T! Cửa sổ có ba góc! Một góc trốn rồi? [cười]
 V? Ơ! Anh nói vậy là sai rồi!
 # problem|phong_ngu|🪟||||
 V~ Góc là chỗ hai cạnh gặp nhau.
@@ -125,7 +125,7 @@ T? Vậy mình đếm từng góc nhé!
 # explore|phong_ngu|🪟|4||
 V! Một góc trên trái, hai góc trên phải.
 T. Ba góc dưới phải, bốn góc dưới trái!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Anh đếm một góc, cửa sổ có thêm góc mới! [cười]
 # answer|phong_ngu|🪟 🖼️|4||
 V. Cửa sổ có bốn góc, bức tranh cũng bốn góc.
 T. Còn hình tam giác thì chỉ ba góc thôi.
@@ -144,7 +144,7 @@ age: B
 look: party,default|balloon,flower
 tags: #QuyLuật #XếpHình
 # hook|phong_khach|🔴 🔵 🔴 🔵||||
-V? Ôi! Chuỗi hạt của em bị đứt rồi!
+V? Ôi! Chuỗi hạt của em bị đứt rồi! Hạt lăn tròn tròn! [cười]
 T? Mấy hạt này xâu theo thứ tự nào nhỉ?
 # problem|phong_khach|🔴 🔵 🔴 🔵 🔴||||
 T~ Đỏ, xanh, đỏ, xanh, đỏ, và tiếp theo là gì?
@@ -152,7 +152,7 @@ V. Mình tìm quy luật của chuỗi hạt nhé!
 # explore|phong_khach|🔴 🔵 🔴 🔵 🔴 🔵||||
 V! Cứ một hạt đỏ lại đến một hạt xanh.
 T. Đỏ, xanh, đỏ, xanh, cứ lặp đi lặp lại.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Hạt đỏ hạt xanh đứng xếp hàng đều tăm tắp! [cười]
 # answer|phong_khach|🔴 🔵 🔴 🔵 🔴 🔵 🔴||||
 T. Sau hạt đỏ thì phải là hạt xanh.
 V! Quy luật là đỏ, xanh, đỏ, xanh.
@@ -172,14 +172,14 @@ look: explorer,explorer|magnifier,flower
 tags: #QuyLuật #ThámTử
 # hook|vuon|🌹 🌹 🌼 🌹 🌹 🌼||||
 T? Hàng rào hoa có bí ẩn gì đây?
-V! Thám tử Vani sẽ tìm ra quy luật!
+V! Thám tử Vani sẽ tìm ra quy luật! Kính lúp đâu rồi? [cười]
 # problem|vuon|🌹 🌹 🌼 🌹 🌹 🌼 🌹||||
 V~ Hồng, hồng, cúc, hồng, hồng, cúc, hồng.
 T? Còn thiếu chỗ trống, trồng hoa gì tiếp?
 # explore|vuon|🌹 🌹 🌼||||
 T! Quy luật là hai hoa hồng rồi một hoa cúc.
 V. Cứ hai hoa hồng, một hoa cúc, lặp lại.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Hồng hồng cúc, nghe như bài hát! [cười]
 # answer|vuon|🌹 🌹 🌼 🌹 🌹 🌼 🌹 🌹||||
 V. Đã có hai hoa hồng rồi, tiếp theo là hoa cúc.
 T! Hoa cúc vàng đứng sau hai hoa hồng.

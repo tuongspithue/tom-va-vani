@@ -198,7 +198,7 @@ look: chef,chef|wand,balloon
 tags: #HaiCộngBa
 # hook|cho_que|🍦||||
 V? Có khách tới quán kem rồi!
-T? Khách gọi hai kem dâu và ba kem sô cô la!
+T? Khách gọi hai kem dâu và ba kem sô cô la! Lạnh buốt răng luôn! [cười]
 # problem|cho_que|🍨 🍨 🍦 🍦 🍦||||
 V~ Mình cần bao nhiêu cây kem tất cả?
 T. Gộp hai nhóm lại rồi đếm nhé.
@@ -206,7 +206,7 @@ T. Gộp hai nhóm lại rồi đếm nhé.
 T! Một, hai, ba, bốn, năm!
 V! Hai cây kem dâu, thêm ba cây kem sô cô la.
 T. Hai cộng ba bằng năm!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, năm cây kem! Anh Tôm đừng ăn vụng nha! [cười]
 # answer|cho_que|🍨 🍨 🍦 🍦 🍦|2+3||
 V. Hai cộng ba bằng năm.
 T. Cộng là gộp hai nhóm lại thành một nhóm.
@@ -224,7 +224,7 @@ age: B
 look: party,party|balloon,flower
 tags: #PhépTrừ
 # hook|san_choi|🎈 🎈 🎈 🎈 🎈||||
-V? Ôi! Gió thổi bóng bay đi mất!
+V? Ôi! Gió thổi bóng bay đi mất! Vèo! [cười]
 T? Hai quả bay lên trời rồi!
 # problem|san_choi|🎈 🎈 🎈 🌬️||||
 T~ Lúc đầu có năm bóng bay.
@@ -233,7 +233,7 @@ V. Bay mất hai quả, còn lại mấy quả?
 V! Mình đếm những quả còn lại nhé.
 T! Một, hai, ba. Còn ba quả!
 V. Năm trừ hai bằng ba.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Bóng bay đi du lịch rồi! Chào nhé! [cười]
 # answer|san_choi|🎈 🎈 🎈|5-2||
 T. Trừ là bớt đi một phần.
 V. Năm trừ hai bằng ba.
@@ -251,7 +251,7 @@ age: B
 look: party,rain|wand,umbrella
 tags: #ÔnCộngTrừ
 # hook|phong_khach|🎁 🔒||||
-V? Hộp quà bị khoá rồi!
+V? Hộp quà bị khoá rồi! Nó giữ kỹ ghê! [cười]
 T? Phải trả lời ba câu mới mở được!
 # problem|phong_khach|🔑 🔑 🔑||||
 T~ Câu một: hai cộng hai bằng mấy?
@@ -260,7 +260,7 @@ V. Câu hai: năm trừ ba. Câu ba: một cộng bốn.
 T! Câu một. Hai quả táo thêm hai quả chuối.
 V! Một, hai, ba, bốn! Bốn quả!
 T. Hai cộng hai bằng bốn!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Oa, táo chuối đủ làm sinh tố rồi! [cười]
 # answer|phong_khach|🎈 🎈 🎈 🎈 🎈|5-3||
 V. Câu hai: năm bóng bay, bay mất ba, còn hai.
 T. Câu ba: một cộng bốn bằng năm!
@@ -278,7 +278,7 @@ age: B
 look: default,default|flag,flower
 tags: #CộngTrongMười
 # hook|vuon|📺 🌸||||
-T? Bản tin nóng! Vườn hoa nở thêm hoa!
+T? Bản tin nóng hổi! Hoa nở thêm hoa! Thơm phức! [cười]
 V? Anh đếm nhanh xem có bao nhiêu bông!
 # problem|vuon|🌸 🌸 🌸 🌸 🌷 🌷 🌷||||
 T~ Lúc sáng có bốn bông hoa đào.
@@ -287,7 +287,7 @@ V. Chiều nay nở thêm ba bông hoa tulip.
 T! Một, hai, ba, bốn, năm, sáu, bảy!
 V! Có bảy bông hoa tất cả!
 T. Bốn cộng ba bằng bảy.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Oa, hoa nở nhanh hơn anh đọc tin! [cười]
 # answer|vuon|🌸 🌸 🌸 🌸 🌷 🌷 🌷|4+3||
 V. Bốn bông cộng ba bông là bảy bông.
 T. Em tính nhanh quá, thưa quý khán giả!
@@ -306,7 +306,7 @@ look: chef,chef|book,balloon
 tags: #SáuCộngBa
 # hook|bep|🧁 🧁 🧁||||
 V? Thơm quá! Bánh nướng xong rồi!
-T? Nhưng anh quên mất đã nướng mấy cái!
+T? Nhưng anh quên mất đã nướng mấy cái! Quên cả bụng mình! [cười]
 # problem|bep|🧁 🧁 🧁 🧁 🧁 🧁 🍰 🍰 🍰||||
 T~ Khay đầu có sáu cái bánh nhỏ.
 V. Khay sau có ba cái bánh kem.
@@ -314,7 +314,7 @@ V. Khay sau có ba cái bánh kem.
 V! Mình đếm tiếp từ sáu nhé.
 T! Sáu, rồi bảy, tám, chín!
 V. Sáu cộng ba bằng chín cái bánh.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ôi, thơm quá, bụng anh kêu ục ục! [cười]
 # answer|bep|🧁 🧁 🧁 🧁 🧁 🧁 🍰 🍰 🍰|6+3||
 T. Không cần đếm lại từ đầu.
 V. Đếm tiếp từ số lớn là nhanh nhất.
@@ -333,7 +333,7 @@ look: explorer,sport|magnifier,flag
 tags: #TrừTrongMười
 # hook|lop_hoc|🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎||||
 T! Có tám quả táo. Anh ăn ba quả!
-V? Ơ! Anh nói còn chín quả à?
+V? Ơ! Anh nói còn chín quả à? Táo biết đẻ sao! [cười]
 # problem|lop_hoc|🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎||||
 V~ Ăn rồi thì phải ít đi chứ.
 T. Ừ nhỉ, anh nói sai thật. Em đếm giúp anh nhé.
@@ -341,7 +341,7 @@ T. Ừ nhỉ, anh nói sai thật. Em đếm giúp anh nhé.
 V! Bỏ đi ba quả, còn lại những quả này.
 T! Một, hai, ba, bốn, năm.
 V. Còn năm quả, vì tám trừ ba bằng năm.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ôi, anh ăn táo mà táo cứ nhiều lên! [cười]
 # answer|lop_hoc|🍎 🍎 🍎 🍎 🍎|8-3||
 T. Trừ thì số còn lại bé hơn lúc đầu.
 V. Tám trừ ba bằng năm.
@@ -360,7 +360,7 @@ look: party,default|flower,book
 tags: #TáchSố
 # hook|phong_khach|🍬 🍬 🍬 🍬 🍬||||
 V? Năm viên kẹo mà chỉ có hai túi!
-T? Bỏ sao cho vừa đây?
+T? Bỏ sao cho vừa đây? Anh bỏ hết vào miệng nhé? [cười]
 # problem|phong_khach|🍬 🍬 🍬 🍬 🍬 👜 👜||||
 T~ Mình thử bỏ hai viên vào túi đỏ.
 V. Vậy túi xanh có mấy viên?
@@ -368,7 +368,7 @@ V. Vậy túi xanh có mấy viên?
 V! Đếm những viên còn lại: một, hai, ba.
 T! Hai viên kẹo bông, ba viên kẹo mút.
 V. Năm gồm hai và ba.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh muốn ăn kẹo bông trước! [cười]
 # answer|phong_khach|🍬 🍭 🍭 🍭 🍭|1+4||
 T. Còn cách khác: một và bốn.
 V. Năm có thể tách thành hai và ba, hoặc một và bốn.
@@ -386,7 +386,7 @@ age: B
 look: chef,explorer|flower,magnifier
 tags: #TáchMười
 # hook|cho_que|🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓||||
-T? Mười quả dâu, mà chỉ có hai cái rổ!
+T? Mười quả dâu, mà chỉ có hai cái rổ! Dâu chen chúc! [cười]
 V? Nhiều quá, bỏ vào sao đây?
 # problem|cho_que|🍓 🍓 🍓 🍓 🧺 🧺||||
 V~ Mình bỏ bốn quả vào rổ trái.
@@ -394,7 +394,7 @@ T. Vậy rổ phải cần mấy quả để đủ mười?
 # explore|cho_que|🍓 🍓 🍓 🍓 🍇 🍇 🍇 🍇 🍇 🍇|4+6|c|
 T! Bốn quả dâu, rồi nho: một, hai, ba, bốn, năm, sáu.
 V! Bốn cộng sáu bằng mười!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Dâu với nho, rổ nào cũng ngon! [cười]
 # answer|cho_que|🍓 🍓 🍓 🍓 🍇 🍇 🍇 🍇 🍇 🍇|4+6||
 T. Mười có thể tách thành bốn và sáu.
 V. Gộp lại vẫn đủ mười quả.
@@ -412,7 +412,7 @@ age: B
 look: default,party|book,wand
 tags: #CặpSốMười
 # hook|lop_hoc|🧩 🔟||||
-V? Các số đang tìm bạn ghép đôi!
+V? Các số đang tìm bạn ghép đôi! Như đi xem mắt vậy! [cười]
 T? Mỗi cặp phải cộng lại thành mười!
 # problem|lop_hoc|🧩 🧩||||
 T~ Số bảy cần bạn nào để thành mười?
@@ -421,7 +421,7 @@ V. Mình thử đếm tiếp từ bảy lên mười.
 V! Bảy, rồi tám, chín, mười!
 T! Đếm thêm ba số nữa. Bảy cộng ba bằng mười!
 V. Vậy bảy và ba là đôi bạn của mười.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ong với bướm làm bạn thân rồi! Vo ve! [cười]
 # answer|lop_hoc|🐝 🐝 🐝 🐝 🐝 🐝 🐝 🦋 🦋 🦋|7+3||
 T. Còn một và chín, hai và tám nữa.
 V. Mỗi cặp cộng lại đều bằng mười.
@@ -439,7 +439,7 @@ age: B
 look: pajama,pajama|flower,wand
 tags: #SốKhông
 # hook|phong_ngu|📦||||
-V? Hộp này trống không, chẳng có gì!
+V? Hộp này trống không, chẳng có gì! Chỉ có gió thôi! [cười]
 T? Em thêm không cái nào, mà anh hỏi mấy cái!
 # problem|phong_ngu|🧸 🧸 🧸 📦||||
 T~ Có ba gấu bông. Thêm không gấu bông nữa.
@@ -448,7 +448,7 @@ V. Không thêm gì thì vẫn là ba!
 V! Một, hai, ba. Ba cộng không bằng ba.
 T! Ba trừ không cũng bằng ba.
 V. Không cộng thêm gì, không bớt đi gì.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Oa, thêm không gì cả, gấu vẫn ngơ ngác! [cười]
 # answer|phong_ngu|📦 🧸|3-3||
 T. Còn nếu bớt cả ba gấu bông thì sao?
 V. Ba trừ ba bằng không. Hộp trống rỗng!
@@ -466,7 +466,7 @@ age: B
 look: sport,sport|flag,balloon
 tags: #ÔnTậpCộngTrừ
 # hook|san_choi|🏎️ 🏁||||
-T! Cuộc đua bắt đầu! Có ba vòng thử thách!
+T! Cuộc đua bắt đầu! Vroom vroom! [cười]
 V? Trả lời sai là xe không chạy được!
 # problem|san_choi|🏎️ 🏁||||
 V~ Vòng một: sáu cộng ba bằng mấy?
@@ -475,7 +475,7 @@ T. Chín! Xe chạy vèo vèo!
 T! Vòng hai: có tám xe, ba xe vào trạm.
 V! Tám trừ ba bằng năm xe còn đua.
 T. Vòng ba sắp tới rồi!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ôi, xe vào trạm ăn kem luôn rồi! [cười]
 # answer|san_choi|🏎️ 🏁|||
 V. Vòng ba: mười gồm bốn và mấy?
 T. Mười tách thành bốn và sáu.
@@ -494,7 +494,7 @@ look: explorer,rain|flag,umbrella
 tags: #BàiToánLờiVăn
 # hook|bien|🐟 🐟 🐟 🐟||||
 V? Hồ cá nhà bác Hải có bốn chú cá.
-T? Hôm nay bác thả thêm cá vào hồ!
+T? Hôm nay bác thả thêm cá vào hồ! Cá nhảy tõm tõm! [cười]
 # problem|bien|🐟 🐟 🐟 🐟 🐠 🐠 🐠||||
 T~ Bác thả thêm ba chú cá vàng.
 V. Hỏi hồ cá có tất cả mấy chú?
@@ -502,7 +502,7 @@ V. Hỏi hồ cá có tất cả mấy chú?
 V! Bốn chú cá xanh, thêm ba chú cá vàng.
 T! Một, hai, ba, bốn, năm, sáu, bảy!
 V. Phép tính là bốn cộng ba bằng bảy.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Cá vàng chào cá xanh: bơi chung nhé! [cười]
 # answer|bien|🐟 🐟 🐟 🐟 🐠 🐠 🐠|4+3||
 T. Đọc kỹ bài toán, thấy thêm vào thì làm phép cộng.
 V. Hồ có bảy chú cá.
@@ -521,7 +521,7 @@ look: rain,rain|umbrella,brush
 tags: #BàiToánBớtĐi
 # hook|troi_mua|🐌 🐌 🐌 🐌 🐌 🐌||||
 V? Mưa tạnh rồi! Có sáu bạn ốc sên!
-T? Ơ! Có bạn bò đi mất rồi!
+T? Ơ! Có bạn bò đi mất rồi! Chạy nhanh ghê, hai bước! [cười]
 # problem|troi_mua|🐌 🐌 🐌 🐌 🍃||||
 T~ Có hai bạn ốc sên bò đi tìm lá.
 V. Hỏi còn lại mấy bạn ốc sên?
@@ -529,7 +529,7 @@ V. Hỏi còn lại mấy bạn ốc sên?
 V! Mình đếm những bạn còn lại nhé.
 T! Một, hai, ba, bốn! Còn bốn bạn!
 V. Sáu trừ hai bằng bốn.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ốc sên bò đi mà chậm rì rì! [cười]
 # answer|troi_mua|🐌 🐌 🐌 🐌|6-2||
 T. Bài toán nói bớt đi, thì làm phép trừ.
 V. Còn lại bốn bạn ốc sên.
