@@ -859,10 +859,10 @@ V. Có phải chữ i không anh?
 T! Y tá, yến, yêu. Đều có chữ y!
 V! Chữ y như chữ v có thêm cái đuôi.
 T. Chữ y đọc là i dài, khác chữ i ngắn.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ô, chim yến kêu i dài, i dài! Nghe như còi tàu! [cười]
 # answer|phong_khach|💉 🐦|y||
 V. Chữ y, đọc là i dài. I, i, i dài!
-T. Chim yến khỏi bệnh rồi, yêu quá.
+T. Chim yến khỏi bệnh, nhảy tưng tưng! [cười]
 # interact|phong_khach|🐦||r|4
 V? Bé nghe nhé: yến. Có chữ y không?
 # end|phong_khach|💉 🐦 💖|y||
@@ -887,10 +887,10 @@ V. Mình xếp lại từng nhóm nhé!
 T! A, ă, â. Bờ, cờ, dờ, đờ.
 V! E, ê. Gờ, hờ, i. Ca, lờ, mờ, nờ.
 T! O, ô, ơ. Pờ, cu, rờ, sờ, tờ.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, gió thổi chữ bờ bay vào mũ anh Tôm! [cười]
 # answer|lop_hoc|🔤 ✨||||
 V. U, ư. Vờ, xờ, i dài.
-T. Đủ hai mươi chín chữ cái rồi!
+T. Đủ hai mươi chín chữ, chữ nào cũng về nhà! [cười]
 # interact|lop_hoc|🔤|||5
 V? Bé chọn một chữ em thích nhé. Đọc to lên!
 # end|lop_hoc|🔤 🎉 ✨||||

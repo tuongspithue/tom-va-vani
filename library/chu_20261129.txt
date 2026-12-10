@@ -17,9 +17,9 @@ V. Em chỉ cách phân biệt cho anh nhé.
 # explore|bep|🥣 ⚽ 🩴 🍉|b|r|
 T! Chữ bờ: gậy bên trái, bụng bên phải. Bát, bóng.
 V! Chữ dờ: bụng bên trái, gậy bên phải. Dép, dưa hấu.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Bát kêu: không phải dờ, là bờ cơ! [cười]
 # answer|bep|🥣|b||
-T. Bát bắt đầu bằng bờ. Anh dán lại nhãn rồi!
+T. Bát bắt đầu bằng bờ. Anh dán lại nhãn rồi! [cười]
 V. Chữ bờ, gậy đứng trước, bụng theo sau.
 # interact|bep|🩴||r|5
 V? Bé nghe nhé: dép. Bắt đầu bằng bờ hay dờ?
@@ -45,10 +45,10 @@ V. Gậy chui xuống dưới, bụng quay đi đâu?
 T! Chữ pờ: bụng quay sang phải. Pin, pi-a-nô.
 V! Chữ cu: bụng quay sang trái. Quần, quà.
 T. Chữ q luôn đi với chữ u nhé.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Quần mà dán chữ pờ, quần kêu: ơ kìa! [cười]
 # answer|phong_khach|🔋 👖|q||
 V. Tem bên phải là pờ, tem bên trái là cu.
-T. Mở hộp ra nào, có quần mới nè!
+T. Mở hộp ra nào, có quần mới nè! [cười]
 # interact|phong_khach|🔋 👖||r|5
 T? Bé nhìn nhé: pin. Là chữ pờ hay chữ cu?
 # end|phong_khach|🔋 🎹|p||
@@ -73,10 +73,10 @@ V. Mình nhìn chữ đầu của từng cái.
 T! Chữ mờ có hai cái cầu. Mũ, mèo.
 V! Chữ nờ chỉ có một cái cầu. Nón, nơ.
 T. Hai cầu là mờ, một cầu là nờ.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ối, mũ nhầm thành nón, đầu anh chui ra hết! [cười]
 # answer|cho_que|🧢 👒|m||
 V. Mũ bắt đầu bằng mờ, nón bắt đầu bằng nờ.
-T. Mình mua đủ cả hai nhé!
+T. Mình mua đủ cả hai, đội cả hai luôn! [cười]
 # interact|cho_que|🎀||r|5
 V? Bé nghe nhé: nơ. Có hai cầu hay một cầu?
 # end|cho_que|🎀 👒|n||
@@ -93,7 +93,7 @@ look: explorer,explorer|magnifier,flag
 tags: #ChữU #ChữƯ
 # hook|bien|🦀||||
 T? Anh thấy con cưa bò ngang bờ biển!
-V? Cưa đâu biết bò? Là con cua chứ!
+V? Cưa đâu biết bò? Là con cua chứ! [cười]
 # problem|bien|🦀 🪚||||
 T~ Cua và cưa khác nhau chỗ nào nhỉ?
 V. Khác ở chữ u và chữ ư đó anh.
@@ -101,7 +101,7 @@ V. Khác ở chữ u và chữ ư đó anh.
 V! Chữ u không có râu. Cua, vịt, đu đủ.
 T! Chữ ư có thêm cái râu. Cưa, sư tử.
 V. Cua bò ngang, cưa dùng để cắt gỗ.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ối, cua mà cầm cưa là thành thợ mộc! [cười]
 # answer|bien|🦀 🪚|ư||
 T. Cua không râu, cưa có râu. Anh nhớ rồi!
 V. Cái cưa này của chú thợ mộc đó.
@@ -129,9 +129,9 @@ T. Thế thì mình xem lại từng chữ nhé.
 V! Chữ e trơn, không mũ. Xe, e dè.
 T! Chữ ê có mũ trên đầu. Ếch, bê, ghế.
 V. Con ếch đội mũ, nên là chữ ê.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ếch đội mũ nhỏ, ếch cười anh nói sai! [cười]
 # answer|phong_ngu|🐸|ê||
-T. Anh nói sai rồi. Ếch bắt đầu bằng ê!
+T. Ối, anh nói sai rồi. Ếch bắt đầu bằng ê! [cười]
 V. Chữ ê có mũ, đọc là ê.
 # interact|phong_ngu|🚗||r|5
 T? Bé nghe nhé: xe. Có mũ hay không có mũ?
@@ -149,7 +149,7 @@ look: default,rain|book,umbrella
 tags: #ChữHoa #ChữThường
 # hook|phong_khach|✉️||||
 V? Thư gửi bạn Bông nè! Sao chữ đầu to thế?
-T? Các chữ khác lại nhỏ xíu!
+T? Các chữ khác lại nhỏ xíu! [cười]
 # problem|phong_khach|✉️ 📮||||
 T~ Chữ to là chữ hoa, chữ nhỏ là chữ thường.
 V. Chữ hoa dùng khi nào hả anh?
@@ -157,7 +157,7 @@ V. Chữ hoa dùng khi nào hả anh?
 T! Chữ hoa đứng đầu tên người, như Bông.
 V! Chữ thường ở giữa: ô, ng. Bờ hoa, bờ thường.
 T. Tên bạn nào cũng bắt đầu bằng chữ hoa.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Chữ B to như ông vua, chữ nhỏ xếp hàng sau! [cười]
 # answer|phong_khach|✉️|B||
 V. Thư đã viết đúng. Mình bỏ vào hòm thư nhé!
 T. Bạn Bông nhận thư sẽ vui lắm.
@@ -177,7 +177,7 @@ look: default,doctor|book,book
 tags: #TênCủaBé
 # hook|lop_hoc|📋||||
 V? Cô điểm danh nào! Bạn Tôm đâu rồi?
-T? Anh có đây, nhưng quên mất tên mình!
+T? Anh có đây, nhưng quên mất tên mình! [cười]
 # problem|lop_hoc|📋 👩||||
 V~ Tên anh bắt đầu bằng âm gì nhỉ?
 T. Anh nghe: tờ, tờ, Tôm. Là chữ tờ!
@@ -185,7 +185,7 @@ T. Anh nghe: tờ, tờ, Tôm. Là chữ tờ!
 V! Tôm bắt đầu bằng chữ tờ, hoa là T.
 T! Vani bắt đầu bằng chữ vờ, hoa là V.
 V. Tên mình luôn bắt đầu bằng chữ hoa.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh điểm danh mãi, quên luôn gọi tên anh! [cười]
 # answer|lop_hoc|📋 👩|T||
 T. Cô điểm danh được rồi. Có Tôm, có Vani!
 V. Mỗi bạn có một chữ cái đầu tên riêng.
@@ -205,7 +205,7 @@ look: default,party|flower,book
 tags: #ChữS #ÂmĐầu
 # hook|cho_que|🛒||||
 V? Mẹ dặn mua đồ bắt đầu bằng sờ!
-T? Chợ nhiều đồ quá, chọn sao đây?
+T? Chợ nhiều đồ quá, anh muốn mua hết! [cười]
 # problem|cho_que|🛒 🥛 🍎||||
 T~ Mình nghe âm đầu của từng món nhé.
 V. Táo, tờ. Sữa, sờ. Sữa bắt đầu bằng sờ!
@@ -213,7 +213,7 @@ V. Táo, tờ. Sữa, sờ. Sữa bắt đầu bằng sờ!
 T! Sữa, sách, sô-cô-la. Cùng bắt đầu bằng sờ!
 V! Còn táo thì bắt đầu bằng tờ. Không mua nhé.
 T. Mình bỏ vào giỏ đủ ba món rồi.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Anh bỏ táo vào giỏ, táo kêu: em là tờ mà! [cười]
 # answer|cho_que|🛒 🥛 📚 🍫|s||
 V. Giỏ có sữa, sách, sô-cô-la. Đủ rồi!
 T. Chúng mình về nhà thôi.
@@ -242,10 +242,10 @@ T! Bờ, a, ba. Hai chữ bắt tay nhau!
 V! Bờ a ba. Ba, ba, ba!
 T. Đọc bờ trước, a sau, rồi ghép lại thật nhanh.
 V. Chữ a đi sau chữ bờ, nghe êm tai lắm.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Em gọi bờ, bờ, ba tưởng em kêu bò! [cười]
 # answer|phong_khach|👨 ❤️|ba||
 V. Ba ơi! Ba đã nghe thấy rồi!
-T. Ba chạy đến ôm hai anh em kìa.
+T. Ba chạy ào đến ôm hai anh em kìa! [cười]
 # interact|phong_khach|👨||r|5
 V? Bé đọc theo nhé: bờ a ba. Ba!
 # end|phong_khach|👨 ❤️|ba||
@@ -261,7 +261,7 @@ age: B
 look: explorer,explorer|magnifier,flag
 tags: #GhépChữ #Ca
 # hook|lop_hoc|🤖||||
-V? Máy ghép tiếng cứ kêu cờ, cờ!
+V? Máy ghép tiếng cứ kêu cờ, cờ! [cười]
 T? Nó không ra tiếng nào cả!
 # problem|lop_hoc|🤖 🔧||||
 T~ Máy cần chữ cờ và chữ a bắt tay nhau.
@@ -271,7 +271,7 @@ T! Cờ, a, ca. Cái ca nước đây rồi!
 V! Cờ a ca. Ca, ca, ca!
 T. Ghép cờ với a thì ra tiếng ca.
 V. Bé nào đọc to, máy chạy nhanh hơn!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Máy kêu cờ, cờ, nghe như gà con! [cười]
 # answer|lop_hoc|🤖 🥤 ✨|ca||
 V. Máy kêu ca rồi! Máy chạy được rồi!
 T. Cái ca nước cũng sáng lấp lánh.
@@ -300,10 +300,10 @@ T! Lờ, a, la. La bàn đây rồi!
 V! Lờ a la. La, la, la!
 T. Kim la bàn luôn chỉ về phía bắc.
 V. Nhờ kim chỉ hướng, mình không sợ lạc nữa.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh đi vòng vòng, la bàn chóng cả mặt! [cười]
 # answer|dong_que|🧭 🏠|la||
 V. Có la bàn, mình tìm được hướng về nhà.
-T. Nhà thám hiểm nào cũng cần la bàn.
+T. Nhà thám hiểm nào cũng cần la bàn. Anh cũng thế! [cười]
 # interact|dong_que|🧭||r|5
 V? Bé đọc theo nhé: lờ a la. La bàn!
 # end|dong_que|🧭 🏠 🎉|la||
@@ -329,10 +329,10 @@ T! Đờ, a, đa. Cây đa đây rồi!
 V! Đờ a đa. Đa, đa, đa!
 T. Chữ đờ có gạch ngang, nhớ nhé.
 V. Đa là cây lớn, có nhiều tán lá xanh.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Cây đa to, anh nấp sau vẫn lòi cái đầu! [cười]
 # answer|troi_mua|🌳 ☀️|đa||
 V. Mưa tạnh rồi, nắng lên rồi!
-T. Cây đa che mưa cho hai anh em.
+T. Cây đa che mưa cho hai anh em. Khô ráo nè! [cười]
 # interact|troi_mua|🌳||r|5
 T? Bé đọc theo nhé: đờ a đa. Cây đa!
 # end|troi_mua|🌳 ☀️ 🌈|đa||
@@ -349,7 +349,7 @@ look: default,doctor|book,flower
 tags: #GhépChữ #Cô
 # hook|lop_hoc|👩||||
 T? Anh gọi cô giáo là ca, sao cô cười mãi?
-V? Anh ơi, nghe buồn cười lắm đó!
+V? Anh ơi, nghe buồn cười lắm đó! [cười]
 # problem|lop_hoc|👩 😅||||
 V~ Anh ghép chữ cờ với chữ a mất rồi.
 T. Em ghép với chữ ô mới đúng hả?
@@ -357,7 +357,7 @@ T. Em ghép với chữ ô mới đúng hả?
 V! Cờ, ô, cô. Cờ ô cô!
 T! Cờ a ca. Cờ ô cô. Khác nhau ở chữ sau.
 V. Cô, cô, cô. Em chào cô ạ!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Cô cười mãi, vì anh gọi cô là cái ca nước! [cười]
 # answer|lop_hoc|👩 🌸|cô||
 T. Em chào cô ạ! Anh nói đúng rồi!
 V. Cô giáo mỉm cười khen hai anh em.
@@ -386,9 +386,9 @@ V! Bờ, ơ, bơ. Bờ ơ bơ!
 T! Bơ, bơ, bơ. Mở khóa được rồi!
 V. Hộp mở ra, có quả bơ béo ngậy.
 T. Quả bơ xanh xanh, nhìn ngon ghê!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Hộp kêu ục ục, tưởng bụng anh Tôm đói! [cười]
 # answer|bep|🥑 ✨|bơ||
-T. Quả bơ! Mình làm sinh tố bơ thôi!
+T. Quả bơ! Mình làm sinh tố bơ thôi! Anh nếm trước! [cười]
 V. Bờ ơ bơ, ghép chữ đúng rồi.
 # interact|bep|🥑||r|5
 V? Bé đọc theo nhé: bờ ơ bơ. Quả bơ!
@@ -415,10 +415,10 @@ T! Vòng hai: cờ ô cô. Cờ a ca.
 V! Vòng ba: lờ a la. La bàn!
 T. Chúng ta qua cả ba vòng rồi!
 V. Tay em cầm cờ, em vui quá!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ối, anh cầm cờ ngược đầu rồi! [cười]
 # answer|san_choi|🏆 🥇|||
 V. Mình ghép được ba, ca, la, cô!
-T. Cuối cùng là bờ ơ bơ. Giỏi quá!
+T. Cuối cùng là bờ ơ bơ. Anh mệt đứt hơi! [cười]
 # interact|san_choi|🥑||r|5
 V? Bé ghép nốt nhé: bờ ơ... bơ. Đọc to lên!
 # end|san_choi|🏆 🥇 🎉|||
@@ -435,7 +435,7 @@ look: default,default|book,flower
 tags: #DấuHuyền
 # hook|phong_khach|👵 👨||||
 V? Em gọi bà, sao ba chạy ra?
-T? Ơ, hai tiếng nghe giống nhau quá!
+T? Ơ, hai tiếng nghe giống nhau quá! [cười]
 # problem|phong_khach|👵 👨||||
 T~ Tiếng ba không có dấu gì cả.
 V. Còn tiếng bà thì có dấu huyền.
@@ -444,7 +444,7 @@ T! Dấu huyền như cái dốc đi xuống. Bà, bà.
 V! Ba, giọng đều. Bà, giọng đi xuống.
 T. Em đọc đi xuống như trượt cầu trượt.
 V. Bà, bà, bà. Giọng trầm xuống thật êm!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Bà, bà, bà! Anh trượt cầu trượt luôn! [cười]
 # answer|phong_khach|👵 ❤️|bà||
 V. Bà ơi! Bà nghe thấy rồi!
 T. Có dấu huyền, ba thành bà.
@@ -464,7 +464,7 @@ look: chef,chef|flower,book
 tags: #DấuSắc
 # hook|cho_que|🐟 🥤||||
 V? Mẹ bảo mua ca, sao anh mua cá?
-T? Anh nghe mẹ nói, nghe giống nhau mà!
+T? Anh nghe mẹ nói, nghe giống nhau mà! [cười]
 # problem|cho_que|🐟 🥤||||
 V~ Ca là cái ca nước, không dấu.
 T. Cá là con cá, có dấu sắc!
@@ -472,7 +472,7 @@ T. Cá là con cá, có dấu sắc!
 V! Dấu sắc nét xiên lên, như mũi tên đi lên.
 T! Ca, giọng đều. Cá, giọng đi lên.
 V. Cá có dấu sắc, ca không có dấu.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Con cá nhảy tưng tưng, đòi làm cái ca! [cười]
 # answer|cho_que|🥤 🐟|ca||
 T. Anh đổi cá lấy cái ca nước cho mẹ.
 V. Còn con cá, mình mua thêm nấu canh.
@@ -492,7 +492,7 @@ look: explorer,explorer|magnifier,flag
 tags: #DấuHỏi
 # hook|phong_khach|🐠||||
 V? Anh Tôm viết bảng sai rồi!
-T? Anh viết bé cá, mà phải là bể cá!
+T? Anh viết bé cá, mà phải là bể cá! [cười]
 # problem|phong_khach|🐠 🪧||||
 T~ Bé là em bé, không dấu hỏi.
 V. Bể là chỗ nuôi cá, có dấu hỏi.
@@ -501,7 +501,7 @@ V! Dấu hỏi như cái móc câu nhỏ.
 T! Bé, giọng đều. Bể, giọng cong xuống rồi lên.
 V. Bể cá có dấu hỏi, nhớ nhé!
 T. Dấu hỏi nằm trên đầu chữ ê.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ối, bé cá! Cá vàng mặc áo em bé kìa! [cười]
 # answer|phong_khach|🐠 🪧|bể||
 T. Anh sửa bảng rồi: bể cá!
 V. Cá vàng bơi vui trong bể.
