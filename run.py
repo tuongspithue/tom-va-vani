@@ -93,7 +93,8 @@ def main():
                 ("title", "topic", "age_group", "goal", "parent_tip", "description", "hashtags", "tom_outfit", "vani_outfit")})
     script["hashtags"] = list(dict.fromkeys(script.get("hashtags", []) + SI["tags"]))
     meta["hashtags"] = script["hashtags"]
-    meta["caption"] = f"[{SI['label']} · Tập {ns + 1}] {script['title']}\n\n{script.get('description', '')}\n\nGợi ý cho ba mẹ: {script.get('parent_tip', '')}\n\n" + " ".join(script.get("hashtags", []))
+    meta["lesson"] = script.get("goal", "")
+    meta["caption"] = f"[{SI['label']} · Tập {ns + 1}] {script['title']}\n\n📌 Bài học hôm nay: {script.get('goal', '')}\n\n{script.get('description', '')}\n\nGợi ý cho ba mẹ: {script.get('parent_tip', '')}\n\n" + " ".join(script.get("hashtags", []))
     json.dump(meta, open(os.path.join(a.out, "meta.json"), "w"), ensure_ascii=False, indent=2)
     json.dump(script, open(os.path.join(a.out, f"{code}.json"), "w"), ensure_ascii=False, indent=2)
     if not a.demo:

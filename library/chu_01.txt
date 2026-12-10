@@ -154,7 +154,7 @@ V! Chữ bay như cánh diều! [cười]
 # problem|lop_hoc|🔤||||
 T~ Có năm chữ: a, o, ô, ơ và cờ.
 V. Mình ghép với đồ vật nhé!
-# explore|lop_hoc|👕 🐝 🚗 🌶️ 🐟|a|r|
+# explore|lop_hoc|👕 🐝 🚗 🌶️ 🐟||r|
 T! Áo, là chữ a. Ong, là chữ o.
 V! Ô tô, là chữ ô. Ớt, là chữ ơ.
 T. Cá, là chữ cờ. Đủ năm chữ rồi!

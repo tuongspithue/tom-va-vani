@@ -384,22 +384,32 @@ def frame(script, segs, t, total, nosub=False):
     rx0, rw = 0, W
     if big:
         col = si["color"] if si else (255, 130, 30)
-        cw = 250 if not props else 215
-        cx0 = (W - cw) // 2 if not props else 28
-        cy0 = 178 if not props else 190
-        d.rounded_rectangle([cx0 + 6, cy0 + 8, cx0 + cw + 6, cy0 + cw + 8], 40, fill=(0, 0, 0, 50))
-        d.rounded_rectangle([cx0, cy0, cx0 + cw, cy0 + cw], 40, fill=(255, 255, 255, 250), outline=col + (255,), width=10)
-        fb = font(int(cw * 0.78))
+        cw = 340 if not props else 290
+        cx0 = (W - cw) // 2 if not props else 22
+        cy0 = 180 if not props else 190
+        d.rounded_rectangle([cx0 + 6, cy0 + 8, cx0 + cw + 6, cy0 + cw + 8], 44, fill=(0, 0, 0, 50))
+        d.rounded_rectangle([cx0, cy0, cx0 + cw, cy0 + cw], 44, fill=(255, 255, 255, 250), outline=col + (255,), width=12)
         pulse = 1 + 0.04 * math.sin(t * 6) if seg["kind"] == "line" else 1
-        fb = font(int(cw * 0.78 * pulse))
         txt = big if big.isdigit() else (big[0].upper() + big[1:].lower() if len(big) == 1 else big)
         if len(big) == 1 and not big.isdigit():  # chữ hoa + chữ thường
             txt = big[0].upper() + big[0].lower()
-        fsz = int(cw * (0.55 if len(txt) > 1 else 0.78) * pulse)
+        fsz = int(cw * (0.55 if len(txt) > 1 else 0.80) * pulse)
         while fsz > 24 and font(fsz).getlength(txt) > cw - 34:  # chữ dài (vần, phép tính) thì thu nhỏ cho vừa thẻ
             fsz -= 4
         fb = font(fsz)
         d.text((cx0 + cw // 2, cy0 + cw // 2 + 6), txt, font=fb, fill=col + (255,), anchor="mm")
+        # nhãn nói rõ đang học gì
+        if len(big) == 1:
+            lab_ = ("Số " + big) if big.isdigit() else ("Chữ " + big.upper())
+        elif big.isdigit():
+            lab_ = "Số " + big
+        else:
+            lab_ = ""
+        if lab_:
+            fl = font(38); lw = int(fl.getlength(lab_)) + 44
+            lx, ly = cx0 + cw // 2, cy0 + cw + 28
+            d.rounded_rectangle([lx - lw // 2, ly - 24, lx + lw // 2, ly + 24], 24, fill=col + (255,))
+            d.text((lx, ly), lab_, font=fl, fill="white", anchor="mm")
         if props:
             rx0, rw = cx0 + cw + 10, W - (cx0 + cw + 10) - 12
 
