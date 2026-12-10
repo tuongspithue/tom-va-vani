@@ -125,17 +125,17 @@ T! Anh hít hít, ngửi ra mùi chữ c! [cười]
 # problem|cho_que|🐟 🍊 🥕||||
 T~ Chữ c hình tròn thiếu một miếng.
 V. Giống cái bánh bị cắn một góc!
-# explore|cho_que|🐟 🍊 🥕|r|c|
+# explore|cho_que|🐟 🍊 🥕|c|r|
 T! Cá. Cờ, cá. Chữ c đọc là cờ.
 V! Cam. Cờ, cam. Cà rốt. Cờ, cà rốt!
 T! Anh cắn thử quả cam, chua quá! [cười]
 V. Ba thứ đều bắt đầu bằng chữ c.
-# answer|cho_que|🐟 🍊 🥕|r||
+# answer|cho_que|🐟 🍊 🥕|c||
 V. Chữ c, đọc là cờ.
 T. Cờ, cá. Cờ, cam. Cờ, cà rốt.
 # interact|cho_que|🍎 🍊 🥕||r|4
 V? Bé tìm giúp em: cam bắt đầu bằng chữ nào?
-# end|cho_que|🍊|r||
+# end|cho_que|🍊|c||
 T! Chữ c! Cờ, cam, ngon ghê! [cười chung]
 
 === chu 06
