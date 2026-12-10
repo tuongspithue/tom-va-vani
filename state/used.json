@@ -1,5 +1,5 @@
 {
- "n": 66,
+ "n": 67,
  "episodes": [
   {
    "code": "TV001",
@@ -977,11 +977,30 @@
    "topic": "BÉ HỌC CHỮ CÁI — Cá, Cam Và Chữ C Tròn Tròn",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-10"
+  },
+  {
+   "code": "TV067",
+   "series": "ky",
+   "opening": "Xe của em! Đưa em đi!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🚗",
+    "😠",
+    "⏳",
+    "🔄",
+    "😊",
+    "👋",
+    "💛"
+   ],
+   "title": "Một Chiếc Xe, Hai Bạn Nhỏ",
+   "topic": "BÉ HỌC KỸ NĂNG — Một Chiếc Xe, Hai Bạn Nhỏ",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-10"
   }
  ],
  "series": {
   "kham": 12,
-  "ky": 16,
+  "ky": 17,
   "dem": 17,
   "chu": 5
  }
