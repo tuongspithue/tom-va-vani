@@ -76,7 +76,8 @@ V. Thám tử phải tìm bảo bối thôi!
 # explore|lop_hoc|🔍 🍃|||0
 V! Em có kính lúp đây. Em soi thử nhé!
 T. Ồ, lá cây nhìn to hơn nhiều!
-V! Hihi, em cười đau cả bụng! [cười]
+V! Ối, con kiến to bằng con voi luôn! [cười]
+T. Vani đưa kính sát mắt nên kiến mới to thế!
 # answer|lop_hoc|🔍 🐜|||0
 T! Là con kiến, có sáu cái chân nhỏ xíu!
 V. Kính lúp làm vật bé trông to ra.
@@ -109,7 +110,8 @@ V. Vòng hai: thở ra, ngực xẹp xuống.
 # explore|san_choi|🧍 🎈 💨|||0
 T. Vòng ba: mình thở đều, nhẹ nhàng nhé.
 V. Phổi giúp ta thở cả ngày lẫn đêm.
-T! Ha ha, em thấy vui ghê! [cười]
+V! Bóng phồng to tròn như cái bụng của anh! [cười]
+T! Ơ, anh hít nhiều quá nên bụng anh cũng phồng nè!
 # interact|san_choi|🧍 ⬆️ 💨|||5
 T? Bé hít vào, ngực phồng lên hay xẹp xuống?
 # end|san_choi|🧍 💨|||0
@@ -136,7 +138,8 @@ V. Đó là xương đó anh. Trong người có rất nhiều xương.
 # explore|phong_ngu|💀 🧍|||0
 V. Xương giữ cho người đứng thẳng được.
 T! Xương còn che chở cho tim và não nữa!
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Vậy anh mà không có xương thì thành con sâu à? [cười]
+V! Ừ, anh sẽ bò lúc nhúc luôn!
 # interact|phong_ngu|🦴 🧸 🦵|||4
 V? Bé sờ đầu gối đi, thấy cứng hay mềm?
 # end|phong_ngu|🦴 💀 🧍|||0
@@ -166,7 +169,8 @@ T. Đường không mất, nó hòa vào nước.
 # explore|bep|🥛 🏖️ 🥄|||0
 T? Thử với cát nhé. Anh khuấy mãi!
 V. Cát vẫn nằm dưới đáy cốc, không tan.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Ô, anh khuấy cát mãi, cát cứ nằm im ngủ! [cười]
+V. Cát ngủ say dưới đáy cốc rồi anh ơi!
 # interact|bep|🥛 🍬 🏖️|||4
 V? Bé đoán xem, đường hay cát tan trong nước?
 # end|bep|🍬 🥛 🏖️|||0
@@ -196,7 +200,8 @@ T. Bước ba: sông uốn lượn chảy qua làng.
 # explore|bien|🌊 🏖️|||0
 T! Bước bốn: sông chảy ra biển rộng.
 V. Nước biển bốc hơi, lại thành mây rồi mưa.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Giọt mưa đi du lịch từ núi ra biển, xa ghê! [cười]
+V! Giọt nước còn đi xe trượt nước nữa chứ!
 # interact|bien|⛰️ 🏞️ 🌊|||4
 V? Bé nghĩ xem, nước sông chảy ra đâu?
 # end|bien|⛰️ 🏞️ 🌊|||0
@@ -226,7 +231,8 @@ V. Rừng là nhà của nhiều con vật!
 # explore|vuon|🌲 🍃 💨|||0
 V. Cây cho bóng mát, giữ không khí trong lành.
 T. Hít một hơi, thấy mát quá!
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Chú sóc ôm hạt, má phồng như cái bánh bao! [cười]
+T! Ô, sóc nhìn mình như đang hỏi: ai vào nhà em đấy?
 # interact|vuon|🌲 🐦 🐿️|||4
 T? Bé chỉ xem, con vật nào sống trong rừng?
 # end|vuon|🌲 🐿️ 🦌|||0
@@ -253,7 +259,8 @@ V. Cá vẫy đuôi và vây để bơi tới trước!
 # explore|bien|🐟 💧|||0
 V! Cá còn có mang ở hai bên đầu.
 T. Mang giúp cá thở được dưới nước đó.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Cá há miệng bong bóng: bụp bụp bụp! [cười]
+T! Cá đang nói chuyện với phóng viên Tôm đấy!
 # interact|bien|🐠 🐟 🐙|||4
 V? Bé chỉ xem, cái đuôi của cá nằm ở đâu?
 # end|bien|🐠 🐟 💧|||0
@@ -280,7 +287,8 @@ V. Hơi nước bay lên, mình thấy khói trắng.
 # explore|bep|🍲 💧|||0
 V! Hơi gặp nắp vung mát thì thành giọt nước.
 T. Giọt nước lại rơi xuống nồi đó.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Nắp vung ra mồ hôi, giọt nào cũng lăn tròn! [cười]
+T! Vung nồi tắm hơi, thích ghê!
 # interact|bep|🍲 🔥 🧑|||5
 V? Bé đứng xa hay lại gần nồi đang nóng?
 # end|bep|🍲 💨 💧|||0
@@ -310,7 +318,8 @@ T. Dạ dày trống nên kêu ọc ọc đó.
 # explore|bep|🍚 🍲 🥛|||0
 V. Đó là cách bụng nhắc anh đi ăn.
 T! Ăn xong thì dạ dày no, hết kêu liền.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Bụng anh kêu ọc ọc, to như tiếng ếch! [cười]
+T! Ếch ơi, ếch trốn trong bụng anh hả?
 # interact|bep|🍚 🍲 🥛|||4
 V? Bé nghe bụng kêu ọc ọc, bé cần làm gì?
 # end|bep|🍚 🍲 😋|||0
@@ -340,7 +349,8 @@ T. Nắng mưa nuôi quả lớn lên.
 # explore|vuon|🍎 🌰|||0
 T. Quả chín thơm ngọt, bên trong có hạt.
 V! Hạt rơi xuống đất sẽ mọc cây mới!
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh tưởng ổi rụng hoa là cây bị hói đầu! [cười]
+V! Không phải đâu, cây đang giấu quả bé xíu đó!
 # interact|vuon|🌸 🍏 🍎|||4
 V? Bé chỉ xem, cái gì có trước, hoa hay quả?
 # end|vuon|🌸 🍏 🍎|||0
@@ -370,7 +380,8 @@ T. Kiến có sáu chân và hai cái râu.
 # explore|vuon|🐜 🍚 🍪|||0
 V. Kiến đi thành hàng, cùng tha mồi về tổ.
 T! Kiến chăm chỉ ghê, mình học theo nhé!
-V! Ha ha, em thấy vui ghê! [cười]
+V! Anh vẽ kiến hai chân, nó đi lò cò mất! [cười]
+T! Kiến sáu chân chạy nhanh hơn anh chứ!
 # interact|vuon|🐜 🦵 🖍️|||4
 V? Bé giúp anh Tôm: kiến có mấy cái chân?
 # end|vuon|🐜 🦵 🍚|||0
@@ -400,7 +411,8 @@ V. Hộp có góc nhọn nên chỉ trượt thôi.
 # explore|phong_khach|🥫 ➡️|||0
 V! Vòng ba: lon sữa. Em đẩy nhẹ, lon lăn tròn!
 T. Vậy vật tròn thì lăn, vật vuông thì không.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh đẩy hộp vuông, nó cứ trượt, không lăn! [cười]
+V! Cái hộp lười lăn, chỉ thích nằm yên thôi!
 # interact|phong_khach|⚽ 📦 🥫|||4
 V? Bé đoán xem, quả bóng hay cái hộp lăn được?
 # end|phong_khach|⚽ 🥫 📦|||0
@@ -430,7 +442,8 @@ T. Mình mua một con cá cho bữa trưa.
 # explore|cho_que|🍎 🍊 💰|||0
 T! Rồi mua thêm táo, cam cho cả nhà.
 V. Mình đưa tiền cho cô bán hàng nhé.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh định mua cá, lỡ ôm nhầm cả mớ rau! [cười]
+V! Rau xanh đòi đi theo anh về nhà đó!
 # interact|cho_que|🥬 🐟 🍎|||4
 V? Bé chỉ xem, mình mua rau ở đâu?
 # end|cho_que|🛒 🥬 🐟 🍎|||0
@@ -460,7 +473,8 @@ V. Từng viên một, tường cao dần lên!
 # explore|san_choi|🏠 🎨|||0
 V. Bước ba: lợp mái. Bước bốn: sơn tường thật đẹp.
 T! Thế là có ngôi nhà mới xinh xắn!
-V! Ha ha, em thấy vui ghê! [cười]
+T! Anh xếp gạch lộn xộn, tường đổ ào ào! [cười]
+V! Phải xếp lệch từng hàng chắc mới đứng vững!
 # interact|san_choi|🧱 🏠 🎨|||4
 V? Bé chỉ xem, tường nhà được xây bằng gì?
 # end|san_choi|🧱 🏠 👷|||0
@@ -490,7 +504,8 @@ V! Sợi ấy lấy từ gỗ cây đó anh.
 # explore|vuon|🌲 🏭 📄|||0
 V. Người ta cắt cây, nghiền gỗ ở nhà máy.
 T. Rồi ép thành những tờ giấy mỏng.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Anh vẽ kín tờ giấy, chẳng chừa chỗ nào! [cười]
+T! Tờ giấy kêu: ôi, em kín mít rồi!
 # interact|lop_hoc|📄 🌲 🏭|||4
 V? Bé đoán xem, giấy làm từ cái gì?
 # end|lop_hoc|📄 🌲 ✏️|||0
@@ -517,7 +532,8 @@ V. Nước dùng nấu từ xương, hầm thật lâu.
 # explore|bep|🍜 🥩|||0
 V! Rồi đến bánh phở trắng mềm và thịt bò.
 T. Thêm hành lá và rau thơm cho xanh tô.
-V! Hihi, em cười đau cả bụng! [cười]
+T! Anh húp phở nghe sột soạt, tô phở cười theo! [cười]
+V! Thơm quá, bụng em cũng kêu ọc ọc nè!
 # interact|bep|🍜 🥩 🧅|||4
 T? Bé chọn xem, thịt có trong tô phở không?
 # end|bep|🍜 🥩 🧅|||0
@@ -547,7 +563,8 @@ T. Màu áo tươi sáng, thêu hoa thật xinh.
 # explore|phong_khach|🎉 🌸|||0
 T. Mọi người mặc áo dài dịp Tết và lễ hội.
 V! Ai mặc áo dài cũng thật duyên dáng!
-T! Ha ha, em thấy vui ghê! [cười]
+T! Anh mặc áo dài, vướng chân suýt vấp! [cười]
+V! Phải bước thật nhẹ nhàng như thế này nè!
 # interact|phong_khach|🎁 🌸 🎀|||4
 V? Bé nhớ xem, áo dài mặc vào dịp nào?
 # end|phong_khach|🎁 🌸 🎉|||0
@@ -577,7 +594,8 @@ T. Giọt nước nằm cùng nước biển.
 # explore|bien|☀️ 💨 ☁️|||0
 T! Vòng ba: nắng làm nước bốc hơi bay lên.
 V. Hơi nước gặp nhau thành mây trên trời.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Giọt nước đi chơi một vòng rồi quay về nhà! [cười]
+V! Nó đi tàu lượn xong còn chóng mặt nữa chứ!
 # interact|bien|☁️ 🌧️ 🌊|||5
 V? Bé nhớ không, mây sẽ làm gì nữa?
 # end|troi_mua|☁️ 🌧️ 🌊|||0

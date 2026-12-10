@@ -22,7 +22,8 @@ V. Mặt Trời cho ta ánh sáng và hơi ấm.
 # explore|vuon|🌱 ☀️ 🕶️|||0
 T. Nhờ nắng, cây xanh lớn lên được.
 V! Nhưng đừng nhìn thẳng vào Mặt Trời nhé, hại mắt đó!
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Mây che nắng, Mặt Trời trốn tìm với mình! [cười]
+V! Mặt Trời đội mũ mây ngủ nướng rồi!
 # interact|san_choi|☀️ 🌱 💡 🕶️|||5
 V? Bé nhớ không, Mặt Trời cho ta những gì?
 # end|san_choi|☀️ 🌱 💡|||0
@@ -52,7 +53,8 @@ V. Chuyện xưa kể có rùa vàng đòi lại gươm thần.
 # explore|san_choi|🚲 🌸 🏛️|||0
 T! Phố cổ có nhiều xe đạp và hàng hoa.
 V. Còn Văn Miếu là ngôi trường rất xưa của nước mình.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh cầm bản đồ ngược, Hà Nội thành đứng đầu xuống đất! [cười]
+V! Anh làm cả thủ đô lộn nhào luôn!
 # interact|san_choi|🐢 🌸 🏛️|||5
 V? Bé nhớ hồ nào nằm giữa thành phố Hà Nội?
 # end|san_choi|🐢 🏙️ 🇻🇳|||0
