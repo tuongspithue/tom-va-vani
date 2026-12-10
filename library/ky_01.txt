@@ -1464,7 +1464,7 @@ T. Mẹ sẽ lo hơn nếu em giấu.
 T! Mình nói với mẹ: con thấy mệt, con nóng.
 V! Mẹ đo nhiệt độ cho em.
 T. Rồi nghỉ ngơi, uống nước, nghe lời mẹ.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Em nằm nghỉ, ngoan như mèo con! [cười]
 # answer|phong_ngu|👩 💖 😌||||
 V. Em nói với mẹ rồi, em thấy yên tâm.
 T. Nói sớm thì khỏi bệnh nhanh hơn.
@@ -1486,14 +1486,14 @@ tags: #TiếtKiệmNước #KỹNăngSống #BéHọcKỹNăng
 mau: Thám tử tìm manh mối
 # hook|bep|🚰 💧 💧|||0
 V? Ơ, nước chảy hoài kìa anh!
-T! Ai quên khóa vòi nước rồi?
+T! Vòi nước hát ào ào, ai quên khóa rồi? [cười]
 # problem|bep|🚰 🪣 💦|||0
 T~ Nước chảy đầy cả xô luôn rồi.
 V. Phí nước quá, nước quý lắm đó!
 # explore|bep|🚰 🤲 🪥|||0
 T. Rửa tay xong thì khóa vòi lại.
 V. Đánh răng cũng khóa vòi khi chà nhé!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Khóa vòi lại, vòi nước nín khóc liền! [cười]
 # interact|bep|🚰 🪣 🪥|||4
 T? Bé nhớ khóa vòi khi nào nhỉ?
 # end|bep|🚰 🌍 💙|||0
@@ -1516,11 +1516,11 @@ T! Chạy thi nào Vani ơi, hô hô!
 V? Anh ơi, nhỏ tiếng thôi, đây là thư viện!
 # problem|lop_hoc|📚 🤫 😠|||0
 V~ Các bạn đang đọc sách, cần yên tĩnh.
-T- À, anh làm ồn rồi, xin lỗi nhé.
+T- Ối, anh to như cái loa! Xin lỗi nhé! [cười]
 # explore|lop_hoc|🚶 🤫 📖|||0
 V. Mình đi nhẹ nhàng, nói thật nhỏ.
 T. Rồi chọn sách đọc cùng nhau nhé.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Đi nhẹ như mèo, nói nhỏ như muỗi! [cười]
 # interact|lop_hoc|📚 🤫 🏃|||4
 V? Trong thư viện, bé nên chạy hay đi nhẹ?
 # end|lop_hoc|📚 🤫 ⭐|||0
@@ -1547,7 +1547,7 @@ V. Hay mình giấu đi nhé?
 T! Không, nói thật với mẹ mới đúng.
 V! Anh nói: mẹ ơi, con xin lỗi.
 T. Rồi con sẽ giúp mẹ dọn mảnh vỡ.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Tim anh đập thình thịch như trống! [cười]
 # answer|phong_khach|👩 🤗 🌸||||
 V. Mẹ ôm anh và không giận nữa.
 T. Nói thật và xin lỗi là rất dũng cảm.
@@ -1576,7 +1576,7 @@ V. Chú rủ em đi lấy kẹo nhiều hơn.
 T! Mình nói không to: không, cháu không đi!
 V! Rồi chạy ngay đến chỗ mẹ.
 T. Kể mẹ nghe chuyện vừa xảy ra.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Em chạy vèo như tên lửa luôn! [cười]
 # answer|san_choi|👩 🤗 💖||||
 V. Em nói không rồi, em an toàn.
 T. Chỉ đi khi mẹ hay người thân đồng ý.
@@ -1605,7 +1605,7 @@ T. Em nghĩ xem, nên nói thật hay nói dối?
 V! Em xin lỗi anh, em ăn bánh của anh.
 T! Anh không giận. Em nói thật rất dũng cảm.
 V. Em thấy nhẹ lòng hơn rồi.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Cái bánh biến mất như làm phép! [cười]
 # answer|bep|🍰 🤗||||
 T. Nói thật làm mình vui và thoải mái.
 V. Lần sau em sẽ hỏi trước khi lấy.
@@ -1634,7 +1634,7 @@ V. Mũ che đầu, bảo vệ mình khi bị ngã!
 # explore|san_choi|🚗 💺 🔒|||0
 T. Đi ô tô thì ngồi ghế và cài dây an toàn.
 V! Cài kêu tách một tiếng là xong!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Tách! Dây ôm chặt như gấu bông! [cười]
 # interact|san_choi|⛑️ 🚗 🔒|||4
 T? Bé thử làm động tác cài dây an toàn nào!
 # end|san_choi|⛑️ 💺 🔒|||0
@@ -1661,7 +1661,7 @@ T. Làm điều nguy hiểm không phải dũng cảm.
 T! Em nói to: mình không đi, nguy hiểm lắm!
 V! Em rủ bạn chơi trong sân thôi.
 T! Nếu bóng ra đường, mình gọi người lớn.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Bóng ơi, bóng ra đường là bóng hư! [cười]
 # answer|san_choi|🧒 ⚽ 😊||||
 V. Các bạn đồng ý ở lại trong sân.
 T. Dám nói không là dũng cảm thật sự.
@@ -1690,7 +1690,7 @@ V. Tối qua anh quên soạn cặp rồi.
 V! Soạn cặp từ buổi tối cho khỏi vội.
 T! Sách, vở, bút, rồi bình nước nữa.
 V! Bỏ vào từng thứ, đánh dấu từng thứ.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Cặp phình to như bụng no cơm! [cười]
 # answer|phong_khach|🎒 😊||||
 T. Cặp đầy đủ, anh đi học thật thong thả.
 V. Soạn từ tối, sáng ra không hốt hoảng.
@@ -1722,7 +1722,7 @@ T. Hết giờ thì mình tắt ngay nhé.
 # explore|san_choi|⚽ 🧩 📚|||0
 V! Mình đi chơi bóng, xếp hình, đọc sách!
 T! Nhiều trò vui hơn ti vi nữa.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Chơi bóng xong, anh quên luôn ti vi! [cười]
 # interact|phong_khach|📺 ⏰ ⚽ 🧩|||4
 T? Bé chọn: tắt ti vi đi chơi, hay xem thêm nữa?
 # end|san_choi|⚽ 🧩 ⏰|||0
@@ -1749,7 +1749,7 @@ T. Em có thể từ chối thật nhẹ nhàng.
 T! Nói: mình xin lỗi, mình chưa muốn cho mượn.
 V! Rồi nói: mình chơi xếp hình nhé?
 T! Giọng dịu dàng, mắt nhìn bạn.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Em nói dịu như kẹo bông đó! [cười]
 # answer|phong_khach|🧩 😊||||
 V. Bạn đồng ý chơi xếp hình cùng em!
 T. Từ chối lịch sự thì bạn vẫn vui.
@@ -1778,7 +1778,7 @@ T. Mẹ đang đi làm, tối mẹ về nhà.
 T! Bà đón mình, bà nấu cháo nóng cho mình.
 V! Em thích bà kể chuyện cổ tích.
 T! Tối mẹ về, mình kể mẹ nghe hết.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Cháo bà nóng hổi, em thổi phù phù! [cười]
 # answer|troi_mua|👵 💖 😊||||
 V. Em đỡ sợ rồi, bà cũng thương em.
 T. Có nhiều người yêu thương mình lắm.
@@ -1798,7 +1798,7 @@ field: Bạn bè & xã hội
 look: explorer,explorer|magnifier,flag
 tags: #LàmViệcNhóm
 # hook|bien|🏰||||
-T? Lâu đài cát sập mất rồi!
+T? Ôi! Lâu đài cát sập cái ào! [cười]
 V? Anh xây một mình mệt lắm!
 # problem|bien|🏖️ 😓||||
 T~ Anh vừa múc cát vừa đắp, chậm quá.
@@ -1807,7 +1807,7 @@ V. Mình chia việc nhé anh!
 V! Em lấy cát, anh đắp tháp.
 T! Rồi em mang nước ướt cát cho chắc.
 V. Cuối cùng cắm cờ lên đỉnh.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Em múc cát, anh thành vua đắp tháp! [cười]
 # answer|bien|🏰 🚩 🎉||||
 T. Lâu đài hoàn thành nhanh và đẹp.
 V. Cùng làm việc thì nhanh hơn nhiều.
@@ -1828,7 +1828,7 @@ look: explorer,explorer|magnifier,magnifier
 tags: #GiảiQuyếtVấnĐề
 # hook|phong_ngu|🧸||||
 V? Gấu bông của em đâu rồi?
-T? Mới nãy còn ôm trên tay mà!
+T? Mới nãy còn ôm, gấu mọc cánh bay rồi sao? [cười]
 # problem|phong_ngu|❓||||
 V~ Em không nhớ để ở đâu.
 T. Mình làm thám tử nhé!
@@ -1836,7 +1836,7 @@ T. Mình làm thám tử nhé!
 T! Bước một: nhớ lần cuối em thấy gấu ở đâu.
 V! Em ôm gấu ở giường. Mình tìm ở giường!
 T! Bước hai: tìm từng chỗ một, giường, giỏ đồ.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Gấu trốn kỹ như chơi trốn tìm! [cười]
 # answer|phong_ngu|🧸 😊||||
 V. Gấu nằm dưới gối, em thấy rồi!
 T. Bình tĩnh, nghĩ từng bước sẽ ra.
@@ -1865,7 +1865,7 @@ V. Em kêu mẹ ơi, mẹ chạy đến!
 # explore|bep|🚰 💧 🩹|||0
 T. Mẹ rửa vết xước bằng nước sạch.
 V. Rồi dán băng cá nhân cho con.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Dán băng xong, em thành siêu anh hùng! [cười]
 # interact|bep|🦵 🚰 🩹|||4
 T? Bé bị xước, bé sẽ nói với ai nào?
 # end|bep|🩹 💛|||0
@@ -1892,7 +1892,7 @@ V. Rồi thở ra từ từ, chậm chậm.
 # explore|lop_hoc|🎤 🗣️ 👥|||0
 T. Em nói chậm, to và nhìn các bạn.
 V! Em nói được rồi, các bạn vỗ tay!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Hít sâu, bụng phồng như bóng bay! [cười]
 # interact|lop_hoc|🎤 🎈 👏|||4
 T? Bé thử hít sâu rồi nói tên mình thật to!
 # end|lop_hoc|🎤 👏 ⭐|||0
@@ -1919,7 +1919,7 @@ T. Đó là ghen tị đấy, ai cũng từng.
 T! Em hãy nói: mình thích diều của bạn.
 V! Hay mình cùng làm diều của riêng mình.
 T! Giấy màu, que tre, dây thật dài.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Đuôi diều dài ngoằng như con rồng! [cười]
 # answer|dong_que|🪁 🌈 😊||||
 V. Diều của em có đuôi nhiều màu luôn!
 T. Mình vui vì mình cũng làm được nữa.
@@ -1948,7 +1948,7 @@ T. Em không có lỗi gì hết.
 T! Em nói rõ: dừng lại, mình không thích!
 V! Nếu bạn vẫn trêu, em đi tìm cô.
 T! Kể với cô, cô sẽ giúp em.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Em nói dừng, giọng to như sư tử con! [cười]
 # answer|lop_hoc|👩 🤗 😌||||
 V. Em kể với cô rồi, em nhẹ cả lòng.
 T. Người lớn luôn muốn giúp em mà.
@@ -1977,7 +1977,7 @@ T. Em hãy nghĩ xem điều gì tốt cho mình.
 T! Kẹo ngọt, ăn nhiều sâu răng.
 V! Táo giòn, giúp em khỏe mạnh.
 T. Em chọn táo hôm nay, kẹo để dịp khác.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Kẹo ơi, hẹn gặp dịp khác nha! [cười]
 # answer|bep|🍎 😋||||
 V. Em chọn táo, em thấy hài lòng.
 T. Chọn có suy nghĩ làm mình vui lâu.
@@ -2006,7 +2006,7 @@ V. Việc hai: đi ra khỏi nhà thật nhanh.
 # explore|san_choi|🚪 🏃 📞|||0
 T. Đứng ngoài, người lớn gọi một một bốn.
 V! Chú cứu hỏa sẽ đến ngay!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Xe cứu hỏa kêu ú ù, oai ghê! [cười]
 # interact|san_choi|🗣️ 🚪 📞|||4
 T? Bé nhớ: thấy khói, bé hô to cho ai biết?
 # end|san_choi|🚒 🚪 👪|||0
