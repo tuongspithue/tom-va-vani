@@ -1,970 +1,988 @@
 {
-  "n": 65,
-  "episodes": [
-    {
-      "code": "TV001",
-      "title": "Bí Mật Màu Đỏ Của Tôm Và Vani",
-      "topic": "Thế giới màu sắc: Nhận biết màu đỏ qua quả táo, quả dâu, xe cứu hỏa",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-24"
-    },
-    {
-      "code": "TV002",
-      "title": "Bí Mật Tay Sạch Ăn Bánh Ngon",
-      "topic": "Kỹ năng sống: Rửa tay bằng xà phòng trước khi ăn",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-24"
-    },
-    {
-      "code": "TV003",
-      "title": "Ai Kêu Meo Meo Thế Nhỉ?",
-      "topic": "Bé khám phá thế giới: Tiếng kêu của con vật: mèo, chó, gà",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-24"
-    },
-    {
-      "code": "TV004",
-      "title": "Cùng Tôm Và Vani Đếm Đồ Chơi 1 2 3",
-      "topic": "Bé học đếm: Đếm từ 1 đến 3 bằng đồ chơi",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-25"
-    },
-    {
-      "code": "TV005",
-      "title": "Lời Chào Và Cảm Ơn Kỳ Diệu",
-      "topic": "Bé học nói và giao tiếp: Nói xin chào và cảm ơn",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-25"
-    },
-    {
-      "code": "TV006",
-      "title": "Quả Bóng Nào To Hơn?",
-      "topic": "Toán học và logic: To – nhỏ: so sánh hai quả bóng",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-25"
-    },
-    {
-      "code": "TV007",
-      "title": "Gấu Bông Trốn Đâu Mất Rồi?",
-      "topic": "Kỹ năng sống: Cất đồ chơi vào hộp",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-25"
-    },
-    {
-      "code": "TV008",
-      "title": "Khuôn Mặt Vui Hay Buồn?",
-      "topic": "Cảm xúc và tình cảm: Nhận biết vui và buồn",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-25"
-    },
-    {
-      "code": "TV009",
-      "series": "dem",
-      "title": "Bí Mật Quả Táo Biến Mất",
-      "topic": "BÉ TẬP ĐẾM — Bài 1: Số 1 và số 2: một và hai",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-26"
-    },
-    {
-      "code": "TV010",
-      "series": "kham",
-      "title": "Hộp Đồ Màu Đỏ Của Vani Đâu Rồi?",
-      "topic": "BÉ KHÁM PHÁ — Thế giới màu sắc: Nhận biết màu đỏ qua quả táo, quả dâu, xe cứu hỏa",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-26"
-    },
-    {
-      "code": "TV011",
-      "series": "dem",
-      "title": "Cửa Hàng Anh Tôm Và 3 Quả Táo",
-      "topic": "Bé Tập Đếm — Bài 2: Số 3",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-27"
-    },
-    {
-      "code": "TV012",
-      "series": "kham",
-      "title": "Bàn Tay Tôm Lem Nhem Bẩn",
-      "topic": "Bé khám phá — Kỹ năng sống: Rửa tay bằng xà phòng trước khi ăn",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-28"
-    },
-    {
-      "code": "TV013",
-      "series": "kham",
-      "opening": "Ơ! Ai gáy Ò ó o thế anh Tôm?",
-      "bg": "vuon",
-      "emoji": [
-        "🐓",
-        "🐱",
-        "🐶"
-      ],
-      "title": "Tiếng Kêu Của Ai Thế Nhỉ?",
-      "topic": "Bé khám phá thế giới: Tiếng kêu của con vật: mèo, chó, gà",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-28"
-    },
-    {
-      "code": "TV014",
-      "series": "kham",
-      "opening": "Ô! Hộp quà ai tặng thế anh?",
-      "bg": "phong_khach",
-      "emoji": [
-        "🎁",
-        "🧸",
-        "🎀",
-        "🎈"
-      ],
-      "title": "Búp Bê Tặng Quà Ai Nhanh Thế?",
-      "topic": "Nói xin chào và cảm ơn",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-28"
-    },
-    {
-      "code": "TV015",
-      "series": "kham",
-      "opening": "Ôi! Quả chuối bị tô đỏ rồi!",
-      "bg": "bep",
-      "emoji": [
-        "🍌",
-        "🍎",
-        "🍓",
-        "🚒",
-        "❤️"
-      ],
-      "title": "Ai Tô Đỏ Quả Chuối Vàng?",
-      "topic": "BÉ KHÁM PHÁ — Ai Tô Đỏ Quả Chuối Vàng?",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-28"
-    },
-    {
-      "code": "TV016",
-      "series": "ky",
-      "opening": "Ôi! Cái khóa kẹt cứng rồi!",
-      "bg": "phong_khach",
-      "emoji": [
-        "🧥",
-        "⬆️",
-        "👆",
-        "✨",
-        "😊"
-      ],
-      "title": "Cái Khóa Kéo Bướng Bỉnh",
-      "topic": "BÉ HỌC KỸ NĂNG — Cái Khóa Kéo Bướng Bỉnh",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-11-28"
-    },
-    {
-      "code": "TV017",
-      "series": "ky",
-      "opening": "Ái ái! Chân anh đau quá!",
-      "bg": "phong_khach",
-      "emoji": [
-        "👟",
-        "❤️",
-        "😊"
-      ],
-      "title": "Đôi Giày Đi Nhầm Chân",
-      "topic": "BÉ HỌC KỸ NĂNG — Đôi Giày Đi Nhầm Chân",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-11-28"
-    },
-    {
-      "code": "TV018",
-      "series": "ky",
-      "opening": "Ôi! Cơm rơi khắp bàn rồi!",
-      "bg": "bep",
-      "emoji": [
-        "🍚",
-        "🥄",
-        "😋",
-        "✨"
-      ],
-      "title": "Hạt Cơm Rơi Khắp Bàn",
-      "topic": "BÉ HỌC KỸ NĂNG — Hạt Cơm Rơi Khắp Bàn",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-28"
-    },
-    {
-      "code": "TV019",
-      "series": "dem",
-      "opening": "Ơ! Vịt con đâu rồi?",
-      "bg": "dong_que",
-      "emoji": [
-        "🦆"
-      ],
-      "title": "Vịt Con Đi Đâu Rồi?",
-      "topic": "BÉ TẬP ĐẾM — Vịt Con Đi Đâu Rồi?",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-28"
-    },
-    {
-      "code": "TV020",
-      "series": "kham",
-      "opening": "Ơ! Ai kêu trong bụi cây thế?",
-      "bg": "vuon",
-      "emoji": [
-        "❓",
-        "🐱",
-        "🐶",
-        "🐔",
-        "🐾"
-      ],
-      "title": "Tiếng Kêu Của Ai Thế Nhỉ?",
-      "topic": "BÉ KHÁM PHÁ — Tiếng Kêu Của Ai Thế Nhỉ?",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-29"
-    },
-    {
-      "code": "TV021",
-      "series": "ky",
-      "opening": "Em buồn đi vệ sinh rồi anh!",
-      "bg": "phong_ngu",
-      "emoji": [
-        "🚽",
-        "😖",
-        "🧻",
-        "🚿",
-        "🧼",
-        "✨",
-        "🫧"
-      ],
-      "title": "Nhà Vệ Sinh Không Đáng Sợ",
-      "topic": "BÉ HỌC KỸ NĂNG — Nhà Vệ Sinh Không Đáng Sợ",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-29"
-    },
-    {
-      "code": "TV022",
-      "series": "kham",
-      "opening": "Ơ! Bông hoa cúi đầu xuống rồi!",
-      "bg": "vuon",
-      "emoji": [
-        "🥀",
-        "☀️",
-        "💧",
-        "🪴",
-        "🌸",
-        "🥤",
-        "😋"
-      ],
-      "title": "Cây Héo Vì Khát Nước",
-      "topic": "BÉ KHÁM PHÁ — Cây Héo Vì Khát Nước",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-29"
-    },
-    {
-      "code": "TV023",
-      "series": "ky",
-      "opening": "Cô hỏi tên anh là gì, anh lúng túng!",
-      "bg": "lop_hoc",
-      "emoji": [
-        "👩",
-        "❓",
-        "📛",
-        "👨",
-        "😊",
-        "💖"
-      ],
-      "title": "Tên Đầy Đủ Của Con Là Gì?",
-      "topic": "BÉ HỌC KỸ NĂNG — Tên Đầy Đủ Của Con Là Gì?",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-11-29"
-    },
-    {
-      "code": "TV024",
-      "series": "dem",
-      "opening": "Ơ! Gà con đâu hết rồi?",
-      "bg": "san_choi",
-      "emoji": [
-        "🐥"
-      ],
-      "title": "Ba Chú Gà Con Chạy Đua",
-      "topic": "BÉ TẬP ĐẾM — Ba Chú Gà Con Chạy Đua",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-29"
-    },
-    {
-      "code": "TV025",
-      "series": "dem",
-      "opening": "Ôi! Bánh quy sắp rơi xuống đất!",
-      "bg": "bep",
-      "emoji": [
-        "🍪"
-      ],
-      "title": "Bánh Quy Của Ai Nhiều Hơn?",
-      "topic": "BÉ TẬP ĐẾM — Bánh Quy Của Ai Nhiều Hơn?",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-29"
-    },
-    {
-      "code": "TV026",
-      "series": "kham",
-      "opening": "Ôi, ba bạn thú đói bụng quá!",
-      "bg": "bep",
-      "emoji": [
-        "🐰",
-        "🐱",
-        "🐄",
-        "🐦",
-        "🥕",
-        "🐟",
-        "🌿"
-      ],
-      "title": "Bữa Trưa Của Các Bạn Thú",
-      "topic": "BÉ KHÁM PHÁ — Bữa Trưa Của Các Bạn Thú",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-30"
-    },
-    {
-      "code": "TV027",
-      "series": "ky",
-      "opening": "Anh Tôm! Tay anh bẩn quá kìa!",
-      "bg": "bep",
-      "emoji": [
-        "🍪",
-        "🦠",
-        "🧼",
-        "🚿",
-        "💧",
-        "🫧",
-        "🙌"
-      ],
-      "title": "Bàn Tay Tôm Lem Nhem",
-      "topic": "BÉ HỌC KỸ NĂNG — Bàn Tay Tôm Lem Nhem",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-30"
-    },
-    {
-      "code": "TV028",
-      "series": "dem",
-      "opening": "Ôi! Cái ghế bị lắc lư!",
-      "bg": "phong_khach",
-      "emoji": [
-        "🪑",
-        "🐶",
-        "🐱"
-      ],
-      "title": "Bốn Cái Chân Của Chú Chó",
-      "topic": "BÉ TẬP ĐẾM — Bốn Cái Chân Của Chú Chó",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-11-30"
-    },
-    {
-      "code": "TV029",
-      "series": "chu",
-      "opening": "Ơ! Tên cái áo bị mất một chữ!",
-      "bg": "lop_hoc",
-      "emoji": [
-        "👕",
-        "🐟",
-        "🍎"
-      ],
-      "title": "Chữ Gì Trốn Mất Trong Chiếc Áo?",
-      "topic": "BÉ HỌC CHỮ CÁI — Chữ Gì Trốn Mất Trong Chiếc Áo?",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-01"
-    },
-    {
-      "code": "TV030",
-      "series": "ky",
-      "opening": "Ôi! Bàn ăn bẩn quá!",
-      "bg": "bep",
-      "emoji": [
-        "🍽️",
-        "🧽",
-        "💧",
-        "🧻",
-        "✨",
-        "😊",
-        "💖"
-      ],
-      "title": "Một Chiếc Khăn, Một Chiếc Bàn Sạch",
-      "topic": "BÉ HỌC KỸ NĂNG — Một Chiếc Khăn, Một Chiếc Bàn Sạch",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-01"
-    },
-    {
-      "code": "TV031",
-      "series": "dem",
-      "opening": "Kẹo của em đâu mất rồi?",
-      "bg": "phong_khach",
-      "emoji": [
-        "🍬"
-      ],
-      "title": "Bàn Tay Có Năm Ngón",
-      "topic": "BÉ TẬP ĐẾM — Bàn Tay Có Năm Ngón",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-01"
-    },
-    {
-      "code": "TV032",
-      "series": "chu",
-      "opening": "Em ơi, ong có chữ a đúng không?",
-      "bg": "lop_hoc",
-      "emoji": [
-        "🐝",
-        "🐄"
-      ],
-      "title": "Tôm Nhầm Chữ A Với Chữ O",
-      "topic": "BÉ HỌC CHỮ CÁI — Tôm Nhầm Chữ A Với Chữ O",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-02"
-    },
-    {
-      "code": "TV033",
-      "series": "ky",
-      "opening": "Reng reng! Đồng hồ kêu to quá!",
-      "bg": "phong_ngu",
-      "emoji": [
-        "⏰",
-        "🛁",
-        "🪥",
-        "📖",
-        "💡",
-        "🌙",
-        "😴",
-        "⭐"
-      ],
-      "title": "Đồng Hồ Báo Giờ Đi Ngủ",
-      "topic": "BÉ HỌC KỸ NĂNG — Đồng Hồ Báo Giờ Đi Ngủ",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-02"
-    },
-    {
-      "code": "TV034",
-      "series": "dem",
-      "opening": "Ôi chao! Phòng bừa bộn quá!",
-      "bg": "phong_ngu",
-      "emoji": [
-        "🧸",
-        "🚗",
-        "🪁",
-        "🎈",
-        "🧩"
-      ],
-      "title": "Đồ Chơi Chạy Mất Rồi",
-      "topic": "BÉ TẬP ĐẾM — Đồ Chơi Chạy Mất Rồi",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-02"
-    },
-    {
-      "code": "TV035",
-      "series": "chu",
-      "opening": "Xe ô tô không cho chữ o lên!",
-      "bg": "dong_que",
-      "emoji": [
-        "🚗",
-        "🐌"
-      ],
-      "title": "Chữ Ô Đội Mũ Đi Chơi Ô Tô",
-      "topic": "BÉ HỌC CHỮ CÁI — Chữ Ô Đội Mũ Đi Chơi Ô Tô",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-03"
-    },
-    {
-      "code": "TV036",
-      "series": "ky",
-      "opening": "Hự! Cái nắp lọ chặt quá!",
-      "bg": "bep",
-      "emoji": [
-        "🍯",
-        "😤",
-        "🙋",
-        "👩",
-        "😊",
-        "🤗",
-        "💖"
-      ],
-      "title": "Con Cần Giúp, Mẹ Ơi!",
-      "topic": "BÉ HỌC KỸ NĂNG — Con Cần Giúp, Mẹ Ơi!",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-03"
-    },
-    {
-      "code": "TV037",
-      "series": "ky",
-      "opening": "Á! Tháp đổ rồi! Anh giận quá!",
-      "bg": "phong_khach",
-      "emoji": [
-        "🧱",
-        "💥",
-        "😡",
-        "💢",
-        "🌸",
-        "🕯️",
-        "💨",
-        "😌"
-      ],
-      "title": "Cục Giận Bốc Khói",
-      "topic": "BÉ HỌC KỸ NĂNG — Cục Giận Bốc Khói",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-03"
-    },
-    {
-      "code": "TV038",
-      "series": "dem",
-      "opening": "Ơ! Cá đang biến mất kìa!",
-      "bg": "vuon",
-      "emoji": [
-        "🐟"
-      ],
-      "title": "Hồ Cá Trống Không",
-      "topic": "BÉ TẬP ĐẾM — Hồ Cá Trống Không",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-04"
-    },
-    {
-      "code": "TV039",
-      "series": "chu",
-      "opening": "Ơ ơ! Cay quá, cay quá!",
-      "bg": "bep",
-      "emoji": [
-        "🌶️",
-        "🥑",
-        "🍚"
-      ],
-      "title": "Chữ Ơ Và Quả Ớt Cay Xè",
-      "topic": "BÉ HỌC CHỮ CÁI — Chữ Ơ Và Quả Ớt Cay Xè",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-04"
-    },
-    {
-      "code": "TV040",
-      "series": "dem",
-      "opening": "Ôi! Gà mẹ kêu cục tác khẩn cấp!",
-      "bg": "dong_que",
-      "emoji": [
-        "🥚"
-      ],
-      "title": "Sáu Quả Trứng Của Gà Mẹ",
-      "topic": "BÉ TẬP ĐẾM — Sáu Quả Trứng Của Gà Mẹ",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-04"
-    },
-    {
-      "code": "TV041",
-      "series": "dem",
-      "opening": "Ơ! Cầu vồng lạ quá!",
-      "bg": "troi_mua",
-      "emoji": [
-        "🌈",
-        "🔴",
-        "🟠",
-        "🟡",
-        "🟢",
-        "🔵",
-        "🟣",
-        "🟦"
-      ],
-      "title": "Bảy Sắc Cầu Vồng Biến Mất",
-      "topic": "BÉ TẬP ĐẾM — Bảy Sắc Cầu Vồng Biến Mất",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-04"
-    },
-    {
-      "code": "TV042",
-      "series": "kham",
-      "opening": "Anh Tôm nhảy gì mà vui thế?",
-      "bg": "san_choi",
-      "emoji": [
-        "🕺",
-        "🧠",
-        "💪",
-        "🦵",
-        "🦶",
-        "💃"
-      ],
-      "title": "Đầu, Vai, Gối, Chân Đi Đâu?",
-      "topic": "BÉ KHÁM PHÁ — Đầu, Vai, Gối, Chân Đi Đâu?",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-05"
-    },
-    {
-      "code": "TV043",
-      "series": "ky",
-      "opening": "Cầu trượt kìa! Em lên trước!",
-      "bg": "san_choi",
-      "emoji": [
-        "🛝",
-        "🧒",
-        "😄"
-      ],
-      "title": "Ai Chờ Đến Lượt Mình?",
-      "topic": "BÉ HỌC KỸ NĂNG — Ai Chờ Đến Lượt Mình?",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-05"
-    },
-    {
-      "code": "TV044",
-      "series": "dem",
-      "opening": "Á! Con nhện kìa! Nó có mấy chân?",
-      "bg": "vuon",
-      "emoji": [
-        "🕷️",
-        "🦶"
-      ],
-      "title": "Con Nhện Có Mấy Chân?",
-      "topic": "BÉ TẬP ĐẾM — Con Nhện Có Mấy Chân?",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-05"
-    },
-    {
-      "code": "TV045",
-      "series": "dem",
-      "opening": "Em ơi, thẻ này là số sáu!",
-      "bg": "lop_hoc",
-      "emoji": [
-        "🍒"
-      ],
-      "title": "Sáu Hay Chín? Lật Ngược Thẻ",
-      "topic": "BÉ TẬP ĐẾM — Sáu Hay Chín? Lật Ngược Thẻ",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-05"
-    },
-    {
-      "code": "TV046",
-      "series": "kham",
-      "opening": "Ôi! Khói bay lên từ nồi canh!",
-      "bg": "bep",
-      "emoji": [
-        "♨️",
-        "🍲",
-        "🧊",
-        "🍦",
-        "🚫"
-      ],
-      "title": "Nóng Hay Lạnh? Chạm Vào Là Biết",
-      "topic": "BÉ KHÁM PHÁ — Nóng Hay Lạnh? Chạm Vào Là Biết",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-06"
-    },
-    {
-      "code": "TV047",
-      "series": "ky",
-      "opening": "Anh Tôm! Dừng lại đi, nguy hiểm!",
-      "bg": "san_choi",
-      "emoji": [
-        "🛝",
-        "😟",
-        "🧒",
-        "🪜",
-        "😄"
-      ],
-      "title": "Cầu Trượt Không Phải Chỗ Chạy",
-      "topic": "BÉ HỌC KỸ NĂNG — Cầu Trượt Không Phải Chỗ Chạy",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-06"
-    },
-    {
-      "code": "TV048",
-      "series": "dem",
-      "opening": "Vani ơi, em giấu tay đi đâu rồi?",
-      "bg": "san_choi",
-      "emoji": [
-        "🖐️"
-      ],
-      "title": "Mười Ngón Tay Siêu Nhân",
-      "topic": "BÉ TẬP ĐẾM — Mười Ngón Tay Siêu Nhân",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-06"
-    },
-    {
-      "code": "TV049",
-      "series": "dem",
-      "opening": "Ôi! Diều bay mất rồi, đuổi theo đi!",
-      "bg": "dong_que",
-      "emoji": [
-        "🪁"
-      ],
-      "title": "Đếm Đến Mười Cùng Cánh Diều",
-      "topic": "BÉ TẬP ĐẾM — Đếm Đến Mười Cùng Cánh Diều",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-06"
-    },
-    {
-      "code": "TV050",
-      "series": "kham",
-      "opening": "Anh ơi! Mặt trời đâu mất rồi?",
-      "bg": "phong_ngu",
-      "emoji": [
-        "🌆",
-        "🌙",
-        "☀️",
-        "⭐",
-        "😴"
-      ],
-      "title": "Mặt Trời Đi Ngủ Rồi",
-      "topic": "BÉ KHÁM PHÁ — Mặt Trời Đi Ngủ Rồi",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-07"
-    },
-    {
-      "code": "TV051",
-      "series": "ky",
-      "opening": "Ôi! Chén thìa nằm lung tung kìa!",
-      "bg": "bep",
-      "emoji": [
-        "🍽️",
-        "🥄",
-        "🥛",
-        "🚰",
-        "✨",
-        "😊"
-      ],
-      "title": "Ai Dọn Bàn Ăn Sau Bữa Cơm?",
-      "topic": "BÉ HỌC KỸ NĂNG — Ai Dọn Bàn Ăn Sau Bữa Cơm?",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-07"
-    },
-    {
-      "code": "TV052",
-      "series": "dem",
-      "opening": "Nhà bà xa quá, em mệt rồi!",
-      "bg": "dong_que",
-      "emoji": [
-        "🏠",
-        "👣",
-        "💖"
-      ],
-      "title": "Đếm Bước Chân Đến Nhà Bà",
-      "topic": "BÉ TẬP ĐẾM — Đếm Bước Chân Đến Nhà Bà",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-07"
-    },
-    {
-      "code": "TV053",
-      "series": "dem",
-      "opening": "Anh đếm được bốn quả táo!",
-      "bg": "cho_que",
-      "emoji": [
-        "🍎",
-        "🍊"
-      ],
-      "title": "Tôm Đếm Sót Một Quả Táo",
-      "topic": "BÉ TẬP ĐẾM — Tôm Đếm Sót Một Quả Táo",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-08"
-    },
-    {
-      "code": "TV054",
-      "series": "ky",
-      "opening": "Vani ơi! Dậy tập thể dục thôi!",
-      "bg": "vuon",
-      "emoji": [
-        "😴",
-        "☀️",
-        "🙆",
-        "🤸",
-        "🏃",
-        "💪",
-        "😄"
-      ],
-      "title": "Thể Dục Buổi Sáng Cùng Tôm Và Vani",
-      "topic": "BÉ HỌC KỸ NĂNG — Thể Dục Buổi Sáng Cùng Tôm Và Vani",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-08"
-    },
-    {
-      "code": "TV055",
-      "series": "ky",
-      "opening": "Cho anh quả táo kia!",
-      "bg": "cho_que",
-      "emoji": [
-        "🍎",
-        "😕",
-        "🙏",
-        "💖",
-        "😊"
-      ],
-      "title": "Từ Thần Kỳ Của Cô Bán Hàng",
-      "topic": "BÉ HỌC KỸ NĂNG — Từ Thần Kỳ Của Cô Bán Hàng",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-08"
-    },
-    {
-      "code": "TV056",
-      "series": "dem",
-      "opening": "Đĩa của anh nhiều bánh hơn em!",
-      "bg": "bep",
-      "emoji": [
-        "🍩"
-      ],
-      "title": "Bên Nào Nhiều Bánh Hơn?",
-      "topic": "BÉ TẬP ĐẾM — Bên Nào Nhiều Bánh Hơn?",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-08"
-    },
-    {
-      "code": "TV057",
-      "series": "dem",
-      "opening": "Tên lửa không chịu bay lên!",
-      "bg": "phong_khach",
-      "emoji": [
-        "🚀",
-        "⭐",
-        "✨"
-      ],
-      "title": "Phóng Tên Lửa Đếm Ngược",
-      "topic": "BÉ TẬP ĐẾM — Phóng Tên Lửa Đếm Ngược",
-      "age": "B (4–5 tuổi)",
-      "date": "2026-12-08"
-    },
-    {
-      "code": "TV058",
-      "series": "kham",
-      "opening": "Quả bóng này chui lọt vào lỗ!",
-      "bg": "san_choi",
-      "emoji": [
-        "⚽",
-        "🏀",
-        "🐘",
-        "🐭",
-        "👋",
-        "💛"
-      ],
-      "title": "Bóng Nào To, Bóng Nào Nhỏ?",
-      "topic": "BÉ KHÁM PHÁ — Bóng Nào To, Bóng Nào Nhỏ?",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-09"
-    },
-    {
-      "code": "TV059",
-      "series": "kham",
-      "opening": "Quả bóng này chui lọt vào lỗ!",
-      "bg": "san_choi",
-      "emoji": [
-        "🏀^1.8",
-        "⚾^0.7",
-        "🐘^1.9",
-        "🐭^0.55",
-        "👋",
-        "💛"
-      ],
-      "title": "Bóng Nào To, Bóng Nào Nhỏ?",
-      "topic": "BÉ KHÁM PHÁ — Bóng Nào To, Bóng Nào Nhỏ?",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-09"
-    },
-    {
-      "code": "TV060",
-      "series": "kham",
-      "opening": "Có xe nào bay được trên trời không?",
-      "bg": "san_choi",
-      "emoji": [
-        "🚲",
-        "🚌",
-        "🚢",
-        "✈️",
-        "🚗",
-        "⛵",
-        "👋",
-        "💛"
-      ],
-      "title": "Xe Nào Chạy Ở Đâu?",
-      "topic": "BÉ KHÁM PHÁ — Xe Nào Chạy Ở Đâu?",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-09"
-    },
-    {
-      "code": "TV061",
-      "series": "kham",
-      "opening": "Ôi, ai gõ cửa nhà mình ầm ầm thế?",
-      "bg": "lop_hoc",
-      "emoji": [
-        "🎵",
-        "🎶",
-        "🥁",
-        "🎸",
-        "🎺",
-        "👋",
-        "💛"
-      ],
-      "title": "Đàn Và Trống Hát Gì Đây?",
-      "topic": "BÉ KHÁM PHÁ — Đàn Và Trống Hát Gì Đây?",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-09"
-    },
-    {
-      "code": "TV062",
-      "series": "ky",
-      "opening": "Bản tin nóng! Phóng viên Vani hỏi anh Tôm đang cảm thấy gì?",
-      "bg": "lop_hoc",
-      "emoji": [
-        "📺",
-        "🎤",
-        "🤔",
-        "😄",
-        "😢",
-        "😠",
-        "😨",
-        "👋"
-      ],
-      "title": "Bản Tin Cảm Xúc Của Hôm Nay",
-      "topic": "BÉ HỌC KỸ NĂNG — Bản Tin Cảm Xúc Của Hôm Nay",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-09"
-    },
-    {
-      "code": "TV063",
-      "series": "kham",
-      "opening": "Ôi, tiếng gì to đùng vậy anh?",
-      "bg": "lop_hoc",
-      "emoji": [
-        "🥁",
-        "🔊",
-        "🔉",
-        "🔈",
-        "🎵",
-        "👋",
-        "💛"
-      ],
-      "title": "Tiếng Trống To, Tiếng Trống Nhỏ",
-      "topic": "BÉ KHÁM PHÁ — Tiếng Trống To, Tiếng Trống Nhỏ",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-09"
-    },
-    {
-      "code": "TV064",
-      "series": "kham",
-      "opening": "Anh ơi, trời tối rồi mà sao nhấp nháy hoài!",
-      "bg": "phong_ngu",
-      "emoji": [
-        "🌙",
-        "⭐",
-        "☀️",
-        "😴",
-        "👋",
-        "💛"
-      ],
-      "title": "Ông Trăng Và Các Vì Sao",
-      "topic": "BÉ KHÁM PHÁ — Ông Trăng Và Các Vì Sao",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-09"
-    },
-    {
-      "code": "TV065",
-      "series": "chu",
-      "opening": "Chữ c trốn trong giỏ này rồi!",
-      "bg": "cho_que",
-      "emoji": [
-        "🐟",
-        "🍊",
-        "🥕",
-        "🍎",
-        "👋",
-        "💛"
-      ],
-      "title": "Cá, Cam Và Chữ C Tròn Tròn",
-      "topic": "BÉ HỌC CHỮ CÁI — Cá, Cam Và Chữ C Tròn Tròn",
-      "age": "A (2–3 tuổi)",
-      "date": "2026-12-10"
-    }
-  ],
-  "series": {
-    "kham": 12,
-    "ky": 16,
-    "dem": 17,
-    "chu": 4
+ "n": 66,
+ "episodes": [
+  {
+   "code": "TV001",
+   "title": "Bí Mật Màu Đỏ Của Tôm Và Vani",
+   "topic": "Thế giới màu sắc: Nhận biết màu đỏ qua quả táo, quả dâu, xe cứu hỏa",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-24"
+  },
+  {
+   "code": "TV002",
+   "title": "Bí Mật Tay Sạch Ăn Bánh Ngon",
+   "topic": "Kỹ năng sống: Rửa tay bằng xà phòng trước khi ăn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-24"
+  },
+  {
+   "code": "TV003",
+   "title": "Ai Kêu Meo Meo Thế Nhỉ?",
+   "topic": "Bé khám phá thế giới: Tiếng kêu của con vật: mèo, chó, gà",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-24"
+  },
+  {
+   "code": "TV004",
+   "title": "Cùng Tôm Và Vani Đếm Đồ Chơi 1 2 3",
+   "topic": "Bé học đếm: Đếm từ 1 đến 3 bằng đồ chơi",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-25"
+  },
+  {
+   "code": "TV005",
+   "title": "Lời Chào Và Cảm Ơn Kỳ Diệu",
+   "topic": "Bé học nói và giao tiếp: Nói xin chào và cảm ơn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-25"
+  },
+  {
+   "code": "TV006",
+   "title": "Quả Bóng Nào To Hơn?",
+   "topic": "Toán học và logic: To – nhỏ: so sánh hai quả bóng",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-25"
+  },
+  {
+   "code": "TV007",
+   "title": "Gấu Bông Trốn Đâu Mất Rồi?",
+   "topic": "Kỹ năng sống: Cất đồ chơi vào hộp",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-25"
+  },
+  {
+   "code": "TV008",
+   "title": "Khuôn Mặt Vui Hay Buồn?",
+   "topic": "Cảm xúc và tình cảm: Nhận biết vui và buồn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-25"
+  },
+  {
+   "code": "TV009",
+   "series": "dem",
+   "title": "Bí Mật Quả Táo Biến Mất",
+   "topic": "BÉ TẬP ĐẾM — Bài 1: Số 1 và số 2: một và hai",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-26"
+  },
+  {
+   "code": "TV010",
+   "series": "kham",
+   "title": "Hộp Đồ Màu Đỏ Của Vani Đâu Rồi?",
+   "topic": "BÉ KHÁM PHÁ — Thế giới màu sắc: Nhận biết màu đỏ qua quả táo, quả dâu, xe cứu hỏa",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-26"
+  },
+  {
+   "code": "TV011",
+   "series": "dem",
+   "title": "Cửa Hàng Anh Tôm Và 3 Quả Táo",
+   "topic": "Bé Tập Đếm — Bài 2: Số 3",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-27"
+  },
+  {
+   "code": "TV012",
+   "series": "kham",
+   "title": "Bàn Tay Tôm Lem Nhem Bẩn",
+   "topic": "Bé khám phá — Kỹ năng sống: Rửa tay bằng xà phòng trước khi ăn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
+  },
+  {
+   "code": "TV013",
+   "series": "kham",
+   "opening": "Ơ! Ai gáy Ò ó o thế anh Tôm?",
+   "bg": "vuon",
+   "emoji": [
+    "🐓",
+    "🐱",
+    "🐶"
+   ],
+   "title": "Tiếng Kêu Của Ai Thế Nhỉ?",
+   "topic": "Bé khám phá thế giới: Tiếng kêu của con vật: mèo, chó, gà",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
+  },
+  {
+   "code": "TV014",
+   "series": "kham",
+   "opening": "Ô! Hộp quà ai tặng thế anh?",
+   "bg": "phong_khach",
+   "emoji": [
+    "🎁",
+    "🧸",
+    "🎀",
+    "🎈"
+   ],
+   "title": "Búp Bê Tặng Quà Ai Nhanh Thế?",
+   "topic": "Nói xin chào và cảm ơn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
+  },
+  {
+   "code": "TV015",
+   "series": "kham",
+   "opening": "Ôi! Quả chuối bị tô đỏ rồi!",
+   "bg": "bep",
+   "emoji": [
+    "🍌",
+    "🍎",
+    "🍓",
+    "🚒",
+    "❤️"
+   ],
+   "title": "Ai Tô Đỏ Quả Chuối Vàng?",
+   "topic": "BÉ KHÁM PHÁ — Ai Tô Đỏ Quả Chuối Vàng?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
+  },
+  {
+   "code": "TV016",
+   "series": "ky",
+   "opening": "Ôi! Cái khóa kẹt cứng rồi!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🧥",
+    "⬆️",
+    "👆",
+    "✨",
+    "😊"
+   ],
+   "title": "Cái Khóa Kéo Bướng Bỉnh",
+   "topic": "BÉ HỌC KỸ NĂNG — Cái Khóa Kéo Bướng Bỉnh",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-11-28"
+  },
+  {
+   "code": "TV017",
+   "series": "ky",
+   "opening": "Ái ái! Chân anh đau quá!",
+   "bg": "phong_khach",
+   "emoji": [
+    "👟",
+    "❤️",
+    "😊"
+   ],
+   "title": "Đôi Giày Đi Nhầm Chân",
+   "topic": "BÉ HỌC KỸ NĂNG — Đôi Giày Đi Nhầm Chân",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-11-28"
+  },
+  {
+   "code": "TV018",
+   "series": "ky",
+   "opening": "Ôi! Cơm rơi khắp bàn rồi!",
+   "bg": "bep",
+   "emoji": [
+    "🍚",
+    "🥄",
+    "😋",
+    "✨"
+   ],
+   "title": "Hạt Cơm Rơi Khắp Bàn",
+   "topic": "BÉ HỌC KỸ NĂNG — Hạt Cơm Rơi Khắp Bàn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
+  },
+  {
+   "code": "TV019",
+   "series": "dem",
+   "opening": "Ơ! Vịt con đâu rồi?",
+   "bg": "dong_que",
+   "emoji": [
+    "🦆"
+   ],
+   "title": "Vịt Con Đi Đâu Rồi?",
+   "topic": "BÉ TẬP ĐẾM — Vịt Con Đi Đâu Rồi?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-28"
+  },
+  {
+   "code": "TV020",
+   "series": "kham",
+   "opening": "Ơ! Ai kêu trong bụi cây thế?",
+   "bg": "vuon",
+   "emoji": [
+    "❓",
+    "🐱",
+    "🐶",
+    "🐔",
+    "🐾"
+   ],
+   "title": "Tiếng Kêu Của Ai Thế Nhỉ?",
+   "topic": "BÉ KHÁM PHÁ — Tiếng Kêu Của Ai Thế Nhỉ?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-29"
+  },
+  {
+   "code": "TV021",
+   "series": "ky",
+   "opening": "Em buồn đi vệ sinh rồi anh!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🚽",
+    "😖",
+    "🧻",
+    "🚿",
+    "🧼",
+    "✨",
+    "🫧"
+   ],
+   "title": "Nhà Vệ Sinh Không Đáng Sợ",
+   "topic": "BÉ HỌC KỸ NĂNG — Nhà Vệ Sinh Không Đáng Sợ",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-29"
+  },
+  {
+   "code": "TV022",
+   "series": "kham",
+   "opening": "Ơ! Bông hoa cúi đầu xuống rồi!",
+   "bg": "vuon",
+   "emoji": [
+    "🥀",
+    "☀️",
+    "💧",
+    "🪴",
+    "🌸",
+    "🥤",
+    "😋"
+   ],
+   "title": "Cây Héo Vì Khát Nước",
+   "topic": "BÉ KHÁM PHÁ — Cây Héo Vì Khát Nước",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-29"
+  },
+  {
+   "code": "TV023",
+   "series": "ky",
+   "opening": "Cô hỏi tên anh là gì, anh lúng túng!",
+   "bg": "lop_hoc",
+   "emoji": [
+    "👩",
+    "❓",
+    "📛",
+    "👨",
+    "😊",
+    "💖"
+   ],
+   "title": "Tên Đầy Đủ Của Con Là Gì?",
+   "topic": "BÉ HỌC KỸ NĂNG — Tên Đầy Đủ Của Con Là Gì?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-11-29"
+  },
+  {
+   "code": "TV024",
+   "series": "dem",
+   "opening": "Ơ! Gà con đâu hết rồi?",
+   "bg": "san_choi",
+   "emoji": [
+    "🐥"
+   ],
+   "title": "Ba Chú Gà Con Chạy Đua",
+   "topic": "BÉ TẬP ĐẾM — Ba Chú Gà Con Chạy Đua",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-29"
+  },
+  {
+   "code": "TV025",
+   "series": "dem",
+   "opening": "Ôi! Bánh quy sắp rơi xuống đất!",
+   "bg": "bep",
+   "emoji": [
+    "🍪"
+   ],
+   "title": "Bánh Quy Của Ai Nhiều Hơn?",
+   "topic": "BÉ TẬP ĐẾM — Bánh Quy Của Ai Nhiều Hơn?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-29"
+  },
+  {
+   "code": "TV026",
+   "series": "kham",
+   "opening": "Ôi, ba bạn thú đói bụng quá!",
+   "bg": "bep",
+   "emoji": [
+    "🐰",
+    "🐱",
+    "🐄",
+    "🐦",
+    "🥕",
+    "🐟",
+    "🌿"
+   ],
+   "title": "Bữa Trưa Của Các Bạn Thú",
+   "topic": "BÉ KHÁM PHÁ — Bữa Trưa Của Các Bạn Thú",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-30"
+  },
+  {
+   "code": "TV027",
+   "series": "ky",
+   "opening": "Anh Tôm! Tay anh bẩn quá kìa!",
+   "bg": "bep",
+   "emoji": [
+    "🍪",
+    "🦠",
+    "🧼",
+    "🚿",
+    "💧",
+    "🫧",
+    "🙌"
+   ],
+   "title": "Bàn Tay Tôm Lem Nhem",
+   "topic": "BÉ HỌC KỸ NĂNG — Bàn Tay Tôm Lem Nhem",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-30"
+  },
+  {
+   "code": "TV028",
+   "series": "dem",
+   "opening": "Ôi! Cái ghế bị lắc lư!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🪑",
+    "🐶",
+    "🐱"
+   ],
+   "title": "Bốn Cái Chân Của Chú Chó",
+   "topic": "BÉ TẬP ĐẾM — Bốn Cái Chân Của Chú Chó",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-11-30"
+  },
+  {
+   "code": "TV029",
+   "series": "chu",
+   "opening": "Ơ! Tên cái áo bị mất một chữ!",
+   "bg": "lop_hoc",
+   "emoji": [
+    "👕",
+    "🐟",
+    "🍎"
+   ],
+   "title": "Chữ Gì Trốn Mất Trong Chiếc Áo?",
+   "topic": "BÉ HỌC CHỮ CÁI — Chữ Gì Trốn Mất Trong Chiếc Áo?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-01"
+  },
+  {
+   "code": "TV030",
+   "series": "ky",
+   "opening": "Ôi! Bàn ăn bẩn quá!",
+   "bg": "bep",
+   "emoji": [
+    "🍽️",
+    "🧽",
+    "💧",
+    "🧻",
+    "✨",
+    "😊",
+    "💖"
+   ],
+   "title": "Một Chiếc Khăn, Một Chiếc Bàn Sạch",
+   "topic": "BÉ HỌC KỸ NĂNG — Một Chiếc Khăn, Một Chiếc Bàn Sạch",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-01"
+  },
+  {
+   "code": "TV031",
+   "series": "dem",
+   "opening": "Kẹo của em đâu mất rồi?",
+   "bg": "phong_khach",
+   "emoji": [
+    "🍬"
+   ],
+   "title": "Bàn Tay Có Năm Ngón",
+   "topic": "BÉ TẬP ĐẾM — Bàn Tay Có Năm Ngón",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-01"
+  },
+  {
+   "code": "TV032",
+   "series": "chu",
+   "opening": "Em ơi, ong có chữ a đúng không?",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🐝",
+    "🐄"
+   ],
+   "title": "Tôm Nhầm Chữ A Với Chữ O",
+   "topic": "BÉ HỌC CHỮ CÁI — Tôm Nhầm Chữ A Với Chữ O",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-02"
+  },
+  {
+   "code": "TV033",
+   "series": "ky",
+   "opening": "Reng reng! Đồng hồ kêu to quá!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "⏰",
+    "🛁",
+    "🪥",
+    "📖",
+    "💡",
+    "🌙",
+    "😴",
+    "⭐"
+   ],
+   "title": "Đồng Hồ Báo Giờ Đi Ngủ",
+   "topic": "BÉ HỌC KỸ NĂNG — Đồng Hồ Báo Giờ Đi Ngủ",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-02"
+  },
+  {
+   "code": "TV034",
+   "series": "dem",
+   "opening": "Ôi chao! Phòng bừa bộn quá!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🧸",
+    "🚗",
+    "🪁",
+    "🎈",
+    "🧩"
+   ],
+   "title": "Đồ Chơi Chạy Mất Rồi",
+   "topic": "BÉ TẬP ĐẾM — Đồ Chơi Chạy Mất Rồi",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-02"
+  },
+  {
+   "code": "TV035",
+   "series": "chu",
+   "opening": "Xe ô tô không cho chữ o lên!",
+   "bg": "dong_que",
+   "emoji": [
+    "🚗",
+    "🐌"
+   ],
+   "title": "Chữ Ô Đội Mũ Đi Chơi Ô Tô",
+   "topic": "BÉ HỌC CHỮ CÁI — Chữ Ô Đội Mũ Đi Chơi Ô Tô",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-03"
+  },
+  {
+   "code": "TV036",
+   "series": "ky",
+   "opening": "Hự! Cái nắp lọ chặt quá!",
+   "bg": "bep",
+   "emoji": [
+    "🍯",
+    "😤",
+    "🙋",
+    "👩",
+    "😊",
+    "🤗",
+    "💖"
+   ],
+   "title": "Con Cần Giúp, Mẹ Ơi!",
+   "topic": "BÉ HỌC KỸ NĂNG — Con Cần Giúp, Mẹ Ơi!",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-03"
+  },
+  {
+   "code": "TV037",
+   "series": "ky",
+   "opening": "Á! Tháp đổ rồi! Anh giận quá!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🧱",
+    "💥",
+    "😡",
+    "💢",
+    "🌸",
+    "🕯️",
+    "💨",
+    "😌"
+   ],
+   "title": "Cục Giận Bốc Khói",
+   "topic": "BÉ HỌC KỸ NĂNG — Cục Giận Bốc Khói",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-03"
+  },
+  {
+   "code": "TV038",
+   "series": "dem",
+   "opening": "Ơ! Cá đang biến mất kìa!",
+   "bg": "vuon",
+   "emoji": [
+    "🐟"
+   ],
+   "title": "Hồ Cá Trống Không",
+   "topic": "BÉ TẬP ĐẾM — Hồ Cá Trống Không",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-04"
+  },
+  {
+   "code": "TV039",
+   "series": "chu",
+   "opening": "Ơ ơ! Cay quá, cay quá!",
+   "bg": "bep",
+   "emoji": [
+    "🌶️",
+    "🥑",
+    "🍚"
+   ],
+   "title": "Chữ Ơ Và Quả Ớt Cay Xè",
+   "topic": "BÉ HỌC CHỮ CÁI — Chữ Ơ Và Quả Ớt Cay Xè",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-04"
+  },
+  {
+   "code": "TV040",
+   "series": "dem",
+   "opening": "Ôi! Gà mẹ kêu cục tác khẩn cấp!",
+   "bg": "dong_que",
+   "emoji": [
+    "🥚"
+   ],
+   "title": "Sáu Quả Trứng Của Gà Mẹ",
+   "topic": "BÉ TẬP ĐẾM — Sáu Quả Trứng Của Gà Mẹ",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-04"
+  },
+  {
+   "code": "TV041",
+   "series": "dem",
+   "opening": "Ơ! Cầu vồng lạ quá!",
+   "bg": "troi_mua",
+   "emoji": [
+    "🌈",
+    "🔴",
+    "🟠",
+    "🟡",
+    "🟢",
+    "🔵",
+    "🟣",
+    "🟦"
+   ],
+   "title": "Bảy Sắc Cầu Vồng Biến Mất",
+   "topic": "BÉ TẬP ĐẾM — Bảy Sắc Cầu Vồng Biến Mất",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-04"
+  },
+  {
+   "code": "TV042",
+   "series": "kham",
+   "opening": "Anh Tôm nhảy gì mà vui thế?",
+   "bg": "san_choi",
+   "emoji": [
+    "🕺",
+    "🧠",
+    "💪",
+    "🦵",
+    "🦶",
+    "💃"
+   ],
+   "title": "Đầu, Vai, Gối, Chân Đi Đâu?",
+   "topic": "BÉ KHÁM PHÁ — Đầu, Vai, Gối, Chân Đi Đâu?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-05"
+  },
+  {
+   "code": "TV043",
+   "series": "ky",
+   "opening": "Cầu trượt kìa! Em lên trước!",
+   "bg": "san_choi",
+   "emoji": [
+    "🛝",
+    "🧒",
+    "😄"
+   ],
+   "title": "Ai Chờ Đến Lượt Mình?",
+   "topic": "BÉ HỌC KỸ NĂNG — Ai Chờ Đến Lượt Mình?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-05"
+  },
+  {
+   "code": "TV044",
+   "series": "dem",
+   "opening": "Á! Con nhện kìa! Nó có mấy chân?",
+   "bg": "vuon",
+   "emoji": [
+    "🕷️",
+    "🦶"
+   ],
+   "title": "Con Nhện Có Mấy Chân?",
+   "topic": "BÉ TẬP ĐẾM — Con Nhện Có Mấy Chân?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-05"
+  },
+  {
+   "code": "TV045",
+   "series": "dem",
+   "opening": "Em ơi, thẻ này là số sáu!",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🍒"
+   ],
+   "title": "Sáu Hay Chín? Lật Ngược Thẻ",
+   "topic": "BÉ TẬP ĐẾM — Sáu Hay Chín? Lật Ngược Thẻ",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-05"
+  },
+  {
+   "code": "TV046",
+   "series": "kham",
+   "opening": "Ôi! Khói bay lên từ nồi canh!",
+   "bg": "bep",
+   "emoji": [
+    "♨️",
+    "🍲",
+    "🧊",
+    "🍦",
+    "🚫"
+   ],
+   "title": "Nóng Hay Lạnh? Chạm Vào Là Biết",
+   "topic": "BÉ KHÁM PHÁ — Nóng Hay Lạnh? Chạm Vào Là Biết",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-06"
+  },
+  {
+   "code": "TV047",
+   "series": "ky",
+   "opening": "Anh Tôm! Dừng lại đi, nguy hiểm!",
+   "bg": "san_choi",
+   "emoji": [
+    "🛝",
+    "😟",
+    "🧒",
+    "🪜",
+    "😄"
+   ],
+   "title": "Cầu Trượt Không Phải Chỗ Chạy",
+   "topic": "BÉ HỌC KỸ NĂNG — Cầu Trượt Không Phải Chỗ Chạy",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-06"
+  },
+  {
+   "code": "TV048",
+   "series": "dem",
+   "opening": "Vani ơi, em giấu tay đi đâu rồi?",
+   "bg": "san_choi",
+   "emoji": [
+    "🖐️"
+   ],
+   "title": "Mười Ngón Tay Siêu Nhân",
+   "topic": "BÉ TẬP ĐẾM — Mười Ngón Tay Siêu Nhân",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-06"
+  },
+  {
+   "code": "TV049",
+   "series": "dem",
+   "opening": "Ôi! Diều bay mất rồi, đuổi theo đi!",
+   "bg": "dong_que",
+   "emoji": [
+    "🪁"
+   ],
+   "title": "Đếm Đến Mười Cùng Cánh Diều",
+   "topic": "BÉ TẬP ĐẾM — Đếm Đến Mười Cùng Cánh Diều",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-06"
+  },
+  {
+   "code": "TV050",
+   "series": "kham",
+   "opening": "Anh ơi! Mặt trời đâu mất rồi?",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🌆",
+    "🌙",
+    "☀️",
+    "⭐",
+    "😴"
+   ],
+   "title": "Mặt Trời Đi Ngủ Rồi",
+   "topic": "BÉ KHÁM PHÁ — Mặt Trời Đi Ngủ Rồi",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-07"
+  },
+  {
+   "code": "TV051",
+   "series": "ky",
+   "opening": "Ôi! Chén thìa nằm lung tung kìa!",
+   "bg": "bep",
+   "emoji": [
+    "🍽️",
+    "🥄",
+    "🥛",
+    "🚰",
+    "✨",
+    "😊"
+   ],
+   "title": "Ai Dọn Bàn Ăn Sau Bữa Cơm?",
+   "topic": "BÉ HỌC KỸ NĂNG — Ai Dọn Bàn Ăn Sau Bữa Cơm?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-07"
+  },
+  {
+   "code": "TV052",
+   "series": "dem",
+   "opening": "Nhà bà xa quá, em mệt rồi!",
+   "bg": "dong_que",
+   "emoji": [
+    "🏠",
+    "👣",
+    "💖"
+   ],
+   "title": "Đếm Bước Chân Đến Nhà Bà",
+   "topic": "BÉ TẬP ĐẾM — Đếm Bước Chân Đến Nhà Bà",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-07"
+  },
+  {
+   "code": "TV053",
+   "series": "dem",
+   "opening": "Anh đếm được bốn quả táo!",
+   "bg": "cho_que",
+   "emoji": [
+    "🍎",
+    "🍊"
+   ],
+   "title": "Tôm Đếm Sót Một Quả Táo",
+   "topic": "BÉ TẬP ĐẾM — Tôm Đếm Sót Một Quả Táo",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-08"
+  },
+  {
+   "code": "TV054",
+   "series": "ky",
+   "opening": "Vani ơi! Dậy tập thể dục thôi!",
+   "bg": "vuon",
+   "emoji": [
+    "😴",
+    "☀️",
+    "🙆",
+    "🤸",
+    "🏃",
+    "💪",
+    "😄"
+   ],
+   "title": "Thể Dục Buổi Sáng Cùng Tôm Và Vani",
+   "topic": "BÉ HỌC KỸ NĂNG — Thể Dục Buổi Sáng Cùng Tôm Và Vani",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-08"
+  },
+  {
+   "code": "TV055",
+   "series": "ky",
+   "opening": "Cho anh quả táo kia!",
+   "bg": "cho_que",
+   "emoji": [
+    "🍎",
+    "😕",
+    "🙏",
+    "💖",
+    "😊"
+   ],
+   "title": "Từ Thần Kỳ Của Cô Bán Hàng",
+   "topic": "BÉ HỌC KỸ NĂNG — Từ Thần Kỳ Của Cô Bán Hàng",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-08"
+  },
+  {
+   "code": "TV056",
+   "series": "dem",
+   "opening": "Đĩa của anh nhiều bánh hơn em!",
+   "bg": "bep",
+   "emoji": [
+    "🍩"
+   ],
+   "title": "Bên Nào Nhiều Bánh Hơn?",
+   "topic": "BÉ TẬP ĐẾM — Bên Nào Nhiều Bánh Hơn?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-08"
+  },
+  {
+   "code": "TV057",
+   "series": "dem",
+   "opening": "Tên lửa không chịu bay lên!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🚀",
+    "⭐",
+    "✨"
+   ],
+   "title": "Phóng Tên Lửa Đếm Ngược",
+   "topic": "BÉ TẬP ĐẾM — Phóng Tên Lửa Đếm Ngược",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-08"
+  },
+  {
+   "code": "TV058",
+   "series": "kham",
+   "opening": "Quả bóng này chui lọt vào lỗ!",
+   "bg": "san_choi",
+   "emoji": [
+    "⚽",
+    "🏀",
+    "🐘",
+    "🐭",
+    "👋",
+    "💛"
+   ],
+   "title": "Bóng Nào To, Bóng Nào Nhỏ?",
+   "topic": "BÉ KHÁM PHÁ — Bóng Nào To, Bóng Nào Nhỏ?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-09"
+  },
+  {
+   "code": "TV059",
+   "series": "kham",
+   "opening": "Quả bóng này chui lọt vào lỗ!",
+   "bg": "san_choi",
+   "emoji": [
+    "🏀^1.8",
+    "⚾^0.7",
+    "🐘^1.9",
+    "🐭^0.55",
+    "👋",
+    "💛"
+   ],
+   "title": "Bóng Nào To, Bóng Nào Nhỏ?",
+   "topic": "BÉ KHÁM PHÁ — Bóng Nào To, Bóng Nào Nhỏ?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-09"
+  },
+  {
+   "code": "TV060",
+   "series": "kham",
+   "opening": "Có xe nào bay được trên trời không?",
+   "bg": "san_choi",
+   "emoji": [
+    "🚲",
+    "🚌",
+    "🚢",
+    "✈️",
+    "🚗",
+    "⛵",
+    "👋",
+    "💛"
+   ],
+   "title": "Xe Nào Chạy Ở Đâu?",
+   "topic": "BÉ KHÁM PHÁ — Xe Nào Chạy Ở Đâu?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-09"
+  },
+  {
+   "code": "TV061",
+   "series": "kham",
+   "opening": "Ôi, ai gõ cửa nhà mình ầm ầm thế?",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🎵",
+    "🎶",
+    "🥁",
+    "🎸",
+    "🎺",
+    "👋",
+    "💛"
+   ],
+   "title": "Đàn Và Trống Hát Gì Đây?",
+   "topic": "BÉ KHÁM PHÁ — Đàn Và Trống Hát Gì Đây?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-09"
+  },
+  {
+   "code": "TV062",
+   "series": "ky",
+   "opening": "Bản tin nóng! Phóng viên Vani hỏi anh Tôm đang cảm thấy gì?",
+   "bg": "lop_hoc",
+   "emoji": [
+    "📺",
+    "🎤",
+    "🤔",
+    "😄",
+    "😢",
+    "😠",
+    "😨",
+    "👋"
+   ],
+   "title": "Bản Tin Cảm Xúc Của Hôm Nay",
+   "topic": "BÉ HỌC KỸ NĂNG — Bản Tin Cảm Xúc Của Hôm Nay",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-09"
+  },
+  {
+   "code": "TV063",
+   "series": "kham",
+   "opening": "Ôi, tiếng gì to đùng vậy anh?",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🥁",
+    "🔊",
+    "🔉",
+    "🔈",
+    "🎵",
+    "👋",
+    "💛"
+   ],
+   "title": "Tiếng Trống To, Tiếng Trống Nhỏ",
+   "topic": "BÉ KHÁM PHÁ — Tiếng Trống To, Tiếng Trống Nhỏ",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-09"
+  },
+  {
+   "code": "TV064",
+   "series": "kham",
+   "opening": "Anh ơi, trời tối rồi mà sao nhấp nháy hoài!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🌙",
+    "⭐",
+    "☀️",
+    "😴",
+    "👋",
+    "💛"
+   ],
+   "title": "Ông Trăng Và Các Vì Sao",
+   "topic": "BÉ KHÁM PHÁ — Ông Trăng Và Các Vì Sao",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-09"
+  },
+  {
+   "code": "TV065",
+   "series": "chu",
+   "opening": "Chữ c trốn trong giỏ này rồi!",
+   "bg": "cho_que",
+   "emoji": [
+    "🐟",
+    "🍊",
+    "🥕",
+    "🍎",
+    "👋",
+    "💛"
+   ],
+   "title": "Cá, Cam Và Chữ C Tròn Tròn",
+   "topic": "BÉ HỌC CHỮ CÁI — Cá, Cam Và Chữ C Tròn Tròn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-10"
+  },
+  {
+   "code": "TV066",
+   "series": "chu",
+   "opening": "Chữ c trốn trong giỏ này rồi!",
+   "bg": "cho_que",
+   "emoji": [
+    "🐟",
+    "🍊",
+    "🥕",
+    "🍎",
+    "👋",
+    "💛"
+   ],
+   "title": "Cá, Cam Và Chữ C Tròn Tròn",
+   "topic": "BÉ HỌC CHỮ CÁI — Cá, Cam Và Chữ C Tròn Tròn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-10"
   }
+ ],
+ "series": {
+  "kham": 12,
+  "ky": 16,
+  "dem": 17,
+  "chu": 5
+ }
 }
