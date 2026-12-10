@@ -16,7 +16,7 @@ V? Mặt Trời bị mây che mất rồi!
 # problem|san_choi|☁️ ☀️ 📺|||0
 T~ Anh làm phóng viên, đưa tin về Mặt Trời nhé!
 V. Mời phóng viên Tôm đưa tin.
-# explore|san_choi|☀️ 💡 🌡️|||0
+# explore|san_choi|☀️^1.9 💡^0.6 🌡️^0.6|||0
 T! Mặt Trời là ngôi sao khổng lồ, ở rất xa.
 V. Mặt Trời cho ta ánh sáng và hơi ấm.
 # explore|vuon|🌱 ☀️ 🕶️|||0

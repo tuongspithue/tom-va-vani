@@ -73,12 +73,12 @@ V? Em nhìn không rõ gì hết!
 # problem|lop_hoc|🍃 🐜|||0
 T~ Là hạt bụi, hay là con vật nhỉ?
 V. Thám tử phải tìm bảo bối thôi!
-# explore|lop_hoc|🔍 🍃|||0
+# explore|lop_hoc|🔍 🍃^0.6 🐜^1.8|||0
 V! Em có kính lúp đây. Em soi thử nhé!
 T. Ồ, lá cây nhìn to hơn nhiều!
 V! Ối, con kiến to bằng con voi luôn! [cười]
 T. Vani đưa kính sát mắt nên kiến mới to thế!
-# answer|lop_hoc|🔍 🐜|||0
+# answer|lop_hoc|🔍 🐜^1.8|||0
 T! Là con kiến, có sáu cái chân nhỏ xíu!
 V. Kính lúp làm vật bé trông to ra.
 # interact|lop_hoc|🔍 🍃 🐜|||4
@@ -315,7 +315,7 @@ T~ Tiếng kêu phát ra từ bụng anh này!
 # explore|phong_khach|🍚 😋|||0
 V! Anh chưa ăn trưa, bụng anh đói rồi.
 T. Dạ dày trống nên kêu ọc ọc đó.
-# explore|bep|🍚 🍲 🥛|||0
+# explore|bep|🍚 🍲 🥛 🐸|||0
 V. Đó là cách bụng nhắc anh đi ăn.
 T! Ăn xong thì dạ dày no, hết kêu liền.
 V! Bụng anh kêu ọc ọc, to như tiếng ếch! [cười]
@@ -340,17 +340,17 @@ mau: Kể chuyện từng bước
 # hook|vuon|🌸 🍃|||0
 V? Hoa ổi rụng hết cánh rồi!
 T? Hoa mất, sao cây còn có quả?
-# explore|vuon|🌸 🌳|||0
+# explore|vuon|🌸 🍏^0.5 🌳^1.6|||0
 T. Chuyện kể rằng: ong bướm ghé thăm hoa.
 V. Hoa tàn đi, chỗ ấy kết thành quả nhỏ xíu.
-# explore|vuon|🍏 🌳|||0
+# explore|vuon|🍏^0.6 🍏^1.5 🌳|||0
 V! Quả nhỏ lớn dần, xanh xanh trên cành.
 T. Nắng mưa nuôi quả lớn lên.
-# explore|vuon|🍎 🌰|||0
+# explore|vuon|🍎 🌰 🌸|||0
 T. Quả chín thơm ngọt, bên trong có hạt.
 V! Hạt rơi xuống đất sẽ mọc cây mới!
 T! Anh tưởng ổi rụng hoa là cây bị hói đầu! [cười]
-V! Không phải đâu, cây đang giấu quả bé xíu đó!
+V! Không phải đâu, cây đang giấu quả non đó!
 # interact|vuon|🌸 🍏 🍎|||4
 V? Bé chỉ xem, cái gì có trước, hoa hay quả?
 # end|vuon|🌸 🍏 🍎|||0
@@ -439,7 +439,7 @@ V! Cô bán rau cười thật tươi!
 # explore|cho_que|🐟 🥩 🥚|||0
 V. Quầy bên kia bán cá, thịt và trứng.
 T. Mình mua một con cá cho bữa trưa.
-# explore|cho_que|🍎 🍊 💰|||0
+# explore|cho_que|🍎 🍊 💰 🐟 🥬|||0
 T! Rồi mua thêm táo, cam cho cả nhà.
 V. Mình đưa tiền cho cô bán hàng nhé.
 T! Anh định mua cá, lỡ ôm nhầm cả mớ rau! [cười]
@@ -498,7 +498,7 @@ V? Ơ, giấy còn nữa không anh?
 # problem|lop_hoc|📄 🔍|||0
 V. Em tự hỏi giấy ở đâu mà ra.
 T~ Thám tử Tôm đi tìm manh mối nhé!
-# explore|lop_hoc|📄 🔍|||0
+# explore|lop_hoc|📄^1.8 🔍^0.6|||0
 T. Manh mối một: soi kỹ, giấy có những sợi nhỏ xíu.
 V! Sợi ấy lấy từ gỗ cây đó anh.
 # explore|vuon|🌲 🏭 📄|||0
