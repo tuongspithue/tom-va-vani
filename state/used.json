@@ -1,5 +1,5 @@
 {
- "n": 64,
+ "n": 65,
  "episodes": [
   {
    "code": "TV001",
@@ -941,12 +941,30 @@
    "topic": "BÉ KHÁM PHÁ — Ông Trăng Và Các Vì Sao",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-09"
+  },
+  {
+   "code": "TV065",
+   "series": "chu",
+   "opening": "Chữ c trốn trong giỏ này rồi!",
+   "bg": "cho_que",
+   "emoji": [
+    "🐟",
+    "🍊",
+    "🥕",
+    "🍎",
+    "👋",
+    "💛"
+   ],
+   "title": "Cá, Cam Và Chữ C Tròn Tròn",
+   "topic": "BÉ HỌC CHỮ CÁI — Cá, Cam Và Chữ C Tròn Tròn",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-10"
   }
  ],
  "series": {
   "kham": 12,
   "ky": 16,
   "dem": 17,
-  "chu": 4
+  "chu": 5
  }
 }
