@@ -37,7 +37,7 @@ age: B
 look: party,chef|balloon,flower
 tags: #VầnÊn #BảnTinSinhNhật
 mau: Bản tin phóng viên
-# hook|san_choi|🎂 🕯️ 🎤|||
+# hook|san_choi|🎂^1.8 🕯️^0.6 🎤|||
 T! Bản tin nóng! Tiệc sinh nhật bắt đầu!
 V! Bánh to quá! Có cả cây nến nữa!
 # problem|san_choi|📺 🎂 ❓|||
@@ -180,7 +180,7 @@ mau: Vani hỏi tại sao Tôm trả lời
 # hook|vuon|🌱 🪴 ❓|||
 V? Anh Tôm ơi, sao hạt mọc từ đất?
 T! Câu hỏi hay nhất hôm nay đấy!
-# problem|vuon|🌰 🌱 ❓|||
+# problem|vuon|🌰^0.5 🌱^1.6 ❓|||
 V~ Hạt nhỏ xíu mà mọc thành cây.
 T~ Trả lời cần ba tiếng: đất, thật, nhất.
 # explore|vuon|🪴 ✅ 🥇|ât|r|
@@ -206,7 +206,7 @@ look: default,pajama|book,flower
 tags: #VầnIt #VịtCon
 mau: Kể chuyện cổ tích ngắn
 # hook|dong_que|🦆 🙉 ❓|||
-T! Ôi, vịt con kêu to quá!
+T! Ôi, vịt con kêu inh ỏi quá!
 V? Anh Tôm bịt tai rồi à?
 # problem|dong_que|🦆 🙉 📖|||
 V~ Truyện có ba tiếng: vịt, bịt, thịt.
@@ -513,7 +513,7 @@ age: B
 look: default,doctor|book,magnifier
 tags: #DàiNgắn #TrảiNghĩa
 mau: Hai bé tranh luận rồi cùng thử
-# hook|lop_hoc|🧵 🔴 🔵|||
+# hook|lop_hoc|🧵 🔴^1.8 🔵^1.2|||
 T! Sợi dây đỏ này dài nhất!
 V? Không! Sợi dây xanh mới dài!
 # problem|lop_hoc|🔴 🔵 ❓|||

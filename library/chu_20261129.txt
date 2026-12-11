@@ -530,9 +530,9 @@ V! Dấu ngã như con sóng nhỏ lượn lên lượn xuống.
 T! Ve, giọng đều. Vẽ, giọng gãy rồi lên.
 V. Vẽ tranh có dấu ngã nhé!
 T. Cầm cọ vẽ cho đẹp thôi!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Anh nói ve tranh, em tưởng ve kêu ve ve! [cười]
 # answer|vuon|🎨 🖌️ 🌸|vẽ||
-T. Anh vẽ một bông hoa thật đẹp.
+T. Oa! Anh vẽ bông hoa to ơi là to! [cười]
 V. Vẽ xong rồi, em khen anh nhé!
 # interact|vuon|🎨||r|5
 T? Bé nghe nhé: vẽ. Có dấu ngã không?
@@ -550,7 +550,7 @@ look: party,party|book,wand
 tags: #DấuNặng #SáuDấuThanh
 # hook|phong_khach|👩||||
 V? Em gọi me, sao mẹ không đáp?
-T? Em quên dấu chấm bên dưới rồi!
+T? Em quên dấu chấm bên dưới! Mẹ ngơ ngác kìa! [cười]
 # problem|phong_khach|👩 ❓||||
 T~ Me không dấu nghe không giống mẹ.
 V. Mẹ có dấu nặng, như chấm tròn nhỏ.
@@ -559,7 +559,7 @@ T! Dấu nặng là chấm tròn nhỏ dưới chữ.
 V! Ba, bà, bá, bả, bã, bạ. Sáu giọng khác nhau!
 T. Ngang, huyền, sắc, hỏi, ngã, nặng.
 V. Sáu dấu thanh làm tiếng đổi nghĩa luôn!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Gọi mẹ mà thiếu dấu, mẹ ngơ ngác luôn! [cười]
 # answer|phong_khach|👩 ❤️|mẹ||
 V. Mẹ ơi! Mẹ nghe thấy rồi!
 T. Mẹ ôm hai anh em thật chặt.

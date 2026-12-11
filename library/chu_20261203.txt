@@ -375,7 +375,7 @@ tags: #DấuPhẩy #TinNhắn
 mau: Điện thoại, thư từ
 # hook|cho_que|📱 🍊 🍌 🥭|||
 V? Mẹ nhắn tin dặn mua đồ nè!
-T! Tin này có nhiều dấu bé xíu!
+T! Tin này có nhiều dấu phẩy lạ!
 # problem|cho_que|📱 🍊 🍌 🥭|||
 T~ Mẹ viết: Mua cam, chuối, xoài.
 V~ Giữa mỗi từ là dấu phẩy đó.

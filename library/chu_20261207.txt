@@ -272,7 +272,7 @@ look: rain,rain|umbrella,umbrella
 tags: #ĐọcĐoạn #NgàyMưa
 mau: Kể chuyện từng bước
 # hook|troi_mua|🌧️ ☔ 🐸|||
-V! Trời mưa to quá anh ơi!
+V! Trời mưa ào ào anh ơi!
 T? Chú ếch đang làm gì nhỉ?
 # problem|troi_mua|🐸 🌧️ ❓|||
 T~ Cùng đọc đoạn về chú ếch nhé.

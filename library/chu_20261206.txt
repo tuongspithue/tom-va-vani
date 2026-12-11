@@ -416,7 +416,7 @@ age: C
 look: explorer,sport|flag,book
 tags: #ViếtHoa #QuảngTrị
 mau: Chuyến đi nhập vai
-# hook|lop_hoc|🚂 🗺️ ❓|||
+# hook|lop_hoc|🚂 🗺️^0.5 ❓|||
 T! Tàu sắp chạy rồi! Vé đi đâu đây?
 V? Sao tên nơi đến viết nhỏ xíu thế?
 # problem|lop_hoc|🎫 🗺️ ❓|||
