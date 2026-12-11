@@ -1,5 +1,5 @@
 {
- "n": 71,
+ "n": 72,
  "episodes": [
   {
    "code": "TV001",
@@ -1075,12 +1075,32 @@
    "topic": "BÉ HỌC KỸ NĂNG — Vi Khuẩn Sợ Bàn Chải Đánh Răng",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-11"
+  },
+  {
+   "code": "TV072",
+   "series": "dem",
+   "opening": "Ôi! Ai thắng cuộc đua rồi?",
+   "bg": "san_choi",
+   "emoji": [
+    "🐰",
+    "🐢",
+    "🐶",
+    "🥇",
+    "🥈",
+    "🥉",
+    "👋",
+    "💛"
+   ],
+   "title": "Ai Về Nhất, Ai Về Nhì?",
+   "topic": "BÉ TẬP ĐẾM — Ai Về Nhất, Ai Về Nhì?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-11"
   }
  ],
  "series": {
   "kham": 12,
   "ky": 20,
-  "dem": 17,
+  "dem": 18,
   "chu": 6
  }
 }
