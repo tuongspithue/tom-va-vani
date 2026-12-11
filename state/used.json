@@ -1,5 +1,5 @@
 {
- "n": 70,
+ "n": 71,
  "episodes": [
   {
    "code": "TV001",
@@ -1056,11 +1056,30 @@
    "topic": "BÉ HỌC CHỮ CÁI — Ôn Tập: Bảng Chữ Cái Bị Xáo Trộn",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-11"
+  },
+  {
+   "code": "TV071",
+   "series": "ky",
+   "opening": "Ôi! Răng anh có lốm đốm gì này!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🦷",
+    "🦠",
+    "🪥",
+    "🫧",
+    "✨",
+    "👋",
+    "💛"
+   ],
+   "title": "Vi Khuẩn Sợ Bàn Chải Đánh Răng",
+   "topic": "BÉ HỌC KỸ NĂNG — Vi Khuẩn Sợ Bàn Chải Đánh Răng",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-11"
   }
  ],
  "series": {
   "kham": 12,
-  "ky": 19,
+  "ky": 20,
   "dem": 17,
   "chu": 6
  }
