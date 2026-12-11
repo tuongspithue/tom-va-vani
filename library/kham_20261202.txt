@@ -22,12 +22,12 @@ V. Các mảnh ghép nằm sát cạnh nhau phải không anh?
 # explore|phong_khach|🌍 🧩 ↔️|||0
 T! Đôi khi các mảnh xô vào nhau, đất rung lên.
 V. Thì ra đó là động đất!
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh tưởng ly nước nhảy múa! [cười]
 # interact|phong_khach|🌍 🧩 ❓|||5
 T? Bé nhớ không, đất rung lên gọi là gì?
 # end|phong_khach|🌍 🧩|||0
 V. Đất rung lên gọi là động đất.
-T! Vì các mảnh vỏ Trái Đất xô vào nhau. [cười chung]
+T! Các mảnh xô vào nhau, ly nước nhảy múa theo! [cười chung]
 
 === kham 83
 title: Quả Địa Cầu Màu Xanh Là Gì?
@@ -41,7 +41,7 @@ look: party,default|flower,book
 tags: #ĐịaCầu #BiểnVàĐạiDương #KhámPháTráiĐất
 mau: Hộp quà bí mật
 # hook|lop_hoc|🎁 ❓|||0
-V! Có hộp quà to đặt trên bàn!
+V! Có hộp quà to đặt trên bàn! Tèn ten! [cười]
 T? Bên trong là gì nhỉ, mở ra xem nào!
 # problem|lop_hoc|🎁 🌍 ❓|||0
 V! Là quả địa cầu tròn tròn!
@@ -49,15 +49,15 @@ T? Sao nó có nhiều màu xanh thế?
 # explore|lop_hoc|🌍 🌊 💧|||0
 T. Màu xanh dương là biển và đại dương.
 V. Nước nhiều hơn đất liền đó anh!
-# explore|lop_hoc|🌍 🟩 🗺️|||0
+# explore|lop_hoc|🌍^1.8 🟩 🗺️^0.5|||0
 V. Màu xanh lá và màu vàng là đất liền.
 T! Nước Việt Nam chỉ là một chấm nhỏ xíu.
-V! Ha ha, em thấy vui ghê! [cười]
+T! Anh tìm nhà mình, chấm nhỏ xíu phải nheo mắt! [cười]
 # interact|lop_hoc|🌍 🌊 🟩|||5
 V? Bé chỉ xem, màu xanh dương là gì?
 # end|lop_hoc|🌍 🌊 💧|||0
 T. Màu xanh dương là biển và đại dương.
-V! Trái Đất có rất nhiều nước. [cười chung]
+V! Nước nhiều đến mức cá cũng chật chỗ! [cười chung]
 
 === kham 84
 title: Kim Nhỏ Chỉ Hướng Nào?

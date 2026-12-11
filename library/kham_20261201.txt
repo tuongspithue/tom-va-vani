@@ -77,19 +77,19 @@ T? Trăng sáng quá, trăng tự bật đèn à?
 V? Chúng mình thử xem nhé!
 # problem|phong_ngu|🔦 ⚽ 🌑|||0
 V. Quả bóng này là Mặt Trăng, đèn pin là Mặt Trời.
-T~ Chưa chiếu đèn thì quả bóng tối thui.
+T~ Chưa chiếu đèn thì quả bóng tối thui, như đang ngủ gật. [cười]
 # explore|phong_ngu|🔦 ⚽ ✨ 💡|||0
 T! Chiếu đèn pin vào, quả bóng sáng lên rồi!
 V. Mặt Trăng cũng vậy, nhận ánh sáng từ Mặt Trời.
 # explore|phong_ngu|🌙 ☀️ 🔦|||0
 V. Mặt Trăng không tự sáng đâu anh.
 T! Trăng chỉ phản chiếu ánh sáng Mặt Trời thôi!
-V! Ha ha, em thấy vui ghê! [cười]
+T! Anh tưởng trăng cắm điện ở đâu đó! [cười]
 # interact|phong_ngu|🌙 ☀️ ⚽ 🔦|||5
 V? Bé đoán xem, trăng sáng nhờ đâu?
 # end|phong_ngu|🌙 ☀️ ✨|||0
 T. Trăng sáng nhờ ánh sáng Mặt Trời.
-V! Trăng giống tấm gương nhỏ trên trời! [cười chung]
+V! Trăng giống tấm gương nhỏ, mượn nắng của Mặt Trời! [cười chung]
 
 === kham 65
 title: Ba Xô Lẫn Lộn: Đất, Cát Hay Đá?
@@ -105,21 +105,21 @@ mau: Đố vui ba vòng
 # hook|vuon|🪣 🟫 🏖️ 🪨|||0
 T? Ba xô đất, cát, đá lẫn lộn hết rồi!
 V. Anh em mình chơi đố vui ba vòng nhé.
-# explore|vuon|🏖️ ⏳|||0
+# explore|vuon|🏖️^0.6 ⏳|||0
 V. Vòng một: cát. Bốc lên, cát chảy rơi như nước.
 T! Cát có hạt nhỏ xíu, rất dễ rơi.
 # explore|vuon|🪨 💪|||0
 T. Vòng hai: đá. Cầm lên thấy cứng và nặng.
-V. Đá không bóp mềm được đâu.
+V. Đá không bóp mềm được đâu, anh đừng bóp thử nhé! [cười]
 # explore|vuon|🟫 💧 🪴|||0
 V! Vòng ba: đất. Đất ẩm, mềm, dễ nặn.
 T. Cây trồng trong đất sẽ lớn lên.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh tưởng bóp đá ra bánh đa cơ! [cười]
 # interact|vuon|🟫 🏖️ 🪨 🪴|||5
 V? Bé nhớ không, trồng cây thì dùng gì?
 # end|vuon|🟫 🪴 🌱|||0
 T. Trồng cây dùng đất mềm và ẩm.
-V! Cát thì rơi, đá thì cứng! [cười chung]
+V! Cát thì rơi, đá thì cứng, còn đất thì để trồng cây! [cười chung]
 
 === kham 66
 title: Hộp Quà Tròn Tròn Có Gì Thế?
@@ -134,22 +134,22 @@ tags: #TráiĐất #ĐịaCầu #KhámPháThếGiới
 mau: Hộp quà bí mật
 # hook|lop_hoc|🎁 ❓|||0
 V? Hộp quà này tròn và nặng ghê!
-T? Trong hộp có gì nhỉ, mở ra xem!
+T? Trong hộp có gì nhỉ, lắc thử nghe nào! Lạch cạch! [cười]
 # problem|lop_hoc|🎁 🌍|||0
 T! Ôi, là quả địa cầu đó!
 V. Quả địa cầu là Trái Đất thu nhỏ.
-# explore|lop_hoc|🌍 🌊 ⚽|||0
+# explore|lop_hoc|🌍^1.8 🌊 ⚽^0.7|||0
 V. Trái Đất tròn như quả bóng khổng lồ.
 T. Màu xanh là biển, biển rộng hơn đất liền.
-# explore|lop_hoc|🌏 🇻🇳 🔍|||0
+# explore|lop_hoc|🌏^1.8 🇻🇳^0.5 🔍|||0
 T! Nước Việt Nam mình đây, nhỏ xíu à!
 V. Nhỏ mà thân thương, là nhà của mình.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh tìm mãi mà chưa thấy nhà mình trên đó! [cười]
 # interact|lop_hoc|🌍 🌊 ⚽|||5
 V? Bé đoán xem, Trái Đất hình gì?
-# end|lop_hoc|🌍 🌊 🇻🇳|||0
+# end|lop_hoc|🌍^1.8 🌊 🇻🇳^0.5|||0
 T. Trái Đất có hình tròn.
-V! Trên đó có biển xanh và nước mình! [cười chung]
+V! Nước mình nhỏ xíu, phải nheo mắt mới thấy! [cười chung]
 
 === kham 67
 title: Vặn Vòi Nước Sao Chẳng Thấy Gì?
@@ -174,12 +174,12 @@ V. Bước ba: nước theo ống đi dưới đất.
 # explore|bep|🔧 🚰 🏠|||0
 V! Bước bốn: nước tới vòi nhà mình.
 T! Vặn vòi là nước chảy ra rồi!
-V! Ha ha, em thấy vui ghê! [cười]
+T! Anh tưởng nước trốn trong vòi ngủ trưa! [cười]
 # interact|bep|🏞️ 🏭 🔧 🚰|||5
 V? Bé nhớ không, nước đi qua đâu để được lọc sạch?
 # end|bep|🏭 💧 🚰|||0
 T. Nước được lọc sạch ở nhà máy.
-V. Nước sạch đi theo ống tới vòi nhà mình. [cười chung]
+V. Nước sạch đi theo ống tới vòi nhà mình, đi cả chặng dài! [cười chung]
 
 === kham 68
 title: Mặt Trời Chạy Mất, Trời Tối Thui!
@@ -196,7 +196,7 @@ mau: Tranh luận Tôm sai Vani sửa
 T? Mặt Trời chạy mất rồi, trời tối thui!
 V? Anh Tôm nghĩ vậy thật à?
 # problem|phong_ngu|☀️ 🌍 🏃|||0
-T~ Chắc Mặt Trời chạy sang nhà khác chơi.
+T~ Chắc Mặt Trời chạy sang nhà khác chơi rồi! [cười]
 V. Không phải đâu, Mặt Trời đứng yên mà.
 # explore|phong_ngu|🔦 🌍 🔄|||0
 V! Trái Đất tự xoay như con quay.
@@ -204,12 +204,12 @@ T. Phía hướng về Mặt Trời thì sáng, là ban ngày.
 # explore|phong_ngu|🌍 🌙 ⭐|||0
 V. Phía quay đi khỏi Mặt Trời thì tối, là ban đêm.
 T! Trái Đất xoay mãi nên ngày đêm cứ đến!
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh còn định rủ Mặt Trời về chơi nữa! [cười]
 # interact|phong_ngu|🌍 🔦 🌙 ☀️|||5
 V? Bé đoán xem, phía quay lưng Mặt Trời là ban gì?
 # end|phong_ngu|🌍 🌙 ⭐|||0
 T. Phía quay đi khỏi Mặt Trời là ban đêm.
-V! Trái Đất xoay nên có ngày và đêm! [cười chung]
+V! Trái Đất xoay vòng vòng, Mặt Trời đâu có chạy! [cười chung]
 
 === kham 69
 title: Đảo Gì Mà Nhiều Không Đếm Xuể?
@@ -234,12 +234,12 @@ V. Mỗi đảo có hình dáng riêng, thật kỳ lạ.
 # explore|bien|⛵ 🐟 🌅|||0
 V. Thuyền buồm đi giữa các đảo thật đẹp.
 T. Hạ Long là di sản thiên nhiên của thế giới!
-V! Hihi, em cười đau cả bụng! [cười]
+T! Anh đếm đến đảo thứ chín thì quên mất! [cười]
 # interact|bien|🏝️ ⛵ 🌊|||5
 V? Giữa Vịnh Hạ Long có rất nhiều gì nhỉ?
 # end|bien|🏝️ ⛵ 🌅|||0
 T. Hạ Long có rất nhiều đảo đá.
-V! Quê hương mình đẹp quá! [cười chung]
+V! Đảo nhiều đến mức phóng viên đếm hoài không hết! [cười chung]
 
 === kham 70
 title: Mô Hình Hành Tinh Bị Rơi Lộn Xộn
@@ -262,14 +262,14 @@ T~ Còn các hành tinh thì sao nhỉ?
 T. Có tám hành tinh quay quanh Mặt Trời.
 V! Sao Hỏa màu đỏ, Trái Đất xanh xinh đẹp.
 # explore|phong_ngu|🪐 💍 🌍|||0
-V. Sao Thổ có vành đai như chiếc nhẫn.
+V. Sao Thổ có vành đai như chiếc nhẫn, đeo sang chảnh ghê!
 T! Trái Đất là hành tinh thứ ba, nhà của mình!
-V! Ha ha, em thấy vui ghê! [cười]
+T! Anh để Sao Thổ đội nhẫn lên đầu Sao Hỏa! [cười]
 # interact|phong_ngu|🌍 🪐 ☀️ 🔴|||5
 V? Bé nhớ không, nhà mình là hành tinh nào?
 # end|phong_ngu|🌍 ☀️ 🪐|||0
 T. Nhà mình là hành tinh Trái Đất.
-V! Trái Đất quay quanh Mặt Trời! [cười chung]
+V! Tám hành tinh quay quanh, Mặt Trời chẳng chóng mặt! [cười chung]
 
 === kham 71
 title: Chợ Gì Bán Hàng Trên Sông?
@@ -283,7 +283,7 @@ look: chef,explorer|flower,magnifier
 tags: #ChợNổi #MiềnTây #VănHóaViệt
 mau: Nhà hàng gọi món
 # hook|cho_que|🛶 🍍 🍌|||0
-T? Ơ, sao chợ này bán hàng trên sông?
+T? Ơ, sao chợ bán hàng trên sông?
 V. Đây là chợ nổi miền Tây đó anh.
 # problem|cho_que|🛶 🍉 🥭|||0
 V. Mời anh Tôm gọi món, em bán hàng nhé!
@@ -294,12 +294,12 @@ T! Chị bán hàng treo hàng lên cây sào cho dễ thấy!
 # explore|cho_que|🛶 💰 🍌|||0
 T. Anh lấy một nải chuối nhé.
 V. Mua xong, anh chèo thuyền đi tiếp thôi.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh mua chuối mà thuyền cứ trôi đi mất! [cười]
 # interact|cho_que|🛶 🍍 🍌 🍉|||5
 V? Bé nhớ không, chợ nổi họp ở đâu?
 # end|cho_que|🛶 🌊 🍍|||0
 T. Chợ nổi họp ở trên sông.
-V! Người ta mua bán ngay trên thuyền! [cười chung]
+V! Mua bán ngay trên thuyền, chẳng cần xếp hàng đâu! [cười chung]
 
 === kham 72
 title: Núi Gì Mà Phun Khói Thế?
@@ -314,7 +314,7 @@ tags: #NúiLửa #TráiĐất #KhámPháThiênNhiên
 mau: Chuyến đi nhập vai
 # hook|dong_que|🌋 💨|||0
 V? Ngọn núi kia sao phun khói bay lên?
-T? Đó là núi gì mà lạ thế?
+T? Núi gì mà hắt xì ra khói thế? [cười]
 # problem|dong_que|🌋 🔥|||0
 T! Đó là núi lửa, anh biết rồi!
 V. Hôm nay mình làm nhà thám hiểm xem tranh núi lửa nhé.
@@ -324,12 +324,12 @@ T. Đá nóng chảy phun lên gọi là dung nham.
 # explore|dong_que|🪨 ❄️ 🔭|||0
 T! Dung nham nguội đi thì hóa thành đá cứng.
 V. Núi lửa nóng lắm, mình chỉ ngắm từ xa thôi.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh đòi nướng bánh trên núi lửa, nóng bỏng tay luôn! [cười]
 # interact|dong_que|🌋 🪨 🔥|||5
 V? Bé đoán xem, dung nham nguội thành gì?
 # end|dong_que|🌋 🪨 🔭|||0
 T. Dung nham nguội thành đá cứng.
-V! Núi lửa chỉ ngắm từ xa thôi nhé! [cười chung]
+V! Núi lửa là ông già nóng tính, ngắm từ xa thôi! [cười chung]
 
 === kham 73
 title: Đàn Bầu Có Mấy Dây Thế Nhỉ?
@@ -353,13 +353,13 @@ T! Sáo trúc làm từ ống trúc.
 V. Thổi hơi vào, tiếng sáo bay xa xa.
 # explore|phong_khach|🎵 🌳 🎶|||0
 V. Đàn t'rưng ở Tây Nguyên làm từ ống nứa.
-T! Gõ lên là kêu, vui như suối chảy.
-V! Ha ha, em thấy vui ghê! [cười]
+T! Gõ lên là kêu cộc cộc, vui như suối chảy. [cười]
+T! Một dây mà kêu ngọt hơn anh hát nữa! [cười]
 # interact|phong_khach|🎼 🎋 🎶|||5
 V? Bé nhớ không, đàn bầu có mấy dây?
 # end|phong_khach|🎼 🎵 🎶|||0
 T. Đàn bầu chỉ có một dây.
-V! Nhạc cụ nước mình thật hay! [cười chung]
+V! Chỉ một dây mà đàn bầu hát được cả bài! [cười chung]
 
 === kham 74
 title: Quạt Nhỏ Hết Pin, Làm Sao Đây?
@@ -373,7 +373,7 @@ look: sport,chef|magnifier,brush
 tags: #NăngLượng #PinMặtTrời #KhoaHọcVui
 mau: Máy móc trục trặc cần sửa
 # hook|vuon|🪭 🔋 💤|||0
-T? Quạt nhỏ im re, hết pin mất rồi!
+T? Quạt nhỏ im re, ngủ gật mất rồi! [cười]
 V. Mình nhờ Mặt Trời giúp nhé!
 # problem|vuon|🔋 ☀️ 🔆|||0
 V! Gắn tấm pin mặt trời cho quạt nhé.
@@ -381,15 +381,15 @@ T~ Tấm pin này làm gì được nhỉ?
 # explore|vuon|☀️ 🔋 ⚡|||0
 V. Pin mặt trời hứng nắng và làm ra điện.
 T! Quạt quay vù vù rồi!
-# explore|vuon|💨 ⚡ 🌬️|||0
+# explore|vuon|💨 ⚡ 🌬️^1.8|||0
 T. Gió mạnh cũng làm quay cánh quạt khổng lồ.
 V. Quay như thế cũng làm ra điện, không có khói.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh quạt thử, quạt anh cũng chạy bằng cơm! [cười]
 # interact|vuon|☀️ 🔋 💨 ⚡|||5
 V? Bé nhớ không, pin mặt trời cần gì để làm điện?
 # end|vuon|☀️ ⚡ 🔋|||0
 T. Pin mặt trời cần ánh nắng.
-V! Nắng và gió đều làm ra điện! [cười chung]
+V! Nắng và gió đều làm ra điện, cho quạt uống nắng! [cười chung]
 
 === kham 75
 title: Bản Đồ Bị Cắt Làm Ba Mảnh Rồi!
@@ -403,7 +403,7 @@ look: default,explorer|flag,magnifier
 tags: #BaMiền #BảnĐồViệtNam #QuêHươngĐấtNước
 mau: Đố vui ba vòng
 # hook|lop_hoc|🗺️ ✂️ 🧩|||0
-V? Bản đồ nước mình bị cắt làm ba mảnh!
+V? Bản đồ bị cắt làm ba mảnh rồi!
 T. Ghép lại chơi đố vui ba vòng nhé.
 # explore|lop_hoc|🗺️ 🇻🇳|||0
 T. Việt Nam dài như chữ S, có ba miền.
@@ -414,12 +414,12 @@ T. Phần dưới là miền Nam, có Cần Thơ.
 # explore|lop_hoc|🗺️ 🧩 🇻🇳|||0
 T! Ba mảnh ghép lại thành một nước!
 V. Ba miền cùng là một nhà.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh ghép ngược, miền Nam nằm lên đầu miền Bắc! [cười]
 # interact|lop_hoc|🗺️ 🧩 🇻🇳|||5
 V? Bé đoán xem, Quảng Trị thuộc miền nào?
 # end|lop_hoc|🗺️ 🇻🇳|||0
 T. Quảng Trị thuộc miền Trung.
-V! Việt Nam mình có ba miền, một nhà! [cười chung]
+V! Ba mảnh ghép khít rịt, thành một nhà! [cười chung]
 
 === kham 76
 title: Chai Cũ Nằm Đầy Góc Nhà!
@@ -433,7 +433,7 @@ look: default,explorer|magnifier,flower
 tags: #TáiChế #BảoVệMôiTrường #ThếGiớiQuanhBé
 mau: Thám tử tìm manh mối
 # hook|phong_khach|🧴 📰 🥫|||0
-T? Chai cũ, giấy cũ nằm đầy góc nhà!
+T? Chai cũ, giấy cũ đầy góc nhà!
 V? Chúng đi đâu rồi cũng được nhỉ?
 # problem|phong_khach|🔍 🧴 📰|||0
 V. Hai thám tử mình đi tìm manh mối nhé.
@@ -444,12 +444,12 @@ V. Sợi ấy dệt thành áo mới đó anh.
 # explore|phong_khach|♻️ 📰 📄|||0
 V. Manh mối hai: giấy cũ được nghiền ra.
 T. Rồi làm thành giấy mới dùng lại được.
-V! Ha ha, em thấy vui ghê! [cười]
+T! Anh ôm chai nhựa, kêu sột soạt! [cười]
 # interact|phong_khach|♻️ 📰 🧴 📄|||5
 V? Bé nhớ không, giấy cũ làm lại thành gì?
 # end|phong_khach|♻️ 📄 👕|||0
 T. Giấy cũ làm lại thành giấy mới.
-V! Đồ cũ cũng thành đồ mới được! [cười chung]
+V! Chai cũ thành áo mới, anh Tôm mặc oách lắm! [cười chung]
 
 === kham 77
 title: Vì Sao Cả Nước Cùng Nghỉ Lễ?
@@ -474,12 +474,12 @@ V. Đền Hùng ở Phú Thọ thờ các vua.
 # explore|dong_que|🕯️ 🌸 🇻🇳|||0
 V! Bước hai: người Việt là con cháu Rồng Cháu Tiên.
 T. Mọi người thắp hương để nhớ nguồn cội.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh nhớ rồi, nghỉ lễ là để ăn bánh nè! [cười]
 # interact|dong_que|📅 🕯️ 🌸|||5
 V? Bé nhớ không, Giỗ Tổ vào ngày mùng mấy?
 # end|dong_que|📅 👑 🌸|||0
 T. Giỗ Tổ là ngày mùng mười tháng ba.
-V! Mình nhớ ơn các Vua Hùng! [cười chung]
+V! Nghỉ lễ để nhớ ơn, chứ không chỉ để ngủ nướng! [cười chung]
 
 === kham 78
 title: Bức Thư Từ Quảng Trị Gửi Bé
@@ -493,7 +493,7 @@ look: explorer,party|flag,flower
 tags: #QuảngTrị #QuêHương #ĐịaDanhViệtNam
 mau: Thư từ
 # hook|bien|✉️ 🌊|||0
-V? Có thư gửi cho hai anh em này!
+V? Có thư gửi hai anh em này!
 T? Thư từ đâu gửi đến thế?
 # problem|bien|✉️ 📮 🇻🇳|||0
 T! Thư từ Quảng Trị, miền Trung nước mình!
@@ -504,12 +504,12 @@ T. Nước biển trong xanh, sóng vỗ rì rào.
 # explore|bien|🏝️ ☕ 🌿|||0
 T! Giữa biển có đảo Cồn Cỏ xanh mướt.
 V. Vùng Khe Sanh nổi tiếng với cà phê thơm.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh ngửi thử, thư thơm mùi biển luôn! [cười]
 # interact|bien|🏖️ 🏝️ ☕ ✉️|||5
 V? Bé nhớ tên bãi biển cát vàng ở Quảng Trị không?
 # end|bien|🏖️ 🌊 ✉️|||0
 T. Đó là biển Cửa Tùng.
-V! Quảng Trị quê mình thật đẹp! [cười chung]
+V! Thư thơm mùi biển, mình viết thư trả lời nhé! [cười chung]
 
 === kham 79
 title: Hai Chị Em Cưỡi Voi Là Ai Thế?
@@ -534,12 +534,12 @@ V! Hai bà thương dân, muốn giữ yên đất nước.
 # explore|vuon|🐘 🚩 🌸|||0
 T. Hai bà cưỡi voi, cùng nhau đứng lên.
 V. Mọi người kính trọng và nhớ ơn hai bà.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Anh cưỡi thử voi, voi chê anh nặng! [cười]
 # interact|vuon|🐘 👸 🚩|||5
 V? Bé nhớ không, Hai Bà Trưng cưỡi con gì?
 # end|vuon|🐘 👸 🇻🇳|||0
 T. Hai Bà Trưng cưỡi voi.
-V! Mình nhớ ơn hai bà! [cười chung]
+V! Hai bà cưỡi voi oai quá, mình nhớ ơn hai bà! [cười chung]
 
 === kham 80
 title: Ảnh Ai Treo Trên Tường Lớp Mình?
@@ -564,12 +564,12 @@ V. Bác thường viết thư và thăm các cháu.
 # explore|lop_hoc|📖 🇻🇳 🏫|||0
 T! Bác dạy: yêu Tổ quốc, yêu đồng bào.
 V. Bác cũng dặn các cháu học tập thật tốt.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh còn định chào ảnh Bác, ảnh chưa kịp chào lại! [cười]
 # interact|lop_hoc|🧒 ❤️ 📖|||5
 V? Bé nhớ không, Bác Hồ rất yêu ai?
 # end|lop_hoc|🧒 ❤️ 🇻🇳|||0
 T. Bác Hồ rất yêu các cháu thiếu nhi.
-V! Cháu ngoan học giỏi để Bác vui! [cười chung]
+V! Mình học thật giỏi để Bác mỉm cười nhé! [cười chung]
 
 === kham 81
 title: Thử Thách Ôn Tập: Ba Bạn Trên Trời
@@ -584,7 +584,7 @@ tags: #ÔnTập #MặtTrời #MặtTrăng
 mau: Leo thang thử thách ba vòng
 # hook|san_choi|☀️ 🌙 🌍 ❓|||0
 V? Ba bạn trên trời đang chờ thử thách!
-T! Mình leo ba vòng ôn tập nhé!
+T! Mình leo ba vòng ôn tập nhé! Anh sẵn sàng! [cười]
 # explore|san_choi|☀️ 💡|||0
 T. Vòng một: Mặt Trời là ngôi sao.
 V. Mặt Trời cho ánh sáng và hơi ấm.
@@ -594,9 +594,9 @@ T. Trăng sáng nhờ ánh sáng Mặt Trời.
 # explore|san_choi|🌍 🔄 🌃|||0
 T. Vòng ba: Trái Đất tự xoay quanh mình.
 V! Xoay nên có ngày và có đêm.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh trèo lên Mặt Trời, nóng quá phải xuống! [cười]
 # interact|san_choi|☀️ 🌙 🌍|||5
 V? Bé nhớ không, trăng sáng nhờ ai?
 # end|san_choi|☀️ 🌙 🌍|||0
 T. Trăng sáng nhờ Mặt Trời.
-V! Bé giỏi quá, qua ba vòng rồi! [cười chung]
+V! Ba vòng xong rồi, chân anh còn run! [cười chung]
