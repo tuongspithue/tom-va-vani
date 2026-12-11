@@ -2033,14 +2033,15 @@ V. Em hiểu, đó là cảm giác xấu hổ.
 V! Ai cũng từng vấp ngã, em cũng vậy.
 T! Anh hít thở sâu, rồi đứng dậy.
 V! Mình cười một cái, rồi chạy tiếp thôi.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Lúc ngã, anh xòe tay chân như sao biển! [cười]
+V! Rồi anh bật dậy như lò xo luôn! [cười]
 # answer|san_choi|🏃 😄||||
 T. Anh chạy tiếp rồi, thấy nhẹ hẳn!
 V. Ngã rồi đứng dậy là người dũng cảm.
 # interact|san_choi|🧒 🙈||r|5
 V? Vấp ngã rồi xấu hổ, bé nên làm gì?
 # end|san_choi|🏃 😄|||
-T! Hít thở, đứng dậy, cười lên! Bé giỏi! [cười chung]
+T! Hít thở, đứng dậy, cười lên! Sao biển đứng dậy rồi nè! [cười chung]
 
 === ky 72
 title: Thua Rồi Còn Muốn Xóa Ván Cờ
@@ -2062,14 +2063,15 @@ V. Chơi gian thì mới đáng chê đó.
 V! Thua cũng không sao, mình học thêm được.
 T! Anh nói: chúc mừng bạn, hay lắm!
 V! Rồi mình chơi lại một ván nữa nhé.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Quân cờ của anh đang nằm trong túi áo nè! [cười]
+V! Ối, anh giấu cờ trong túi áo à! [cười]
 # answer|phong_khach|🏆 🤝 😊||||
 T. Anh thua mà vẫn thấy vui lắm.
 V. Chơi trung thực thì ai cũng quý.
 # interact|phong_khach|♟️ 🤝||r|5
 T? Thua rồi, bé nên chúc mừng hay giận bạn?
 # end|phong_khach|🏆 🤝|||
-V! Chúc mừng bạn! Bé chơi đẹp quá! [cười chung]
+V! Chúc mừng bạn! Chơi đẹp nhé! [cười chung]
 
 === ky 73
 title: Hứa Rồi Mà Quên, Phải Làm Sao?
@@ -2091,7 +2093,8 @@ V. Em giận ít hơn nếu anh nói thật.
 T! Anh xin lỗi, anh tưới ngay bây giờ.
 V! Lần sau anh ghi nhớ trước khi hứa.
 T! Chỉ hứa điều mình làm được thôi.
-V! Ôi, buồn cười quá đi mất! [cười]
+T! Anh tưới thật nhiều, cây no căng bụng! [cười]
+V! Đừng tưới ngập, cây bơi mất đó! [cười]
 # answer|vuon|🌱 💧 😊||||
 V. Cây tươi lên rồi, em hết giận rồi.
 T. Giữ lời hứa thì bạn tin mình.
@@ -2120,7 +2123,8 @@ T. Mình nói từng chút một cũng được.
 T! Em bắt đầu: mẹ ơi, hôm nay con buồn.
 V! Rồi kể chuyện bạn không chơi cùng em.
 T! Mẹ ôm em, mẹ lắng nghe em.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Mẹ ôm chặt, quả bóng trong bụng bay mất tiêu! [cười]
+T! Bay lên mây rồi, chào bóng nhé! [cười]
 # answer|phong_ngu|👩 🤗 😌||||
 V. Kể xong, quả bóng trong bụng nhẹ bẫng.
 T. Mẹ lúc nào cũng muốn nghe em kể.
@@ -2149,7 +2153,8 @@ V. Ơ, em chỉ muốn vui thôi mà.
 V! Em nói: anh chơi giỏi lắm, cảm ơn anh.
 T! Anh nói: chúc mừng em, lần sau anh thử lại.
 V! Mình chơi tiếp, ai cũng vui nhé.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+V! Em khoe nhiều quá, cái cúp ngại luôn! [cười]
+T! Cúp đỏ mặt rồi kìa! [cười]
 # answer|san_choi|🎯 😄 🤝||||
 T. Anh hết buồn rồi, chơi tiếp thôi!
 V. Chơi cùng nhau mới là niềm vui nhất.
@@ -2178,7 +2183,8 @@ V. Mỗi ngày cho heo ăn một đồng xu nhé!
 # explore|phong_khach|🐷 🪙 🪙 🪙 🪙|||0
 T. Đồng này, đồng này, heo càng nặng.
 V! Càng ngày càng nhiều tiền!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Heo ơi, ăn ít thôi, kẻo no căng bụng! [cười]
+V! Heo kêu ụt ịt: cho em thêm đồng nữa! [cười]
 # interact|phong_khach|🐷 🪙 🧸|||4
 V? Bé nghĩ cần để dành bao lâu để mua gấu bông?
 # end|cho_que|🐷 🪙 🧸|||0
@@ -2205,7 +2211,8 @@ V. Đeo kính có gì lạ đâu anh!
 # explore|san_choi|👫 🤝 😊|||0
 T. Ai cũng có điểm khác nhau.
 V! Mình đến làm bạn và cùng chơi nhé!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh thử đeo kính, mà đeo lên trán! [cười]
+V! Kính đeo lên mũi anh ơi! [cười]
 # interact|san_choi|👓 🤝 😊|||4
 T? Bé nghĩ nên cười bạn hay làm bạn?
 # end|san_choi|👫 🤝 💛|||0
@@ -2232,7 +2239,8 @@ V. Kim dài chỉ số mười hai là giờ đúng!
 # explore|phong_khach|🕗 🍽️|||0
 T~ Kim ngắn chỉ số tám, kim dài số mười hai.
 V! Tám giờ đúng rồi, ăn sáng thôi!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Kim dài chạy vòng vòng, em chóng mặt luôn! [cười]
+V! Kim ngắn đủng đỉnh như con sên! [cười]
 # interact|phong_khach|🕐 🕗 🕘|||4
 T? Bé thử chỉ kim ngắn trên đồng hồ nào!
 # end|phong_khach|🕐 🕗|||0
@@ -2259,7 +2267,8 @@ V. Bước hai: đẩy chân đi chậm chậm.
 # explore|san_choi|🚲 🦶 ⭐|||0
 T. Bước ba: nhấc chân lên, đạp nhẹ.
 V! Bước bốn: đạp xa hơn mỗi ngày!
-T! Ôi, buồn cười quá đi mất! [cười]
+V! Xe em lắc lư như chú vịt tập đi! [cười]
+T! Cạc cạc, vịt con đạp xe nè! [cười]
 # interact|san_choi|🚲 ⭐ 🦶|||4
 T? Bé đoán Vani đang ở bước thứ mấy nào?
 # end|san_choi|🚲 ⭐ 🎉|||0

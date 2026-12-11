@@ -22,7 +22,8 @@ T! Em nói thử đi: cho mình chơi với nhé!
 # explore|san_choi|⚽ 🤝 😊|||0
 V! Các bạn đáp: vào đây chơi cùng nào!
 T. Nói lời xin đẹp thì bạn vui lòng cho vào.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Em reo lên một cái, quả bóng giật mình lăn đi! [cười]
+T! Bóng chạy trốn rồi, đuổi theo nào! [cười]
 # interact|san_choi|🧒 👧 ⚽ 🙋|||4
 T? Bé nói thử câu xin vào chơi nào!
 # end|san_choi|⚽ 🤝 😊|||0
@@ -49,10 +50,11 @@ V! Úi, anh kéo tóc đau rồi kìa!
 # explore|phong_ngu|🪮 💇|||0
 V. Phải chải nhẹ nhàng từ ngọn tóc lên.
 T. Chải nhẹ nhẹ, tóc không đau nữa.
-# explore|phong_ngu|🪞 😊|||0
+# explore|phong_ngu|🪞 😊 🐦|||0
 T! Anh soi gương xem, tóc gọn rồi!
 V. Em cũng tự chải được nữa.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Tóc gọn rồi, chim sẻ dọn nhà đi mất! [cười]
+V! Chim tiếc quá, tổ xinh thế mà! [cười]
 # interact|phong_ngu|🪮 🪞 💇|||4
 T? Bé chọn xem, đồ nào dùng để chải tóc?
 # end|phong_ngu|🪮 🪞 😊|||0
@@ -79,7 +81,8 @@ T. Bước hai: xếp gối ngay ngắn.
 # explore|phong_ngu|🛏️ 🛌 🧸|||0
 V. Bước ba: gấp chăn lại một nửa.
 T! Bước bốn: đặt gấu bông lên giường!
-V! Ha ha, em thấy vui ghê! [cười]
+V! Gấu bông nằm giữa giường như ông vua! [cười]
+T! Còn anh lăn vào chăn như bánh cuốn! [cười]
 # problem|phong_ngu|🛏️ 🧸|||0
 T~ Anh quên bước nào nhỉ?
 V. Anh nhớ lại theo thứ tự nhé.
@@ -109,7 +112,8 @@ V. Bác nói: rau này mười nghìn đồng.
 # explore|cho_que|💵 💴 🥬|||0
 T! Anh đưa bác hai mươi nghìn đồng.
 V. Bác thối lại mười nghìn đồng cho mình.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh định đưa bó rau cho bác làm tiền! [cười]
+V! Bác sẽ nói: rau của bác mà! [cười]
 # problem|cho_que|🥬 💵 😊|||0
 V! Mình nói cảm ơn bác nhé!
 T. Cảm ơn bác ạ, bác bán rau ngon quá!
@@ -142,7 +146,8 @@ T. Anh hắt xì vào khuỷu tay thử xem.
 # explore|phong_khach|🧻 🗑️ 🧼|||0
 T! Khăn giấy dùng xong bỏ vào thùng rác.
 V. Rồi rửa tay bằng xà phòng sạch sẽ.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh hắt xì vào khuỷu tay, tay anh giật mình! [cười]
+V! Khuỷu tay nói: em có làm gì đâu! [cười]
 # interact|phong_khach|🤧 💪 🧻|||4
 T? Bé chỉ xem, hắt xì thì che bằng gì?
 # end|phong_khach|💪 🧻 🧼|||0
@@ -172,7 +177,8 @@ T. Anh uống từng ngụm nhỏ nhé.
 # explore|san_choi|🥤 😊 🏃|||0
 T! Ôi, uống nước xong khỏe hẳn!
 V. Chơi nhiều, trời nóng thì uống nước đều nhé.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Anh uống ừng ực, bụng kêu ùng ục như trống! [cười]
+V! Phóng viên nghe thấy, ghi vào bản tin luôn! [cười]
 # interact|san_choi|🥤 🥵 ☀️|||4
 T? Bé đoán, khát thì mình nên uống gì?
 # end|san_choi|🥤 😊 💧|||0
@@ -199,10 +205,11 @@ T. Rác ăn được thì bỏ thùng xanh.
 # explore|vuon|🍼 📰 🟡|||0
 V. Vòng hai: chai nhựa, giấy báo.
 T! Chai và giấy bỏ thùng vàng nhé!
-# explore|vuon|🥫 🥤 🟡|||0
+# explore|vuon|🥫 🥤 🟡 🍌|||0
 V. Vòng ba: lon nước, ly nhựa.
 T~ Mấy thứ này sạch, bỏ thùng vàng.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh suýt bỏ vỏ chuối vào thùng vàng! [cười]
+V! Vỏ chuối kêu: em muốn thùng xanh cơ! [cười]
 # interact|vuon|🍌 🍼 🟢 🟡|||4
 T? Bé chọn xem, vỏ chuối bỏ thùng màu gì?
 # end|vuon|🍌 🟢 🍼 🟡|||0
@@ -232,7 +239,8 @@ T! Đúng rồi, việc đó cần đợi mẹ biết.
 # explore|phong_khach|📱 👩 🤗|||0
 V. Em đưa điện thoại cho mẹ xem nhé.
 T. Mẹ sẽ giúp mình xử lý an toàn.
-V! Hihi, em cười đau cả bụng! [cười]
+T! Anh đưa nhầm cái dép cho mẹ! [cười]
+V! Mẹ bảo: điện thoại cơ mà! [cười]
 # interact|phong_khach|📱 👩 🙅|||4
 T? Bé nghĩ, người lạ nhắn tin thì kể với ai?
 # end|phong_khach|📱 👩 💛|||0
@@ -262,7 +270,8 @@ T! Buổi chiều đọc sách nữa nhé!
 # explore|lop_hoc|🌙 🛁 🛏️|||0
 V. Buổi tối: tắm, đọc truyện, đi ngủ.
 T. Có kế hoạch, mình không quên việc nào.
-V! Ha ha, em thấy vui ghê! [cười]
+T! Kế hoạch của anh dài như đuôi diều! [cười]
+V! Anh nhớ thêm việc ăn bánh nữa nhé! [cười]
 # interact|lop_hoc|📋 🌅 🌙|||4
 T? Bé nói xem, đánh răng buổi sáng hay buổi tối?
 # end|lop_hoc|📋 ✅ 😊|||0
@@ -292,7 +301,8 @@ T! Chó lạ chưa quen mình, có thể sợ.
 # explore|dong_que|👩 🏠|||0
 T. Bước ba: gọi mẹ hoặc người lớn.
 V. Rồi mình đi vào nhà thật nhẹ.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh đứng yên như tượng, gió thổi cũng không nhúc nhích! [cười]
+V! Anh giống tượng ở công viên ghê! [cười]
 # interact|dong_que|🐕 🧍 👩|||4
 T? Bé chọn xem, thấy chó lạ thì chạy hay đứng yên?
 # end|dong_que|🐕 🧍 👩|||0
@@ -322,12 +332,13 @@ T! Anh đến hỏi thăm: bạn có sao không?
 # explore|lop_hoc|🏫 💬|||0
 V. Rồi mình đi kể với cô giáo.
 T. Cô sẽ giúp cả lớp được an toàn.
-V! Hihi, em cười đau cả bụng! [cười]
+T! Anh chạy đi gọi cô nhanh như tên lửa! [cười]
+V! Đi bình thường thôi, kẻo cô giật mình! [cười]
 # interact|lop_hoc|😢 🤝 🧑|||4
 T? Bé chọn xem, thấy bạn bị đẩy thì nên làm gì?
 # end|lop_hoc|🤝 🧑 💛|||0
 V! Hỏi thăm bạn và kể với cô.
-T. Mình giúp bạn là mình tốt bụng. [cười chung]
+T. Mình giúp bạn là mình tốt bụng.
 
 === ky 91
 title: Alô, Ông Ơi! Con Nhớ Ông
