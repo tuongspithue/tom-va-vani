@@ -199,14 +199,14 @@ look: explorer,default|flag,magnifier
 tags: #Số21Đến30
 # hook|dong_que|🚌 🚏||||
 V? Xe buýt qua trạm hai mươi rồi!
-T? Trạm sau tên là gì nhỉ?
+T? Bác tài hỏi: trạm sau tên gì nhỉ?
 # problem|dong_que|🚌 🚏|20||
-T~ Sau hai mươi, đếm tiếp thế nào đây?
+T~ Sau hai mươi, anh quên mất tiêu rồi! [cười]
 V. Mình đọc là hai mươi mốt, hai mươi hai.
 # explore|dong_que|🚌 🚏 🚏|22||
 T! Hai mươi mốt, hai mươi hai, hai mươi ba.
 V. Hai mươi bốn, hai mươi lăm, hai mươi sáu!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+V! Bíp bíp! Xe buýt chào từng trạm một! [cười]
 # answer|dong_que|🚌 🚏 🚏|30||
 V! Hai mươi bảy, hai mươi tám, hai mươi chín.
 T. Rồi đến ba mươi. Xe buýt đến nơi!
@@ -226,14 +226,14 @@ look: explorer,rain|flower,umbrella
 tags: #ĐếmTheoChục
 # hook|dong_que|🥕x10||||
 V? Ôi! Cà rốt ông nhổ nhiều quá!
-T? Đếm từng củ thì lâu lắm!
+T? Đếm từng củ, đếm tới tối luôn! [cười]
 # problem|dong_que|🥕x10||||
 T~ Ông buộc mỗi bó mười củ cà rốt.
 V. Mười củ là một chục, mình đếm theo bó nhé.
 # explore|dong_que|🥕x10|10||
 T! Một bó là mười củ.
 V! Có hai bó thì là hai mươi củ!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Hai bó! Cà rốt xếp hàng như bạn học! [cười]
 # answer|dong_que|🥕x20|20||
 T. Ba bó thì là ba mươi củ.
 V. Mười, hai mươi, ba mươi, đếm nhanh lắm!
@@ -252,15 +252,15 @@ age: B
 look: chef,party|flag,flower
 tags: #SốĐếnNămMươi
 # hook|lop_hoc|📦 📦 📦 🍬 🍬 🍬 🍬 🍬||||
-V? Cô giáo có nhiều kẹo quá!
+V? Oa! Cô giáo có nhiều kẹo quá!
 T? Có ba hộp đầy và mấy viên lẻ!
 # problem|lop_hoc|📦 📦 📦 🍬 🍬 🍬 🍬 🍬||||
 T~ Mỗi hộp mười viên, ba hộp là ba chục.
-V. Còn năm viên kẹo lẻ ở ngoài hộp.
+V. Còn năm viên kẹo lẻ trốn ngoài hộp! [cười]
 # explore|lop_hoc|📦 📦 📦 🍬 🍬 🍬 🍬 🍬|35||
 V! Ba chục là ba mươi.
 T! Ba mươi, thêm một, hai, ba, bốn, năm!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Kẹo lẻ chạy lung tung, bắt lại nào! [cười]
 # answer|lop_hoc|📦 📦 📦 🍬 🍬 🍬 🍬 🍬|35||
 V. Ba mươi thêm năm là ba mươi lăm.
 T. Cô có ba mươi lăm viên kẹo!
@@ -287,10 +287,10 @@ V. Mười cái cộng năm cái, tất cả bao nhiêu?
 # explore|bep|🥟x10 🍩x5|10+5|c|
 V! Không cần đếm lại từ đầu.
 T! Mười, rồi đếm tiếp: mười một, mười hai, mười ba, mười bốn, mười lăm!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Bánh bao nóng hổi, thổi phù phù! [cười]
 # answer|bep|🥟x10 🍩x5|10+5||
 V. Mười cộng năm bằng mười lăm.
-T. Mười cộng một số thì dễ lắm!
+T. Mười cộng một số, dễ như ăn bánh! [cười]
 # interact|bep|🥟x10 🍩x3|||5
 T? Có mười bánh bao, thêm ba bánh rán. Tất cả mấy cái?
 # end|bep|🥟x10 🍩x3|10+3||
@@ -307,14 +307,14 @@ look: pajama,pajama|book,flower
 tags: #CộngKhôngNhớ
 # hook|phong_ngu|✉️ 🍊x12||||
 V! Có thư của bà gửi cho hai anh em!
-T? Trong thư có quả cam, nhiều quá!
+T? Ôi! Thư gì mà thơm mùi cam thế! [cười]
 # problem|phong_ngu|✉️ 🍊x12 🍋x3||||
 T~ Bà viết: mười hai quả cam.
 V. Bà gửi thêm ba quả chanh. Tất cả bao nhiêu?
 # explore|phong_ngu|🍊x12 🍋x3|12+3|c|
 V! Mình cộng mười hai với ba.
 T! Mười hai, mười ba, mười bốn, mười lăm!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Cam lăn lóc cóc ra khỏi thư kìa! [cười]
 # answer|phong_ngu|🍊x12 🍋x3|12+3||
 V. Mười hai cộng ba bằng mười lăm.
 T. Đếm tiếp từ số lớn cho nhanh nhé.
@@ -334,14 +334,14 @@ look: sport,party|balloon,flag
 tags: #TrừKhôngNhớ
 # hook|san_choi|🎈x15||||
 T! Máy thổi được mười lăm quả bóng bay!
-V? Ôi! Có quả bay lên trời mất rồi!
+V? Ô! Có quả bay lên trời đi chơi mất rồi! [cười]
 # problem|san_choi|🎈x12 ☁️||||
 V~ Có ba quả bay mất.
 T? Mười lăm trừ ba, còn lại mấy quả?
 # explore|san_choi|🎈x12|15-3|c|
 T! Mình đếm những quả còn lại nhé.
 V! Một, hai, ba... mười, mười một, mười hai!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Quả nào còn ở lại là ngoan nhất! [cười]
 # answer|san_choi|🎈x12|15-3||
 T. Mười lăm trừ ba bằng mười hai.
 V. Còn lại mười hai quả bóng bay.
@@ -368,10 +368,10 @@ V. Mười bốn trừ bốn còn bao nhiêu chú?
 # explore|bien|🐟x10|14-4|c|
 V! Mười bốn gồm một chục và bốn.
 T! Bớt bốn đi, còn lại một chục. Đếm xem nhé!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Mấy chú cá nhảy múa, bắn nước tung tóe! [cười]
 # answer|bien|🐟x10|14-4||
 V. Mười bốn trừ bốn bằng mười.
-T. Mẹo là bớt hàng lẻ, còn lại số mười.
+T. Mẹo: bớt số lẻ lẻ, còn tròn một chục! [cười]
 # interact|bien|🐟x13|||5
 T? Có mười ba chú cá, bớt ba chú. Còn bao nhiêu chú?
 # end|bien|🐟x10|13-3||
@@ -388,14 +388,14 @@ look: explorer,explorer|flag,magnifier
 tags: #ÔnTậpTrongHaiMươi
 # hook|phong_ngu|🚀 ⭐ ⭐||||
 T! Tên lửa cất cánh, có ba trạm vũ trụ!
-V? Giải đúng mới được bay tiếp đấy!
+V? Giải sai là tên lửa kêu pịt pịt đó! [cười]
 # problem|phong_ngu|🚀 ⭐x12 ⭐x4||||
 V~ Trạm một: mười hai cộng bốn bằng mấy?
 T. Mười sáu! Tên lửa bay vèo vèo!
 # explore|phong_ngu|🚀 🌙 ⭐||||
 T! Trạm hai: mười tám trừ năm bằng mấy?
 V. Mười ba! Chúng ta tới Mặt Trăng!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Mặt Trăng tròn vo, vẫy tay chào kìa! [cười]
 # answer|phong_ngu|🚀 🌙 ⭐||||
 V. Trạm ba: mười cộng chín bằng mấy?
 T. Đếm tiếp từ mười, được mười chín.
@@ -418,11 +418,11 @@ V? Có sáu bạn muốn nhảy cặp đôi!
 T? Mỗi cặp hai bạn, ai cũng có đôi chứ?
 # problem|san_choi|🧒x6||||
 T~ Mình ghép từng cặp xem sao.
-V. Hai bạn, hai bạn, hai bạn, vừa đủ ba cặp!
+V. Hai bạn, hai bạn, hai bạn, nhảy lắc lư, vừa đủ ba cặp! [cười]
 # explore|san_choi|🧒x7||||
 V! Bây giờ có thêm một bạn, là bảy bạn.
-T! Ghép ba cặp rồi còn thừa một bạn buồn.
-V! Ha ha, vui như đi chơi vậy! [cười]
+T! Ghép ba cặp, còn thừa một bạn đứng chờ.
+V! Bạn ấy nhảy một mình, xoay vòng vòng! [cười]
 # answer|san_choi|🧒x6 🧒x7||||
 V. Vừa đủ cặp, không thừa, là số chẵn.
 T. Còn thừa một bạn, thì gọi là số lẻ.
@@ -444,12 +444,12 @@ tags: #ĐếmTiềnViệt
 V? Em muốn mua cây kẹo mút!
 T? Kẹo giá hai nghìn đồng, em đủ tiền không?
 # problem|cho_que|🍭 💵 💵||||
-V~ Em có hai tờ giấy nhỏ ở đây.
+V~ Em có hai tờ, cứ chui trong túi! [cười]
 T. Mỗi tờ này là một nghìn đồng.
 # explore|cho_que|💵 💵|2||
 T! Một tờ là một nghìn đồng.
 V! Hai tờ là một nghìn, hai nghìn đồng!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Vani giàu rồi! Mua được nửa tiệm... chưa đâu! [cười]
 # answer|cho_que|🍭 💵 💵|2||
 T. Một nghìn cộng một nghìn là hai nghìn đồng.
 V. Vậy là đủ tiền mua cây kẹo rồi!
@@ -467,19 +467,19 @@ desc: Hai anh em cãi nhau bút nào dài hơn. Bé đặt thẳng một đầu 
 age: B
 look: sport,default|book,magnifier
 tags: #DàiNgắn
-# hook|lop_hoc|✏️ 🖍️||||
-T! Bút chì của anh dài hơn!
+# hook|lop_hoc|✏️ 🖍️^1.1||||
+T! Bút chì của anh dài như cây tre!
 V? Không phải! Bút của em dài hơn mà!
 # problem|lop_hoc|✏️ 🖍️ 📏||||
 T~ Mình nhìn thế này chưa chắc đúng.
 V. Phải đặt thẳng một đầu cho bằng nhau.
-# explore|lop_hoc|✏️ 🖍️ 📏||||
+# explore|lop_hoc|✏️ 🖍️^1.5 📏||||
 V! Hai đầu bên trái đều chạm vạch thước.
 T! Đầu bên phải, bút của em dài ra hơn!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Bút của em thò đầu ra khoe dài hơn! [cười]
 # answer|lop_hoc|🖍️^1.8 ✏️^1.0 📏||||
 T. Bút của Vani dài hơn bút của Tôm.
-V. Bút của anh ngắn hơn bút của em.
+V. Bút của anh ngắn hơn bút của em, hihi! [cười]
 # interact|lop_hoc|🖍️^1.8 ✏️^1.0 📏|||5
 V? Chiếc bút nào dài hơn, bút chì hay bút màu?
 # end|lop_hoc|🖍️^1.8 ✏️^1.0 📏||||
@@ -496,14 +496,14 @@ look: default,default|flower,flag
 tags: #ĐọcGiờĐúng
 # hook|phong_khach|⏰ 🕒||||
 V? Anh Tôm ơi, mấy giờ rồi ạ?
-T? Mình hẹn nhau đi chơi lúc ba giờ!
+T? Ối! Anh quên mất, hẹn đi chơi lúc ba giờ! [cười]
 # problem|phong_khach|🕒|3:00||
 T~ Kim dài chỉ số mười hai.
 V. Kim ngắn chỉ số ba thì là ba giờ.
 # explore|phong_khach|🕒|3:00||
 V! Kim ngắn chỉ số ba, kim dài chỉ số mười hai.
 T. Vậy là đúng ba giờ rồi!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Kim ngắn lười, đi chậm như rùa! [cười]
 # answer|phong_khach|🕓|4:00||
 T. Kim ngắn chỉ số bốn, là bốn giờ.
 V. Kim ngắn chỉ số nào thì là giờ đó.
@@ -522,15 +522,15 @@ age: B
 look: explorer,sport|flag,flower
 tags: #ÔnTậpTổngHợp
 # hook|vuon|🗺️ 🚩||||
-T? Ơ! Tấm bản đồ này có bốn trạm toán!
-V! Qua trạm nào cũng phải trả lời đúng!
+T? Ơ! Bản đồ có bốn trạm toán!
+V! Qua trạm nào cũng phải trả lời đúng! Tôm run chưa? [cười]
 # problem|vuon|🍎x4 🍐x3||||
 V~ Trạm một: bốn quả táo, thêm ba quả lê.
 T. Gộp lại bảy quả. Qua trạm rồi!
 # explore|vuon|🔴 🔵 🔴 🔵 🔴 ❓||||
 T! Trạm hai: đỏ, xanh, đỏ, xanh, đỏ, rồi gì?
 V. Màu xanh! Tiếp tục đi thôi!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Đỏ xanh nhấp nháy như đèn lấp lánh! [cười]
 # answer|vuon|💵 💵 💵||||
 V. Trạm ba: ba tờ một nghìn là mấy nghìn?
 T. Ba nghìn đồng! Sắp tới trạm cuối!

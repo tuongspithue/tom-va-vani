@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 51, còn 951.**
+**Tổng: 1002 bài, đã đăng 55, còn 947.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 17, còn 233
@@ -259,7 +259,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 249 | ⏳ | Đi Một Vòng Quanh Hồ Tam Giác |  | Trò chơi nhập vai | Chu vi hình tam giác: ba cạnh ba, bốn, năm mét cộng lại bằng mười hai mét | C |
 | 250 | ⏳ | Bốn Ổ Khoá Cổng Lâu Đài |  | Kể chuyện cổ tích ngắn | Ôn tập: tính từ trái sang phải, tìm số bị trừ, đọc giờ kém, chu vi tam giác qua bốn ổ khoá lâu đài | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 5, còn 227
+## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 6, còn 226
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -268,7 +268,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 3 | ✅ | Chữ Ô Đội Mũ Đi Chơi Ô Tô |  |  | Nhận biết chữ ô (o đội mũ), âm ô | A |
 | 4 | ✅ | Chữ Ơ Và Quả Ớt Cay Xè |  |  | Nhận biết chữ ơ (o có râu), âm ơ | A |
 | 5 | ✅ | Cá, Cam Và Chữ C Tròn Tròn |  |  | Nhận biết chữ c, âm cờ | A |
-| 6 | ⏳ | Ôn Tập: Bảng Chữ Cái Bị Xáo Trộn |  |  | Ôn các chữ a, o, ô, ơ, c với âm đọc và từ quen | B |
+| 6 | ✅ | Ôn Tập: Bảng Chữ Cái Bị Xáo Trộn |  |  | Ôn các chữ a, o, ô, ơ, c với âm đọc và từ quen | B |
 | 7 | ⏳ | Chữ Ă Đội Mũ Úp Ăn Trăng |  |  | Nhận biết chữ ă (a đội mũ cong), âm á | A |
 | 8 | ⏳ | Ấm Trà, Mây Và Chữ Â Mũ Nhọn |  |  | Nhận biết chữ â (a đội mũ nhọn), âm ớ, phân biệt với ă | B |
 | 9 | ⏳ | Chữ E Và Chiếc Xe Của Em Bé |  |  | Nhận biết chữ e, âm e | A |
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 17, còn 262
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 20, còn 259
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -763,9 +763,9 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 15 | ✅ | Từ Thần Kỳ Của Cô Bán Hàng | Giao tiếp & lễ phép |  | Biết nói xin chào, xin lỗi và cảm ơn khi cần | A |
 | 16 | ✅ | Bản Tin Cảm Xúc Của Hôm Nay | Cảm xúc |  | Nhận biết và gọi tên bốn cảm xúc cơ bản: vui, buồn, giận, sợ | A |
 | 17 | ✅ | Một Chiếc Xe, Hai Bạn Nhỏ | Bạn bè & xã hội |  | Biết chia sẻ và luân phiên khi chơi chung | B |
-| 18 | ⏳ | Nước Không Phải Chỗ Chơi Một Mình | An toàn bản thân |  | Không chơi gần nước khi không có người lớn | B |
-| 19 | ⏳ | Cây Nhỏ Cần Bé Chăm Sóc | Việc nhà & trách nhiệm |  | Biết chăm sóc cây và thú cưng: nhớ làm đều đặn | B |
-| 20 | ⏳ | Vi Khuẩn Sợ Bàn Chải Đánh Răng | Sức khỏe & nếp sống |  | Đánh răng sáng và tối, đánh đủ các mặt răng | B |
+| 18 | ✅ | Nước Không Phải Chỗ Chơi Một Mình | An toàn bản thân |  | Không chơi gần nước khi không có người lớn | B |
+| 19 | ✅ | Cây Nhỏ Cần Bé Chăm Sóc | Việc nhà & trách nhiệm |  | Biết chăm sóc cây và thú cưng: nhớ làm đều đặn | B |
+| 20 | ✅ | Vi Khuẩn Sợ Bàn Chải Đánh Răng | Sức khỏe & nếp sống |  | Đánh răng sáng và tối, đánh đủ các mặt răng | B |
 | 21 | ⏳ | Dạ, Thưa Ông Bà! | Giao tiếp & lễ phép |  | Biết chào hỏi và nói dạ, thưa với người lớn | B |
 | 22 | ⏳ | Ổ Điện Không Phải Đồ Chơi | An toàn bản thân |  | Không nghịch ổ điện, gọi người lớn khi thấy nguy hiểm | B |
 | 23 | ⏳ | Đồ Chơi Ơi, Về Nhà Thôi! | Việc nhà & trách nhiệm |  | Cất đồ chơi vào hộp sau khi chơi | A |

@@ -10,14 +10,14 @@ look: explorer,default|flag,flower
 tags: #ĐếmĐếnMộtTrăm #ĐếmChục
 # hook|cho_que|🍍 📦||||
 T? Ôi, một trăm quả dứa! Đếm mỏi miệng quá!
-V? Tôm đếm từng quả hả? Đến tối mất!
+V? Tôm đếm từng quả hả? Sáng mai chưa xong! [cười]
 # problem|cho_que|🍍x10 📦||||
 V~ Mình bỏ mười quả vào một hộp.
 T. Mười quả là một hộp, gọn ghê!
 # explore|cho_que|📦x10|100|r|
 V! Đếm theo hộp nhé. Mười, hai mươi, ba mươi, bốn mươi, năm mươi.
 T! Sáu mươi, bảy mươi, tám mươi, chín mươi, một trăm!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Xong rồi! Miệng em còn chưa kịp mỏi! [cười]
 # answer|cho_que|📦x10 🍍|100||
 V. Mười hộp, mỗi hộp mười quả, là một trăm quả.
 T. Đếm theo chục nhanh hơn nhiều!
@@ -36,7 +36,7 @@ age: C
 look: default,pajama|magnifier,book
 tags: #CộngCóNhớ #TáchĐểThànhMười
 # hook|phong_khach|🤖 🔢||||
-V? Cái máy cộng cứ kêu bíp bíp rồi đứng im!
+V? Cái máy kêu bíp bíp rồi đứng im! [cười]
 T? Nó kẹt rồi! Chín cộng bốn là mấy?
 # problem|phong_khach|🍎x9 🍐x4||||
 T~ Chín quả táo, bốn quả lê.
@@ -45,7 +45,7 @@ V. Mình không có máy, tự tính được không nhỉ?
 V! Chín cần thêm một để đủ mười.
 T! Lấy một từ bốn sang. Còn lại ba.
 V. Mười cộng ba là mười ba.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Máy ơi, nhìn nè! Tụi anh tính nhanh hơn máy! [cười]
 # answer|phong_khach|🍎x9 🍐x4|9+4||
 T. Chín cộng bốn bằng mười ba. Máy chạy rồi!
 # interact|phong_khach|🍎x8 🍐x3|||5
@@ -63,7 +63,7 @@ age: C
 look: sport,explorer|flag,magnifier
 tags: #CộngCóNhớ #TômLàmSai
 # hook|vuon|🍓x8 🍇x6||||
-T! Tám cộng sáu bằng mười ba! Đúng không?
+T! Tám cộng sáu bằng mười ba! Anh giỏi chưa? [cười]
 V? Ơ, nghe chưa đúng lắm đâu!
 # problem|vuon|🍓x8 🍇x6||||
 V~ Mình kiểm tra lại cho chắc nhé.
@@ -72,7 +72,7 @@ T. Được thôi, Tôm hơi nhanh tay.
 V! Tám cần thêm hai là đủ mười.
 T! Sáu bỏ hai đi, còn bốn.
 V. Mười thêm bốn là mười bốn.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ối, anh đếm trật mất một quả dâu! [cười]
 # answer|vuon|🍓x8 🍇x6|8+6||
 T- Tôm sai rồi. Tám cộng sáu bằng mười bốn.
 V. Không sao, biết sửa là giỏi.
@@ -94,12 +94,12 @@ tags: #TrừCóNhớ #TrừVềMười
 V! Tiệm bánh có mười ba cái bánh quy!
 T? Khách mua năm cái. Còn lại mấy cái?
 # problem|san_choi|🍪x13||||
-T~ Mười ba trừ năm khó quá.
+T~ Mười ba trừ năm khó quá, đau đầu ghê! [cười]
 V. Mình trừ ba trước để về mười.
 # explore|san_choi|🍪x10|13-5||
 V! Mười ba trừ ba còn mười.
 T! Năm trừ ba còn hai. Mười trừ hai còn tám.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Bánh quy thơm quá, anh đừng ăn vụng nha! [cười]
 # answer|san_choi|🍪x8|13-5||
 V. Mười ba trừ năm còn tám cái bánh quy.
 T. Trừ về mười cho dễ!
@@ -118,7 +118,7 @@ age: C
 look: explorer,sport|flag,balloon
 tags: #ÔnTậpCộngTrừ #ThửThách
 # hook|bien|🐚 🌊||||
-V! Cầu thang vỏ sò có ba bậc!
+V! Oa! Cầu thang vỏ sò có ba bậc!
 T? Giải đúng phép tính mới được lên bậc!
 # problem|bien|🐚x9 🦀x2|9+2||
 V~ Bậc một. Chín cộng hai bằng mấy?
@@ -126,10 +126,10 @@ T. Chín thêm một là mười, thêm một nữa là mười một!
 # explore|bien|🐚x8 🦀x5|8+5||
 V. Bậc hai. Tám cộng năm bằng mấy?
 T! Tám thêm hai là mười, năm bỏ hai còn ba. Là mười ba!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Cua kẹp kẹp, cũng muốn đếm theo! [cười]
 # answer|bien|🐚x15|15-6||
 V! Bậc ba. Mười lăm trừ sáu bằng mấy?
-T. Mười lăm trừ năm còn mười, trừ một nữa còn chín!
+T. Mười lăm trừ năm còn mười, trừ một nữa còn chín! Leo vù vù luôn! [cười]
 # interact|bien|🐚x14 🦀x4|||5
 V? Mười bốn trừ bốn bằng mấy? Về mười ngay nhé!
 # end|bien|🐚x10|14-4||
@@ -145,7 +145,7 @@ age: B
 look: chef,default|brush,flower
 tags: #NhómBằngNhau #NhàHàng
 # hook|bep|🍽️x3 🍩||||
-V? Khách gọi ba đĩa bánh rán!
+V? Oa! Khách gọi ba đĩa bánh rán!
 T? Mỗi đĩa hai cái. Tất cả mấy cái nhỉ?
 # problem|bep|🍽️x3 🍩x6||||
 T~ Ba đĩa, mỗi đĩa hai cái bánh rán.
@@ -153,9 +153,10 @@ V. Mình đếm theo từng đĩa nhé.
 # explore|bep|🍩x6|2+2+2|r|
 V! Đĩa một có hai cái.
 T! Thêm đĩa hai là bốn. Thêm đĩa ba là sáu!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Bánh rán nóng quá, anh thổi phù phù! [cười]
 # answer|bep|🍽️x3 🍩x6|2+2+2||
 V. Ba nhóm hai cái, tất cả là sáu cái bánh rán.
+T! Đầu bếp Tôm bưng đĩa lắc lư! [cười]
 # interact|bep|🍽️x4 🍩x8|||5
 T? Bốn đĩa, mỗi đĩa hai cái. Tất cả mấy cái bánh rán?
 # end|bep|🍽️x4 🍩x8|2+2+2||
@@ -172,14 +173,14 @@ look: party,explorer|flag,magnifier
 tags: #ĐếmCáchNăm #ĐốVui
 # hook|lop_hoc|✋x4||||
 T! Vòng đố vui đây! Bốn bàn tay có mấy ngón?
-V? Ôi, đếm từng ngón rối quá!
+V? Ôi, đếm từng ngón rối như mớ bòng bong! [cười]
 # problem|lop_hoc|✋||||
 V~ Mỗi bàn tay có mấy ngón nhỉ?
 T. Một bàn tay có năm ngón!
 # explore|lop_hoc|✋x4|4x5|r|
 V! Đếm theo bàn tay nhé. Năm, mười, mười lăm, hai mươi!
 T! Bốn bàn tay có hai mươi ngón!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Bàn tay vẫy vẫy, ngón nào cũng đòi được đếm! [cười]
 # answer|lop_hoc|✋x4|20||
 V. Mỗi tay năm ngón, bốn tay là hai mươi ngón.
 T. Đếm cách năm nhanh ghê!
