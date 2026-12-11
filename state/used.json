@@ -1,5 +1,5 @@
 {
- "n": 69,
+ "n": 70,
  "episodes": [
   {
    "code": "TV001",
@@ -1036,12 +1036,32 @@
    "topic": "BÉ HỌC KỸ NĂNG — Cây Nhỏ Cần Bé Chăm Sóc",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-11"
+  },
+  {
+   "code": "TV070",
+   "series": "chu",
+   "opening": "Gió thổi bay hết chữ rồi!",
+   "bg": "lop_hoc",
+   "emoji": [
+    "💨",
+    "🔤",
+    "👕",
+    "🐝",
+    "🚗",
+    "🌶️",
+    "🐟",
+    "👋"
+   ],
+   "title": "Ôn Tập: Bảng Chữ Cái Bị Xáo Trộn",
+   "topic": "BÉ HỌC CHỮ CÁI — Ôn Tập: Bảng Chữ Cái Bị Xáo Trộn",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-11"
   }
  ],
  "series": {
   "kham": 12,
   "ky": 19,
   "dem": 17,
-  "chu": 5
+  "chu": 6
  }
 }
