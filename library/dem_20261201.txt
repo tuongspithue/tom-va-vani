@@ -207,10 +207,10 @@ T. Ba túi như vậy. Tất cả mấy viên?
 # explore|dong_que|🛍️x3|3x10|r|
 V! Túi một mười viên. Túi hai là hai mươi.
 T! Túi ba là ba mươi viên!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ô, túi ba nặng quá, Tôm ôm không nổi luôn! [cười]
 # answer|dong_que|🛍️x3 🍬x10|30||
 V. Ba túi, mỗi túi mười viên, là ba mươi viên kẹo.
-T. Đủ cả, không ai lấy kẹo!
+T. Đủ cả, không ai lấy kẹo! Thám tử Tôm thèm quá chừng! [cười]
 # interact|dong_que|🛍️x4 🍬x10|||5
 T? Bốn túi, mỗi túi mười viên. Tất cả mấy viên kẹo?
 # end|dong_que|🛍️x4 🍬x10|40||
@@ -230,12 +230,12 @@ T! Tám viên kẹo, bốn bạn nhỏ!
 T. Cho bạn đầu năm viên nhé!
 V? Vậy các bạn còn lại thì sao?
 # problem|phong_khach|🍬x8 🧒x4||||
-T~ À, các bạn khác sẽ buồn mất.
+T~ À, các bạn khác sẽ buồn mất. Tôm quên mất rồi! [cười]
 V. Mình chia đều, ai cũng bằng nhau nhé.
 # explore|phong_khach|🍬x8 🧒x4||r|
 V! Mỗi bạn một viên trước. Rồi thêm một viên nữa.
 T! Mỗi bạn được hai viên, vừa hết tám viên!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ô, Tôm lén giấu một viên vào túi áo kìa! [cười]
 # answer|phong_khach|🍬x8 🧒x4|8÷4||
 V. Tám viên chia bốn bạn, mỗi bạn hai viên.
 T. Chia đều thì ai cũng vui!
@@ -262,10 +262,10 @@ V. Giờ mình chia đều cho ba bạn nhé.
 # explore|cho_que|🍊x12 🧒x3|12÷3||
 V! Mỗi bạn một quả. Chia thêm vòng nữa, vòng nữa.
 T! Mỗi bạn nhận bốn quả cam!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ô, anh cầm quả cam làm micro kìa! [cười]
 # answer|cho_que|🍊x12 🧒x3|12÷3||
 V. Mười hai quả chia ba bạn, mỗi bạn bốn quả.
-T. Xin hết bản tin chợ quê!
+T. Xin hết bản tin chợ quê! Cam ngọt lắm, mời quý vị! [cười]
 # interact|cho_que|🍊x12 🧒x2|||5
 T? Mười hai quả cam chia cho hai bạn. Mỗi bạn mấy quả?
 # end|cho_que|🍊x12 🧒x2|12÷2||
@@ -285,11 +285,11 @@ T! Mười viên kẹo, mình ăn một nửa thôi!
 V? Một nửa là mấy viên nhỉ?
 # problem|bep|🍬x10||||
 T~ Một nửa là chia làm hai phần.
-V. Hai phần phải bằng nhau mới đúng.
+V. Hai phần phải bằng nhau mới đúng. Không được tham nha! [cười]
 # explore|bep|🍬x5 🍭x5|1/2|r|
 V! Một cho Tôm, một cho Vani. Cứ chia như vậy.
 T! Mỗi bên được năm viên, vừa hết!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ôi, Tôm chia kẹo mà cứ lén nhìn phần của Vani! [cười]
 # answer|bep|🍬x5 🍭x5|1/2||
 V. Một nửa của mười là năm.
 T. Hai phần bằng nhau, không ai thiệt.
@@ -309,14 +309,14 @@ look: party,sport|flag,balloon
 tags: #MộtPhầnTư #Pizza
 # hook|vuon|🍕||||
 V! Cái pizza thơm quá! Bốn bạn cùng ăn!
-T? Chia sao cho ai cũng bằng nhau?
+T? Chia sao cho ai cũng bằng nhau? Tôm đói quá rồi! [cười]
 # problem|vuon|🍕 🧒x4||||
 T~ Cắt thành bốn miếng nhé.
 V. Bốn miếng phải bằng nhau mới công bằng.
 # explore|vuon|🍕x4|1/4|r|
 V! Bốn miếng bằng nhau. Mỗi bạn một miếng.
 T! Một miếng là một phần tư cái pizza!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Oa, Tôm nhìn pizza mà mắt tròn xoe! [cười]
 # answer|vuon|🍕x4|1/4||
 V. Chia bốn phần bằng nhau, mỗi phần là một phần tư.
 T. Bốn phần tư ghép lại là cả cái pizza.
@@ -343,10 +343,10 @@ T. Mở bàn tay ra, đặt nối nhau.
 # explore|phong_ngu|🛏️ 🖐️x6|6|c|
 V! Một gang, hai gang, ba gang.
 T! Bốn gang, năm gang, sáu gang!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ô, Tôm đo một gang, ngã lăn ra giường luôn! [cười]
 # answer|phong_ngu|🛏️ 🖐️x6|6||
 V. Giường dài sáu gang tay.
-T. Nhớ đo bằng cùng một bàn tay nhé.
+T. Nhớ đo bằng cùng một bàn tay nhé. Đừng đổi sang chân nha! [cười]
 # interact|phong_ngu|🛏️^1.0 🛏️^2.0|||5
 T? Giường nhỏ dài ba gang, giường to dài sáu gang. Giường nào dài hơn?
 # end|phong_ngu|🛏️^1.0 🛏️^2.0|6||
@@ -370,10 +370,10 @@ V. Vani sẽ đếm, bắt đầu từ cái cây.
 # explore|san_choi|🌳 👣x8 🚪|8|c|
 V! Một, hai, ba, bốn.
 T! Năm, sáu, bảy, tám bước!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ôi, Tôm bước nhón nhén như chú cò vậy! [cười]
 # answer|san_choi|🌳 👣x8 🚪|8||
 V. Từ cái cây đến cổng là tám bước chân.
-T. Bước đều thì đếm mới đúng.
+T. Bước đều thì đếm mới đúng. Đừng nhảy cò cò nhé! [cười]
 # interact|san_choi|🚪 👣x10 🌳|||5
 V? Từ cổng về lại cái cây là mười bước. Em đi về hết mấy bước?
 # end|san_choi|🚪 👣x10 🌳|10||
@@ -397,10 +397,10 @@ V. Mình đọc vần cho dễ nhớ nhé.
 # explore|lop_hoc|📅x7|7|r|
 V! Thứ hai, thứ ba, thứ tư, thứ năm.
 T! Thứ sáu, thứ bảy, rồi chủ nhật. Là đủ bảy ngày!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Hôm nay Tôm tưởng là chủ nhật, ngủ nướng mãi! [cười]
 # answer|lop_hoc|📅x7|7||
 V. Hết chủ nhật lại đến thứ hai, vòng tiếp.
-T. Một tuần luôn có bảy ngày.
+T. Một tuần luôn có bảy ngày. Chủ nhật thì ngủ nướng nha! [cười]
 # interact|lop_hoc|📅x7|||5
 T? Hôm nay là thứ sáu. Ngày mai là thứ mấy?
 # end|lop_hoc|📅x7|||
@@ -424,10 +424,10 @@ V. Mùng ba, mùng bốn, mùng năm.
 # explore|phong_khach|📅 🎂 🎈x6|8-2|c|
 V! Mùng sáu, mùng bảy, mùng tám nữa.
 T! Mỗi ngày là một quả bóng bay!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ôi, chưa tới sinh nhật mà Tôm đòi ăn bánh rồi! [cười]
 # answer|phong_khach|📅 🎂 🎈x6|8-2||
 V. Tám trừ hai bằng sáu. Còn sáu ngày!
-T. Đếm ngày bằng phép trừ cũng được.
+T. Đếm ngày bằng phép trừ cũng được. Tôm ăn bánh trước nha? [cười]
 # interact|phong_khach|📅 🚌 🎈x5|||5
 T? Hôm nay mùng bốn, đi chơi mùng chín. Còn mấy ngày nữa?
 # end|phong_khach|📅 🚌 🎈x5|9-4||
@@ -451,10 +451,10 @@ V. Kẹo ba nghìn, phải trừ đi ba.
 # explore|cho_que|💰x5|5-3||
 V! Năm nghìn trừ ba nghìn.
 T! Năm, bốn, ba, rồi còn hai nghìn!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ô, Tôm đưa năm nghìn mà đòi mua cả chợ luôn! [cười]
 # answer|cho_que|💰x2 🍬|5-3||
 V. Cô thối lại hai nghìn đồng.
-T. Mua đồ nhớ đếm tiền thối nhé.
+T. Mua đồ nhớ đếm tiền thối nhé. Tôm không giấu tiền đâu! [cười]
 # interact|cho_que|🥖 💰x5|||5
 V? Ổ bánh mì bốn nghìn đồng. Đưa năm nghìn thì thối lại mấy nghìn?
 # end|cho_que|🥖 💰|5-4||
@@ -478,10 +478,10 @@ T~ Năm cộng ba, bằng tám viên.
 # explore|vuon|🔵x8 🧒|8-2||
 T. Bước hai, Tôm cho bạn Nam hai viên.
 V! Tám viên bớt hai viên. Còn mấy viên?
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ôi, bi lăn lông lốc khắp vườn, Tôm đuổi theo không kịp! [cười]
 # answer|vuon|🔵x6 🔴x2|8-2||
 V. Tám trừ hai còn sáu viên bi.
-T. Làm từng bước, không sợ nhầm.
+T. Làm từng bước, không sợ nhầm. Tôm suýt cho bạn hết rồi! [cười]
 # interact|vuon|🔵x4 🔴x2|||5
 V? Có bốn viên bi, thêm hai viên, rồi cho bạn ba viên. Còn mấy viên?
 # end|vuon|🔵x3|||
@@ -505,10 +505,10 @@ V. Ngày ba, chín bước.
 # explore|dong_que|🐢x4 ⛰️|3,6,9|r|
 V! Mỗi ngày thêm ba bước.
 T! Ba, sáu, chín, rồi mười hai!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ô, rùa nhích từng chút một, cố lên bạn rùa! [cười]
 # answer|dong_que|🐢 ⛰️|3,6,9|r|
 V. Ngày bốn rùa leo đến bước mười hai.
-T. Dãy số cứ thêm ba là ra.
+T. Dãy số cứ thêm ba là ra. Rùa lên tới đỉnh thở phì phò! [cười]
 # interact|dong_que|🐢 ⛰️|1,4,7||5
 T? Một, bốn, bảy. Mỗi lần thêm ba. Số tiếp theo là số mấy?
 # end|dong_que|🐢 ⛰️|10||
@@ -528,11 +528,11 @@ T! Thi đố vui bốn vòng bắt đầu!
 V? Vòng một: hai đĩa, mỗi đĩa ba quả táo. Mấy quả?
 # problem|san_choi|🍎x6 🍽️x2||||
 T~ Ba, sáu! Có sáu quả táo.
-V. Vòng hai: tám cái bánh, một nửa là mấy?
+V. Vòng hai: tám cái bánh, một nửa là mấy? Tôm đừng ăn trước nhé! [cười]
 # explore|san_choi|🍪x4 🥠x4 🍬x12|1/2||
 T! Một nửa của tám là bốn cái bánh.
 V! Vòng ba: mười hai kẹo chia ba bạn, mỗi bạn mấy?
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ôi, Tôm bấm chuông trước, rồi quên mất câu trả lời! [cười]
 # answer|san_choi|🍬x12 🧒x3|12÷3||
 T. Mỗi bạn bốn viên kẹo.
 V. Vòng bốn là câu đố xếp hàng, khó nhất!

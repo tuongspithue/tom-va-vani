@@ -12,14 +12,14 @@ field:
 mau: Thám tử tìm manh mối
 # hook|lop_hoc|📦 ✏️ 🔍||||
 V? Ai làm rơi bút chì khỏi hộp?
-T? Thám tử Tôm sẽ đếm xem còn bao nhiêu cây!
+T? Thám tử Tôm sẽ đếm! Ơ, kính lúp Tôm đội trên đầu mà! [cười]
 # problem|lop_hoc|📦x7 ✏️x2||||
 T~ Có bảy hộp đầy, mỗi hộp mười cây bút.
 V. Còn hai cây bút nằm lẻ ngoài hộp.
 # explore|lop_hoc|📦x7 ✏️x2|72||
 V! Bảy hộp là bảy chục, bảy chục là bảy mươi.
 T! Thêm hai cây lẻ nữa là bảy mươi hai!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ô, bút chì lăn lông lốc, Tôm bò dưới bàn nhặt! [cười]
 # answer|lop_hoc|📦x7 ✏️x2|72||
 V. Bảy chục và hai đơn vị. Đọc là bảy mươi hai.
 T. Chữ số đầu cho biết có mấy chục!
@@ -40,7 +40,7 @@ tags: #SoSánhSố #SốLớnHơn
 field: 
 mau: Đố vui ba vòng
 # hook|san_choi|🏁 🎤||||
-T! Vòng đấu số lớn bắt đầu!
+T! Vòng đấu số lớn bắt đầu! Tôm đeo cả băng đô! [cười]
 V? Bốn mươi bảy hay năm mươi hai lớn hơn?
 # problem|san_choi|📦x4 🔵x7 📦x5 🟢x2||||
 T~ Bốn mươi bảy có bảy viên lẻ, nhiều hơn.
@@ -48,7 +48,7 @@ V. Nhưng mình phải so số chục trước đã!
 # explore|san_choi|📦x4 📦x5|47<52||
 V! Bốn chục ít hơn năm chục.
 T! Vậy bốn mươi bảy bé hơn năm mươi hai!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ô, Tôm nhìn số lẻ trước, tưởng số bốn mươi bảy lớn nhất! [cười]
 # answer|san_choi|📦x4 📦x5|47<52||
 V. Nhiều chục hơn thì số lớn hơn.
 T. Đừng nhìn số lẻ trước nhé!
@@ -77,10 +77,10 @@ V. Mình đếm nhảy mười thôi, nhanh hơn nhiều!
 # explore|vuon|🚀x10|100|r|
 V! Một trăm, chín mươi, tám mươi, bảy mươi, sáu mươi.
 T! Năm mươi, bốn mươi, ba mươi, hai mươi, mười, không!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ôi, Tôm đếm nhanh quá, líu cả lưỡi! [cười]
 # answer|vuon|🚀 ⭐|0||
 V. Mười lần giảm mười thì về không.
-T. Tên lửa bay lên trời cao!
+T. Tên lửa bay lên trời cao! Vù một cái, mất tiêu! [cười]
 # interact|vuon|🚀 ⏰|||5
 V? Từ năm mươi, giảm mười thì được số nào?
 # end|vuon|🚀 ⏰|40||
@@ -106,10 +106,10 @@ V. Mình cộng số chục trước nhé!
 # explore|bep|🍊x3 🍎x2|30+20||
 V! Ba chục cộng hai chục là mấy chục?
 T! Ba cộng hai bằng năm. Là năm chục!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ô, đầu bếp Tôm đếm một quả, nếm thử một quả! [cười]
 # answer|bep|🍊x3 🍎x2|30+20||
 V. Ba mươi cộng hai mươi bằng năm mươi.
-T. Có năm mươi quả mang ra bàn!
+T. Có năm mươi quả mang ra bàn! Đầu bếp Tôm mệt bở hơi tai! [cười]
 # interact|bep|🍊x4 🍎x3|||5
 V? Bốn chục cam và ba chục táo. Tất cả bao nhiêu quả?
 # end|bep|🍊x4 🍎x3|40+30||
@@ -128,14 +128,14 @@ field:
 mau: Bản tin phóng viên
 # hook|cho_que|📺 🎤 🍉x8||||
 T? Tám chục quả dưa hấu ế sao?
-T. Đây là bản tin chợ quê hôm nay!
+T. Đây là bản tin chợ quê hôm nay! Micro của Tôm là cái muỗng! [cười]
 # problem|cho_que|🍉x8 🛒||||
 V? Sáng nay bán đi ba chục quả. Còn lại bao nhiêu?
 T~ Tám mươi trừ ba mươi, tính thế nào đây?
 # explore|cho_que|🍉x8 📺|80-30||
 V! Tám chục trừ ba chục, tám trừ ba bằng năm.
 T! Còn lại năm chục!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, dưa lăn khỏi sạp, phóng viên Tôm chạy theo đưa tin! [cười]
 # answer|cho_que|🍉x5 📺|80-30||
 V. Tám mươi trừ ba mươi còn năm mươi quả.
 T. Xin cảm ơn quý vị đã theo dõi!
@@ -157,14 +157,14 @@ field:
 mau: Đố vui ba vòng
 # hook|lop_hoc|🪜 🏅||||
 V! Ba bậc thang, ba câu đố số!
-T? Đúng hết thì nhận huy chương!
+T? Đúng hết thì nhận huy chương! Tôm muốn đeo hai cái! [cười]
 # problem|lop_hoc|📦x3 🍬x5|35||
 V~ Bậc một. Ba chục và năm đơn vị đọc là gì?
 T. Ba mươi lăm!
 # explore|lop_hoc|📦x3 📦x5|35<53||
 V! Bậc hai. Ba mươi lăm và năm mươi ba, số nào bé hơn?
 T! Ba chục ít hơn năm chục, nên ba mươi lăm bé hơn!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ô, Tôm nhảy lò cò leo lên bậc thang! [cười]
 # answer|lop_hoc|📦x2 📦x3|20+30||
 V. Bậc ba. Hai mươi cộng ba mươi là bao nhiêu?
 T. Hai cộng ba bằng năm. Là năm mươi!
@@ -188,12 +188,12 @@ mau: Hộp quà bí mật
 V! Cái hộp này biết làm phép màu!
 T? Bỏ ba viên bi vào thì sao nhỉ?
 # problem|phong_ngu|🎁 🔵x3||||
-T. Ồ, nắp hộp sáng lên rồi!
+T. Ồ, nắp hộp sáng lên rồi! Tôm giật mình nhảy bật! [cười]
 V~ Hộp nói là gấp đôi mọi thứ bỏ vào.
 # explore|phong_ngu|🔵x6|3+3|c|
 V! Ba viên thành sáu viên. Mình đếm nhé.
 T! Một, hai, ba, bốn, năm, sáu!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ô, hộp quà ợ một cái, nhả thêm ba viên bi! [cười]
 # answer|phong_ngu|🔵x6 🎁|3+3||
 V. Gấp đôi là cộng số đó với chính nó.
 T. Ba cộng ba bằng sáu!
