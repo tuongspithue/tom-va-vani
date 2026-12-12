@@ -1,5 +1,5 @@
 {
- "n": 74,
+ "n": 75,
  "episodes": [
   {
    "code": "TV001",
@@ -1128,11 +1128,31 @@
    "topic": "BÉ HỌC CHỮ CÁI — Chữ Ă Đội Mũ Úp Ăn Trăng",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-12"
+  },
+  {
+   "code": "TV075",
+   "series": "ky",
+   "opening": "Gì đấy?",
+   "bg": "dong_que",
+   "emoji": [
+    "👴",
+    "😕",
+    "🙏",
+    "😊",
+    "👵",
+    "💖",
+    "👋",
+    "💛"
+   ],
+   "title": "Dạ, Thưa Ông Bà!",
+   "topic": "BÉ HỌC KỸ NĂNG — Dạ, Thưa Ông Bà!",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-12"
   }
  ],
  "series": {
   "kham": 12,
-  "ky": 20,
+  "ky": 21,
   "dem": 19,
   "chu": 7
  }
