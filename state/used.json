@@ -1,5 +1,5 @@
 {
- "n": 75,
+ "n": 76,
  "episodes": [
   {
    "code": "TV001",
@@ -1148,10 +1148,28 @@
    "topic": "BÉ HỌC KỸ NĂNG — Dạ, Thưa Ông Bà!",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-12"
+  },
+  {
+   "code": "TV076",
+   "series": "kham",
+   "opening": "Anh ơi, sao anh đội cái nồi lên đầu?",
+   "bg": "phong_khach",
+   "emoji": [
+    "🥤",
+    "🍲",
+    "🪥",
+    "🧻",
+    "👋",
+    "💛"
+   ],
+   "title": "Đồ Dùng Trong Nhà Biết Làm Gì?",
+   "topic": "BÉ KHÁM PHÁ — Đồ Dùng Trong Nhà Biết Làm Gì?",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-12"
   }
  ],
  "series": {
-  "kham": 12,
+  "kham": 13,
   "ky": 21,
   "dem": 19,
   "chu": 7
