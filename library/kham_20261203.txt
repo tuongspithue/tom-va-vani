@@ -12,7 +12,7 @@ look: doctor,default|magnifier,flower
 tags: #DaCủaBé #CơThể #KhámPháCơThể
 mau: Thám tử tìm manh mối
 # hook|phong_khach|🧥 🔍 ❓|||0
-V? Có lớp áo vô hình trên người mình!
+V? Có lớp áo vô hình trên người mình! Áo gì mà không thấy? [cười]
 T! Thám tử Tôm đi tìm ngay!
 # problem|phong_khach|🧍 🔍 🧥|||0
 T. Áo này bọc từ đầu đến chân.
@@ -23,7 +23,7 @@ T. Anh chạm đá lạnh, thấy tê tê.
 # explore|phong_khach|🖐️ 🌵 🛡️|||0
 T. Chạm cốc nóng, tay rụt lại liền.
 V! Lớp áo này giúp mình biết nóng, lạnh và bảo vệ cơ thể.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Da biết kêu: nóng quá, rụt tay lại đi! [cười]
 # interact|phong_khach|🖐️ 🧶 🧊|||5
 V? Bé chạm vào tay mình xem, mềm hay cứng?
 # end|phong_khach|🧥 🖐️|||0
@@ -42,7 +42,7 @@ look: pajama,pajama|book,flower
 tags: #GiấcNgủ #BéLớnLên #KhámPháCơThể
 mau: Vani hỏi tại sao Tôm trả lời
 # hook|phong_ngu|😴 🌙 ❓|||0
-V? Anh ơi, ngủ thì được gì?
+V? Anh ơi, ngủ thì được gì? Được mơ thấy kẹo hả? [cười]
 T! Ngủ được nhiều điều hay lắm!
 # problem|phong_ngu|🛏️ 🌙 😴|||0
 V? Bé ngủ say, cơ thể có ngủ không?
@@ -53,7 +53,7 @@ V. Thế là cơ thể vừa nghỉ vừa làm việc.
 # explore|phong_ngu|📏 🌱 ☀️|||0
 T! Ngủ đủ giấc, bé lớn lên từng ngày.
 V. Sáng dậy, em thấy khỏe và vui hơn.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Bé ngủ khò khò mà tim vẫn gõ nhịp thình thịch! [cười]
 # interact|phong_ngu|😴 🌙 ☀️|||5
 V? Bé nhớ không, ngủ đủ thì sáng dậy thế nào?
 # end|phong_ngu|☀️ 😊|||0

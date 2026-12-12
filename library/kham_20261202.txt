@@ -74,15 +74,15 @@ mau: Thám tử tìm manh mối
 V? Anh ơi, mình đi hướng nào về nhà?
 T! Thám tử Tôm có la bàn đây!
 # problem|dong_que|🧭 ❓|||0
-V? Sao kim la bàn cứ xoay xoay vậy anh?
+V? Sao kim la bàn cứ xoay vòng vòng, chóng mặt chưa? [cười]
 T~ Mình chờ kim đứng yên rồi xem.
-# explore|dong_que|🧭 🧲 🌍|||0
+# explore|dong_que|🧭 🧲 🌍^1.9|||0
 V! Kim đứng yên rồi, chỉ về một hướng!
 T. Trái Đất như một nam châm khổng lồ kéo kim.
 # explore|dong_que|🧭 ⬆️ 🏠|||0
 T. Đầu kim chỉ về hướng bắc.
 V. Có la bàn, mình biết đường về nhà rồi!
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh xoay người hoài, kim vẫn chỉ bắc. Kim cứng đầu ghê! [cười]
 # interact|dong_que|🧭 ⬆️ 🧲|||5
 T? Bé nhớ không, kim la bàn chỉ hướng nào?
 # end|dong_que|🧭 ⬆️ 🌍|||0
@@ -102,17 +102,17 @@ tags: #MuốiTan #ThíNghiệmVui #KhoaHọcVui
 mau: Thí nghiệm dự đoán
 # hook|bep|🧂 🥛|||0
 T? Muối bỏ vào nước, muối đâu rồi?
-V! Ơ, biến mất thật rồi anh!
+V! Ơ, muối chơi trốn tìm với mình rồi! [cười]
 # problem|bep|🥄 🧂 🥛 ❓|||0
 T~ Mình đoán xem muối đi đâu nhé.
 V. Em đoán muối tan vào nước.
-# explore|bep|🧂 💧 🥄|||0
+# explore|bep|🧂^0.5 💧 🥄|||0
 V. Khuấy lên, muối tan thành hạt rất nhỏ.
 T! Muối vẫn còn trong nước, nước thành nước muối.
 # explore|bep|🏖️ 🥛 🥄|||0
 T. Giờ thử bỏ cát vào xem.
 V. Cát không tan, nằm yên dưới đáy cốc.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Muối trốn mất tiêu, còn cát thì ở lì dưới đáy! [cười]
 # interact|bep|🧂 🏖️ 🥛|||5
 V? Bé đoán xem, muối hay cát tan trong nước?
 # end|bep|🧂 🥛|||0
@@ -131,7 +131,7 @@ look: explorer,default|flag,magnifier
 tags: #SaMạc #XươngRồng #KhámPháTráiĐất
 mau: Bản tin phóng viên
 # hook|san_choi|📺 🎤 🏜️|||0
-V! Bản tin đây! Vani đang ở sa mạc!
+V! Bản tin đây! Vani ở sa mạc, nóng ơi là nóng! [cười]
 T? Sa mạc có gì lạ vậy em?
 # problem|san_choi|🏜️ ☀️ 💧|||0
 V. Ở đây nắng nóng, hầu như không có mưa.
@@ -142,7 +142,7 @@ T. Nên xương rồng sống được ở sa mạc.
 # explore|san_choi|🐫 🏜️|||0
 V. Lạc đà có bướu chứa mỡ.
 T! Nhờ vậy lạc đà đi được rất xa.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Lạc đà tự cõng đồ ăn trên lưng, khỏi cần ba lô! [cười]
 # interact|san_choi|🏜️ 🌵 🐫|||5
 T? Bé nhớ không, sa mạc có nhiều mưa không?
 # end|san_choi|🏜️ ☀️ 🌵|||0
@@ -171,8 +171,8 @@ V! Vòng hai: đại bàng bay rất cao.
 T. Chim bồ câu cũng bay giỏi lắm.
 # explore|vuon|🐧 🐦 🌊|||0
 T? Vòng ba: chim nào không bay được?
-V. Chim cánh cụt! Bạn ấy bơi rất giỏi.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V. Chim cánh cụt! Bạn ấy vỗ cánh mà vẫn đứng yên, ngộ ghê! Bạn ấy bơi rất giỏi. [cười]
+T! Xuống nước là bạn ấy bơi vèo vèo! [cười]
 # interact|vuon|🐧 🦅 🐦|||5
 T? Bé chỉ xem, chim nào không biết bay?
 # end|vuon|🐧 🐦 🌊|||0
@@ -198,11 +198,11 @@ T. Ở xứ lạnh, mùa đông tuyết phủ trắng.
 V? Thức ăn khó tìm quá nhỉ?
 # explore|phong_ngu|🐻 🕳️ 💤|||0
 T. Trước đó gấu ăn thật nhiều để có sức.
-V. Rồi gấu vào hang, ngủ một giấc thật dài.
+V. Rồi gấu vào hang, ngủ khò khò một giấc thật dài. [cười]
 # explore|phong_ngu|🐸 🦔 🌸|||0
 T. Ếch và nhím cũng ngủ dài như vậy.
 V! Xuân đến, các bạn thức dậy ra chơi.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Gấu ngủ dậy, bụng kêu ọc ọc đòi ăn liền! [cười]
 # interact|phong_ngu|🐻 ❄️ 💤|||5
 T? Bé nhớ không, mùa đông gấu làm gì?
 # end|phong_ngu|🐻 💤 🌙|||0
@@ -228,11 +228,11 @@ T. Em cứ thử đi rồi biết.
 V~ Thử thì thử, em cần làm gì ạ?
 # explore|phong_khach|🎈 🧶|||0
 T. Cọ bóng bay vào áo len thật nhiều lần.
-V. Em cọ rồi đây!
+V. Em cọ rồi đây! Ôi, tóc em dựng lên này! [cười]
 # explore|phong_khach|🎈 📄 ✨|||0
 V! Giấy vụn bay lên dính vào bóng!
 T. Bóng mang điện tĩnh nên hút được giấy nhẹ.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Giấy dính đầy bóng bay, trông như tóc xù! [cười]
 # interact|phong_khach|🎈 📄 🧶|||5
 V? Bé nhớ không, cọ bóng vào len thì bóng hút được gì?
 # end|phong_khach|🎈 📄 ✨|||0
@@ -255,14 +255,14 @@ T! Cuộn len to thế, chắc nặng hơn sỏi!
 V? Mình đặt lên cân thử nhé.
 # problem|cho_que|⚖️ 🧶 🪨|||0
 V. Anh nhìn nè, bên sỏi chúi xuống.
-T? Ơ, sao viên sỏi nhỏ lại nặng hơn?
+T? Ơ, sao viên sỏi nhỏ lại nặng hơn? Anh bị lừa rồi! [cười]
 # explore|cho_que|🪨 🧶|||0
 V. To không có nghĩa là nặng đó anh.
 T. Sỏi đặc nên nặng, len xốp nên nhẹ.
 # explore|cho_que|⚖️ 🍎 🎈|||0
 V. Quả táo nặng hơn quả bóng bay.
 T! Nhìn thôi chưa đủ, phải cân mới biết.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Cuộn len phồng phồng mà nhẹ tênh, như đám mây! [cười]
 # interact|cho_que|⚖️ 🧶 🪨|||5
 V? Bé đoán xem, len hay sỏi nặng hơn?
 # end|cho_que|⚖️ 🪨 🧶|||0
@@ -282,8 +282,8 @@ tags: #ÔnTập #KhoaHọcVui #ThíNghiệmVui
 mau: Leo thang thử thách ba vòng
 # hook|san_choi|🧭 🧂 🎈 ❓|||0
 V? Ba bạn khoa học đang chờ thử thách!
-T! Mình leo ba vòng nhé!
-# problem|san_choi|🧭 🧲|||0
+T! Mình leo ba vòng nhé! Anh leo nhanh như sóc! [cười]
+# problem|san_choi|🧭 🧲^1.8|||0
 T. Vòng một: kim la bàn chỉ về hướng bắc.
 V. Vì Trái Đất như nam châm khổng lồ.
 # explore|san_choi|🧂 🥛 🏖️|||0
@@ -292,7 +292,7 @@ T. Còn cát thì không tan.
 # explore|san_choi|🎈 🧶 📄|||0
 T. Vòng ba: cọ bóng bay vào len.
 V! Bóng hút được giấy vụn đó!
-T! Hihi, em cười đau cả bụng! [cười]
+T! Muối biến mất, giấy bay dính bóng, phép màu thật! [cười]
 # interact|san_choi|🧭 🧂 🎈|||5
 V? Bé nhớ không, muối bỏ vào nước thì sao?
 # end|san_choi|🧂 🥛|||0
@@ -318,11 +318,11 @@ T. Hồ Gươm nằm giữa Hà Nội, thủ đô nước mình.
 V. Kể em nghe chuyện đi anh!
 # explore|vuon|⚔️ 👑 🐢|||0
 T. Ngày xưa vua Lê Lợi có thanh gươm thần đánh giặc.
-V! Dẹp giặc xong, rùa vàng nổi lên đòi gươm.
+V! Dẹp giặc xong, rùa vàng nổi lên đòi gươm. Ô, rùa biết nói nữa! [cười]
 # explore|vuon|⚔️ 🐢 🌊|||0
 T. Vua trả gươm cho rùa vàng giữa hồ.
 V. Vì thế hồ có tên là Hồ Gươm.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Rùa vàng ngậm gươm rồi lặn mất tiêu! [cười]
 # interact|vuon|🐢 ⚔️ 🏞️|||5
 T? Bé nhớ không, vua trả gươm cho ai?
 # end|vuon|🐢 ⚔️ 👑|||0
@@ -351,8 +351,8 @@ V. Huế có Kinh thành, nơi các vua nhà Nguyễn từng ở.
 T! Đó là di sản thế giới đó.
 # explore|dong_que|👒 🍜 ⛵|||0
 T. Các bạn Huế hay đội nón lá.
-V. Mình còn được ăn bún bò Huế thơm nữa.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V. Mình còn được ăn bún bò Huế thơm nữa. Thuyền chưa tới mà bụng em kêu rồi! [cười]
+T! Anh đội nón lá, trông giống bạn Huế chưa? [cười]
 # interact|dong_que|⛵ 🏯 🌊|||5
 V? Bé nhớ không, thuyền đi trên con sông nào?
 # end|dong_que|⛵ 🌊 🏯|||0
@@ -371,7 +371,7 @@ look: party,party|flower,flag
 tags: #QuanHọ #BắcNinh #DânCaViệt
 mau: Câu chuyện có vần
 # hook|san_choi|🎶 👘|||0
-V? Tiếng hát gì ngọt ngào thế anh?
+V? Tiếng hát gì ngọt như kẹo vậy anh? [cười]
 T! Quan họ Bắc Ninh đó em!
 # problem|san_choi|🎤 👘 🎶|||0
 T. Anh hát trước, em hát sau.
@@ -382,7 +382,7 @@ V. Nhìn ai cũng duyên dáng, thướt tha.
 # explore|san_choi|🌸 🎊 🎶|||0
 V! Mùa xuân có hội Lim hát quan họ.
 T. Quan họ là di sản của cả thế giới.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Anh hát trước, em đối lại, như hai chú chim hót! [cười]
 # interact|san_choi|🎤 🎶 👘|||5
 T? Hai bên thay nhau hát gọi là hát gì?
 # end|san_choi|🎤 🎶 👘|||0
@@ -401,7 +401,7 @@ look: default,explorer|flag,flower
 tags: #CồngChiêng #TâyNguyên #VănHóaViệt
 mau: Gọi điện thoại
 # hook|phong_khach|📞 🎶|||0
-T? Alo, ai đó? Sao nghe tiếng boong boong?
+T? Alo, ai đó? Sao nghe tiếng boong boong? Điện thoại anh rung hả? [cười]
 V? Tiếng gì mà vang xa thế anh?
 # problem|phong_khach|📞 ⛰️ 🔥|||0
 T. Bạn gọi từ Tây Nguyên, bên bếp lửa.
@@ -412,7 +412,7 @@ V. Nhiều dân tộc Tây Nguyên cùng chơi cồng chiêng.
 # explore|phong_khach|🌾 🎉 🥁|||0
 V. Tiếng chiêng vang trong lễ hội và mùa gặt.
 T! Cồng chiêng Tây Nguyên là di sản của thế giới.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Gõ cồng một cái, cả núi rừng cũng nghe thấy! [cười]
 # interact|phong_khach|📞 🥁 ⛰️|||5
 V? Bé đoán xem, nhạc cụ nào vang boong boong ở Tây Nguyên?
 # end|phong_khach|🥁 ⛰️ 🎶|||0
@@ -434,15 +434,15 @@ mau: Hộp quà bí mật
 V! Có hộp quà gửi từ vùng núi!
 T? Mở ra xem bên trong có gì nào!
 # problem|lop_hoc|🧣 🌈 ❓|||0
-T! Một chiếc khăn nhiều màu rực rỡ!
+T! Một chiếc khăn nhiều màu rực rỡ! Anh quàng thử nhé! [cười]
 V? Ai dệt khăn đẹp thế anh?
 # explore|lop_hoc|🧣 🧵 👚|||0
 T. Đó là khăn thổ cẩm, bà con dệt bằng tay.
 V. Mỗi dân tộc có hoa văn và áo riêng.
-# explore|lop_hoc|🇻🇳 👥 🤝|||0
+# explore|lop_hoc|🇻🇳 👥 🤝 🌈|||0
 V! Nước mình có năm mươi bốn dân tộc anh em.
 T. Mọi người sống thương nhau như một nhà.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Khăn nhiều màu thế, như cầu vồng mặc áo! [cười]
 # interact|lop_hoc|🧣 👚 🌈|||5
 V? Bé nhớ không, nước mình có bao nhiêu dân tộc?
 # end|lop_hoc|🇻🇳 👥 🌈|||0
@@ -462,7 +462,7 @@ tags: #BánhTét #BánhChưng #MónNgonViệt
 mau: Tranh luận Tôm sai Vani sửa
 # hook|bep|🟩 🍃|||0
 T! Bánh tét này vuông như bánh chưng!
-V? Sai rồi anh, bánh tét dài mà!
+V? Sai rồi anh, bánh tét dài mà! Anh nhầm hai bạn rồi! [cười]
 # problem|bep|🌯 🍃 ❓|||0
 V. Bánh tét hình trụ tròn và dài.
 T? Vậy bánh chưng hình gì nhỉ?
@@ -472,8 +472,8 @@ T! Miền Bắc hay gói bánh chưng.
 # explore|bep|🌯 🍃|||0
 V. Bánh tét gói bằng lá chuối.
 T. Miền Nam hay gói bánh tét.
-V! Hihi, em cười đau cả bụng! [cười]
-# interact|bep|🟩 🌯 ❓|||5
+V! Bánh tét nằm dài như đang ngủ, bánh chưng ngồi vuông vức! [cười]
+# interact|bep|🟩^0.8 🌯^1.8 ❓|||5
 T? Bé chỉ xem, bánh nào dài và tròn?
 # end|bep|🌯 🟩|||0
 V. Bánh tét dài và tròn.
@@ -495,14 +495,14 @@ V? Nhà mình ở đâu trên bản đồ nhỉ?
 T! Mình đi bốn bước quanh nước mình!
 # problem|lop_hoc|🌊 🗺️ 🇻🇳|||0
 T. Bước một: phía đông là biển Đông.
-V. Sóng xanh trải dài tít tắp.
+V. Sóng xanh trải dài tít tắp, em muốn nhảy xuống bơi! [cười]
 # explore|lop_hoc|🇱🇦 🇰🇭 🗺️|||0
 V. Bước hai: phía tây có nước Lào.
 T. Phía tây nam có nước Campuchia.
 # explore|lop_hoc|🇨🇳 🤝 🇻🇳|||0
 T. Bước ba: phía bắc là nước Trung Quốc.
 V! Bước bốn: ai cũng là hàng xóm của mình.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Sang chơi nhà hàng xóm, nhớ mang quà nhé! [cười]
 # interact|lop_hoc|🇱🇦 🇰🇭 🇨🇳|||5
 T? Bé nhớ không, phía đông nước mình là gì?
 # end|lop_hoc|🌊 🇻🇳|||0
@@ -522,7 +522,7 @@ tags: #ĐốiXứng #CánhBướm #MàuSắcVàHình
 mau: Tôm làm sai Vani sửa
 # hook|vuon|🦋 🖌️|||0
 T! Anh vẽ bướm xong rồi nè!
-V? Ơ, bướm chỉ có một cánh thôi!
+V? Ơ, bướm chỉ có một cánh thôi! Bay sao nổi! [cười]
 # problem|vuon|🦋 ❓|||0
 V. Bướm thật có hai cánh giống nhau.
 T? Giống nhau là sao em?
@@ -532,7 +532,7 @@ T. Vẽ một bên, bên kia phải y chang.
 # explore|vuon|🦋 🖌️ 🌸|||0
 T! Để anh vẽ nốt cánh bên kia.
 V. Giờ bướm có hai cánh đều nhau, đẹp quá!
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Bướm một cánh bay vòng vòng, chóng mặt quá! [cười]
 # interact|vuon|🦋 📄 ❓|||5
 T? Bé chỉ xem, hai cánh bướm giống hay khác nhau?
 # end|vuon|🦋 🌸|||0
@@ -552,17 +552,17 @@ tags: #SơnTinhThủyTinh #VuaHùng #TruyệnCổ
 mau: Kể chuyện từng bước
 # hook|dong_que|⛰️ 🌊 ❓|||0
 V? Sao mùa mưa nước sông dâng cao?
-T! Anh kể chuyện Sơn Tinh Thủy Tinh nhé.
+T! Anh kể chuyện Sơn Tinh Thủy Tinh nhé. Nghe là mê liền! [cười]
 # problem|dong_que|👑 👸|||0
 T. Vua Hùng muốn chọn chồng cho công chúa Mị Nương.
 V. Có hai chàng đến xin cưới.
 # explore|dong_que|⛰️ 🌊 👸|||0
 T. Bước một: Sơn Tinh là thần núi, Thủy Tinh là thần nước.
 V. Sơn Tinh đến trước, đón công chúa về núi.
-# explore|dong_que|🌊 ⛰️ 🏘️|||0
+# explore|dong_que|🌊 ⛰️^1.8 🏘️^0.7|||0
 V! Bước hai: Thủy Tinh tức giận, dâng nước thật cao.
 T. Sơn Tinh nâng núi cao hơn nữa.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Hai thần thi nhau, nước lên một bậc, núi lên một bậc! [cười]
 # interact|dong_que|⛰️ 🌊 ❓|||5
 T? Bé nhớ không, ai là thần núi?
 # end|dong_que|⛰️ 👑|||0
@@ -584,7 +584,7 @@ mau: Đố vui ba vòng
 V? Ba nơi đẹp đang chờ đố vui!
 T! Mình qua ba vòng nhé!
 # problem|bien|🐢 ⚔️ 🏞️|||0
-T. Vòng một: rùa vàng đòi gươm ở hồ nào?
+T. Vòng một: rùa vàng ngậm gươm lặn mất, là ở hồ nào? [cười]
 V. Là Hồ Gươm ở Hà Nội.
 # explore|bien|🏯 ⛵ 🌊|||0
 V. Vòng hai: thuyền đi trên sông nào ở Huế?
@@ -592,7 +592,7 @@ T. Là sông Hương thơ mộng.
 # explore|bien|🏖️ 🌊 🇻🇳|||0
 T. Vòng ba: bãi biển cát vàng ở Quảng Trị?
 V! Là biển Cửa Tùng quê mình.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Anh thích cả ba nơi, chưa biết đi nơi nào trước! [cười]
 # interact|bien|🐢 🏯 🏖️|||5
 V? Bé nhớ không, Hồ Gươm ở thành phố nào?
 # end|bien|🏞️ 🇻🇳|||0
