@@ -360,7 +360,7 @@ V. Ông ơi, ông có khỏe không ạ?
 # explore|phong_khach|📞 😊 🌸|||0
 T! Ông ơi, hôm nay con tập vẽ hoa!
 V. Con nói chậm để ông nghe rõ nhé.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Ôi, anh nói hăng quá, ông bảo nghe vang cả nhà! [cười]
 # problem|phong_khach|📞 👴 🤗|||0
 T. Ông khen con giỏi, ông vui lắm!
 V. Mình còn phải chào ông trước khi tắt máy.
@@ -368,7 +368,7 @@ V. Mình còn phải chào ông trước khi tắt máy.
 T? Bé nói thử câu chào ông trước khi tắt máy nào!
 # end|phong_khach|📞 👴 💛|||0
 V. Con chào ông ạ, hẹn gặp ông nhé!
-T! Gọi cho ông bà, ông bà vui lắm. [cười chung]
+T! Ông nghe giọng cháu là vui cả ngày! [cười chung]
 
 === ky 92
 title: Bà Xách Nặng Quá, Giúp Nhé?
@@ -390,7 +390,7 @@ V. Con chào bà ạ, bà đi từ từ nhé!
 # explore|dong_que|👵 🪑 🌳|||0
 V. Vòng hai: mời bà ngồi nghỉ dưới cây.
 T. Mời bà ngồi nghỉ, bà mỏi chân rồi.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Anh trải khăn cho bà, như trải ngai vàng! [cười]
 # problem|dong_que|🧺 🍎 👵|||0
 T~ Vòng ba: giỏ nặng, mình xách giúp được không?
 V. Mình hỏi bà trước, rồi gọi mẹ cùng giúp.
@@ -398,7 +398,7 @@ V. Mình hỏi bà trước, rồi gọi mẹ cùng giúp.
 T? Bé chọn xem, giúp bà bằng cách nào?
 # end|dong_que|👵 🙏 💛|||0
 V! Mở cửa, mời bà ngồi nghỉ.
-T. Giúp người già là em ngoan. [cười chung]
+T! Bà khen hai đứa chăm như hai chú ong! [cười chung]
 
 === ky 93
 title: Em Bé Khóc Òa, Anh Làm Gì?
@@ -420,7 +420,7 @@ V. Em bé thích gấu bông lắm!
 # explore|phong_ngu|👶 🎵 🤗|||0
 V. Mình hát nhỏ cho em nghe đi anh.
 T! Ru em ngủ, em đừng khóc nữa nhé!
-V! Hihi, em cười đau cả bụng! [cười]
+V! Anh hát nghe như gà con chiếp chiếp! [cười]
 # problem|phong_ngu|👶 😭 👩|||0
 T~ Em vẫn khóc, hay là em đói rồi?
 V. Mình gọi mẹ giúp, không bế em một mình.
@@ -428,7 +428,7 @@ V. Mình gọi mẹ giúp, không bế em một mình.
 T? Bé nghĩ, em khóc mãi thì gọi ai?
 # end|phong_ngu|👶 👩 💛|||0
 V. Em đã cười rồi, mẹ ơi!
-T! Anh giúp mẹ chăm em là ngoan nhất. [cười chung]
+T! Em bé cười, còn nắm tóc anh nữa kìa! [cười chung]
 
 === ky 94
 title: Hộp Bút Màu Chung Của Lớp
@@ -453,12 +453,12 @@ V! Vẽ thì phải cầm nhẹ nhàng thôi!
 # explore|lop_hoc|🖍️ 🧰 ✅|||0
 V. Dùng xong thì đậy nắp, cất vào hộp.
 T. Đồ chung là của cả lớp nên mình giữ gìn.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Bút bị bẻ như que kem, bút kêu ái ái kìa! [cười]
 # interact|lop_hoc|🖍️ 🧰 💥|||4
 T? Bé nghĩ, dùng bút xong mình phải làm gì?
 # end|lop_hoc|🖍️ 🧰 😊|||0
 V! Dùng nhẹ tay, cất đúng chỗ.
-T. Đồ chung của lớp, cả lớp giữ gìn. [cười chung]
+T! Cả hộp bút cười tươi, màu nào cũng đủ! [cười chung]
 
 === ky 95
 title: Vẽ Hỏng Rồi, Mình Vẽ Lại Nhé!
@@ -483,12 +483,12 @@ V. Vòng hai: lấy tờ giấy mới nhé.
 # explore|phong_khach|🖌️ 🌈 🌻|||0
 T. Vòng ba: vẽ lại, lần này đẹp hơn!
 V! Ơ, em vẽ được bông hoa rồi!
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Ôi, bông hoa nhìn giống cái bánh xèo! [cười]
 # interact|phong_khach|🎨 🌻 🙋|||4
 T? Bé nói, vẽ hỏng thì mình làm gì?
 # end|phong_khach|🎨 🌻 🎉|||0
 V! Em thử lại và em làm được!
-T. Sai rồi làm lại, em càng giỏi. [cười chung]
+T! Tờ giấy hỏng anh gấp máy bay, bay vù! [cười chung]
 
 === ky 96
 title: Bạn Không Ăn Được Món Này
@@ -510,15 +510,15 @@ V. Anh đừng ép bạn, bạn ăn vào sẽ khó chịu.
 # explore|bep|🥛 🍎|||0
 V. Có bạn bị dị ứng với một vài món ăn.
 T. Anh hiểu rồi, mình không ép bạn nữa.
-# explore|bep|👩 🍪 ❓|||0
+# explore|bep|👩 🍪 ❓ 🍎|||0
 V! Trước khi chia đồ ăn, mình hỏi mẹ trước.
 T. Và mình mời bạn món khác bạn ăn được!
-V! Hihi, em cười đau cả bụng! [cười]
+V! Anh gọi món như đầu bếp: một đĩa táo thơm phức! [cười]
 # interact|bep|🍪 🙅 👩 🍎|||4
 T? Bé nghĩ, bạn nói không ăn được thì mình có ép không?
 # end|bep|🍎 🤝 💛|||0
 V. Không ép bạn, và hỏi mẹ trước.
-T! Mình quan tâm bạn thật nhiều. [cười chung]
+T! Bạn cắn táo kêu rộp rộp, nghe vui tai ghê! [cười chung]
 
 === ky 97
 title: Trưa Nắng Cần Nghỉ Một Chút
@@ -543,12 +543,12 @@ T. Chiều dậy anh khỏe hơn nhỉ?
 # explore|phong_ngu|😊 🏃 ⚽ 🧸|||0
 V! Dậy rồi chơi bóng vui hơn nhiều.
 T. Anh ngủ trưa nhé, em ôm gấu bông.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Gấu bông cũng ngáp theo anh nè! [cười]
 # interact|phong_ngu|😴 🧸 ☀️|||4
 T? Bé nói, trưa mình nên chơi hay nghỉ?
 # end|phong_ngu|😴 🧸 😊|||0
 V. Ngủ trưa giúp cơ thể khỏe.
-T! Dậy rồi mình vui hơn. [cười chung]
+T! Anh dậy rồi, còn gấu bông thì ngủ tiếp! [cười chung]
 
 === ky 98
 title: Xin Lỗi Bằng Một Việc Làm
@@ -570,7 +570,7 @@ T. Xin lỗi bạn, mình lỡ làm đổ bi.
 # explore|san_choi|🔴 🔵 🧺|||0
 V. Bước hai: giúp bạn nhặt bi lên.
 T! Bước ba: nhặt đủ vào hộp, không sót viên nào.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Viên bi lăn tròn, chạy trốn dưới gầm ghế! [cười]
 # problem|san_choi|🔴 🔵 ✅|||0
 V. Bước bốn: nhớ cẩn thận lần sau.
 T. Anh sẽ đi chậm, không chạy gần bạn.
@@ -578,7 +578,7 @@ T. Anh sẽ đi chậm, không chạy gần bạn.
 T? Bé nghĩ, ngoài lời xin lỗi, mình làm gì nữa?
 # end|san_choi|🔴 🔵 🤝|||0
 V! Xin lỗi và nhặt giúp bạn.
-T. Làm đúng, bạn vui lòng tha thứ. [cười chung]
+T! Bạn bảo: Không sao, anh chạy chậm thôi nhé! [cười chung]
 
 === ky 99
 title: Thử Thách Bé Tự Lập Ba Vòng
@@ -600,12 +600,12 @@ V. Kéo chăn phẳng, xếp gối ngay ngắn.
 # explore|phong_ngu|🪮 🪞|||0
 V. Vòng hai: chải tóc nhẹ nhàng.
 T! Soi gương xem, tóc gọn rồi!
-# explore|phong_khach|🎒 📚 ✏️|||0
+# explore|phong_khach|🎒 📚 ✏️ 🧸|||0
 T. Vòng ba: bỏ sách vở vào cặp.
 V~ Em kiểm tra lại, đủ rồi chưa nhỉ?
-T! Hihi, em cười đau cả bụng! [cười]
+T! Ôi, anh suýt bỏ gấu bông vào cặp! [cười]
 # interact|phong_khach|🛏️ 🪮 🎒 ⏰|||5
 T? Bé nói xem, ba vòng gồm những việc gì?
-# end|phong_khach|🛏️ 🪮 🎒 🏆|||0
+# end|phong_khach|🛏️ 🪮 🎒 🧸 🏆|||0
 V! Dọn giường, chải tóc, soạn cặp.
-T. Mình tự làm được hết, giỏi quá! [cười chung]
+T! Gấu bông kêu: cho em đi học với! [cười chung]
