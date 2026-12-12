@@ -1,5 +1,5 @@
 {
- "n": 73,
+ "n": 74,
  "episodes": [
   {
    "code": "TV001",
@@ -1111,12 +1111,29 @@
    "topic": "BÉ TẬP ĐẾM — Hai Cộng Một Là Mấy?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-12"
+  },
+  {
+   "code": "TV074",
+   "series": "chu",
+   "opening": "Mặt trăng mất mũ rồi!",
+   "bg": "vuon",
+   "emoji": [
+    "🌙",
+    "🦷",
+    "🍚",
+    "👋",
+    "💛"
+   ],
+   "title": "Chữ Ă Đội Mũ Úp Ăn Trăng",
+   "topic": "BÉ HỌC CHỮ CÁI — Chữ Ă Đội Mũ Úp Ăn Trăng",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-12"
   }
  ],
  "series": {
   "kham": 12,
   "ky": 20,
   "dem": 19,
-  "chu": 6
+  "chu": 7
  }
 }
