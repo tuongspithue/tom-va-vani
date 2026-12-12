@@ -1,5 +1,5 @@
 {
- "n": 72,
+ "n": 73,
  "episodes": [
   {
    "code": "TV001",
@@ -1095,12 +1095,28 @@
    "topic": "BÉ TẬP ĐẾM — Ai Về Nhất, Ai Về Nhì?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-11"
+  },
+  {
+   "code": "TV073",
+   "series": "dem",
+   "opening": "Ong ơi, bay nhanh đi đâu thế?",
+   "bg": "vuon",
+   "emoji": [
+    "🐝",
+    "🌸",
+    "👋",
+    "💛"
+   ],
+   "title": "Hai Cộng Một Là Mấy?",
+   "topic": "BÉ TẬP ĐẾM — Hai Cộng Một Là Mấy?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-12"
   }
  ],
  "series": {
   "kham": 12,
   "ky": 20,
-  "dem": 18,
+  "dem": 19,
   "chu": 6
  }
 }
