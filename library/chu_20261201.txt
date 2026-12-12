@@ -19,10 +19,10 @@ V~ Ghế, bắt đầu bằng gờ, do gờ và hờ ghép lại.
 T! Gờ, ê, ghê. Dấu sắc thành ghế!
 V! À, ghế nằm sau cánh cửa kìa!
 T. Bé đọc theo: gờ, ghế, ghế!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ghế trốn giỏi hơn cả anh Tôm! [cười]
 # answer|bep|🪑 🚪|ghế||
 V. Em tìm ra ghế rồi!
-T. Giờ mình ngồi ăn cơm thôi.
+T. Giờ mình ngồi ăn cơm thôi. Ghế kêu cọt kẹt! [cười]
 # interact|bep|🪑 🍽️||r|5
 V? Bé nghe nhé: ghế. Bắt đầu bằng gờ ghép hay cờ?
 # end|bep|🪑 🎉|gh||
@@ -47,10 +47,10 @@ T~ Tên chú là nghé. Bắt đầu bằng ngh, đọc là ngờ.
 V! Ngờ, ê, nghê. Dấu sắc thành nghé!
 T! Mẹ trâu nghe tiếng, chạy tới ngay.
 V. Bé đọc theo: ngờ, nghé, nghé!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Nghé con kêu nghé ọ, nghe ngộ ghê! [cười]
 # answer|phong_ngu|🐃 🌾 🏠|nghé||
 T. Nghé gặp mẹ rồi, vui quá!
-V. Hai mẹ con cùng về nhà.
+V. Hai mẹ con cùng về nhà, nghé nhảy tưng tưng! [cười]
 # interact|phong_ngu|🐃 🌾||r|5
 V? Chú nghé con bắt đầu bằng ngh hay gh?
 # end|phong_ngu|🐃 🎉|ngh||
@@ -75,10 +75,10 @@ V~ Gi đọc là dờ, giống chữ d.
 T! Dờ, o, dò, hỏi thành giỏ!
 V! Bà bán hàng cho em mượn giỏ đây.
 T. Bé đọc theo: dờ, giỏ, giỏ!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+T! Rau cao quá, anh nhìn không thấy đường! [cười]
 # answer|cho_que|🧺 🥬 🥕|giỏ||
 V. Rau xanh, cà rốt đỏ, vào giỏ hết!
-T. Giỏ đầy rồi, về nhà thôi.
+T. Giỏ đầy rồi! Giỏ nặng, anh xách ối ối! [cười]
 # interact|cho_que|🧺 🥬||r|5
 V? Bé nghe nhé: giỏ. Chữ đầu là gi hay gh?
 # end|cho_que|🧺 🎉|gi||
@@ -103,10 +103,10 @@ T~ Qu đọc là quờ, hai chữ đi liền nhau.
 V! Quờ, a, qua. Dấu hỏi thành quả!
 T! Mở hộp ra, là quả táo đỏ!
 V. Bé đọc theo: quờ, quả, quả!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Anh đoán là cục đá, ai ngờ là táo! [cười]
 # answer|phong_khach|🍎 🍊 🍌|quả||
 T. Quả táo, quả cam, quả chuối.
-V. Quả nào cũng thơm ngon!
+V. Quả nào cũng thơm ngon! Anh Tôm ăn chuối luôn rồi! [cười]
 # interact|phong_khach|🍎 🍊||r|5
 V? Bé nghe nhé: quả. Chữ đầu là qu hay cờ?
 # end|phong_khach|🍎 🎉|qu||
@@ -131,9 +131,9 @@ T~ Ang là a với ngờ ghép lại.
 V! Bờ, ang, bang. Dấu hỏi thành bảng!
 T! Anh sửa lại: bảng đen rồi.
 V. Bé đọc theo: ang, bang, bảng!
-T! Ha ha, vui như đi chơi vậy! [cười]
+V! Chữ bản của anh nhòe như đám mây! [cười]
 # answer|lop_hoc|📝 🖍️|bảng||
-T. Chữ bảng đẹp rồi nhé.
+T. Chữ bảng đẹp rồi nhé. Phấn dính đầy mũi anh! [cười]
 V. Em cảm ơn anh nhiều!
 # interact|lop_hoc|📝||r|5
 V? Bé nghe nhé: bảng. Vần là ang hay an?
@@ -159,10 +159,10 @@ T~ Anh là a với nhờ hợp lại, đọc là anh.
 T! Chờ, anh, chanh. Là quả chanh!
 V! Chanh vàng rơi xuống cỏ xanh.
 T. Bé đọc theo: anh, chanh, chanh!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh nếm chanh, chua nhăn cả mặt! [cười]
 # answer|vuon|🍋 🌳 🥤|chanh||
 V. Mẹ vắt chanh pha nước mát.
-T. Bản tin xin kết thúc tại đây!
+T. Phóng viên Tôm xin đi uống nước đã! [cười]
 # interact|vuon|🍋 🍊||r|5
 V? Bé nghe nhé: chanh. Vần là anh hay an?
 # end|vuon|🍋 🎉|anh||
@@ -187,10 +187,10 @@ T. À, anh đùa thôi! Tiếng măng có vần ăng.
 V! Mờ, ăng, măng. Ă ngắn, rồi ngờ!
 T! Măng non nhú lên từ gốc tre.
 V. Bé đọc theo: ăng, măng, măng!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Anh tưởng măng mọc trên mây, mây ơi! [cười]
 # answer|dong_que|🎋 🌱 🍲|măng||
 T. Mẹ nấu canh măng thơm lắm.
-V. Măng giòn giòn, ngon thật!
+V. Măng giòn giòn, anh nhai rau ráu! [cười]
 # interact|dong_que|🎋 ☁️||r|5
 V? Bé nghe nhé: măng. Vần là ăng hay ang?
 # end|dong_que|🎋 🎉|ăng||
@@ -215,10 +215,10 @@ T. Vòng hai: giỏ, bắt đầu bằng dờ.
 V. Vòng ba: quả, bắt đầu bằng quờ.
 T! Gờ, ghế. Dờ, giỏ. Quờ, quả!
 V. Bé đọc theo ba tiếng nhé!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh đọc ghế thành giỏ, giỏ thành ghế! [cười]
 # answer|san_choi|🪑 🧺 🍎|ghế||
 T. Ghế, giỏ, quả. Hay quá!
-V. Hai anh em được huy chương!
+V. Hai anh em được huy chương! Anh Tôm đeo ngược rồi! [cười]
 # interact|san_choi|🪑 🧺 🍎||r|5
 V? Bé nghe nhé: quả. Bắt đầu bằng gờ, dờ hay quờ?
 # end|san_choi|🍎 🏆|quả||
@@ -243,10 +243,10 @@ T~ Ia là i với a ghép lại.
 V! Mờ, ia, mia. Dấu sắc thành mía!
 T! Mía ngọt ép ra nước mát lạnh.
 V. Bé đọc theo: ia, mía, mía!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh hút mía òng ọc, hết sạch ly! [cười]
 # answer|cho_que|🥤 🥤|mía||
 T. Hai ly nước mía đây ạ!
-V. Chúc anh uống ngon miệng!
+V. Chúc anh uống ngon! Ly hết nhanh quá! [cười]
 # interact|cho_que|🥤||r|5
 V? Bé nghe nhé: mía. Vần là ia hay ua?
 # end|cho_que|🥤 🎉|ia||
@@ -271,10 +271,10 @@ T~ Ua là u với a hợp lại.
 T! Cờ, ua, cua. Cua có hai càng to!
 V! Cua bò ngang, lách tách, lách tách.
 T. Bé đọc theo: ua, cua, cua!
-V! Ôi, buồn cười quá đi mất! [cười]
+T! Anh bò ngang như cua, đụng cả cây! [cười]
 # answer|bien|🦀 🌊 🏖️|cua||
 V. Chú cua chui vào hang rồi.
-T. Mình vẫy tay chào cua nhé!
+T. Mình vẫy tay chào cua nhé! Cua vẫy càng chào lại! [cười]
 # interact|bien|🦀 🐟||r|5
 V? Bé nghe nhé: cua. Vần là ua hay ia?
 # end|bien|🦀 🎉|ua||
@@ -299,9 +299,9 @@ T~ Dừa hút nước từ đất lên. Tên dừa có vần ưa.
 T! Dờ, ưa, dưa. Dấu huyền thành dừa!
 V! Ư có râu, rồi đến a.
 T. Bé đọc theo: ưa, dừa, dừa!
-V! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh lắc quả dừa, nước kêu ọc ạch! [cười]
 # answer|vuon|🥥 💧 🌴|dừa||
-V. Em hiểu rồi! Nước dừa mát lắm.
+V. Em hiểu rồi! Anh Tôm uống dừa kêu ục ục! [cười]
 T. Dừa còn có cơm trắng thơm.
 # interact|vuon|🥥 🌴||r|5
 V? Bé nghe nhé: dừa. Vần là ưa hay ua?
@@ -327,10 +327,10 @@ V~ Tên hoa có vần oa, o với a ghép lại.
 T! Hờ, oa, hoa. Là bông hoa hồng!
 V! Hoa đỏ thắm, thơm thơm.
 T. Bé đọc theo: oa, hoa, hoa!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh hái hoa, bướm đậu trên mũ anh! [cười]
 # answer|lop_hoc|🌸 🌹|hoa||
 V. Tặng cô bông hoa này nhé!
-T. Cô giáo cười thật tươi!
+T. Cô giáo cười tươi, cài hoa lên tóc! [cười]
 # interact|lop_hoc|🌸 🌹||r|5
 V? Bé nghe nhé: hoa. Vần là oa hay ua?
 # end|lop_hoc|🌸 🎉|oa||
@@ -355,9 +355,9 @@ V~ Khoe có vần oe, o với e ghép lại.
 V! Khờ, oe, khoe. Khoe tranh với mẹ!
 T! Anh em khoe nhau rồi cùng vui.
 V. Bé đọc theo: oe, khoe, khoe!
-T! Ôi, buồn cười quá đi mất! [cười]
+V! Anh khoe tranh, mực dính đầy mũi! [cười]
 # answer|phong_ngu|🖼️ 🖼️ 👩|khoe||
-T. Tranh nào cũng đẹp hết.
+T. Tranh nào cũng đẹp hết. Mèo anh vẽ giống củ khoai! [cười]
 V. Mình cùng treo lên tường nhé!
 # interact|phong_ngu|🖼️ 🖼️||r|5
 V? Bé nghe nhé: khoe. Vần là oe hay oa?
@@ -383,9 +383,9 @@ T~ Bà ở Huế, tên có vần uê.
 T! Hờ, uê, huê. Dấu sắc thành Huế!
 V! Ở Huế có cung điện và sông Hương.
 T. Bé đọc theo: uê, Huế, Huế!
-V! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh nói to quá, bà bảo nhỏ thôi con! [cười]
 # answer|phong_khach|📞 🏯 👵|Huế||
-V. Bà ở Huế khỏe lắm.
+V. Bà ở Huế khỏe lắm. Bà cười khúc khích! [cười]
 T. Bà nhắn mình về chơi đó!
 # interact|phong_khach|🏯 📞||r|5
 V? Bé nghe nhé: Huế. Vần là uê hay oe?
@@ -411,9 +411,9 @@ T~ Là huy hiệu. Tiếng đầu có vần uy.
 V! Hờ, uy, huy. U với y ghép lại.
 T! Vòng hai chạy nhanh, vòng ba nhảy xa!
 V. Bé đọc theo: uy, huy, huy!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh chạy nhanh quá, giày bay mất một chiếc! [cười]
 # answer|san_choi|🏅 🏃 🏁|huy||
-T. Anh về đích rồi!
+T. Anh về đích rồi! Ối, huy hiệu cài ngược! [cười]
 V. Em cũng đến nơi, hai huy hiệu!
 # interact|san_choi|🏅||r|5
 V? Bé nghe nhé: huy. Vần là uy hay ui?
@@ -439,10 +439,10 @@ T. Bước hai: cua, vần ua. Cua bò ngang trên cát.
 V. Bước ba: dừa, vần ưa.
 T! Mía, ia. Cua, ua. Dừa, ưa!
 V. Bé đọc theo ba tiếng nhé!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Anh đọc cua thành mía, nhầm hết! [cười]
 # answer|dong_que|🥤 🦀 🥥 🏁|mía||
 T. Bước bốn: mình về đích rồi!
-V. Hành trình thật vui!
+V. Hành trình thật vui! Anh bò ngang như cua! [cười]
 # interact|dong_que|🥤 🦀 🥥||r|5
 V? Bé nghe nhé: dừa. Vần là ia, ua hay ưa?
 # end|dong_que|🥥 🎉|ưa||
@@ -467,9 +467,9 @@ T~ Mình đọc từng chữ một cho chậm.
 V! Mẹ. Có. Cá. Mẹ có cá!
 T! Mẹ nấu cá thơm cho cả nhà.
 V. Bé đọc theo: mẹ, có, cá!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Đọc nhỏ thôi, kẻo gối thức dậy! [cười]
 # answer|phong_ngu|👩 🐟 🍚|||
-T. Mẹ có cá, nhà mình ăn cơm!
+T. Mẹ có cá, nhà mình ăn cơm! Bụng anh kêu ục ục! [cười]
 V. Mình đọc được cả câu rồi!
 # interact|phong_ngu|👩 🐟||r|5
 V? Mẹ có gì nhỉ? Bé đọc to nhé!
@@ -495,11 +495,11 @@ T~ Mình đọc từng chữ cho đúng nhé.
 V! Mẹ. Mua. Quả. Cam.
 T! Mẹ mua quả cam!
 V. Bé đọc theo: mẹ, mua, quả, cam!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh đọc giấy ngược, thành mua mẹ cam! [cười]
 # answer|cho_que|🍊 🍊 🛒||
 T. Anh nhớ rồi, mua cam cho mẹ!
 V. Giấy nhắc giúp mình nhiều lắm!
-T. Lần sau anh sẽ đọc giấy trước.
+T. Lần sau anh đọc giấy trước, đừng đọc ngược! [cười]
 # interact|cho_que|🧾 🍊||r|5
 V? Mẹ mua quả gì? Bé đọc thử nhé!
 # end|cho_que|🍊 🎉||

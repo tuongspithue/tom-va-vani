@@ -541,9 +541,9 @@ T. Phờ do pờ và hờ ghép lại.
 V! Phờ, ơ, phơ. Dấu hỏi là phở!
 T! Phở nóng thơm mùi hành.
 V. Bé đọc theo: phờ, phở, phở!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh húp phở, hành dính đầy mũi! [cười]
 # answer|bep|🍜 🥢|phở||
-T. Một bát phở ra ngay đây!
+T. Một bát phở ra ngay đây! Ối, nóng lưỡi anh! [cười]
 V. Em cảm ơn đầu bếp Tôm!
 # interact|bep|🍜||r|5
 T? Bé nghe nhé: phở. Bắt đầu bằng phờ hay pờ?
@@ -564,13 +564,13 @@ mau: Tôm làm sai Vani sửa
 T. Anh mua hai bắp gô nhé!
 V? Ơ! Anh đọc đúng chưa nhỉ?
 # problem|cho_que|🌽 ❓||||
-V~ Anh đọc thiếu một âm rồi.
+V~ Bắp gô là bắp gì hả anh? [cười]
 T~ Chữ đầu là ngờ, do nờ và gờ ghép lại.
 # explore|cho_que|🌽|ng|r|
 V! Ngờ, ô, ngô. Bắp ngô vàng ươm!
 T! Ngô luộc nóng hổi, thơm lắm.
 V. Bé đọc theo: ngờ, ngô, ngô!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Anh gặm bắp ngô, hạt bay tứ tung! [cười]
 # answer|cho_que|🌽x2|ngô||
 T. Anh hiểu rồi, mua hai bắp ngô!
 V. Em cảm ơn bác nhé!
