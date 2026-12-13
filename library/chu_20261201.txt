@@ -524,9 +524,9 @@ V~ Em sẽ đọc từng chữ một ạ.
 V! Bà. Có. Giỏ. Cá. To.
 T! Bà có giỏ cá to!
 V. Bé đọc theo: bà, có, giỏ, cá, to!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Cô đọc nhanh quá, líu cả lưỡi luôn! [cười]
 # answer|lop_hoc|👵 🧺 🐟|||
-T. Em đọc đúng hết, giỏi lắm!
+T. Em đọc đúng hết! Cô quên sạch luôn! [cười]
 V. Em cảm ơn cô Tôm!
 # interact|lop_hoc|👵 🧺 🐟||r|5
 V? Bà có cái gì to? Bé đọc to nhé!
@@ -552,9 +552,9 @@ T~ Hai tiếng nghe giống mà khác chữ đầu.
 V! Chờ, e, che. Là che mưa bằng ô!
 T! Trờ, e, tre. Là cây tre xanh!
 V. Bé đọc theo: che, che, tre, tre!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh che mưa bằng cây tre, ướt nhẹp luôn! [cười]
 # answer|troi_mua|☔ 🎋|che||
-T. Anh hiểu rồi, che mưa bằng ô!
+T. Anh hiểu rồi! Ô che mưa, tre thì không! [cười]
 V. Còn tre thì mọc ở vườn.
 # interact|troi_mua|☔ 🎋||r|5
 V? Che mưa hay tre mưa? Bé nghe chữ đầu nhé!
