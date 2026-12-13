@@ -1,5 +1,5 @@
 {
- "n": 78,
+ "n": 79,
  "episodes": [
   {
    "code": "TV001",
@@ -1202,11 +1202,31 @@
    "topic": "BÉ HỌC CHỮ CÁI — Ấm Trà, Mây Và Chữ Â Mũ Nhọn",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-13"
+  },
+  {
+   "code": "TV079",
+   "series": "ky",
+   "opening": "Anh ơi, cái lỗ này là gì thế?",
+   "bg": "phong_khach",
+   "emoji": [
+    "🔌",
+    "⚡",
+    "✋",
+    "🚫",
+    "👩",
+    "👨",
+    "📣",
+    "💖"
+   ],
+   "title": "Ổ Điện Không Phải Đồ Chơi",
+   "topic": "BÉ HỌC KỸ NĂNG — Ổ Điện Không Phải Đồ Chơi",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-13"
   }
  ],
  "series": {
   "kham": 14,
-  "ky": 21,
+  "ky": 22,
   "dem": 19,
   "chu": 8
  }
