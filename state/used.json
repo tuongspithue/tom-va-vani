@@ -1,5 +1,5 @@
 {
- "n": 76,
+ "n": 77,
  "episodes": [
   {
    "code": "TV001",
@@ -1166,10 +1166,29 @@
    "topic": "BÉ KHÁM PHÁ — Đồ Dùng Trong Nhà Biết Làm Gì?",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-12"
+  },
+  {
+   "code": "TV077",
+   "series": "kham",
+   "opening": "Ôi! Rổ trái cây đẹp như cầu vồng!",
+   "bg": "cho_que",
+   "emoji": [
+    "🍎",
+    "🍌",
+    "🍇",
+    "🍊",
+    "🥝",
+    "👋",
+    "💛"
+   ],
+   "title": "Cầu Vồng Trong Rổ Trái Cây",
+   "topic": "BÉ KHÁM PHÁ — Cầu Vồng Trong Rổ Trái Cây",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-13"
   }
  ],
  "series": {
-  "kham": 13,
+  "kham": 14,
   "ky": 21,
   "dem": 19,
   "chu": 7
