@@ -217,12 +217,12 @@ mau: Tranh luận Tôm sai Vani sửa
 T! Năm đôi giày, Tôm đếm được chín chiếc!
 V? Ơ, chín chiếc sao mà có năm đôi được?
 # problem|phong_khach|👟x10||||
-T~ Tôm đếm từng chiếc một mà.
+T~ Tôm đếm từng chiếc một mà. Chắc một chiếc trốn đi chơi! [cười]
 V. Mỗi đôi có hai chiếc. Mình đếm theo đôi nhé.
 # explore|phong_khach|👟x10||r|
 V! Một đôi là hai. Hai đôi là bốn.
 T! Ba đôi là sáu, bốn đôi là tám, năm đôi là mười!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Giày đi một chiếc thì Tôm phải nhảy lò cò! [cười]
 # answer|phong_khach|👟x10|10||
 V. Năm đôi giày có mười chiếc.
 T- Tôm đếm thiếu một chiếc rồi. Đếm theo đôi dễ hơn!
@@ -246,12 +246,12 @@ mau: Đố vui ba vòng
 V! Đố vui đây! Có bốn chiếc xe ba bánh!
 T? Tất cả có bao nhiêu cái bánh xe?
 # problem|san_choi|🛺x4||||
-T~ Mỗi xe có ba bánh. Mình đếm theo xe nhé.
+T~ Mỗi xe ba bánh. Đếm từng bánh chóng mặt quá! Đếm theo xe nhé. [cười]
 V. Một xe ba bánh, hai xe thì sao?
 # explore|san_choi|🛺x4 ⚫x12||r|
 V! Một xe là ba. Hai xe là sáu. Ba xe là chín.
 T! Bốn xe là mười hai!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Xe kêu cọc cạch, bánh nào cũng quay tít! [cười]
 # answer|san_choi|🛺x4 ⚫x12|12||
 V. Bốn xe, mỗi xe ba bánh, tất cả mười hai bánh.
 T. Đếm cách ba nhanh thật!
@@ -273,14 +273,14 @@ field:
 mau: Kể chuyện từng bước
 # hook|bep|📦x9 🔵x9||||
 V? Hộp bi này còn thiếu một viên!
-T. Đang có chín mươi chín viên thôi.
+T. Chín mươi chín viên thôi, một viên trốn đi chơi rồi! [cười]
 # problem|bep|📦x9 🔵x9||||
 T~ Chín chục và chín viên lẻ.
 V. Thêm một viên nữa thì sao nhỉ?
 # explore|bep|📦x9 🔵x9 🔵|99+1||
 V! Chín viên lẻ thêm một viên là mười viên.
 T! Đủ mười viên thì gom thành một chục!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Oa, viên bi lăn vào hộp, lọt cái bụp! [cười]
 # answer|bep|📦x10|100||
 V. Bây giờ có mười chục, là một trăm viên bi.
 T. Số liền sau chín mươi chín là một trăm!
@@ -304,12 +304,12 @@ mau: Tranh luận Tôm sai Vani sửa
 T? Bảy viên kẹo, hai bạn. Chia sao đây?
 V. Mỗi bạn một viên trước nhé.
 # problem|vuon|🍬x7 🧒x2||||
-T~ Mỗi bạn hai viên, rồi ba viên.
+T~ Mỗi bạn hai viên, rồi ba viên. Tôm thèm quá! [cười]
 V. Chia mãi vẫn còn dư một viên kẹo lẻ.
 # explore|vuon|🍬x6 🧒x2 🍬|7÷2||
 V! Mỗi bạn được ba viên, tổng cộng sáu viên.
 T! Còn dư một viên, không chia đều được nữa.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Viên kẹo lẻ đứng một mình, buồn thiu à! [cười]
 # answer|vuon|🍬x6 🧒x2 🍬|7÷2||
 V. Bảy chia hai, mỗi bạn ba viên, dư một viên.
 T. Viên dư mình bẻ đôi chia nhau nhé!
@@ -333,12 +333,12 @@ mau: Câu chuyện có vần
 T? Ba bạn, mà chỉ có một cái bánh!
 V. Mình cắt ba miếng, ai cũng có phần.
 # problem|dong_que|🎂 🔪||||
-T~ Cắt thành ba miếng to nhỏ khác nhau thì sao?
+T~ Cắt một miếng bằng cái nón, miếng kia bằng nút áo thì sao? [cười]
 V. Bạn nhỏ sẽ buồn. Ba miếng phải bằng nhau.
 # explore|dong_que|🎂 🧒x3|1/3||
 V! Chia thành ba phần bằng nhau.
 T! Mỗi bạn lấy một phần. Một phần ba cái bánh!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Miếng nào bằng nhau thì cả ba bạn cười toe! [cười]
 # answer|dong_que|🎂 🧒x3|1/3||
 V. Một phần ba là một trong ba phần bằng nhau.
 T. Ba phần ghép lại là đủ cả cái bánh!
@@ -359,7 +359,7 @@ tags: #ĐổiTiền #TiềnViệt
 field: 
 mau: Nhà hàng gọi món
 # hook|cho_que|💵 🏪||||
-T? Bác bán hàng nói hết tiền lẻ rồi!
+T? Bác bán hàng gãi đầu: hết tiền lẻ rồi! [cười]
 V. Mình có một tờ năm nghìn đồng.
 # problem|cho_que|💵 🍬||||
 T~ Mua kẹo ba nghìn, mà bác không thối được.
@@ -367,7 +367,7 @@ V. Mình đổi tờ lớn ra tờ nhỏ trước nhé.
 # explore|cho_que|💵x5|5||
 V! Một tờ năm nghìn đổi thành năm tờ một nghìn.
 T! Một, hai, ba, bốn, năm tờ!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Năm tờ một nghìn, Tôm cầm đầy cả hai tay! [cười]
 # answer|cho_que|💵x3 🍬|3||
 V. Trả ba tờ một nghìn mua kẹo ba nghìn.
 T. Tờ lớn đổi ra nhỏ thì trả vừa đủ!
@@ -396,7 +396,7 @@ V. Sau đó so với mười nghìn đang có.
 # explore|phong_khach|✏️x6 📓x5|6+5||
 V! Sáu cộng năm. Sáu thêm bốn là mười, thêm một nữa.
 T! Là mười một!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Bút với vở cãi nhau xem ai đắt hơn! [cười]
 # answer|phong_khach|✏️ 📓 💵x10|6+5||
 V. Mười một nghìn lớn hơn mười nghìn.
 T- Vậy là không đủ tiền. Mình chọn một món thôi!
@@ -420,12 +420,12 @@ mau: Thám tử tìm manh mối
 T? Cây bút chì này dài bao nhiêu nhỉ?
 V. Mình dùng thước kẻ để đo.
 # problem|lop_hoc|✏️ 📏||||
-T~ Tôm đặt bút chì ở giữa thước.
+T~ Tôm đặt bút chì ở giữa thước, nằm võng luôn! [cười]
 V. Ơ, như vậy đo sai rồi! Phải đặt từ số không.
 # explore|lop_hoc|✏️ 📏|10cm||
 V! Đầu bút chì chạm số không.
 T! Đầu kia chạm số mười. Dài mười xăng-ti-mét!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Bút chì thẳng đuôi như lính đứng nghiêm! [cười]
 # answer|lop_hoc|✏️ 📏|10cm||
 V. Cây bút dài mười xăng-ti-mét.
 T. Nhớ đặt số không ở đầu nhé!
@@ -454,10 +454,10 @@ V. Giờ rưỡi thì kim dài đi nửa vòng rồi.
 # explore|phong_ngu|🕞|3:30||
 V! Kim dài chỉ số sáu. Kim ngắn nằm giữa ba và bốn.
 T! Vậy là ba giờ rưỡi!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Kim ngắn với kim dài chơi trò rượt đuổi! [cười]
 # answer|phong_ngu|🕞 🌳|3:30||
 V. Ba giờ cộng thêm nửa tiếng là ba giờ rưỡi.
-T. Mình thay áo đi công viên thôi!
+T. Thay áo thôi! Đừng mặc ngược như hôm qua nhé! [cười]
 # interact|phong_ngu|🕟|||5
 T? Kim dài chỉ số sáu, kim ngắn giữa bốn và năm. Là mấy giờ?
 # end|phong_ngu|🕟|4:30||
@@ -483,7 +483,7 @@ T. Mỗi tuần có bảy ngày nhé.
 # explore|dong_que|📅x2|7+7||
 T! Một tuần bảy ngày, thêm một tuần nữa.
 V! Bảy cộng bảy. Bảy thêm ba là mười, thêm bốn nữa.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Bảy cộng bảy, Tôm đếm bằng cả ngón tay ngón chân luôn! [cười]
 # answer|dong_que|📅x2 👵|14||
 T. Hai tuần là mười bốn ngày.
 V. Mười bốn ngày nữa ông bà về!
@@ -512,7 +512,7 @@ V. Nhưng bảy bạn phải về ăn cơm rồi!
 # explore|san_choi|🧒x10 🏠||12+5-7||
 V! Bước một, thêm vào: mười hai cộng năm bằng mười bảy.
 T! Bước hai, bớt đi: mười bảy trừ bảy bằng mười!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Nghe bạn về ăn cơm, bụng Tôm kêu ọt ọt! [cười]
 # answer|san_choi|🧒x10 🏠|10||
 V. Sân chơi còn lại mười bạn.
 T. Làm từng bước thì không bị rối!
@@ -541,7 +541,7 @@ V. Hai mươi rồi mười tám. Số tiếp theo là gì?
 # explore|vuon|🐸 🌿x5|20|r|
 V! Hai mươi, mười tám, mười sáu.
 T! Mười bốn, mười hai, mười!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ếch nhảy lùi mà kêu ộp ộp, lạc cả đường! [cười]
 # answer|vuon|🐸 🌿x5|-2||
 V. Mỗi lần nhảy, số giảm đi hai.
 T. Ếch nhảy được sáu lần rồi!
@@ -570,7 +570,7 @@ V. Gợi ý hai: nhỏ hơn mười. Còn gợi ý ba là số chẵn.
 # explore|lop_hoc|🔐 🔢||||
 V! Lớn hơn bảy và nhỏ hơn mười là tám hoặc chín.
 T! Số chẵn thì chỉ có tám!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Tôm thử số bảy, ổ khóa lắc đầu nguầy nguậy! [cười]
 # answer|lop_hoc|🔓 🔢|8||
 V. Số bí mật là tám.
 T. Cạch! Ổ khóa mở rồi!

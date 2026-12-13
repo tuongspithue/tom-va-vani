@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 59, còn 943.**
+**Tổng: 1002 bài, đã đăng 63, còn 939.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 19, còn 231
@@ -259,7 +259,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 249 | ⏳ | Đi Một Vòng Quanh Hồ Tam Giác |  | Trò chơi nhập vai | Chu vi hình tam giác: ba cạnh ba, bốn, năm mét cộng lại bằng mười hai mét | C |
 | 250 | ⏳ | Bốn Ổ Khoá Cổng Lâu Đài |  | Kể chuyện cổ tích ngắn | Ôn tập: tính từ trái sang phải, tìm số bị trừ, đọc giờ kém, chu vi tam giác qua bốn ổ khoá lâu đài | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 7, còn 225
+## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 8, còn 224
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -270,7 +270,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 5 | ✅ | Cá, Cam Và Chữ C Tròn Tròn |  |  | Nhận biết chữ c, âm cờ | A |
 | 6 | ✅ | Ôn Tập: Bảng Chữ Cái Bị Xáo Trộn |  |  | Ôn các chữ a, o, ô, ơ, c với âm đọc và từ quen | B |
 | 7 | ✅ | Chữ Ă Đội Mũ Úp Ăn Trăng |  |  | Nhận biết chữ ă (a đội mũ cong), âm á | A |
-| 8 | ⏳ | Ấm Trà, Mây Và Chữ Â Mũ Nhọn |  |  | Nhận biết chữ â (a đội mũ nhọn), âm ớ, phân biệt với ă | B |
+| 8 | ✅ | Ấm Trà, Mây Và Chữ Â Mũ Nhọn |  |  | Nhận biết chữ â (a đội mũ nhọn), âm ớ, phân biệt với ă | B |
 | 9 | ⏳ | Chữ E Và Chiếc Xe Của Em Bé |  |  | Nhận biết chữ e, âm e | A |
 | 10 | ⏳ | Ếch Con Đội Mũ Là Chữ Ê |  |  | Nhận biết chữ ê (e đội mũ), âm ê | B |
 | 11 | ⏳ | Quả Bóng Bò Bánh Chữ B |  |  | Nhận biết chữ b, âm bờ | B |
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 12, còn 229
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 14, còn 227
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -512,8 +512,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 10 | ✅ | Đàn Và Trống Hát Gì Đây? | Văn hóa & quê hương | Đoán tiếng đố vui | Nhận biết tiếng và hình dáng một số nhạc cụ: trống, đàn, kèn | A |
 | 11 | ✅ | Tiếng Trống To, Tiếng Trống Nhỏ | Khoa học vui | Bản tin phóng viên | Phân biệt âm thanh to và nhỏ, biết dùng lực mạnh hay nhẹ tạo ra âm thanh khác nhau | A |
 | 12 | ✅ | Ông Trăng Và Các Vì Sao | Trái Đất & thời tiết | Kể chuyện đêm | Nhận biết trăng và sao xuất hiện trên bầu trời đêm | A |
-| 13 | ⏳ | Đồ Dùng Trong Nhà Biết Làm Gì? | Thế giới quanh bé | Nhà hàng gọi món | Biết công dụng của một số đồ dùng quen thuộc: ca uống nước, nồi nấu, bàn chải, khăn | A |
-| 14 | ⏳ | Cầu Vồng Trong Rổ Trái Cây | Thực vật |  | Ăn nhiều loại trái cây nhiều màu sắc | B |
+| 13 | ✅ | Đồ Dùng Trong Nhà Biết Làm Gì? | Thế giới quanh bé | Nhà hàng gọi món | Biết công dụng của một số đồ dùng quen thuộc: ca uống nước, nồi nấu, bàn chải, khăn | A |
+| 14 | ✅ | Cầu Vồng Trong Rổ Trái Cây | Thực vật |  | Ăn nhiều loại trái cây nhiều màu sắc | B |
 | 15 | ⏳ | Nhà Của Ai Ở Đâu? | Động vật |  | Biết nơi sống của con vật: chuồng, ao, tổ, hang | B |
 | 16 | ⏳ | Năm Cánh Cửa Bí Mật Của Cơ Thể | Cơ thể |  | Biết năm giác quan: nhìn, nghe, ngửi, nếm, sờ | B |
 | 17 | ⏳ | Nổi Hay Chìm Đây? | Khoa học vui | Thí nghiệm dự đoán | Dự đoán và thử xem vật nổi hay chìm trong nước, nhận biết nổi và chìm | B |
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 21, còn 258
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 22, còn 257
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -767,7 +767,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 19 | ✅ | Cây Nhỏ Cần Bé Chăm Sóc | Việc nhà & trách nhiệm |  | Biết chăm sóc cây và thú cưng: nhớ làm đều đặn | B |
 | 20 | ✅ | Vi Khuẩn Sợ Bàn Chải Đánh Răng | Sức khỏe & nếp sống |  | Đánh răng sáng và tối, đánh đủ các mặt răng | B |
 | 21 | ✅ | Dạ, Thưa Ông Bà! | Giao tiếp & lễ phép |  | Biết chào hỏi và nói dạ, thưa với người lớn | B |
-| 22 | ⏳ | Ổ Điện Không Phải Đồ Chơi | An toàn bản thân |  | Không nghịch ổ điện, gọi người lớn khi thấy nguy hiểm | B |
+| 22 | ✅ | Ổ Điện Không Phải Đồ Chơi | An toàn bản thân |  | Không nghịch ổ điện, gọi người lớn khi thấy nguy hiểm | B |
 | 23 | ⏳ | Đồ Chơi Ơi, Về Nhà Thôi! | Việc nhà & trách nhiệm |  | Cất đồ chơi vào hộp sau khi chơi | A |
 | 24 | ⏳ | Nắm Tay Mẹ Khi Qua Đường | An toàn bản thân |  | Nắm tay người lớn, nhìn đèn tín hiệu khi qua đường | B |
 | 25 | ⏳ | Số Điện Thoại Của Mẹ Là Gì? | An toàn bản thân |  | Nhớ họ tên và số điện thoại của bố mẹ | C |
