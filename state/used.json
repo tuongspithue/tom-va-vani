@@ -1,5 +1,5 @@
 {
- "n": 77,
+ "n": 78,
  "episodes": [
   {
    "code": "TV001",
@@ -1185,12 +1185,29 @@
    "topic": "BÉ KHÁM PHÁ — Cầu Vồng Trong Rổ Trái Cây",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-13"
+  },
+  {
+   "code": "TV078",
+   "series": "chu",
+   "opening": "Khói bay lên từ ấm trà kìa!",
+   "bg": "bep",
+   "emoji": [
+    "🫖",
+    "☁️",
+    "🌳",
+    "👋",
+    "💛"
+   ],
+   "title": "Ấm Trà, Mây Và Chữ Â Mũ Nhọn",
+   "topic": "BÉ HỌC CHỮ CÁI — Ấm Trà, Mây Và Chữ Â Mũ Nhọn",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-13"
   }
  ],
  "series": {
   "kham": 14,
   "ky": 21,
   "dem": 19,
-  "chu": 7
+  "chu": 8
  }
 }
