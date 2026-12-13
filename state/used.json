@@ -1,5 +1,5 @@
 {
- "n": 79,
+ "n": 80,
  "episodes": [
   {
    "code": "TV001",
@@ -1222,10 +1222,30 @@
    "topic": "BÉ HỌC KỸ NĂNG — Ổ Điện Không Phải Đồ Chơi",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-13"
+  },
+  {
+   "code": "TV080",
+   "series": "kham",
+   "opening": "Ôi! Mấy bạn thú lạc nhà rồi!",
+   "bg": "dong_que",
+   "emoji": [
+    "🐶",
+    "🐟",
+    "🐦",
+    "🏠",
+    "🌳",
+    "🌊",
+    "🪺",
+    "👋"
+   ],
+   "title": "Nhà Của Ai Ở Đâu?",
+   "topic": "BÉ KHÁM PHÁ — Nhà Của Ai Ở Đâu?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-13"
   }
  ],
  "series": {
-  "kham": 14,
+  "kham": 15,
   "ky": 22,
   "dem": 19,
   "chu": 8
