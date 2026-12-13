@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 63, còn 939.**
+**Tổng: 1002 bài, đã đăng 64, còn 938.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 19, còn 231
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 14, còn 227
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 15, còn 226
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -514,7 +514,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 12 | ✅ | Ông Trăng Và Các Vì Sao | Trái Đất & thời tiết | Kể chuyện đêm | Nhận biết trăng và sao xuất hiện trên bầu trời đêm | A |
 | 13 | ✅ | Đồ Dùng Trong Nhà Biết Làm Gì? | Thế giới quanh bé | Nhà hàng gọi món | Biết công dụng của một số đồ dùng quen thuộc: ca uống nước, nồi nấu, bàn chải, khăn | A |
 | 14 | ✅ | Cầu Vồng Trong Rổ Trái Cây | Thực vật |  | Ăn nhiều loại trái cây nhiều màu sắc | B |
-| 15 | ⏳ | Nhà Của Ai Ở Đâu? | Động vật |  | Biết nơi sống của con vật: chuồng, ao, tổ, hang | B |
+| 15 | ✅ | Nhà Của Ai Ở Đâu? | Động vật |  | Biết nơi sống của con vật: chuồng, ao, tổ, hang | B |
 | 16 | ⏳ | Năm Cánh Cửa Bí Mật Của Cơ Thể | Cơ thể |  | Biết năm giác quan: nhìn, nghe, ngửi, nếm, sờ | B |
 | 17 | ⏳ | Nổi Hay Chìm Đây? | Khoa học vui | Thí nghiệm dự đoán | Dự đoán và thử xem vật nổi hay chìm trong nước, nhận biết nổi và chìm | B |
 | 18 | ⏳ | Bốn Mùa Đi Qua Vườn Nhà | Trái Đất & thời tiết | Hành trình bốn trạm | Nhận biết bốn mùa xuân, hạ, thu, đông qua thời tiết và hoa lá | B |

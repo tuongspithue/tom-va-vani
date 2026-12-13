@@ -14,7 +14,7 @@ mau: Thí nghiệm dự đoán
 V! Anh ơi, vòi nước chảy hoài kìa!
 T. Anh đang đánh răng mà.
 # problem|bep|🚰 💧 🪣 😟|||0
-V? Anh chải răng, nước chảy đi đâu?
+V? Nước chảy đi chơi xa rồi hả? [cười]
 T~ Mình hứng nước vào xô thử xem.
 # explore|bep|🚰 🪣 💧|||0
 V! Vòi chảy suốt, xô đầy luôn rồi!
@@ -22,7 +22,7 @@ T? Nhiều nước vậy, mà mình chỉ cần một cốc thôi.
 # explore|bep|🥛 🪥 🚰 🌱|||0
 T. Lấy một cốc nước, rồi khóa vòi lại.
 V. Nước còn nhiều, để dành tưới cây nè.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Oa, cây khát nước, uống ừng ực! [cười]
 # interact|bep|🚰 🪥 🥛 🙋|||5
 T? Lúc chải răng, bé làm gì với vòi?
 # end|bep|🚰 ✅ 🌱 😊|||0
@@ -52,7 +52,7 @@ T. Bước ba, thêm chút đường và nước mát.
 # explore|bep|🥄 🥛 🧽|||0
 T! Bước bốn, khuấy đều rồi lau bàn gọn gàng.
 V. Nước chanh mát lạnh, uống ngon ghê!
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Ôi, chanh chua làm mặt anh nhăn tít! [cười]
 # interact|bep|🍋 🧼 🥄 🥛 🙋|||5
 T? Bước đầu tiên khi pha nước là gì?
 # end|bep|🧼 🍋 🥤 😊|||0
@@ -82,7 +82,7 @@ V. Một một bốn, gọi chú cứu hỏa khi có cháy.
 # explore|phong_khach|🚑 👩 📞|||0
 V! Một một năm, gọi cấp cứu khi có người bị thương.
 T. Nói rõ nhà ở đâu, nói bình tĩnh nhé.
-V! Hihi, em cười đau cả bụng! [cười]
+V. Em nhớ rồi! Một một ba, như ba bánh bao! [cười]
 # interact|phong_khach|👮 🚒 🚑 🙋|||5
 T? Có cháy, bé nhờ gọi số nào?
 # end|phong_khach|🚒 📞 🏠 😊|||0
@@ -112,7 +112,7 @@ T. Cô nghe anh kể, cô thương anh lắm.
 # explore|lop_hoc|👩 🤝 😊|||0
 V. Cô nói chuyện với bạn, bạn xin lỗi anh.
 T. Anh thấy nhẹ hẳn, vui lên rồi.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Cô nói một câu, bạn đỏ mặt như quả cà chua! [cười]
 # interact|lop_hoc|👩 🛑 😔 🙋|||5
 T? Bị trêu mãi, bé nhờ ai giúp?
 # end|lop_hoc|👩 🛑 😊|||0
@@ -142,7 +142,7 @@ T. Đúng rồi, buồn một chút rồi thử lại.
 # explore|phong_khach|✏️ 📖 💪|||0
 T. Mỗi ngày làm thêm một bài nhỏ thôi.
 V! Lần sau em sẽ làm tốt hơn.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Em làm bài mỗi ngày, bút cũng mừng! [cười]
 # interact|lop_hoc|📝 😞 💪 🙋|||5
 T? Làm chưa tốt, bé nên làm gì?
 # end|lop_hoc|📝 💪 😊|||0
@@ -168,11 +168,11 @@ V- Phòng tối quá, em không dám nhìn.
 T~ Mình làm thám tử soi đèn xem sao.
 # explore|phong_ngu|🔦 💡 🧥|||0
 T. Anh bật đèn ngủ lên, soi đèn pin vào góc.
-V? Ủa, cái bóng đó là gì vậy?
+V? Ủa, cái bóng đứng im như tượng! [cười]
 # explore|phong_ngu|🧥 🧸 😄|||0
 T! Là cái áo khoác treo trên móc.
 V. Em cười rồi, hết sợ rồi nè.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Áo khoác giơ tay chào: chào em nhé! [cười]
 # interact|phong_ngu|🔦 🧥 😨 🙋|||5
 T? Sợ bóng tối, bé làm gì đầu tiên?
 # end|phong_ngu|💡 👩 😊|||0
@@ -202,7 +202,7 @@ T. Mẹ ơi, con thích xe này lắm.
 # explore|cho_que|👩 📝 🐷|||0
 V. Mẹ nói: con để dành tiền, mua sau nhé.
 T! Vậy anh bỏ tiền vào heo đất để dành.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Heo đất kêu cạch cạch: no rồi, no rồi! [cười]
 # interact|cho_que|🚗 👩 😭 🙋|||5
 T? Mẹ không mua, bé nên làm gì?
 # end|cho_que|🚗 🐷 😊|||0
@@ -232,7 +232,7 @@ T. Thứ sáu dọn phòng, thứ bảy đi chơi.
 # explore|phong_khach|📅 👵 👴|||0
 T! Chủ nhật về thăm ông bà.
 V. Vậy là đủ bảy ngày, mỗi ngày một việc.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Thứ sáu dọn phòng, đồ chơi tự chạy về hộp! [cười]
 # interact|phong_khach|📅 🏊 🙋|||5
 T? Bé học bơi vào thứ mấy?
 # end|phong_khach|📅 🏊 😊|||0
@@ -254,7 +254,7 @@ mau: Tôm làm sai Vani sửa
 V- Anh hẹn em ba giờ, giờ mới tới!
 T! Ôi, anh xin lỗi em!
 # problem|san_choi|⏰ 😔 ⏳|||0
-T~ Anh mải xem tivi nên quên giờ.
+T~ Anh mải xem tivi, mắt dính vào luôn! [cười]
 V. Em đứng chờ buồn lắm đó.
 # explore|san_choi|📺 ⏰ 🔔|||0
 V. Lần sau, anh hẹn chuông trước giờ chơi.
@@ -262,7 +262,7 @@ T. Chuông reo, anh tắt tivi ngay.
 # explore|san_choi|👟 🎒 ✅|||0
 T! Anh mang giày, xách cặp, đi sớm luôn.
 V. Em và anh gặp nhau thật vui.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Chuông reo, tivi anh tắt cái bụp! [cười]
 # interact|san_choi|⏰ 😔 🙋|||5
 T? Đúng giờ giúp bạn thấy thế nào?
 # end|san_choi|⏰ 🤝 😊|||0
@@ -292,7 +292,7 @@ T. Mỗi nơi nói một giọng, đều hay cả.
 # explore|lop_hoc|🧒 🎒 😊|||0
 T! Anh mời bạn chơi chung, bạn cười tươi rồi.
 V. Giọng khác nhau, mình vẫn là bạn.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Mỗi giọng một điệu, nghe như bài hát! [cười]
 # interact|lop_hoc|🧒 🗣️ 🤝 🙋|||5
 T? Bạn nói giọng lạ, bé làm gì?
 # end|lop_hoc|🧒 🤝 😊|||0

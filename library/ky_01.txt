@@ -689,7 +689,8 @@ T. Đi chậm, đi trên vạch cho người đi bộ.
 # interact|cho_que|🔴 🟢||r|4
 V? Đèn đỏ thì mình làm gì?
 # end|cho_que|🟢 🚶|||
-T! Dừng lại! Bé nhớ nắm tay mẹ nhé!
+T! Dừng lại! Chân anh dính keo hả? [cười]
+T. Bé nhớ nắm tay mẹ nhé!
 V! Bé qua đường an toàn, hoan hô! [cười chung]
 
 === ky 25

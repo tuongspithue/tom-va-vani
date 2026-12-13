@@ -343,7 +343,7 @@ tags: #BiếtƠn #LaoĐộng #BéHọcKỹNăng
 mau: Thư từ điện thoại
 # hook|dong_que|🧹 🛣️ ✨|||0
 V! Sáng nay đường sạch bóng luôn!
-T? Ai quét đường giúp mình nhỉ?
+T? Chổi tự bay đi quét hả? [cười]
 # problem|dong_que|🧑 🧹 🗑️|||0
 T. À, là chú lao công dậy từ sớm.
 V~ Mình chưa cảm ơn chú bao giờ.
@@ -353,7 +353,7 @@ T. Cảm ơn chú đã quét đường cho tụi con.
 # explore|dong_que|🧹 🌸 🤝 😊|||0
 T! Mình tặng chú một bông hoa.
 V. Chú cười vui lắm, em cũng vui nữa.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Chú cười toe, râu cũng cười theo! [cười]
 # interact|dong_que|🧹 💌 🙋|||5
 T? Bé nói lời gì với chú lao công?
 # end|dong_que|🧹 🌸 💌|||0
@@ -372,7 +372,7 @@ look: sport,default|flower,balloon
 tags: #TôntrọngSựKhácBiệt #GiúpĐỡ #BéHọcKỹNăng
 mau: Câu chuyện nhập vai
 # hook|lop_hoc|♿ 🚪 🧒|||0
-V? Bạn Mai kẹt trước cửa lớp kìa!
+V? Bạn Mai chưa vào được lớp kìa!
 T? Bạn đang gặp khó khăn gì nhỉ?
 # problem|lop_hoc|♿ 🪜 🤔|||0
 V. Cửa có bậc, bạn vào hơi khó.
@@ -383,7 +383,7 @@ T. Bạn nói cần thì mình mới giúp.
 # explore|lop_hoc|♿ 👩 🏫|||0
 V! Mình chạy đi gọi cô giáo đến giúp.
 T. Cô giúp bạn, mình mời bạn chơi cùng.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Cả lớp xếp hàng chào, cửa mở toang luôn! [cười]
 # interact|lop_hoc|♿ 🤝 🙋|||5
 T? Muốn giúp bạn, bé làm gì trước?
 # end|lop_hoc|♿ 🤝 😊|||0
@@ -402,7 +402,7 @@ look: explorer,pajama|magnifier,book
 tags: #TựHọc #ThửTrước #BéHọcKỹNăng
 mau: Hành trình bốn bước
 # hook|lop_hoc|🧩 😩 🧱|||0
-T- Bài ghép hình khó quá, anh bỏ cuộc!
+T- Ghép hình khó quá, đầu anh xoắn tít! [cười]
 V? Anh đã thử hết cách chưa?
 # problem|lop_hoc|🧩 🤷|||0
 T. Anh chưa biết làm thế nào hết.
@@ -413,7 +413,7 @@ T. Bước hai: tìm mảnh có góc trước.
 # explore|lop_hoc|🧩 🧩 ✅|||0
 V. Bước ba: thử ghép từng mảnh một.
 T! Ghép được vài mảnh rồi, vui quá!
-V! Ha ha, em thấy vui ghê! [cười]
+V! Oa, mảnh góc nằm dưới bàn anh nè! [cười]
 # interact|lop_hoc|🧩 👩 🙋|||5
 T? Làm xong bước thử mà vẫn khó thì sao?
 # end|lop_hoc|🧩 👩 🤝|||0
@@ -443,7 +443,7 @@ T. Hít vào, thở ra, anh thấy đỡ hơn.
 # explore|lop_hoc|👋 😊 🧒|||0
 V! Rồi mình chào bạn: xin chào, mình là Tôm.
 T. Bạn cười lại, anh vui rồi!
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Anh hít sâu quá, bay luôn cái mũ! [cười]
 # interact|lop_hoc|🏫 💓 🙋|||5
 T? Khi hồi hộp, bé làm gì cho bình tĩnh?
 # end|lop_hoc|🌬️ 👋 😊|||0
@@ -462,7 +462,7 @@ look: sport,party|flag,balloon
 tags: #GiảiQuyếtMâuThuẫn #LắngNghe #BéHọcKỹNăng
 mau: Bản tin phóng viên
 # hook|san_choi|⚽ 😠 🧒 🧒|||0
-V! Hai bạn đang giành quả bóng kìa!
+V! Hai bạn giành bóng, bóng chóng mặt rồi! [cười]
 T? Bạn nào lấy trước vậy?
 # problem|san_choi|⚽ 🗣️ 🗣️|||0
 T. Bản tin: bạn nào cũng nói là mình trước.
@@ -473,7 +473,7 @@ T. Rồi đến lượt bạn thứ hai kể.
 # explore|san_choi|⚽ 🤝 😊|||0
 T! Hai bạn nghĩ ra cách: chơi chung.
 V. Mỗi bạn đá năm phút rồi đổi nhé.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Oa, quả bóng nằm im mà hai bạn cãi! [cười]
 # interact|san_choi|⚽ 🎤 👂 🙋|||5
 T? Khi hai bạn cãi nhau, bé làm gì trước?
 # end|san_choi|⚽ 👂 🤝|||0
@@ -503,7 +503,7 @@ V. Kể cho mẹ không bị mắng đâu.
 # explore|phong_khach|👨 👩 👵 🤝|||0
 V! Mình kể cho bố, mẹ hoặc bà tin cậy.
 T. Người lớn sẽ giúp mình thấy nhẹ lòng.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Bụng nhẹ tênh, em bay lên luôn nè! [cười]
 # interact|phong_khach|🤫 😟 🙋|||5
 T? Bí mật làm bé lo thì kể cho ai?
 # end|phong_khach|🤫 👩 😊|||0
@@ -533,7 +533,7 @@ T. Ngón ba là bà, nhà mình ai cũng thương em.
 # explore|lop_hoc|👩 🏫 👮|||0
 V! Ngón bốn là cô giáo ở trường.
 T. Ngón năm là chú công an khi lạc đường.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Ôi, em vẽ thừa một ngón, sáu ngón luôn! [cười]
 # interact|phong_khach|🖐️ ❤️ 🙋|||5
 T? Bé có năm người tin cậy là ai?
 # end|phong_khach|🖐️ ❤️ 😊|||0
@@ -552,7 +552,7 @@ look: explorer,party|magnifier,flag
 tags: #TrungThực #CủaRơi #BéHọcKỹNăng
 mau: Thám tử tìm manh mối
 # hook|san_choi|👛 💵 😮|||0
-T! Anh nhặt được chiếc ví ngoài sân!
+T! Ví ơi, ai làm rơi em thế? [cười]
 V? Ví của ai đánh rơi nhỉ?
 # problem|san_choi|👛 🤔 🙈|||0
 T~ Anh muốn giữ lại, chắc không ai biết.
@@ -563,7 +563,7 @@ T. Ừ, ví của ai thì phải trả người đó.
 # explore|lop_hoc|👛 👩 🤝 ✅|||0
 T! Anh đưa ví cho cô giáo giúp tìm chủ.
 V. Chủ ví đến, cười vui và cảm ơn anh.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Chủ ví mừng quá, nhảy lên như thỏ! [cười]
 # interact|san_choi|👛 👩 🙋|||5
 T? Nhặt được ví, bé làm gì?
 # end|san_choi|👛 👩 😊|||0
@@ -586,14 +586,14 @@ V! Thử thách ba vòng bắt đầu rồi anh!
 T? Vòng một là gì vậy?
 # explore|cho_que|☔ 🚗 🛒|||0
 V. Vòng một: áo mưa là cần hay muốn?
-T! Cần chứ, còn ô tô đồ chơi thì muốn.
+T! Cần chứ! Ô tô đồ chơi thì chỉ muốn thôi. [cười]
 # explore|cho_que|📝 🥕 🍅 ✅|||0
 V. Vòng hai: viết danh sách, mua đủ món.
 T. Mua món nào, anh gạch món đó.
 # explore|phong_khach|⏰ 🔔 📖|||0
 V. Vòng ba: hẹn giờ làm bài rồi mới chơi.
 T! Chuông reo, anh xong bài, được chơi rồi!
-V! Ha ha, em thấy vui ghê! [cười]
+V! Chuông reo, anh chạy nhanh hơn cả gió! [cười]
 # interact|phong_khach|📝 ⏰ 💰 🙋|||5
 T? Ba vòng gồm những việc gì?
 # end|phong_khach|📝 ⏰ 🏆|||0
