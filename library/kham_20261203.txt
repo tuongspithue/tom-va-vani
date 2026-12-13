@@ -76,14 +76,14 @@ T? Trứng này của con vật nào nhỉ?
 V! Mình chơi đố vui ba vòng nhé!
 # problem|dong_que|🐔 🦆 🥚|||0
 V. Vòng một: gà mái và vịt đẻ gì?
-T. Gà và vịt đẻ trứng.
+T! Gà đẻ trứng, vịt cũng đẻ trứng. Cục ta cục tác! [cười]
 # explore|dong_que|🐟 🐢 🥚|||0
 T. Vòng hai: cá và rùa thì sao?
 V. Cá và rùa cũng đẻ trứng.
-# explore|dong_que|🐶 🐱 🐄|||0
+# explore|dong_que|🐶 🐱 🥚|||0
 V! Vòng ba: chó, mèo, bò mẹ thì khác.
 T. Các bạn ấy đẻ con rồi cho bú sữa.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Ôi, mèo mà đẻ trứng thì ngộ ghê! Meo meo! [cười]
 # interact|dong_que|🐔 🥚 🐶 🐱|||5
 V? Bé chọn xem, con gà đẻ trứng hay đẻ con?
 # end|dong_que|🐔 🥚 🐱|||0
@@ -109,11 +109,11 @@ T. Rổ này có cà rốt, cải và cà chua.
 V? Anh nhìn xem chúng mọc ở đâu thế?
 # explore|cho_que|🥕 ⛏️ 🌱|||0
 V. Cà rốt là củ, mọc dưới đất.
-T. Phải nhổ lên mới thấy củ cam.
+T! Nhổ lên nào! Oa, củ cam chui ra nè! [cười]
 # explore|cho_que|🥬 🍅 🌿|||0
 T. Cải ta ăn lá, lá xanh trên mặt đất.
 V! Cà chua là quả, treo trên cành cây.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Cà chua mà mọc dưới đất thì thành củ mất! [cười]
 # interact|cho_que|🥕 🥬 🍅|||5
 T? Bé chỉ xem, củ nào mọc dưới đất?
 # end|cho_que|🥕 🌱|||0
@@ -139,11 +139,11 @@ V. Đỏ, xanh, đỏ, xanh, rồi gì nữa?
 T. Anh đoán là hình đỏ.
 # explore|lop_hoc|🔴 🔵 🔴 🔵 🔴|||0
 V! Đúng rồi, quy luật là lặp lại.
-T. Màu cứ đổi phiên nhau mãi.
+T! Màu cứ đổi phiên nhau như chong chóng! [cười]
 # explore|lop_hoc|⭐ 🌙 ⭐ 🌙 ❓|||0
 T. Vòng hai: sao, trăng, sao, trăng.
 V. Hình tiếp theo là ngôi sao.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Hình nào cũng đổi phiên, như anh em mình chia kẹo! [cười]
 # interact|lop_hoc|🟩 🟨 🟩 🟨 ❓|||5
 V? Bé đoán xem, xanh, vàng, xanh, vàng, rồi gì?
 # end|lop_hoc|🟩 🟨 🟩|||0
@@ -161,19 +161,19 @@ field: Màu sắc & hình
 look: default,default|brush,flower
 tags: #DàiNgắn #SoSánh #MàuSắcVàHình
 mau: Tôm làm sai Vani sửa
-# hook|lop_hoc|✏️ 🖍️ ❓|||0
+# hook|lop_hoc|✏️^1.5 🖍️^1.0 ❓|||0
 T! Bút này dài hơn bút kia nè!
 V? Ơ, anh so sánh đúng chưa?
 # problem|lop_hoc|✏️ 🖍️ 📏|||0
 V. Anh để hai bút lệch nhau rồi.
-T? Nhưng bút của anh nhô ra mà.
-# explore|lop_hoc|✏️^1.9 🖍️^1.0 ✅|||0
+T? Nhưng bút anh nhô ra trước mà! Anh thắng chứ! [cười]
+# explore|lop_hoc|✏️^1.5 🖍️^1.0 ✅|||0
 V. Phải đặt hai bút cùng một đầu.
 T. À, để hai đầu thẳng hàng nhé.
-# explore|lop_hoc|✏️ 🖍️ ✅|||0
+# explore|lop_hoc|✏️^1.5 🖍️^1.0 ✅|||0
 T! Giờ thì thấy rõ rồi.
 V. Bút chì xanh dài hơn bút màu đỏ.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Bút anh nhô ra, hóa ra là anh gian lận! [cười]
 # interact|lop_hoc|✏️^1.9 🖍️^1.0 ❓|||5
 T? Bé nhìn xem, bút nào ngắn hơn?
 # end|lop_hoc|✏️ 📏|||0
@@ -198,12 +198,12 @@ V? Sao nó lại mềm nhũn thế?
 V. Em để nó ngoài nắng một lúc.
 T? Vậy nắng làm sô cô la chảy à?
 # explore|san_choi|🍫 ☀️ 💧|||0
-T. Mình đoán nhé: nóng thì chảy.
+T! Mình đoán nhé: nóng thì chảy! Chảy tong tong! [cười]
 V. Em thử, miếng sô cô la mềm ra thật.
 # explore|san_choi|🍫 🧊 ❄️|||0
 V! Cho vào chỗ mát, nó cứng lại liền.
 T. Mát thì cứng, nóng thì chảy.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Tôm ơi, đừng để sô cô la dính đầy mũi nha! [cười]
 # interact|san_choi|🍫 ☀️ 🧊|||5
 V? Bé đoán xem, ở chỗ nóng sô cô la thế nào?
 # end|san_choi|🍫 ☀️|||0
@@ -231,9 +231,9 @@ V. Cãi nhau không biết, mình thử thôi.
 V! Em thả bóng, bóng lăn vù vù.
 T. Bóng tròn nên lăn rất dễ.
 # explore|san_choi|📦 🛝 🐢|||0
-T. Anh thả hộp, hộp trượt chậm rì.
+T! Anh thả hộp. Hộp trượt chậm rì như rùa! [cười]
 V. Hộp có mặt phẳng nên không lăn được.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Hộp ơi, sao em đứng im như tượng thế! [cười]
 # interact|san_choi|⚽ 📦 🛝|||5
 T? Bé thấy không, vật nào đi nhanh hơn?
 # end|san_choi|⚽ 🛝|||0
@@ -255,7 +255,7 @@ mau: Chuyến đi nhập vai
 V? Cửa siêu thị mở kiểu nào nhỉ?
 T! Mình vào thử xem!
 # problem|cho_que|🚪 🙋 ❓|||0
-T. Anh kéo mãi mà cửa không mở.
+T! Anh kéo mãi mà cửa cứ đứng im! Hự hự! [cười]
 V. Cửa này phải đẩy mới ra.
 # explore|cho_que|🛒 🍎 🍞|||0
 V! Em lấy xe đẩy, đẩy đi phía trước.
@@ -263,7 +263,7 @@ T. Xe chuyển động nhờ có người đẩy.
 # explore|cho_que|🗄️ 🧃 🥛|||0
 T. Anh kéo ngăn tủ, ngăn trượt ra ngoài.
 V. Đẩy và kéo đều là dùng sức.
-T! Hihi, em cười đau cả bụng! [cười]
+V! Cửa ơi, anh Tôm kéo nhầm rồi, xin lỗi nhé! [cười]
 # interact|cho_que|🚪 🛒 🗄️|||5
 V? Bé chỉ xem, cái xe đẩy cần đẩy hay kéo?
 # end|cho_que|🛒 🚪|||0
@@ -289,11 +289,11 @@ T. Gấu bông, khối gỗ và xe nhựa.
 V? Mỗi món làm từ chất liệu gì nhỉ?
 # explore|phong_khach|🧸 🧵|||0
 V. Gấu bông làm từ vải, mềm mại.
-T. Chạm vào thấy êm như bông.
+T! Chạm vào êm ru, anh muốn làm gối luôn! [cười]
 # explore|phong_khach|🧱 🚗 ⚽|||0
 T! Khối xếp bằng gỗ, cứng và nhẹ.
 V. Xe và quả bóng làm bằng nhựa nhé.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Khối gỗ cứng quá, ui da, gõ vào tay anh! [cười]
 # interact|phong_khach|🧸 🧱 🚗|||5
 V? Bé chỉ xem, món nào làm từ vải?
 # end|phong_khach|🧸 🧵|||0
@@ -318,12 +318,12 @@ T! Sữa chua ấm lên rồi này!
 T. Tủ lạnh giữ thức ăn luôn mát.
 V. Không lạnh thì thức ăn dễ hỏng.
 # explore|bep|🔌 🧊|||0
-V! Anh nhìn, dây điện rút ra mất rồi.
+V! Anh nhìn, dây điện tuột ra mất rồi! Tủ lạnh nghỉ ngơi đó! [cười]
 T. Tủ lạnh cần có điện mới chạy.
 # explore|bep|🔌 ✅ ❄️|||0
 T. Anh cắm dây điện vào lại nè.
 V. Tủ chạy, bên trong lạnh dần.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Sữa chua ấm lên, chắc nó đang tắm nắng! [cười]
 # interact|bep|🧊 🥛 🔌|||5
 V? Bé nhớ không, tủ lạnh cần gì để chạy?
 # end|bep|🧊 🔌|||0
@@ -346,14 +346,14 @@ T? Ai trả lời mình trong núi thế?
 V! Em cũng nghe thấy rồi!
 # problem|dong_que|⛰️ 🗣️ 👂|||0
 V. Anh gọi một tiếng, núi gọi lại.
-T? Có người ẩn trong núi sao?
+T? Có bạn nào trốn trong núi hả? Cho anh gặp! [cười]
 # explore|dong_que|🔊 ⛰️ ↩️|||0
 V. Không, tiếng nói đập vào vách núi.
 T. Rồi âm thanh dội ngược lại chỗ mình.
 # explore|dong_que|⛰️ 👂 🔊|||0
 T! Gọi to thì tiếng vang rõ hơn.
 V. Gọi nhẹ thì tiếng vang nhỏ lắm.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Ơ, tiếng nói mình sao cứ đuổi theo mình thế! [cười]
 # interact|dong_que|⛰️ 🗣️ 👂|||5
 V? Bé nhớ không, ai nói lại tiếng của mình?
 # end|dong_que|⛰️ 🔊|||0
@@ -375,7 +375,7 @@ mau: Bản tin phóng viên
 V! Bản tin đây: nước đục thành nước trong!
 T? Nước bẩn lọc sao cho sạch được?
 # problem|bien|🥤 🟫 💧|||0
-T. Cốc này nước đục màu nâu bùn.
+T! Cốc này nước đục như trà sữa bùn! [cười]
 V. Mình cho nước chảy qua ba lớp.
 # explore|bien|🧶 🏖️ 🪨|||0
 V! Lớp một là bông, lớp hai là cát.
@@ -383,7 +383,7 @@ T. Lớp ba là sỏi, giữ lại bùn đất.
 # explore|bien|🥛 ✨ 🚫|||0
 T. Nước chảy ra trong hơn nhiều rồi.
 V. Nhưng chưa uống được đâu nhé.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Trong veo thế này, anh suýt uống rồi! May mà em nhắc! [cười]
 # interact|bien|🥤 🥛 🚰|||5
 V? Bé nhớ không, nước vừa lọc có uống ngay được không?
 # end|bien|🥛 🚫|||0
@@ -405,7 +405,7 @@ mau: Hành trình bốn bước
 V? Máy bay bay lên trời thế nào?
 T! Mình đi bốn bước nhé!
 # problem|san_choi|🏢 🧳 ✈️|||0
-T. Bước một: đến sân bay, mang theo vali.
+T! Bước một: đến sân bay, kéo vali lạch cạch! [cười]
 V. Chúng mình lên máy bay thôi.
 # explore|san_choi|🧑 ✈️|||0
 V. Bước hai: phi công ngồi phía trước.
@@ -413,7 +413,7 @@ T. Bác ấy lái máy bay đi xa.
 # explore|san_choi|✈️ ☁️ 🛬|||0
 T! Bước ba: động cơ chạy, máy bay cất cánh.
 V. Bước bốn: bay xong thì hạ cánh.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh vẫy tay chào mây, mây không chào lại! [cười]
 # interact|san_choi|✈️ 🛫 🛬|||5
 T? Bé nhớ không, ai lái máy bay?
 # end|san_choi|✈️ ☁️|||0
@@ -438,12 +438,12 @@ T. Trâu ra đồng giúp bác nông dân.
 V. Đất khô cứng, lúa chẳng lớn lên.
 T. Cần cày đất cho mềm xốp ngay.
 # explore|dong_que|🐃 🌾 ⛏️|||0
-T. Trâu kéo cày, bước đều từng bước.
+T! Trâu kéo cày, bước đều thình thịch! [cười]
 V. Đất mềm ra, hạt lúa nảy mầm.
 # explore|dong_que|🌱 🌾 ☀️|||0
 V! Lúa xanh non lớn lên dưới nắng.
 T. Trâu ngoan giúp đồng lúa xanh tươi.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Trâu bước chậm rì mà cày giỏi hơn Tôm đó! [cười]
 # interact|dong_que|🐃 🌾 ❓|||5
 T? Bé nhớ không, trâu kéo cái gì ở ruộng?
 # end|dong_que|🐃 🌾|||0
@@ -463,7 +463,7 @@ tags: #NónLá #VănHóaViệt #QuêHương
 mau: Tranh luận Tôm sai Vani sửa
 # hook|dong_que|👒 ☀️ ❓|||0
 T! Anh đội mũ nhựa che nắng nè!
-V? Đó là nón lá mà anh.
+V? Đó là nón lá mà anh! Nhựa đâu ra! [cười]
 # problem|dong_que|👒 🍃 ❓|||0
 T? Nón này làm từ nhựa đúng không?
 V. Không đâu, nón lá làm từ lá.
@@ -473,7 +473,7 @@ T. Rồi khâu từng mũi chỉ thật đều.
 # explore|dong_que|🌧️ ☀️ 👒|||0
 V! Nón che nắng, che cả mưa nữa.
 T. Nón lá Huế nổi tiếng lắm đấy.
-V! Ha ha, em thấy vui ghê! [cười]
+T! Đội nón lá vào, anh thành bác nông dân luôn! [cười]
 # interact|dong_que|👒 🍃 ☀️|||5
 V? Bé nhớ không, nón lá làm từ gì?
 # end|dong_que|👒 🍃|||0
@@ -493,7 +493,7 @@ tags: #CàPhêKheSanh #QuảngTrị #QuêHương
 mau: Thám tử tìm manh mối
 # hook|vuon|☕ 👃 🔍|||0
 V? Mùi gì thơm thơm quanh đây nhỉ?
-T! Thám tử Tôm đi tìm ngay!
+T! Thám tử Tôm ngửi khịt khịt, đi tìm ngay! [cười]
 # problem|vuon|☕ ☕ ❓|||0
 T. Đó là mùi hạt cà phê rang.
 V? Hạt này lớn lên ở đâu thế?
@@ -503,7 +503,7 @@ T. Cây cà phê có quả chín đỏ.
 # explore|vuon|☕ 🔥 ☕|||0
 T. Người ta lấy hạt, phơi rồi rang lên.
 V. Hạt rang xong mới thơm như vậy.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Mũi Tôm thính hơn cả mũi cún con! [cười]
 # interact|vuon|⛰️ 🍒 ☕|||5
 V? Bé nhớ không, cà phê trồng ở vùng nào?
 # end|vuon|⛰️ ☕|||0
@@ -523,7 +523,7 @@ tags: #ĐảoCồnCỏ #QuảngTrị #QuêHương
 mau: Gọi điện thoại
 # hook|bien|📞 🏝️ ❓|||0
 V? A lô anh Tôm, anh nghe rõ không?
-T! Rõ lắm, em đang ở đâu thế?
+T! Rõ lắm! Sao nghe sóng ì ào thế? [cười]
 # problem|bien|📞 🌊 🏝️|||0
 V. Em đang ở đảo giữa biển quê mình.
 T? Đảo đó tên gọi là gì thế?
@@ -533,7 +533,7 @@ T. Chắc là đảo có nhiều cây xanh nhỉ.
 # explore|bien|🏝️ 🐚 🧹|||0
 V! Nước biển trong, cát và vỏ sò đẹp lắm.
 T. Mình nhặt rác để đảo luôn sạch.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Có chú cua bò qua chân em nhột quá! [cười]
 # interact|bien|🏝️ 🌊 🌳|||5
 V? Bé nhớ không, đảo nằm ở đâu?
 # end|bien|🏝️ 🌊|||0
@@ -563,12 +563,12 @@ T. Các chú bảo vệ đất nước mình.
 # explore|dong_que|🕊️ 🌹 🙏|||0
 T! Bước ba: ta thắp hương, đặt hoa nhớ ơn.
 V. Nhờ các chú, bé được sống bình yên.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Mình đứng nghiêm, nói khẽ để tỏ lòng biết ơn nhé.
 # interact|dong_que|🌹 🕊️ 🇻🇳|||5
 V? Bé nhớ không, ta nên làm gì để nhớ ơn các chú?
 # end|dong_que|🌹 🕊️|||0
 T. Ta nhớ ơn và giữ hòa bình.
-V! Bé hãy yêu quê hương nhé. [cười chung]
+V! Bé hãy yêu quê hương nhé.
 
 === kham 121
 title: Thử Thách Ôn Tập: Ba Phép Màu Vui
@@ -590,10 +590,10 @@ T. Quả bóng tròn lăn nhanh hơn.
 # explore|lop_hoc|🛒 🚪 🗄️|||0
 T. Vòng hai: xe đẩy cần đẩy.
 V. Còn ngăn kéo thì phải kéo ra.
-# explore|lop_hoc|🍫 ☀️ 💧|||0
+# explore|lop_hoc|⚽ 🍫 ☀️ 💧|||0
 V! Vòng ba: sô cô la ngoài nắng thì sao?
-T. Nóng làm sô cô la chảy ra.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Nóng làm sô cô la chảy ra, ôi dính tay! [cười]
+V! Bóng lăn vù vù, hộp thì ngồi chờ ở lại! [cười]
 # interact|lop_hoc|⚽ 🛒 🍫|||5
 V? Bé chọn xem, vật tròn lăn hay trượt?
 # end|lop_hoc|⚽ ✅|||0

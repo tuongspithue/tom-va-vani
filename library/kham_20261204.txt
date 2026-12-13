@@ -12,7 +12,7 @@ look: default,default|flower,book
 tags: #GàCon #QuảTrứng #KhámPhá
 mau: Tôm làm sai Vani sửa
 # hook|vuon|🌱 🐥 ❓|||0
-T! Vani ơi, gà con mọc từ hạt này!
+T! Vani ơi, gà con mọc từ hạt này! Mình tưới nước đi! [cười]
 V? Hạt gì mà mọc ra gà hả anh?
 # problem|vuon|🐔 🥚 🌱|||0
 T~ Anh thấy gà mẹ ngồi mãi một chỗ.
@@ -23,7 +23,7 @@ T? Trong quả trứng có gì thế em?
 # explore|vuon|🥚 🐣 🐥|||0
 V! Gà con lớn dần, rồi mổ vỏ chui ra.
 T! Cạch cạch, gà con ra đời rồi!
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh tưởng gà con mọc như rau, hóa ra từ trứng! [cười]
 # interact|vuon|🌱 🥚 🐥|||5
 V? Bé nói xem, gà con chui ra từ hạt hay từ trứng?
 # end|vuon|🥚 🐣 🐥|||0
@@ -43,17 +43,17 @@ tags: #ĐôiMắt #ÁnhSáng #KhámPhá
 mau: Thí nghiệm dự đoán
 # hook|phong_ngu|💡 🌑 😮|||0
 V! Ơ! Tắt đèn là tối thui!
-T? Sao anh chẳng thấy gì hết?
+T? Ơ, gấu bông của anh đi đâu mất tiêu rồi! [cười]
 # problem|phong_ngu|🌑 👀 🧸|||0
 V. Mắt cần có ánh sáng mới nhìn được.
 T~ Ban ngày anh thấy gấu bông rõ lắm mà.
 # explore|phong_ngu|💡 🧸 📚 👀|||0
 T! Bật đèn lên, thấy gấu bông và sách.
 V. Ánh sáng chiếu vào đồ vật, rồi vào mắt mình.
-# explore|phong_ngu|🌑 🙈 😴|||0
+# explore|phong_ngu|🌑 🧸 🙈 😴|||0
 T. Nhắm mắt lại cũng tối đen.
 V. Vì mắt không nhận được ánh sáng nào.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh nhắm mắt, gấu bông cũng biến mất tiêu! [cười]
 # interact|phong_ngu|🌑 🧸 👀|||5
 V? Bé đoán xem, trời tối đen thì mắt nhìn rõ không?
 # end|phong_ngu|💡 👀|||0
