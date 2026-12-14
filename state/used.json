@@ -1,5 +1,5 @@
 {
- "n": 82,
+ "n": 83,
  "episodes": [
   {
    "code": "TV001",
@@ -1279,11 +1279,30 @@
    "topic": "BÉ HỌC CHỮ CÁI — Chữ E Và Chiếc Xe Của Em Bé",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-14"
+  },
+  {
+   "code": "TV083",
+   "series": "ky",
+   "opening": "Ôi! Đồ chơi đi lạc khắp nơi!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🧸",
+    "🚗",
+    "🧩",
+    "📦",
+    "✨",
+    "👋",
+    "💛"
+   ],
+   "title": "Đồ Chơi Ơi, Về Nhà Thôi!",
+   "topic": "BÉ HỌC KỸ NĂNG — Đồ Chơi Ơi, Về Nhà Thôi!",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-14"
   }
  ],
  "series": {
   "kham": 16,
-  "ky": 22,
+  "ky": 23,
   "dem": 19,
   "chu": 9
  }
