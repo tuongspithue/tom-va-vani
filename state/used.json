@@ -1,5 +1,5 @@
 {
- "n": 80,
+ "n": 81,
  "episodes": [
   {
    "code": "TV001",
@@ -1242,10 +1242,30 @@
    "topic": "BÉ KHÁM PHÁ — Nhà Của Ai Ở Đâu?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-13"
+  },
+  {
+   "code": "TV081",
+   "series": "kham",
+   "opening": "Hộp bí mật có gì bên trong thế?",
+   "bg": "vuon",
+   "emoji": [
+    "🎁",
+    "👁️",
+    "👂",
+    "👃",
+    "👅",
+    "✋",
+    "🍊",
+    "😋"
+   ],
+   "title": "Năm Cánh Cửa Bí Mật Của Cơ Thể",
+   "topic": "BÉ KHÁM PHÁ — Năm Cánh Cửa Bí Mật Của Cơ Thể",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-14"
   }
  ],
  "series": {
-  "kham": 15,
+  "kham": 16,
   "ky": 22,
   "dem": 19,
   "chu": 8
