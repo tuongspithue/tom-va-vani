@@ -1,5 +1,5 @@
 {
- "n": 83,
+ "n": 84,
  "episodes": [
   {
    "code": "TV001",
@@ -1298,12 +1298,27 @@
    "topic": "BÉ HỌC KỸ NĂNG — Đồ Chơi Ơi, Về Nhà Thôi!",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-14"
+  },
+  {
+   "code": "TV084",
+   "series": "dem",
+   "opening": "Ôi! Chim bay đi mất rồi!",
+   "bg": "vuon",
+   "emoji": [
+    "🐦",
+    "👋",
+    "💛"
+   ],
+   "title": "Ba Chú Chim, Bay Mất Một",
+   "topic": "BÉ TẬP ĐẾM — Ba Chú Chim, Bay Mất Một",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-14"
   }
  ],
  "series": {
   "kham": 16,
   "ky": 23,
-  "dem": 19,
+  "dem": 20,
   "chu": 9
  }
 }
