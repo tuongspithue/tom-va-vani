@@ -1,5 +1,5 @@
 {
- "n": 81,
+ "n": 82,
  "episodes": [
   {
    "code": "TV001",
@@ -1262,12 +1262,29 @@
    "topic": "BÉ KHÁM PHÁ — Năm Cánh Cửa Bí Mật Của Cơ Thể",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-14"
+  },
+  {
+   "code": "TV082",
+   "series": "chu",
+   "opening": "Em bé khóc oe oe, đòi đi xe!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🚗",
+    "👶",
+    "💡",
+    "👋",
+    "💛"
+   ],
+   "title": "Chữ E Và Chiếc Xe Của Em Bé",
+   "topic": "BÉ HỌC CHỮ CÁI — Chữ E Và Chiếc Xe Của Em Bé",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-14"
   }
  ],
  "series": {
   "kham": 16,
   "ky": 22,
   "dem": 19,
-  "chu": 8
+  "chu": 9
  }
 }
