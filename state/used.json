@@ -1,5 +1,5 @@
 {
- "n": 86,
+ "n": 87,
  "episodes": [
   {
    "code": "TV001",
@@ -1348,11 +1348,31 @@
    "topic": "BÉ KHÁM PHÁ — Nổi Hay Chìm Đây?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-15"
+  },
+  {
+   "code": "TV087",
+   "series": "ky",
+   "opening": "Xe nhiều quá! Em muốn chạy qua!",
+   "bg": "cho_que",
+   "emoji": [
+    "🚗",
+    "🚌",
+    "🚦",
+    "🔴",
+    "🟢",
+    "🚶",
+    "👩",
+    "🧒"
+   ],
+   "title": "Nắm Tay Mẹ Khi Qua Đường",
+   "topic": "BÉ HỌC KỸ NĂNG — Nắm Tay Mẹ Khi Qua Đường",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-15"
   }
  ],
  "series": {
   "kham": 17,
-  "ky": 23,
+  "ky": 24,
   "dem": 20,
   "chu": 10
  }
