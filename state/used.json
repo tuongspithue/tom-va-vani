@@ -1,5 +1,5 @@
 {
- "n": 85,
+ "n": 86,
  "episodes": [
   {
    "code": "TV001",
@@ -1330,10 +1330,28 @@
    "topic": "BÉ HỌC CHỮ CÁI — Ếch Con Đội Mũ Là Chữ Ê",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-15"
+  },
+  {
+   "code": "TV086",
+   "series": "kham",
+   "opening": "Thả vào nước, cái nào nổi nhỉ?",
+   "bg": "bep",
+   "emoji": [
+    "🥣",
+    "💧",
+    "🍃",
+    "🪨",
+    "👋",
+    "💛"
+   ],
+   "title": "Nổi Hay Chìm Đây?",
+   "topic": "BÉ KHÁM PHÁ — Nổi Hay Chìm Đây?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-15"
   }
  ],
  "series": {
-  "kham": 16,
+  "kham": 17,
   "ky": 23,
   "dem": 20,
   "chu": 10
