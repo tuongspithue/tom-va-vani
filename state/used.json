@@ -1,5 +1,5 @@
 {
- "n": 84,
+ "n": 85,
  "episodes": [
   {
    "code": "TV001",
@@ -1313,12 +1313,29 @@
    "topic": "BÉ TẬP ĐẾM — Ba Chú Chim, Bay Mất Một",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-14"
+  },
+  {
+   "code": "TV085",
+   "series": "chu",
+   "opening": "Ộp ộp! Ếch con nhảy ra kìa!",
+   "bg": "troi_mua",
+   "emoji": [
+    "🐸",
+    "🐮",
+    "🍐",
+    "👋",
+    "💛"
+   ],
+   "title": "Ếch Con Đội Mũ Là Chữ Ê",
+   "topic": "BÉ HỌC CHỮ CÁI — Ếch Con Đội Mũ Là Chữ Ê",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-15"
   }
  ],
  "series": {
   "kham": 16,
   "ky": 23,
   "dem": 20,
-  "chu": 9
+  "chu": 10
  }
 }
