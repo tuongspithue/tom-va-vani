@@ -13,7 +13,7 @@ tags: #RễCây #KhámPhá #ThựcVật
 mau: Thám tử tìm manh mối
 # hook|vuon|🌱 🪴 ❓|||0
 V? Ơ! Cây sao đứng vững thế?
-T! Thám tử Tôm đi tìm manh mối nào!
+T! Thám tử Tôm đi tìm manh mối nào! Cây không có chân mà không ngã! [cười]
 # problem|vuon|🌳 💨 🌱|||0
 T. Gió thổi mạnh mà cây không ngã.
 V~ Chắc có thứ gì giữ cây dưới đất.
@@ -23,7 +23,7 @@ T. Rễ bám chặt vào đất như bàn tay.
 # explore|vuon|💧 🌱 🪴|||0
 T! Manh mối hai: rễ hút nước cho cây uống.
 V. Nước đi lên thân, lên lá xanh.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Rễ trốn dưới đất uống nước ùng ục, ai cũng không thấy! [cười]
 # interact|vuon|🌳 🌱 ⛏️|||5
 V? Bé đoán xem, rễ cây nằm trên đất hay dưới đất?
 # end|vuon|🌱 💧 🌳|||0
@@ -43,7 +43,7 @@ tags: #BưuTá #LáThư #KhámPhá
 mau: Hành trình bốn bước
 # hook|phong_khach|✉️ 📭 ❓|||0
 T? Thư Tôm gửi đi đâu rồi?
-V. Anh bỏ vào hòm thư mà.
+V. Anh bỏ vào hòm thư mà. Thư mọc chân chạy mất à? [cười]
 # problem|cho_que|📮 ✉️ 🛵|||0
 V. Bước một: bỏ thư vào hòm thư đỏ.
 T. Bước hai: chú bưu tá đến lấy thư.
@@ -53,7 +53,7 @@ T. Rồi xe chở thư đi thật xa.
 # explore|cho_que|🚚 ✉️ 🏤|||0
 T. Xe chở thư đến bưu điện gần nhà bạn nhận.
 V. Chỉ còn một bước nữa thôi.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Thư đi xa hơn anh, mà anh chưa đi bưu điện bao giờ! [cười]
 # interact|phong_khach|🛵 ✉️ 🏠|||5
 V? Bé nhớ không, ai đem thư đến tận nhà bạn nhận?
 # end|phong_khach|🛵 ✉️ 🏠|||0
