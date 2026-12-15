@@ -314,7 +314,7 @@ mau: Tranh luận Tôm sai Vani sửa
 T! Anh chụp ảnh bạn gửi lên mạng nhé!
 V? Anh hỏi bạn chưa?
 # problem|vuon|📸 🧒 🙅|||0
-T. Anh chưa hỏi, chụp cho bạn bất ngờ.
+T. Anh chưa hỏi, định chụp cho bạn bất ngờ. Tèn ten! [cười]
 V~ Bạn có thể không thích đâu anh.
 # explore|vuon|🧒 🙋 📸|||0
 V. Anh hỏi bạn: mình chụp ảnh nhé?
@@ -322,7 +322,7 @@ T. Bạn gật đầu thì mới được chụp.
 # explore|phong_khach|📱 👩 🌐|||0
 V. Gửi ảnh lên mạng, anh nhờ mẹ xem trước.
 T! Mẹ giúp anh gửi cho an toàn.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Ôi, chụp lén thì bạn giật mình, ảnh cũng giật mình luôn! [cười]
 # interact|vuon|📸 🧒 🙋|||5
 T? Chụp ảnh bạn, bé cần làm gì trước?
 # end|vuon|📸 🧒 😊|||0
@@ -341,7 +341,7 @@ look: default,pajama|book,flag
 tags: #TựHọc #TậpTrung #BéHọcKỹNăng
 mau: Máy móc trục trặc cần sửa
 # hook|phong_ngu|📺 📖 😵|||0
-V! Em học mà đầu nhiễu như tivi hỏng!
+V! Em học mà đầu nhiễu như tivi hỏng! Rè rè rè! [cười]
 T? Tivi đang bật phải không?
 # problem|phong_ngu|📺 🎮 📖 😟|||0
 V. Có tivi, có đồ chơi, em quên bài luôn.
@@ -352,7 +352,7 @@ V. Bước hai, dọn bàn chỉ còn sách vở.
 # explore|phong_ngu|📖 ✏️ ⏰|||0
 T! Bước ba, học một lúc, rồi nghỉ ít phút.
 V. Em nghe rõ bài rồi, hết nhiễu rồi.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Tách! Tivi tắt, đầu em hết rè rè luôn! [cười]
 # interact|phong_ngu|📺 📖 ✏️ 🙋|||5
 T? Muốn học tập trung, bé tắt gì trước?
 # end|phong_ngu|📖 ✅ 😊|||0
@@ -378,11 +378,11 @@ T- Anh sợ quá, anh nằm xuống nhé?
 V. Không, anh ngồi xuống cho em xem.
 # explore|phong_khach|🪑 🧻 👃|||0
 V. Anh ngồi thẳng, hơi cúi đầu về trước.
-T. Anh bóp nhẹ cái mũi, bằng khăn giấy.
+T. Anh bóp nhẹ cái mũi bằng khăn giấy. Mũi anh nghe lời ghê! [cười]
 # explore|phong_khach|👩 🤝 😌|||0
 V! Anh gọi mẹ đến giúp ngay nhé.
 T. Một lúc sau, máu ngừng chảy rồi.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Oa, mũi anh ngoan rồi, hết chảy thật! [cười]
 # interact|phong_khach|👃 🪑 👩 🙋|||5
 T? Chảy máu cam, bé nhớ gọi ai?
 # end|phong_khach|👃 🪑 👩 😊|||0
@@ -407,12 +407,12 @@ T? Mình ra ngoài cần nhớ gì nhỉ?
 T. Đố vui ba vòng cho em nè!
 V. Vòng một: ra nắng thì đội gì?
 # explore|dong_que|👒 ☀️ ✅|||0
-T. Đội mũ rộng vành che nắng.
+T. Đội mũ rộng vành, anh thành cây nấm biết đi! [cười]
 V. Vòng hai: nóng thì uống gì?
 # explore|dong_que|🥤 💧 🌳|||0
 T! Uống nước lọc, đừng uống nước ngọt.
 V. Vòng ba: đứng chỗ nào mát?
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Ô, đứng dưới bóng cây, mũ anh cũng thở phào! [cười]
 # interact|dong_que|☀️ 🌳 🏠 🙋|||5
 T? Nắng gắt, bé nên đứng ở đâu?
 # end|dong_que|👒 💧 🌳 😊|||0
@@ -438,11 +438,11 @@ T~ Mình muốn giúp, mà không đến gần được.
 V. Vì sợ bạn lây bệnh cho mình nữa.
 # explore|lop_hoc|🖍️ 🎨 💌 🌸|||0
 V! Mình vẽ thiệp tặng bạn nhé.
-T. Anh vẽ hoa, em viết: Chúc bạn mau khỏe.
+T. Anh vẽ hoa, nhìn như bông cải! Em viết: Chúc bạn mau khỏe. [cười]
 # explore|phong_khach|💌 👩 📮|||0
 T. Anh nhờ mẹ gửi thiệp đến bạn.
-V! Bạn nhận thiệp, bạn cười rất vui.
-T! Hihi, em cười đau cả bụng! [cười]
+V! Bạn Minh nhận thiệp, hết ốm một nửa luôn!
+T! Bạn Minh cười tít mắt, ốm mà vẫn khen thiệp đẹp! [cười]
 # interact|lop_hoc|🤒 💌 🙋|||5
 T? Bạn ốm, bé làm gì để giúp bạn vui?
 # end|lop_hoc|💌 🌸 😊|||0
@@ -467,12 +467,12 @@ T? Trong hộp có gì vậy?
 V. Có ba thẻ trống, ghi điều biết ơn.
 T~ Hôm nay có điều gì tốt nhỉ?
 # explore|phong_ngu|👩 🍲 💛|||0
-T. Thẻ một: mẹ nấu cơm cho mình ăn.
+T. Thẻ một: mẹ nấu cơm, thơm nức mũi anh! [cười]
 V. Thẻ hai: bạn cho em mượn bút màu.
 # explore|phong_ngu|✏️ 🌳 🧸|||0
 V! Thẻ ba: hôm nay trời đẹp, em vui.
 T. Mình cảm ơn mẹ, cảm ơn bạn nữa.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Em biết ơn cả cái bụng no tròn nữa! [cười]
 # interact|phong_ngu|🎁 📝 💛 🙋|||5
 T? Hôm nay bé biết ơn điều gì?
 # end|phong_ngu|🎁 💛 😊|||0
@@ -498,11 +498,11 @@ T. Rùa nói sai trước cả lớp, rùa xấu hổ.
 V- Mặt rùa đỏ bừng, rùa chẳng dám nhìn ai.
 # explore|vuon|🐢 🤝 🧒|||0
 V~ Bạn nhỏ nói: ai cũng có lúc nói sai.
-T. Bạn nhỏ kể mình cũng từng nói sai nè.
+T. Bạn nhỏ kể mình từng gọi cà rốt là cà phê! [cười]
 # explore|vuon|🐢 😊 🌳|||0
 T! Rùa thò đầu ra, cười một cái.
 V. Rùa nói lại thật to, và đúng rồi!
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Pốp! Đầu rùa thò ra như quả bóng bay! [cười]
 # interact|vuon|🐢 😳 🙋|||5
 T? Nói sai rồi xấu hổ, bé nên làm gì?
 # end|vuon|🐢 😊 💪|||0
@@ -521,7 +521,7 @@ look: sport,party|flag,balloon
 tags: #TônTrọng #NóiKhông #BéHọcKỹNăng
 mau: Ngược đời cố tình sai
 # hook|san_choi|⚽ 🧒 🙅|||0
-T! Bạn phải chơi bóng với anh!
+T! Bạn phải chơi bóng với anh! Anh là vua bóng đá! [cười]
 V? Bạn nói không, sao anh vẫn ép?
 # problem|san_choi|⚽ 🧒 😔|||0
 T~ Anh thích chơi bóng, bạn thì không.
@@ -532,7 +532,7 @@ T. Anh hỏi lại: bạn muốn chơi gì?
 # explore|san_choi|🧩 ⚽ 😊|||0
 V! Bạn chọn chơi xếp hình, anh đồng ý.
 T. Anh chơi bóng sau, vui cả hai.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Anh xếp hình mà cứ nhìn quả bóng, tháp ngã lăn! [cười]
 # interact|san_choi|⚽ 🧒 🙅 🙋|||5
 T? Bạn nói không, bé làm gì?
 # end|san_choi|🧒 🤝 😊|||0
@@ -558,11 +558,11 @@ T. Bố lau nhà, mẹ nấu cơm cho nhanh.
 V? Còn em và anh làm gì đây?
 # explore|phong_khach|🧹 🧽 🪴|||0
 V. Em tưới cây, cây xanh lá mướt.
-T. Anh quét nhà, nhà sạch bong bong.
+T. Anh quét nhà, chổi bay vù vù! [cười]
 # explore|phong_khach|🧺 👕 🧸|||0
 T! Em xếp áo gọn, anh xếp đồ chơi.
 V. Làm xong cả nhà ngồi ăn cơm vui.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Xếp xong, gấu bông ngồi ngay hàng thẳng lối! [cười]
 # interact|phong_khach|🧹 🪴 🧺 🙋|||5
 T? Cuối tuần bé giúp nhà việc gì?
 # end|phong_khach|🏠 👨 👩 😊|||0
@@ -582,7 +582,7 @@ tags: #ÔnTập #BìnhTĩnh #AnToàn #BéHọcKỹNăng
 mau: Thử thách ba vòng
 # hook|lop_hoc|🏁 🏆 🎯|||0
 V! Thử thách ba vòng bắt đầu rồi anh!
-T? Vòng một là gì nhỉ?
+T? Vòng một là gì nhỉ? Anh đội mũ thi đấu rồi nè! [cười]
 # explore|lop_hoc|🛑 🧒 👩|||0
 V. Vòng một: bị bạn trêu mãi thì sao?
 T. Nói dừng lại, rồi kể với cô.
@@ -592,7 +592,7 @@ T! Chạy ra ngoài, gọi một một bốn.
 # explore|lop_hoc|📝 😞 💪|||0
 V. Vòng ba: bài chưa tốt thì sao?
 T. Buồn một chút, rồi thử lại.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Tèn ten! Anh nhận huy chương Siêu Thử Lại! [cười]
 # interact|lop_hoc|🛑 📞 💪 🙋|||5
 T? Ba vòng ôn gồm những việc gì?
 # end|lop_hoc|🛑 📞 💪 🏆|||0

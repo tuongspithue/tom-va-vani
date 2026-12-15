@@ -11,7 +11,7 @@ look: pajama,default|umbrella,flower
 tags: #TựMặcÁo #ThờiTiết #BéHọcKỹNăng
 mau: Tôm làm sai Vani sửa
 # hook|phong_ngu|🥶 👕|||0
-T! Brừ brừ, lạnh quá đi mất!
+T! Brừ brừ, lạnh quá! Răng anh gõ lách cách! [cười]
 V? Sao anh mặc áo cộc vậy?
 # problem|phong_ngu|🌬️ 🥶 👕|||0
 T. Anh thấy áo này đẹp nên mặc.
@@ -22,7 +22,7 @@ T. Thêm khăn quàng và găng tay nữa.
 # explore|phong_ngu|☀️ 👕 🩳|||0
 T. Còn trời nắng thì mặc áo mỏng.
 V! Nhìn trời rồi mới chọn áo nhé.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh mặc đủ lớp, tròn như cái bánh bao! [cười]
 # interact|phong_ngu|🌬️ 🧥 👕 🙋|||5
 T? Trời lạnh, bé chọn áo nào?
 # end|phong_ngu|🧥 👕 😊|||0
@@ -42,7 +42,7 @@ tags: #DọnBàn #GọnGàng #BéHọcKỹNăng
 mau: Thám tử tìm manh mối
 # hook|lop_hoc|✏️ 📚 📒 🖍️|||0
 T? Cây bút của anh đâu rồi?
-V! Bàn học bừa như bão qua!
+V! Bàn học bừa như bão qua! Bút trốn mất tiêu! [cười]
 # problem|lop_hoc|📚 📒 ✏️ 🖍️ ❓|||0
 V~ Sách, vở, bút nằm lẫn lộn hết.
 T. Nên anh tìm mãi không thấy.
@@ -53,7 +53,7 @@ V. Ngăn sách nhìn đẹp quá.
 # explore|lop_hoc|✏️ 🖍️ 🖇️||r|0
 T. Bút nằm gọn trong hộp bút.
 V! Thấy chưa, bút đây rồi!
-T! Hihi, em cười đau cả bụng! [cười]
+T! Ô, cây bút cũ kẹp sau tai anh nãy giờ! [cười]
 # interact|lop_hoc|📚 ✏️ 🧺 🙋|||5
 V? Học xong, bé cất bút ở đâu?
 # end|lop_hoc|✏️ 📚 😊|||0
@@ -76,14 +76,14 @@ V! Reng reng! Chuông kêu rồi anh!
 T- Cho anh ngủ thêm một chút nữa.
 # problem|phong_ngu|⏰ 🛏️ 🏫|||0
 V~ Ngủ nướng là muộn học đó.
-T? Nhưng anh còn buồn ngủ lắm.
+T? Nhưng gối anh bảo đừng dậy mà! [cười]
 # explore|phong_ngu|⏰ 👀 🙆||r|0
 V. Nghe chuông thì mở mắt ra.
 T. Rồi anh vươn vai thật to.
 # explore|phong_ngu|🛏️ 🪥 🌞||r|0
 V! Gấp chăn, đánh răng, chào ngày mới.
 T. Anh tỉnh như sáo luôn rồi.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Mắt anh mở tròn như cái đồng hồ! [cười]
 # interact|phong_ngu|⏰ 🛏️ 🌞 🙋|||5
 T? Chuông reo, bé làm gì đầu tiên?
 # end|phong_ngu|⏰ 🌞 😊|||0
@@ -102,7 +102,7 @@ look: chef,default|flower,book
 tags: #ĂnĐủChất #SứcKhỏe #BéHọcKỹNăng
 mau: Nhà hàng gọi món
 # hook|bep|🍽️ 🍟 🍟 🍟|||0
-V? Khách chỉ gọi khoai chiên thôi sao?
+V? Khách gọi toàn khoai chiên, ba lần luôn! [cười]
 T! Đầu bếp Tôm xin tư vấn ngay!
 # problem|bep|🍟 🤒 😩|||0
 T~ Ăn một món mãi thì thiếu chất.
@@ -113,7 +113,7 @@ T. Anh bưng ra hai món liền.
 # explore|bep|🥦 🥕 🍊 🍌||r|0
 T! Thêm rau xanh và trái cây ngọt mát.
 V. Bữa ăn đủ màu, bé mau lớn.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Khách ăn đủ màu, đĩa cơm thành cầu vồng! [cười]
 # interact|bep|🍚 🍗 🥦 🍊 🙋|||5
 V? Bé muốn thêm món nào cho đủ?
 # end|bep|🍚 🍗 🥦 🍊 😊|||0
@@ -139,11 +139,11 @@ T. Nước chảy ra khắp sàn nhà.
 V~ Chạy nhảy sẽ dễ té đau lắm.
 # explore|bep|🐢 🦶 💦||r|0
 V. Sàn ướt thì đi thật chậm.
-T. Anh bước từng bước nhỏ thôi.
+T. Anh bước từng bước như rùa con, ngộ ghê! [cười]
 # explore|bep|👩 🧽 🧹|||0
 T. Gọi mẹ ra lau sàn cho khô.
 V! Sàn khô rồi mình đi thoải mái.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Mẹ lau xong, sàn bóng như gương, anh thấy mặt mình! [cười]
 # interact|bep|💦 🦶 🐢 🙋|||5
 V? Thấy sàn ướt, bé đi thế nào?
 # end|bep|💦 🐢 😊|||0
@@ -163,7 +163,7 @@ tags: #KhẩuTrang #SứcKhỏe #BéHọcKỹNăng
 mau: Bản tin phóng viên
 # hook|phong_khach|📺 🎤 😷|||0
 V? Anh Tôm ơi, ho hắt hơi có sao không?
-T! Khẩu trang sẽ giúp được đó.
+T! Khẩu trang sẽ giúp được đó. Hắt xì! [cười]
 # problem|phong_khach|🤧 😷 🧒|||0
 V? Khi nào mình phải đeo khẩu trang?
 T~ Khi anh bị ho hay sổ mũi.
@@ -173,7 +173,7 @@ V. Vì bạn khỏe sẽ không bị ốm theo.
 # explore|phong_khach|🌫️ 😷 🧼||r|0
 V! Nơi nhiều bụi cũng nên đeo.
 T. Tháo ra xong nhớ rửa tay sạch.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Đeo khẩu trang xong, em giống siêu nhân bịt mặt! [cười]
 # interact|phong_khach|🤧 😷 🧼 🙋|||5
 T? Bị ho, bé nên làm gì?
 # end|phong_khach|😷 🧼 😊|||0
@@ -193,7 +193,7 @@ tags: #TúiVải #BảoVệMôiTrường #BéHọcKỹNăng
 mau: Hành trình bốn bước
 # hook|cho_que|🛍️ 🛍️ 🛍️ 🛍️ 🛍️|||0
 V! Mẹ ơi, sao nhiều túi nilon thế này?
-T? Mỗi thứ mua một túi sao?
+T? Mỗi cọng hành một túi sao? [cười]
 # problem|cho_que|🛍️ 🗑️ 🐢 🌊|||0
 T~ Túi nilon vứt đi thành rác nhựa.
 V. Rác nhựa làm hại cá và rùa.
@@ -203,7 +203,7 @@ T. Một túi vải dùng được nhiều lần.
 # explore|cho_que|👜 🌍 💚||r|0
 T. Mình xách túi vải đi chợ cùng mẹ.
 V. Trái Đất sẽ xanh và sạch hơn.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Túi vải đầy rau củ, thành chú ếch bụng tròn! [cười]
 # interact|cho_que|👜 🛍️ 🌍 🙋|||5
 V? Đi chợ, bé mang túi gì?
 # end|cho_que|👜 🌍 😊|||0
@@ -225,7 +225,7 @@ mau: Thám tử tìm manh mối
 V? Quạt quay mà phòng trống không!
 T! Thám tử Vani vào cuộc ngay!
 # problem|phong_khach|🌀 💡 📺 💸|||0
-T. Đèn, quạt, ti vi đều đang mở.
+T. Đèn, quạt, ti vi mở hết, như mở hội cho ghế xem! [cười]
 V~ Điện chạy hoài mà không ai dùng.
 # explore|phong_khach|🔌 💰 🌍||r|0
 V. Dùng điện nhiều thì tốn tiền nhà.
@@ -233,7 +233,7 @@ T. Và tốn cả năng lượng của Trái Đất.
 # explore|phong_khach|🚪 💡 🌀||r|0
 T! Ra khỏi phòng nhớ tắt đèn quạt.
 V. Bé bấm công tắc, nhẹ như không.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Tách! Quạt dừng, phòng thở phào nhẹ nhõm! [cười]
 # interact|phong_khach|💡 🌀 🚪 🙋|||5
 V? Ra khỏi phòng, bé tắt gì?
 # end|phong_khach|💡 🌀 😊|||0
@@ -262,8 +262,8 @@ V! Mình nói là chưa làm được thôi.
 T. Chưa thì mình tập cho tới khi được.
 # explore|san_choi|👟 🎀 🏆||r|0
 V. Anh thử một lần, sai thì thử nữa.
-T! Mỗi lần thử, tay anh khéo hơn.
-V! Ha ha, em thấy vui ghê! [cười]
+T! Lần đầu dây thành cục rối, lần sau khéo hơn! [cười]
+V! Tèn ten! Giày anh đeo nơ như tai thỏ! [cười]
 # interact|san_choi|👟 🎀 💪 🙋|||5
 V? Chưa làm được, bé nói gì nhỉ?
 # end|san_choi|👟 🎀 😊|||0
@@ -293,7 +293,7 @@ V. Bạn thân vẫn là bạn thân của em.
 # explore|san_choi|🧒 🧒 🧒 🎈||r|0
 V! Rồi ba bạn chơi chung thật vui.
 T. Bạn mới cũng thành bạn của em.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Ba bạn chơi chung, cười vang cả sân! [cười]
 # interact|san_choi|🧒 🧒 😢 🙋|||5
 T? Bạn chơi với người khác, bé nói gì?
 # end|san_choi|🧒 🧒 🧒 😊|||0
