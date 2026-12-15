@@ -222,10 +222,10 @@ V. Năm cộng bốn bằng chín quả.
 # explore|cho_que|🍎x5 🍐x4|9-4|r|
 T! Giờ lấy bốn quả lê ra khỏi giỏ.
 V! Còn lại năm quả táo. Chín trừ bốn bằng năm!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Táo ơi, lê ơi, nhảy ra nhảy vào giỏ! [cười]
 # answer|cho_que|🍎x5 🍐x4|5+4||
 T. Thêm vào rồi lấy ra, số về như cũ.
-V. Cộng và trừ là đôi bạn thân!
+V. Cộng và trừ là đôi bạn thân, chơi trò trốn tìm! [cười]
 # interact|cho_que|🐟x8 🐠x3|||5
 V? Tám cộng ba bằng mười một. Vậy mười một trừ ba bằng mấy?
 # end|cho_que|🐟x8|8||
@@ -251,10 +251,10 @@ V. Mỗi thanh vàng là mười, mỗi ô xanh lá là một.
 # explore|dong_que|🟦 🟨x2 🟩x3|123|r|
 V! Một khối xanh, hai thanh vàng, ba ô xanh lá.
 T! Một trăm, hai mươi, ba. Một trăm hai mươi ba!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ôi, thám tử Tôm đọc số như đọc mật mã! [cười]
 # answer|dong_que|🟦 🟨x2 🟩x3|123||
 V. Số bí mật là một trăm hai mươi ba.
-T. Hàng trăm, hàng chục, hàng đơn vị!
+T. Khối xanh, thanh vàng, ô xanh lá, xếp hàng như lính! [cười]
 # interact|dong_que|🟦 🟨x4 🟩x2|||5
 T? Một khối xanh, bốn thanh vàng, hai ô xanh lá. Là số nào?
 # end|dong_que|🟦 🟨x4 🟩x2|142||
@@ -276,11 +276,11 @@ T? Hoa nhiều, lọ ít, cắm sao cho vừa?
 V? Mười lăm bông hoa, chỉ có năm lọ!
 # problem|phong_khach|🌸x15 🏺x5||||
 V. Mỗi lọ cắm bằng nhau mới đẹp.
-T~ Cắm một bông mỗi lọ, còn nhiều bông lắm!
+T~ Cắm một bông mỗi lọ, hoa còn đầy tay! Ối! [cười]
 # explore|phong_khach|🌸x15 🏺x5|15|r|
 V! Mỗi lọ cắm thêm một bông, vòng hai.
 T! Vòng ba nữa, mỗi lọ ba bông, hết hoa luôn!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, lọ nào cũng có ba bông, không lọ nào đòi thêm! [cười]
 # answer|phong_khach|🌸x3 🏺|3||
 T. Hoa đều, lọ đều, mỗi lọ ba bông.
 V. Mười lăm hoa chia năm lọ, mỗi lọ ba bông!
@@ -309,10 +309,10 @@ T. Và đắt hơn bao nhiêu tiền?
 # explore|cho_que|✏️x7 📓x9 💰|9-7|r|
 V! Chín nghìn lớn hơn bảy nghìn.
 T! Chín trừ bảy bằng hai. Vở đắt hơn hai nghìn!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ôi, vở đắt hơn mà bút lại hay rơi đấy! [cười]
 # answer|cho_que|✏️ 📓 💰|2||
 V. Vở đắt hơn bút hai nghìn đồng.
-T. Muốn biết hơn bao nhiêu thì trừ hai giá.
+T. Muốn biết hơn bao nhiêu thì trừ hai giá. Mẹ khen anh giỏi! [cười]
 # interact|cho_que|🍬 🍰 💰|||5
 T? Kẹo năm nghìn, bánh tám nghìn. Bánh đắt hơn mấy nghìn?
 # end|cho_que|🍬 🍰 💰|3||
@@ -338,10 +338,10 @@ V. Đúng rồi! Đếm cách năm từ số một.
 # explore|lop_hoc|🕒|15|r|
 V! Số một là năm phút. Số hai là mười phút.
 T! Số ba là mười lăm phút!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Kim dài chạy vòng vòng, chóng mặt chưa! [cười]
 # answer|lop_hoc|🕒|15||
 V. Kim dài chỉ số ba là mười lăm phút.
-T. Đếm cách năm: năm, mười, mười lăm!
+T. Đếm cách năm: năm, mười, mười lăm! Nhảy cò cò! [cười]
 # interact|lop_hoc|🕒 ⏰|||5
 V? Kim dài chỉ số bốn. Là mấy phút?
 # end|lop_hoc|🕒 ⏰|20||
@@ -367,10 +367,10 @@ T~ Vậy hai quả dưa bằng mấy quả cam?
 # explore|cho_que|⚖️ 🍈x2 🍊x4|2+2|r|
 V! Một quả dưa là hai cam, thêm quả nữa.
 T! Hai cộng hai bằng bốn quả cam!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, cân thăng bằng, dưa với cam đứng im re! [cười]
 # answer|cho_que|⚖️ 🍈x2 🍊x4|4||
 V. Hai quả dưa bằng bốn quả cam.
-T. Cân thăng bằng, hai bên bằng nhau!
+T. Cân thăng bằng, dưa không chê cam nhỏ! [cười]
 # interact|cho_que|⚖️ 🍈x3 🍊|||5
 T? Ba quả dưa, mỗi quả bằng hai quả cam. Bằng mấy quả cam?
 # end|cho_que|⚖️ 🍈x3 🍊x6|6||
@@ -396,10 +396,10 @@ V~ Mình đếm các tháng sau tháng bảy.
 # explore|phong_ngu|📅x12|12-7|r|
 V! Tháng tám, tháng chín, tháng mười.
 T! Tháng mười một, tháng mười hai. Hết năm!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ôi, tháng mười hai tới, Tết gần rồi! [cười]
 # answer|phong_ngu|📅x5|5||
 V. Từ tháng bảy còn năm tháng nữa.
-T. Mười hai trừ bảy bằng năm!
+T. Mười hai trừ bảy bằng năm! Nhanh hơn cả lật lịch! [cười]
 # interact|phong_ngu|📅x12|||5
 V? Đang tháng chín. Còn mấy tháng nữa hết năm?
 # end|phong_ngu|📅x3|3||
@@ -425,10 +425,10 @@ V. Bốn bạn thích nho.
 # explore|lop_hoc|🍎x5 🍌x3 🍇x4||r|
 V! Cột táo cao nhất, táo được thích nhất.
 T! Chuối ít nhất. Năm trừ ba, táo hơn chuối hai bạn!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ôi, chuối ít nhất, chuối buồn thiu! [cười]
 # answer|lop_hoc|🍎x5 🍌x3|2||
 V. Muốn biết hơn bao nhiêu thì trừ hai số.
-T. Nhìn cột nào cao hơn là nhiều hơn!
+T. Cột táo cao tới trần luôn! [cười]
 # interact|lop_hoc|🍇x4 🍌x3|||5
 T? Bốn bạn thích nho, ba bạn thích chuối. Nho nhiều hơn mấy bạn?
 # end|lop_hoc|🍇x4 🍌x3|1||
@@ -453,8 +453,8 @@ V. Ba là số lẻ, năm cũng là số lẻ.
 T~ Ba cộng năm bằng mấy?
 # explore|san_choi|🍬x3 🍪x5|3+5|r|
 V! Ba cộng năm bằng tám.
-T? Tám là số chẵn! Mình đoán sai rồi!
-V! Ha ha, vui như đi chơi vậy! [cười]
+T? Tám là số chẵn! Anh đoán sai bét rồi! [cười]
+V! Ôi, hai số lẻ cộng nhau thành số chẵn, bất ngờ chưa! [cười]
 # answer|san_choi|🍬x1 🍪x9|1+9||
 V. Thử nữa nhé. Một cộng chín bằng mười, cũng chẵn.
 T. Hai số lẻ cộng lại ra số chẵn!
@@ -483,10 +483,10 @@ T. Ngày hai gấp đôi, được hai hạt.
 # explore|dong_que|🌾x8|4|r|
 V! Ngày ba gấp đôi hai, là bốn hạt.
 T! Ngày bốn gấp đôi bốn, là tám hạt!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ôi, hạt thóc nhân đôi nhanh như chớp! [cười]
 # answer|dong_que|🌾x8 🌾x8|16||
 V. Mỗi ngày, số hạt cộng với chính nó.
-T. Ngày năm là tám cộng tám, mười sáu hạt!
+T. Ngày năm là tám cộng tám, mười sáu hạt! Bồ thóc đầy ắp! [cười]
 # interact|dong_que|🌾x8 🌾x8|||5
 T? Ngày năm có mười sáu hạt. Ngày sáu có mấy hạt?
 # end|dong_que|🌾x16|32||
@@ -512,10 +512,10 @@ T~ So hàng chục trước cho nhanh.
 # explore|vuon|🐸 🐸 🐸|27<45|r|
 V! Hai chục là bé nhất, số hai mươi bảy.
 T! Bốn chục rồi năm chục. Bốn mươi lăm, năm mươi hai!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ôi, ếch số hai mươi bảy nhảy ùm lên trước! [cười]
 # answer|vuon|🐸 🐸 🐸 🏁|52||
 V. Thứ tự: hai mươi bảy, bốn mươi lăm, năm mươi hai.
-T. So hàng chục, số nào ít chục hơn là bé hơn!
+T. So hàng chục, ít chục là bé hơn! Ếch bé chạy nhanh ghê! [cười]
 # interact|vuon|🐸 🐸 🐸|||5
 T? Số áo ba mươi, mười chín, bốn mươi. Số nào bé nhất?
 # end|vuon|🐸 🏁|19||
@@ -536,12 +536,12 @@ mau: Ngược đời cố tình sai để bé bắt lỗi
 T! Có sáu con chim đậu trên cây.
 V? Bốn con bay đi. Tôm viết sáu cộng bốn!
 # problem|troi_mua|🐦x6 🌳|6+4||
-T. Sáu cộng bốn bằng mười con chim!
+T. Sáu cộng bốn bằng mười con chim! Ối, chim nhiều ghê!
 V? Ơ, bốn con bay đi thì còn nhiều lên sao?
 # explore|troi_mua|🐦x2 🌳|6-4|r|
 V! Bay đi nghĩa là bớt đi, phải trừ.
 T! Sáu trừ bốn bằng hai con chim. Mình viết sai!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, chim bay đi mà Tôm bảo thêm chim! [cười]
 # answer|troi_mua|🐦x2 🌳|2||
 V. Bay đi thì trừ, bay đến thêm thì cộng.
 T. Nhớ rồi! Mình nghe kỹ lời bài toán.
@@ -570,10 +570,10 @@ V! Ba chục cộng hai chục bằng năm chục, năm mươi!
 # explore|phong_khach|🚀 🚪|12-5|r|
 T? Cửa hai: mười hai trừ năm.
 V! Mười hai trừ năm bằng bảy. Cửa mở rồi!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ối, tàu bay bổng như pháo hoa! [cười]
 # answer|phong_khach|🚀 🌙|7||
 V. Cửa ba hỏi số liền trước của năm mươi.
-T. Liền trước của năm mươi là bốn mươi chín!
+T. Liền trước của năm mươi là bốn mươi chín! Chuẩn không cần chỉnh! [cười]
 # interact|phong_khach|🚀 🚪|||5
 V? Cửa cuối: số liền trước của sáu mươi là số nào?
 # end|phong_khach|🚀 🌙|59||

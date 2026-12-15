@@ -19,10 +19,10 @@ V. Đếm lùi lâu lắm. Có cách nhanh hơn!
 # explore|bep|🥟x10 🍴|25-10|r|
 V! Trừ mười thì hàng chục giảm một.
 T! Hai chục thành một chục, năm vẫn là năm!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ôi, bánh biến mất nhanh như có phép! [cười]
 # answer|bep|🥟x15 🍴|15||
 V. Hai mươi lăm trừ mười bằng mười lăm.
-T. Hàng đơn vị giữ nguyên, thật nhanh!
+T. Hàng đơn vị giữ nguyên, bánh lẻ vẫn nằm yên! [cười]
 # interact|bep|🥟 🍴|||5
 T? Có ba mươi bảy bánh, khách lấy mười. Còn mấy bánh?
 # end|bep|🥟 🍴|27||
@@ -48,10 +48,10 @@ T~ Tám cộng năm bằng mười ba. Rồi sao nhỉ?
 # explore|cho_que|🍊x10 🍊x3|28+5|r|
 V! Mười ba là một chục và ba lẻ.
 T! Hai chục thêm một chục thành ba chục, thêm ba!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ôi, hai mươi mười ba, nghe như tên lạ! [cười]
 # answer|cho_que|🍊x10 🍊x3 🧺|33||
 V. Hai mươi tám cộng năm bằng ba mươi ba.
-T. Đủ chục thì lên hàng chục, mình sửa rồi!
+T. Đủ chục thì lên hàng chục, cam lên lầu rồi! [cười]
 # interact|cho_que|🍊x9 🍊x4 🧺|||5
 V? Chín cộng bốn bằng mười ba. Ba mươi chín cộng bốn bằng mấy?
 # end|cho_que|🍊x10 🍊x3|43||
@@ -77,10 +77,10 @@ T~ Hai, hai, hai. Hai cộng hai cộng hai.
 # explore|phong_khach|🍬x2 🍬x2 🍬x2|2+2+2|r|
 V! Hai cộng hai bằng bốn, bốn cộng hai bằng sáu!
 T! Hai gấp ba là sáu. Máy ra sai rồi!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, máy gấp ba mà ra có bốn viên, keo kiệt ghê! [cười]
 # answer|phong_khach|🤖 🔧 🍬x6|6||
 V. Máy phải ra sáu viên kẹo. Mình vặn ốc sửa nhé!
-T. Xong rồi! Máy chạy đúng!
+T. Xong rồi! Máy kêu cạch cạch, chạy đúng! [cười]
 # interact|phong_khach|🤖 🍬x4|||5
 T? Bỏ vào bốn viên kẹo. Gấp ba là bao nhiêu?
 # end|phong_khach|🍬x4 🍬x4 🍬x4|12||
@@ -106,10 +106,10 @@ T~ Nhiều hơn hai bông là thêm hai bông nữa.
 # explore|vuon|🌸x6 🌷x2|6+2|r|
 V! Lan có sáu bông, cộng thêm hai bông.
 T! Sáu cộng hai bằng tám bông!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ôi, thám tử Tôm đếm hoa mà quên cả kính lúp! [cười]
 # answer|vuon|🌸x6 🌷x2|8||
 V. Nhiều hơn thì ta cộng thêm.
-T. Lan có tám bông hoa. Giải xong vụ án rồi!
+T. Lan có tám bông hoa. Giải xong vụ án rồi! [cười]
 # interact|vuon|🍎x5 🍐x3|||5
 V? Nam có năm quả táo. Hà nhiều hơn Nam ba quả. Hà có mấy quả?
 # end|vuon|🍎x5 🍐x3|8||
@@ -135,10 +135,10 @@ V! Bốn chục bớt một chục còn ba chục, ba mươi!
 # explore|dong_que|🚲 🚩|28+5|r|
 T? Trạm hai: hai mươi tám cộng năm.
 V! Tám cộng năm lên mười ba, được ba mươi ba!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ối, xe đạp chạy nhanh, chuông kính coong! [cười]
 # answer|dong_que|🚲 🚩 🍬x2 🍬x2 🍬x2|6||
 V. Trạm ba: hai gấp ba bằng mấy?
-T. Hai cộng hai cộng hai bằng sáu!
+T. Hai cộng hai cộng hai bằng sáu! Đạp vù vù! [cười]
 # interact|dong_que|🚲 🏁|||5
 V? Trạm cuối: năm mươi trừ mười bằng bao nhiêu?
 # end|dong_que|🚲 🏁|40||
@@ -164,10 +164,10 @@ T~ Vậy cần mấy cái hộp nhỉ?
 # explore|lop_hoc|🖍️x3 📦||r|
 V! Hộp một ba cây. Hộp hai ba cây nữa.
 T! Hộp ba, hộp bốn, vậy là hết bút!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, bút chì chui hết vào hộp, ngoan ghê! [cười]
 # answer|lop_hoc|📦 📦 📦 📦 🖍️x12|4||
 V. Mười hai cây, mỗi hộp ba cây, được bốn hộp.
-T. Cất gọn rồi, lớp học sạch sẽ!
+T. Cất gọn rồi, bút chì ngủ ngon trong hộp! [cười]
 # interact|lop_hoc|🖍️x6 📦|||5
 T? Có sáu cây bút, mỗi hộp hai cây. Cần mấy hộp?
 # end|lop_hoc|📦 📦 📦 🖍️x6|3||
@@ -193,10 +193,10 @@ V. Bốn chục và bảy đơn vị ghép lại.
 # explore|phong_ngu|📦x4 🍬x7|40+7|r|
 V! Mỗi hộp là một chục. Có bốn hộp đầy.
 T! Bốn hộp và bảy viên lẻ. Bốn mươi bảy!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ôi, bưu tá mang thư mà thư toàn số! [cười]
 # answer|phong_ngu|📦x4 🍬x7|47||
 V. Bốn mươi cộng bảy bằng bốn mươi bảy.
-T. Số hai chữ số tách được chục và đơn vị!
+T. Số hai chữ số tách được chục và đơn vị, như bóc kẹo! [cười]
 # interact|phong_ngu|📞 📦x5 🍬x2|||5
 V? Năm hộp chục và hai viên lẻ. Là số nào?
 # end|phong_ngu|📦x5 🍬x2|52||
