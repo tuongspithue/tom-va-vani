@@ -523,10 +523,10 @@ T~ Cuối câu có dấu chấm hỏi đó.
 T! Câu hỏi thì cuối câu có dấu chấm hỏi.
 V! Đọc lên giọng một chút cho vui.
 T. Bé đọc theo: Cháu có khỏe không?
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Anh đọc giọng hỏi nghe như bà thật đó! [cười]
 # answer|dong_que|👵 😊|||
 V. Em trả lời: Cháu khỏe, cảm ơn bà!
-T. Câu trả lời thì có dấu chấm.
+T. Câu trả lời thì có dấu chấm, tròn như hạt đậu! [cười]
 # interact|dong_que|✉️ ❓||r|5
 V? Câu hỏi cuối có dấu gì? Bé nói nhé!
 # end|dong_que|❓ 🎉|||
@@ -551,9 +551,9 @@ T. Vòng hai: ghế, viết gh hay g?
 V. Vòng ba: kéo, viết k hay c?
 T! Nghe, ghế, kéo! Ba chữ nè!
 V. Bé đọc theo ba tiếng nhé!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Nghe, ghế, kéo! Anh đọc líu cả lưỡi! [cười]
 # answer|san_choi|👂 🪑 ✂️|||
-T. Nghe viết ngh, ghế viết gh.
+T. Nghe viết ngh, ghế viết gh. Viết sai là ghế ngã! [cười]
 V. Kéo viết k, vì sau k có chữ e!
 # interact|san_choi|👂 🪑 ✂️||r|5
 V? Ghế bắt đầu bằng g hay gh? Bé chọn nhé!
