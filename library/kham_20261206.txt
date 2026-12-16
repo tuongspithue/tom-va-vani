@@ -13,7 +13,7 @@ tags: #BồCôngAnh #HạtBay #KhámPhá
 mau: Thí nghiệm dự đoán
 # hook|vuon|🌼 💨 ❓|||0
 V? Ơ! Bông trắng bay đi đâu rồi?
-T! Tôm chỉ thổi nhẹ một cái thôi mà.
+T! Tôm chỉ thổi nhẹ một cái thôi mà! Bông chạy mất tiêu! [cười]
 # problem|vuon|🌼 🌬️|||0
 T~ Mỗi hạt có một túm lông trắng nhẹ tênh.
 V? Anh đoán hạt sẽ rơi ngay dưới chân.
@@ -23,7 +23,7 @@ T. Anh đoán sai rồi, hạt đi theo gió.
 # explore|vuon|🌼 🌱 🏞️|||0
 T! Hạt rơi xuống đất rồi nảy mầm.
 V. Một cây mới mọc lên ở nơi xa.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Hạt mang dù lông trắng, bay lơ lửng như phi hành gia! [cười]
 # interact|vuon|🌼 🌬️ 🌱|||5
 V? Bé đoán xem, gió đưa hạt bay đi hay để đứng yên?
 # end|vuon|🌼 🌬️ 🌱|||0

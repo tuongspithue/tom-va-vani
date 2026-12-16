@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 76, còn 926.**
+**Tổng: 1002 bài, đã đăng 77, còn 925.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 20, còn 230
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 17, còn 224
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 18, còn 223
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -517,7 +517,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 15 | ✅ | Nhà Của Ai Ở Đâu? | Động vật |  | Biết nơi sống của con vật: chuồng, ao, tổ, hang | B |
 | 16 | ✅ | Năm Cánh Cửa Bí Mật Của Cơ Thể | Cơ thể |  | Biết năm giác quan: nhìn, nghe, ngửi, nếm, sờ | B |
 | 17 | ✅ | Nổi Hay Chìm Đây? | Khoa học vui | Thí nghiệm dự đoán | Dự đoán và thử xem vật nổi hay chìm trong nước, nhận biết nổi và chìm | B |
-| 18 | ⏳ | Bốn Mùa Đi Qua Vườn Nhà | Trái Đất & thời tiết | Hành trình bốn trạm | Nhận biết bốn mùa xuân, hạ, thu, đông qua thời tiết và hoa lá | B |
+| 18 | ✅ | Bốn Mùa Đi Qua Vườn Nhà | Trái Đất & thời tiết | Hành trình bốn trạm | Nhận biết bốn mùa xuân, hạ, thu, đông qua thời tiết và hoa lá | B |
 | 19 | ⏳ | Hình Tròn, Hình Vuông Và Tam Giác | Màu sắc & hình |  | Nhận biết hình tròn, hình vuông, hình tam giác | B |
 | 20 | ⏳ | Ai Làm Việc Gì Đây? | Thế giới quanh bé | Nhập vai nghề nghiệp | Biết một số nghề quen thuộc và việc mỗi nghề làm: bác sĩ, cô giáo, lính cứu hỏa, nông dân | B |
 | 21 | ⏳ | Bánh Chưng Xanh Ngày Tết | Văn hóa & quê hương |  | Hiểu một nét văn hóa Tết Việt: bánh chưng, hoa, lì xì | B |

@@ -552,14 +552,14 @@ look: default,default|flag,flower
 tags: #ThànhCổQuảngTrị #BiếtƠn #QuêHương
 mau: Kể chuyện từng bước
 # hook|dong_que|🏯 🌹 ❓|||0
-V? Nơi này tên là gì hả anh?
+V? Ôi, nơi này rộng quá! Tên là gì hả anh?
 T. Đây là Thành Cổ Quảng Trị.
 # problem|dong_que|🏯 🇻🇳 🧱|||0
 T. Bước một: đây là di tích lịch sử.
 V. Cả nước đều biết đến nơi này.
 # explore|dong_que|🎖️ 🇻🇳 🌹|||0
 V. Bước hai: nhiều chú bộ đội đã hy sinh ở đây.
-T. Các chú bảo vệ đất nước mình.
+T. Các chú bảo vệ đất nước mình. Ta nhớ ơn các chú.
 # explore|dong_que|🕊️ 🌹 🙏|||0
 T! Bước ba: ta thắp hương, đặt hoa nhớ ơn.
 V. Nhờ các chú, bé được sống bình yên.
