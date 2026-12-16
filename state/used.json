@@ -1,5 +1,5 @@
 {
- "n": 88,
+ "n": 89,
  "episodes": [
   {
    "code": "TV001",
@@ -1388,12 +1388,30 @@
    "topic": "BÉ HỌC KỸ NĂNG — Số Điện Thoại Của Mẹ Là Gì?",
    "age": "C (6–7 tuổi)",
    "date": "2026-12-16"
+  },
+  {
+   "code": "TV089",
+   "series": "chu",
+   "opening": "Ôi! Bóng lăn đi mất rồi!",
+   "bg": "san_choi",
+   "emoji": [
+    "⚽",
+    "🐄",
+    "🍰",
+    "🍎",
+    "👋",
+    "💛"
+   ],
+   "title": "Quả Bóng Bò Bánh Chữ B",
+   "topic": "BÉ HỌC CHỮ CÁI — Quả Bóng Bò Bánh Chữ B",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-16"
   }
  ],
  "series": {
   "kham": 17,
   "ky": 25,
   "dem": 20,
-  "chu": 10
+  "chu": 11
  }
 }
