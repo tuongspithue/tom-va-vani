@@ -1,5 +1,5 @@
 {
- "n": 91,
+ "n": 92,
  "episodes": [
   {
    "code": "TV001",
@@ -1443,11 +1443,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Bí Quyết Cầm Đũa Của Tôm",
    "age": "C (6–7 tuổi)",
    "date": "2026-12-16"
+  },
+  {
+   "code": "TV092",
+   "series": "ky",
+   "opening": "Ôi! Mở tủ là đồ chơi đổ ào ra!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🧸",
+    "🚗",
+    "📚",
+    "🗄️",
+    "😵",
+    "🧩",
+    "😄",
+    "👋"
+   ],
+   "title": "Tủ Đồ Chơi Mở Ra Là Đổ Ập",
+   "topic": "BÉ HỌC KỸ NĂNG — Tủ Đồ Chơi Mở Ra Là Đổ Ập",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-16"
   }
  ],
  "series": {
   "kham": 17,
-  "ky": 26,
+  "ky": 27,
   "dem": 20,
   "chu": 12
  }
