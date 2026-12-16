@@ -1,5 +1,5 @@
 {
- "n": 92,
+ "n": 93,
  "episodes": [
   {
    "code": "TV001",
@@ -1463,10 +1463,30 @@
    "topic": "BÉ HỌC KỸ NĂNG — Tủ Đồ Chơi Mở Ra Là Đổ Ập",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-16"
+  },
+  {
+   "code": "TV093",
+   "series": "kham",
+   "opening": "Ơ, sao cây lại rụng lá vậy?",
+   "bg": "vuon",
+   "emoji": [
+    "🌳",
+    "🍂",
+    "🌸",
+    "❄️",
+    "🐝",
+    "🌼",
+    "🍁",
+    "🍃"
+   ],
+   "title": "Bốn Mùa Đi Qua Vườn Nhà",
+   "topic": "BÉ KHÁM PHÁ — Bốn Mùa Đi Qua Vườn Nhà",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-16"
   }
  ],
  "series": {
-  "kham": 17,
+  "kham": 18,
   "ky": 27,
   "dem": 20,
   "chu": 12
