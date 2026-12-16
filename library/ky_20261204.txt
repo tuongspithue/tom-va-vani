@@ -13,14 +13,14 @@ tags: #RửaMặt #TựLập #BéHọcKỹNăng
 mau: Tôm làm sai Vani sửa
 # hook|phong_ngu|😴 👀 ❓|||0
 V? Ơ! Sao mặt anh còn lem nhem?
-T. Anh mới vẩy nước lên trán thôi.
+T. Anh mới vẩy nước lên trán, mắt còn ngủ! [cười]
 # problem|phong_ngu|🚰 💦 🙆|||0
 V~ Rửa mặt phải rửa cả mặt chứ.
 T? Vậy mình rửa những chỗ nào?
 # explore|phong_ngu|💧 👀 👃 👄||r|0
 V! Vốc nước, rửa mắt, mũi, má, cằm.
 T! Nhẹ nhàng thôi, không dụi mạnh.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Nước nhỏ tong tong từ cằm anh! [cười]
 # answer|phong_ngu|🧻 😊 ✨|||0
 V. Xong rồi, lau khô bằng khăn sạch.
 T! Mặt anh sáng bóng luôn này!
@@ -42,7 +42,7 @@ look: sport,default|flag,umbrella
 tags: #BuộcDâyGiày #TựLập #BéHọcKỹNăng
 mau: Kể chuyện từng bước
 # hook|san_choi|👟 🧵 😵|||0
-T? Ôi! Dây giày rối tung lên rồi!
+T? Ôi! Dây giày rối như tổ chim! [cười]
 V. Anh kéo mạnh nên dây thắt nút chặt.
 # problem|san_choi|👟 ⏰ 🏃|||0
 T~ Các bạn chạy đi chơi hết rồi.
@@ -53,7 +53,7 @@ T! Bước hai, luồn dây qua rồi kéo chặt.
 # explore|san_choi|👟 🎀 🐰||r|0
 V. Bước ba, làm hai vòng như tai thỏ.
 T! Bước bốn, thắt hai vòng lại, thành nơ!
-V! Ha ha, em thấy vui ghê! [cười]
+V! Tai thỏ ơi, đứng yên nha, đừng chạy! [cười]
 # interact|san_choi|👟 🎀 🐰 🙋|||5
 V? Hai vòng dây giống cái gì nhỉ?
 # end|san_choi|👟 🎀 🐰 😊|||0
@@ -73,14 +73,14 @@ tags: #ĂnChậm #NhaiKỹ #BéHọcKỹNăng
 mau: Thí nghiệm dự đoán
 # hook|bep|🍚 😋 💨|||0
 V? Anh ăn nhanh quá, sao thế?
-T. Anh nuốt cả miếng to luôn!
+T. Anh nuốt cả miếng to, ực một cái! [cười]
 # problem|bep|🍖 😣 🤢|||0
 T~ Ối, sao bụng anh khó chịu thế?
 V. Vì anh chưa nhai kỹ đấy.
 # explore|bep|🦷 🍚 😋||r|0
 V! Cắn miếng nhỏ, nhai chậm bằng răng.
 T! Nhai thật nhỏ rồi mới nuốt nhé.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Nhai chậm đi, má anh phồng như sóc rồi! [cười]
 # answer|bep|🍚 😊 💪|||0
 T. Ồ, ăn chậm bụng thấy dễ chịu.
 V! Thức ăn nhỏ, bụng làm việc nhẹ hơn.
@@ -101,7 +101,7 @@ look: default,default|magnifier,book
 tags: #NgồiHọc #TưThếĐúng #BéHọcKỹNăng
 mau: Máy móc trục trặc cần sửa
 # hook|lop_hoc|🦐 📖 😩|||0
-V? Anh ngồi cong như con tôm vậy?
+V? Anh ngồi cong như con tôm hả? [cười]
 T. Anh mỏi lưng, mỏi cổ quá!
 # problem|lop_hoc|📖 👀 😵|||0
 T~ Chữ trong sách nhòe nhòe hết rồi.
@@ -112,7 +112,7 @@ T! Hai chân chạm sàn, vững vàng.
 # explore|lop_hoc|📖 👀 ✋||r|0
 V. Sách cách mắt một gang tay thôi.
 T! Mắt không mỏi, lưng không đau.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Giờ anh thẳng như cây tre, hết giống con tôm! [cười]
 # interact|lop_hoc|🪑 📖 🦶 🙋|||5
 V? Bé chỉ xem chân đặt ở đâu?
 # end|lop_hoc|🪑 🦶 😊|||0
@@ -131,7 +131,7 @@ look: party,chef|balloon,flower
 tags: #ĐồNgọt #ĂnUốngLànhMạnh #BéHọcKỹNăng
 mau: Đố vui ba vòng
 # hook|phong_khach|🍬 🍭 🍫|||0
-T! Anh ăn hết hộp kẹo này nhé!
+T! Anh ăn hết hộp kẹo, nhai rôm rốp! [cười]
 V? Khoan đã, đố anh ba vòng!
 # problem|phong_khach|🦷 😣 🍬|||0
 V. Vòng một, kẹo ăn nhiều làm răng sao?
@@ -142,7 +142,7 @@ T. Cơm, rau và trái cây đó.
 # explore|phong_khach|🍬 🪥 😁||r|0
 V. Vòng ba, ăn kẹo một viên thôi.
 T! Rồi súc miệng, đánh răng sạch sẽ.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Anh súc miệng xong, răng cười lấp lánh! [cười]
 # interact|phong_khach|🍬 🍎 🥦 🙋|||5
 V? Bé chọn món nào ăn nhiều hơn?
 # end|phong_khach|🍎 🥦 🍬 😊|||0
@@ -168,11 +168,11 @@ T~ Anh hơi lo, không biết ra sao.
 V. Lo một chút là bình thường mà.
 # explore|phong_khach|🩺 🧸 😊||r|0
 V! Em làm bác sĩ, anh làm bệnh nhân nhé.
-T! Bác sĩ nghe tim anh bằng ống nghe.
+T! Bác sĩ Vani nghe tim, nhột nhột ghê! [cười]
 # explore|phong_khach|😮 🌬️ 💓||r|0
 V. Lo thì hít vào thật chậm, thở ra từ từ.
 T! Anh hỏi bác sĩ khi chưa hiểu.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Tim anh thì thầm với ống nghe: bình tĩnh nào! [cười]
 # interact|phong_khach|🩺 🌬️ 🙋|||5
 V? Bé thử hít thở thật chậm cùng anh nhé?
 # end|phong_khach|🏥 😊 💓|||0
@@ -202,7 +202,7 @@ T. Alô mẹ, con nhớ mẹ nhiều lắm.
 # explore|phong_ngu|🧸 ⭐ 😊||r|0
 V. Ôm gấu bông và nghĩ điều vui nhé.
 T! Mai mẹ đón, mình kể chuyện cho mẹ.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Gấu bông ôm anh, nhưng gấu ngáy khò khò! [cười]
 # interact|phong_ngu|📞 🧸 🌙 🙋|||5
 V? Bé nhớ mẹ thì làm gì đây?
 # end|phong_ngu|📞 🧸 😴|||0
@@ -228,11 +228,11 @@ V~ Nhưng đập đồ thì đồ hỏng mất.
 T. Giận không sai, nhưng cách giận cần nhẹ nhàng.
 # explore|dong_que|🛏️ 🐺 😤||r|0
 V! Sói ôm chiếc gối thật chặt.
-T! Rồi hét to vào gối, hít thở thật sâu.
+T! Rồi hét ú ù ù vào gối, hít thở thật sâu! [cười]
 # explore|dong_que|🖍️ 🎨 😊||r|0
 V. Sói còn vẽ cơn giận ra giấy.
 T. Giận dần tan, sói kể với mẹ.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Gối nghe sói hét, chỉ phì một tiếng! [cười]
 # interact|dong_que|🛏️ 🖍️ 🗣️ 🙋|||5
 V? Bé giận thì chọn gối, vẽ hay kể?
 # end|dong_que|🐺 🛏️ 🖍️ 😊|||0
@@ -254,7 +254,7 @@ mau: Nhà hàng gọi món
 V! Có khách gõ cửa rồi anh ơi!
 T? Ơ... anh phải nói gì đây?
 # problem|phong_khach|🚪 😳 🤐|||0
-T~ Anh ngại, đứng im luôn.
+T~ Anh ngại, đứng im như tượng! [cười]
 V. Mình đóng vai tiếp khách nhé.
 # explore|phong_khach|🙇 🪑 🤝||r|0
 V! Anh chào thưa bác, mời bác ngồi.
@@ -262,7 +262,7 @@ T. Con chào bác, bác vào nhà chơi.
 # explore|phong_khach|🍵 🍊 😊||r|0
 V. Rồi anh mời bác uống nước, ăn quả.
 T! Mời bác dùng nước ạ.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Anh rót nước mời bác, đừng rót ra bàn nhé! [cười]
 # interact|phong_khach|🍵 🪑 🙇 🙋|||5
 V? Khách đến, bé nói gì đầu tiên?
 # end|phong_khach|🙇 🍵 😊|||0
@@ -284,7 +284,7 @@ mau: Tranh luận Tôm sai Vani sửa
 V! Anh chạy trước, đâu có công bằng!
 T? Thế thì mình chơi sao đây?
 # problem|san_choi|⚽ 🏁 ❓|||0
-T~ Hai đứa mỗi người một luật.
+T~ Anh một luật, em một luật, bóng chạy mất! [cười]
 V. Vậy trò chơi này dễ cãi nhau lắm.
 # explore|san_choi|🗣️ 📜 🤝||r|0
 V! Mình nói luật trước khi chơi nhé.
@@ -292,7 +292,7 @@ T. Chia hai đội đều nhau, ai cũng được chơi.
 # explore|san_choi|⚽ 🏁 👏||r|0
 V. Rồi cùng chơi theo luật, không gian lận.
 T! Thắng thua cũng bắt tay nhau.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Anh la 'tôi thắng!' khi chưa ai bắt đầu! [cười]
 # interact|san_choi|📜 ⚽ 🤝 🙋|||5
 V? Trước khi chơi, bé làm gì đầu tiên?
 # end|san_choi|📜 ⚽ 😊|||0

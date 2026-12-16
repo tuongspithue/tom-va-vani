@@ -313,7 +313,7 @@ tags: #NóiCảmXúc #GiaoTiếp #BéHọcKỹNăng
 mau: Tranh luận Tôm sai Vani sửa
 # hook|lop_hoc|🧸 🧒 😠|||0
 V! Bạn giật gấu bông của em!
-T? Em định hét lên hả?
+T? Em định hét như còi xe cứu hỏa hả? [cười]
 # problem|lop_hoc|🧸 🗣️ 😠|||0
 V~ Em giận lắm, em muốn hét to.
 T. Hét lên thì bạn cũng sợ đó.
@@ -323,7 +323,7 @@ V. Vì đó là gấu bông của mình.
 # explore|lop_hoc|🧒 🤝 🧸||r|0
 V! Bạn nghe xong, bạn xin lỗi em.
 T. Hai bạn chơi chung vui vẻ rồi.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Gấu bông chắc chóng mặt vì bị giật qua giật lại! [cười]
 # interact|lop_hoc|🧸 😢 💬 🙋|||5
 T? Bạn làm bé buồn, bé nói gì?
 # end|lop_hoc|💬 🧸 😊|||0
@@ -348,12 +348,12 @@ T? Sao bạn Nam cúi đầu thế?
 V. Bạn buồn vì không được nhất.
 T~ Nếu cả lớp cười thì bạn càng buồn.
 # explore|san_choi|📣 👏 🏃||r|0
-T! Mình vỗ tay và nói: cố lên bạn!
+T! Mình vỗ tay bốp bốp: cố lên bạn!
 V. Bạn đã chạy hết quãng đường rồi.
 # explore|san_choi|🏃 🤝 😊||r|0
 V. Mình khen bạn chạy rất cố gắng.
 T. Bạn Nam cười tươi trở lại ngay.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Bạn Nam cười toe, còn đòi chạy thêm vòng nữa! [cười]
 # interact|san_choi|🏃 🏁 👏 🙋|||5
 T? Bạn về cuối, bé nói gì?
 # end|san_choi|🏃 👏 😊|||0
@@ -382,8 +382,8 @@ V! Mình giơ tay thật cao và nói.
 T. Cô ơi, con chưa hiểu, cô giảng lại ạ.
 # explore|lop_hoc|👩 📖 💡||r|0
 V. Cô giảng lại thật chậm rãi.
-T! Anh hiểu bài rồi, vui quá.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Ồ, hiểu rồi! Dễ như ăn kẹo! [cười]
+V! Ô, cả lớp giơ tay theo anh luôn! [cười]
 # interact|lop_hoc|👩 📖 🙋 ❓|||5
 V? Chưa hiểu bài, bé nói gì với cô?
 # end|lop_hoc|🙋 👩 💡|||0
@@ -409,11 +409,11 @@ V. Em thấy hơi ngại, không thoải mái.
 T. Cơ thể em là của em, em được chọn.
 # explore|phong_khach|👋 🙇 🤝||r|0
 T! Em có thể vẫy tay chào chú.
-V. Hoặc cúi chào, hoặc bắt tay.
+V. Hoặc cúi chào như chú cò, hoặc bắt tay. [cười]
 # explore|phong_khach|🙅 👩 💬||r|0
 V. Em nói: con không muốn ôm ạ.
 T. Rồi kể với mẹ, mẹ sẽ nghe em.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Chú vẫy tay lại, vẫy mạnh suýt bay mũ! [cười]
 # interact|phong_khach|👋 🙇 🤝 🙋|||5
 T? Bé không muốn ôm, bé chọn cách nào?
 # end|phong_khach|👋 🙅 👩 😊|||0
@@ -432,7 +432,7 @@ look: party,default|balloon,flower
 tags: #TiềnLìXì #TiếtKiệm #BéHọcKỹNăng
 mau: Hộp bí mật
 # hook|phong_khach|🧧 💰 🎁|||0
-T! Anh có bao lì xì! Mua hết thôi!
+T! Anh có bao lì xì! Mua mười cây kem luôn! [cười]
 V? Anh tiêu hết một lần sao?
 # problem|phong_khach|🧧 💰 😢|||0
 V~ Tiêu hết rồi, tiền sẽ không còn.
@@ -443,7 +443,7 @@ T. Hộp thứ nhất để dành cho sau này.
 # explore|phong_khach|📦 🛒 ❤️||r|0
 V. Hộp hai để tiêu, hộp ba để cho.
 T! Cho người cần giúp là vui lắm.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Heo đất ăn tiền xong, bụng tròn vo! [cười]
 # interact|phong_khach|📦 💰 🐷 🙋|||5
 V? Bé muốn bỏ tiền vào hộp nào trước?
 # end|phong_khach|📦 💰 😊|||0
@@ -463,7 +463,7 @@ tags: #MuaSắm #KếHoạch #BéHọcKỹNăng
 mau: Nhà hàng gọi món
 # hook|cho_que|💵 🛒 🍎 🍞 🧸|||0
 T? Anh có hai mươi nghìn mua gì đây?
-V! Anh muốn mua cả ba thứ luôn!
+V! Anh muốn mua cả ba thứ luôn! Ví sắp xẹp rồi! [cười]
 # problem|cho_que|💵 🍎 🍞 🧸 ❌|||0
 V~ Cả ba cộng lại hơn tiền anh có.
 T. Anh phải chọn món cần nhất.
@@ -473,7 +473,7 @@ T. Rồi mua thêm một quả táo.
 # explore|cho_que|🧸 💵 🏠||r|0
 T. Gấu bông muốn mua, để dành sau.
 V! Mình mua đủ cần trước, thích sau.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh tưởng ví anh to lắm, hóa ra ví kêu ái ái! [cười]
 # interact|cho_que|💵 🍎 🍞 🧸 🙋|||5
 V? Tiền có ít, bé mua món nào trước?
 # end|cho_que|💵 🍞 🍎 😊|||0
@@ -495,7 +495,7 @@ mau: Thí nghiệm dự đoán
 V? Dọn đồ chơi mất bao lâu nhỉ?
 T! Mình thử đoán rồi đo nhé!
 # problem|phong_khach|⏱️ 🧸 ❓|||0
-T~ Anh đoán mất hai phút thôi.
+T~ Anh đoán hai phút thôi, nhanh như chớp! [cười]
 V. Em đoán lâu hơn, để thử xem.
 # explore|phong_khach|⏱️ 🪥 🦷||r|0
 V. Đánh răng mất khoảng hai phút.
@@ -503,7 +503,7 @@ T. Hết một đoạn nhạc ngắn là xong.
 # explore|phong_khach|⏱️ 🧸 🧺||r|0
 T! Dọn đồ chơi mất năm phút đó.
 V. Biết thời gian, mình không bị muộn.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh tưởng nhanh như chớp, đồng hồ cười anh rồi! [cười]
 # interact|phong_khach|⏱️ 🪥 🧸 🙋|||5
 V? Việc nào mất ít thời gian hơn?
 # end|phong_khach|⏱️ 🪥 😊|||0
@@ -522,7 +522,7 @@ look: default,chef|flower,book
 tags: #BiếtChờ #KiềmChế #BéHọcKỹNăng
 mau: Thí nghiệm dự đoán
 # hook|bep|🍬 ⏳ 😋|||0
-T! Có một viên kẹo, ăn liền nhé!
+T! Có một viên kẹo, ăn liền nhé! Ực! [cười]
 V? Anh chờ một chút thì sao?
 # problem|bep|🍬 🍬 ⏳|||0
 V. Nếu chờ, anh sẽ có hai viên.
@@ -533,7 +533,7 @@ T. Hoặc nhìn đi chỗ khác cho đỡ thèm.
 # explore|bep|🍬 🍬 😊||r|0
 T! Chờ xong, anh có hai viên kẹo.
 V. Biết chờ là biết kiên nhẫn đó.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Anh hát ba bài mà tưởng chờ cả năm! [cười]
 # interact|bep|🍬 ⏳ 🍬 🙋|||5
 T? Bé chọn một viên ngay hay hai viên sau?
 # end|bep|⏳ 🍬 🍬 😊|||0
@@ -553,7 +553,7 @@ tags: #ChuẩnBị #DanhSách #BéHọcKỹNăng
 mau: Hành trình bốn bước
 # hook|bien|🏖️ 🎒 ❓|||0
 V? Mai đi biển, anh chuẩn bị gì chưa?
-T! Anh mang mỗi cái xẻng thôi!
+T! Anh mang mỗi cái xẻng, đào cả biển luôn! [cười]
 # problem|bien|🏖️ ☀️ 🥵 🥤|||0
 V~ Nắng to, không có mũ và nước thì sao?
 T. Ôi, anh quên nhiều thứ quá.
@@ -563,7 +563,7 @@ T. Bước hai, mình bỏ từng món vào ba lô.
 # explore|bien|👒 🧴 🥤 🪣||r|0
 T! Mũ, kem chống nắng, nước, xẻng.
 V. Bước ba, bước bốn: đánh dấu từng món.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Còn vịt cao su, bỏ vào cuối cùng. Cạc cạc! [cười]
 # interact|bien|📝 🎒 ✅ 🙋|||5
 V? Trước khi đi, bé làm gì với danh sách?
 # end|bien|📝 🎒 ✅ 😊|||0
@@ -586,14 +586,14 @@ V! Thử thách ba vòng bắt đầu rồi!
 T. Ai thắng sẽ nhận cúp vàng!
 # problem|lop_hoc|🧧 💰 📦|||0
 V. Vòng một, anh chia tiền thế nào?
-T. Để dành, để tiêu và để cho.
+T. Để dành, để tiêu và để cho. Heo ụt ịt! [cười]
 # explore|lop_hoc|⏱️ 🧸 🧺|||0
 T? Vòng hai, dọn đồ chơi mất bao lâu?
 V. Em đoán năm phút, rồi bấm giờ.
 # explore|lop_hoc|🏃 👏 😊|||0
 V. Vòng ba, bạn chạy về cuối buồn bã.
 T! Mình vỗ tay và nói: cố lên bạn!
-V! Hihi, em cười đau cả bụng! [cười]
+V! Tôm vỗ tay mạnh quá, cúp vàng nhảy lên! [cười]
 # interact|lop_hoc|💰 ⏱️ 👏 🙋|||5
 T? Bé thích chọn vòng nào nhất?
 # end|lop_hoc|🏆 💰 ⏱️ 👏|||0
