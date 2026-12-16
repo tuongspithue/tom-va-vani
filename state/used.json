@@ -1,5 +1,5 @@
 {
- "n": 93,
+ "n": 94,
  "episodes": [
   {
    "code": "TV001",
@@ -1483,10 +1483,28 @@
    "topic": "BÉ KHÁM PHÁ — Bốn Mùa Đi Qua Vườn Nhà",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-16"
+  },
+  {
+   "code": "TV094",
+   "series": "kham",
+   "opening": "Anh ơi! Bánh xe hình vuông không lăn!",
+   "bg": "san_choi",
+   "emoji": [
+    "🟦",
+    "⚪",
+    "🔺",
+    "🏠",
+    "👋",
+    "💛"
+   ],
+   "title": "Hình Tròn, Hình Vuông Và Tam Giác",
+   "topic": "BÉ KHÁM PHÁ — Hình Tròn, Hình Vuông Và Tam Giác",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-16"
   }
  ],
  "series": {
-  "kham": 18,
+  "kham": 19,
   "ky": 27,
   "dem": 20,
   "chu": 12
