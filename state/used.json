@@ -1,5 +1,5 @@
 {
- "n": 89,
+ "n": 90,
  "episodes": [
   {
    "code": "TV001",
@@ -1406,12 +1406,30 @@
    "topic": "BÉ HỌC CHỮ CÁI — Quả Bóng Bò Bánh Chữ B",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-16"
+  },
+  {
+   "code": "TV090",
+   "series": "chu",
+   "opening": "Dê con mất dép rồi!",
+   "bg": "dong_que",
+   "emoji": [
+    "🐐",
+    "🩴",
+    "🍉",
+    "🍎",
+    "👋",
+    "💛"
+   ],
+   "title": "Dê Con Đi Dép Và Chữ D",
+   "topic": "BÉ HỌC CHỮ CÁI — Dê Con Đi Dép Và Chữ D",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-16"
   }
  ],
  "series": {
   "kham": 17,
   "ky": 25,
   "dem": 20,
-  "chu": 11
+  "chu": 12
  }
 }
