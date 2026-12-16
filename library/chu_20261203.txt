@@ -515,7 +515,7 @@ tags: #ĐọcHiểu #BácTrâu
 mau: Phỏng vấn phóng viên
 # hook|dong_que|🐃 🎤 🌾|||
 T! Phóng viên xin hỏi bác trâu nhé!
-V? Bác trâu ơi, bác làm gì ngoài đồng?
+V? Bác trâu ơi, bác làm gì ngoài đồng? Bác chỉ nhai cỏ, chưa trả lời! [cười]
 # problem|dong_que|🐃 📝 ❓|||
 V~ Tin nhắn viết bốn câu về bác trâu.
 T~ Mình đọc từng câu để trả lời nhé.
@@ -523,7 +523,7 @@ T~ Mình đọc từng câu để trả lời nhé.
 T! Trâu ở trên đồng. Trâu cày ruộng giúp bác nông dân.
 V! Trâu ăn cỏ. Trâu rất hiền.
 T. Bé đọc theo bốn câu nhé!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Bác trâu nhai cỏ rộp rộp, vui tai ghê! [cười]
 # answer|dong_que|🐃 🌱 😊|||
 V. Bác trâu cày ruộng, lúa mới lên xanh.
 T. Bác nông dân rất cảm ơn bác trâu.
@@ -543,7 +543,7 @@ tags: #ThửThách #ÔnChínhTả
 mau: Thử thách ba vòng
 # hook|phong_khach|🏅 🛒 🐿️ 👒|||
 T! Thử thách ba vòng, ôn chính tả!
-V! Ai thắng sẽ nhận huy hiệu nhé!
+V! Ai thắng nhận huy hiệu! Tôm đừng nhìn trộm nhé! [cười]
 # problem|phong_khach|🛒 ❓|||
 V. Vòng một: Chợ, viết ch hay tr?
 T. Vòng hai: Sóc, viết s hay x?
@@ -551,7 +551,7 @@ T. Vòng hai: Sóc, viết s hay x?
 V. Vòng ba: Nón, viết l hay n?
 T! Chợ, sóc, nón! Ba tiếng nè!
 V. Bé đọc theo ba tiếng nhé!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Sóc đội nón đi chợ, ngộ chưa nè! [cười]
 # answer|phong_khach|🛒 🐿️ 👒|||
 T. Chợ viết ch, sóc viết s.
 V. Nón viết n, vì nờ nón, nón!

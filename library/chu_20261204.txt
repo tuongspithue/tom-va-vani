@@ -11,7 +11,7 @@ tags: #VầnAi #ThámTửNhí
 mau: Thám tử tìm manh mối
 # hook|lop_hoc|📖 🔍 ❓|||
 V? Ơ! Bài tập của em đâu mất rồi?
-T! Thám tử Tôm sẽ đi tìm ngay!
+T! Thám tử Tôm đi tìm ngay! Ơ, kính lúp đâu? [cười]
 # problem|lop_hoc|🔍 📖 ✌️|||
 T~ Manh mối là ba tiếng: cái, hai, bài.
 V~ Ba tiếng này nghe giống nhau quá.
@@ -19,7 +19,7 @@ V~ Ba tiếng này nghe giống nhau quá.
 T! Cờ ai cai, sắc cái. Hờ ai hai.
 V! Bờ ai bai, huyền bài. Cùng vần ai!
 T. Bé đọc theo: cái, hai, bài!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Anh đeo kính lúp ngược rồi kìa! [cười]
 # answer|lop_hoc|🎒 📖 😊|||
 V. Đây rồi! Bài nằm dưới cái cặp.
 T. Thám tử phá án nhờ vần ai!
@@ -42,12 +42,12 @@ T! Ôi, máy bay kìa! Tôm vẫy tay!
 V? Anh đọc tiếng nào cũng sai vần rồi!
 # problem|san_choi|✋ ✈️ ❓|||
 T~ Anh đọc: tây, mấy, bây. Đúng không?
-V~ Không đúng đâu. Mình đánh vần lại nhé.
+V~ Không đúng đâu! Nghe như nói tiếng lạ! [cười] Mình đánh vần lại nhé.
 # explore|san_choi|✋ ✈️ ☁️|ay|r|
 V! Tờ ay tay. Mờ ay may, sắc máy.
 T! Bờ ay bay. Cùng vần ay!
 V. Bé đọc theo: tay, máy, bay!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Máy bay vẫy cánh chào lại anh nè! [cười]
 # answer|san_choi|✋ ✈️ 😊|||
 T. Anh hiểu rồi! Vẫy tay chào máy bay.
 V. Đúng rồi! Anh đọc đúng vần ay rồi.
@@ -70,12 +70,12 @@ T! Bản tin nóng! Cá quẫy mạnh trong ao!
 V? Sao tiếng ao nghe ngắn thế anh?
 # problem|dong_que|🐟 ⭐ 🦒 ❓|||
 V~ Ao, sao, cao nghe giống nhau quá.
-T~ Phóng viên xin giải thích: cùng vần ao.
+T~ Phóng viên xin giải thích: cùng vần ao. Ối, ướt micro rồi! [cười]
 # explore|dong_que|🐟 ⭐ 🦒|ao|r|
 T! A o ao. Sờ ao sao. Cờ ao cao.
 V! Ngôi sao treo cao, cá bơi dưới ao.
 T. Bé đọc theo: ao, sao, cao!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Cá nhảy lên cao như muốn hái sao! [cười]
 # answer|dong_que|🐟 ⭐ 😊|||
 V. Em hiểu rồi! Ba tiếng cùng vần ao.
 T. Bản tin hôm nay đến đây thôi!
@@ -103,10 +103,10 @@ T~ Ba tiếng này có điểm gì giống nhau?
 V! Rờ au rau. Sờ au sau. Mờ au mau, huyền màu.
 T! Ba tiếng cùng vần au đó!
 V. Bé đọc theo: rau, sau, màu!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Em xin mua rau màu hồng! [cười]
 # answer|cho_que|🥬 🛒 😊|||
 T. Em đọc đúng rồi! Cho em rau xanh.
-V. Cảm ơn khách! Rau tươi lắm!
+V. Cảm ơn khách! Rau tươi lắm, sâu cũng thèm! [cười]
 # interact|cho_que|🥬 ➡️ 🎨||r|5
 V? Rau, sau, màu có vần gì? Bé nói nhé!
 # end|cho_que|🥬 🛒 🎉|au||
@@ -125,13 +125,13 @@ mau: Hộp quà bí mật
 V! Hộp quà đang kêu meo meo kìa!
 T? Bên trong là con gì nhỉ?
 # problem|phong_ngu|🎁 🐱 🐷 ❓|||
-V~ Còn một hộp kêu ụt ịt nữa.
+V~ Còn một hộp kêu ụt ịt, rung cả bàn! [cười]
 T~ Mèo và heo có chung vần không nhỉ?
 # explore|phong_ngu|🐱 🐷 🌳|eo|r|
 T! Mờ eo meo, huyền mèo. Hờ eo heo.
 V! Lờ eo leo. Mèo leo lên cây!
 T. Bé đọc theo: mèo, heo, leo!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Mèo leo cây, heo đòi leo theo! [cười]
 # answer|phong_ngu|🎁 🐱 🐷 😊|||
 V. Hộp một có mèo, hộp hai có heo.
 T. Mèo, heo, leo đều có vần eo.
@@ -151,7 +151,7 @@ tags: #ÔnVần #ĐốVui
 mau: Đố vui ba vòng
 # hook|phong_khach|🏅 ✌️ ✋ ⭐|||
 T! Đố vui ba vòng, ôn các vần!
-V! Ai thắng sẽ nhận huy hiệu nhé!
+V! Ai thắng nhận huy hiệu! Anh Tôm đừng nhìn trộm nhé! [cười]
 # problem|phong_khach|✌️ ❓|||
 V. Vòng một: Hai, vần gì? Ai, ay hay ao?
 T. Hờ ai hai. Là vần ai đó!
@@ -159,7 +159,7 @@ T. Hờ ai hai. Là vần ai đó!
 V. Vòng hai: Tờ ay tay. Vần ay nè!
 T. Vòng ba: Sờ ao sao. Vần ao nè!
 V. Bé đọc theo: hai, tay, sao!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh giơ hai tay lên cao hái sao! [cười]
 # answer|phong_khach|✌️ ✋ ⭐|||
 T. Hai vần ai, tay vần ay.
 V. Sao vần ao. Ba vần khác nhau nhé!
@@ -179,7 +179,7 @@ tags: #VầnÔi #DãNgoại
 mau: Chuyến đi nhập vai
 # hook|vuon|🧺 ⛰️ 🍚|||
 V! Mình đi dã ngoại trên đồi nhé!
-T! Ôi! Anh quên mang xôi rồi!
+T! Ôi! Anh quên mang xôi rồi! Bụng anh kêu ọc ọc! [cười]
 # problem|vuon|⛰️ 🍚 🙋|||
 T~ Xôi, đồi, tôi. Nghe giống nhau quá.
 V~ Có phải ba tiếng cùng vần không?
@@ -187,7 +187,7 @@ V~ Có phải ba tiếng cùng vần không?
 V! Đờ ôi đôi, huyền đồi. Xờ ôi xôi.
 T! Tờ ôi tôi. Cùng vần ôi!
 V. Bé đọc theo: đồi, xôi, tôi!
-T! Ôi, buồn cười quá đi mất! [cười]
+V! Xôi ở nhà mà đồi cứ đòi xôi! [cười]
 # answer|vuon|⛰️ 🍚 😊|||
 T. Tôi nhớ rồi, xôi nằm trong giỏ.
 V. Vui quá, ta ăn xôi trên đồi!
@@ -207,7 +207,7 @@ tags: #VầnƠi #ChuyệnCóVần
 mau: Câu chuyện có vần
 # hook|bien|🏖️ 🏊 👕|||
 T! Biển đẹp quá! Mình đi bơi thôi!
-V? Khoan đã! Đọc vần trên áo mới đã!
+V? Khoan đã! Anh mặc áo ngược kìa! Đọc vần trên áo đã! [cười]
 # problem|bien|🏖️ 👕 🏊 ❓|||
 V~ Bơi, mới, chơi. Em đọc mãi vẫn vấp.
 T~ Ba tiếng này đều có vần ơi đó.
@@ -215,7 +215,7 @@ T~ Ba tiếng này đều có vần ơi đó.
 T! Bờ ơi bơi. Mờ ơi mơi, sắc mới.
 V! Chờ ơi chơi. Cùng vần ơi!
 T. Bé đọc theo: bơi, mới, chơi!
-V! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh nhảy ùm, áo mới ướt sũng! [cười]
 # answer|bien|🏊 👕 😊|||
 V. Bé ơi, ra biển mà chơi.
 T. Bơi cùng cá nhỏ, áo mới tươi cười.
@@ -235,7 +235,7 @@ tags: #VầnUi #MáyTrụcTrặc
 mau: Máy móc trục trặc cần sửa
 # hook|lop_hoc|🤖 🔧 ❓|||
 T! Máy đọc chữ kêu rè rè rồi!
-V? Máy đọc túi thành tuy kìa!
+V? Máy đọc túi thành tuy kìa! Ngộ ghê! [cười]
 # problem|lop_hoc|🤖 👜 🍊 😄|||
 V~ Ba tiếng cần sửa: túi, múi, vui.
 T~ Phải đánh vần đúng máy mới nghe.
@@ -243,7 +243,7 @@ T~ Phải đánh vần đúng máy mới nghe.
 T! Tờ ui tui, sắc túi. Mờ ui mui, sắc múi.
 V! Vờ ui vui. Cùng vần ui!
 T. Bé đọc theo: túi, múi, vui!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+T! Máy kêu rè rè như con ếch! [cười]
 # answer|lop_hoc|🤖 🔧 😊|||
 V. Máy kêu tinh tinh, sửa xong rồi.
 T. Máy đọc đúng: túi, múi, vui!
@@ -271,10 +271,10 @@ T~ Nhưng chú đọc vấp mãi không được.
 T! Tờ iên tiên. Ca iên kiên, sắc kiến.
 V! Bờ iên biên, hỏi biển. Cùng vần iên!
 T. Bé đọc theo: tiên, kiến, biển!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Chú kiến đọc vang như cái loa nè! [cười]
 # answer|vuon|🧚 🐜 😊|||
 V. Cô tiên khen, chú kiến cười tươi.
-T. Chú kiến đọc đúng rồi, vui quá!
+T. Chú kiến đọc đúng rồi, nhảy tưng tưng! [cười]
 # interact|vuon|🧚 🐜 🌊||r|5
 V? Tiên, kiến, biển có vần gì? Bé nói nhé!
 # end|vuon|🧚 ✨ 🎉|iên||
@@ -299,9 +299,9 @@ V~ Đuôi ba tiếng nghe giống nhau thật.
 T! Vờ ươn vươn, huyền vườn. Cây vươn cao.
 V! Mờ ươn mươn, nặng mượn. Em mượn bút.
 T. Bé đọc theo: vườn, vươn, mượn!
-V! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh vươn vai cao như cây, vươn tới mây! [cười]
 # answer|dong_que|🏡 🌱 😊|||
-V. Em hiểu rồi! Cùng vần ươn.
+V. Em hiểu rồi! Cùng vần ươn. Em mượn cả vườn được không? [cười]
 T. Cây trong vườn vươn lên đón nắng.
 # interact|dong_que|🏡 🌱 ✏️||r|5
 V? Vườn, vươn, mượn có vần gì? Bé nói nhé!
@@ -319,7 +319,7 @@ tags: #VầnUông #ĐiệnThoại
 mau: Thư từ điện thoại
 # hook|phong_khach|📞 🔔 👵|||
 V! Chuông điện thoại reo kìa!
-T! Alô! Bà gọi cho hai anh em!
+T! Alô! Bà gọi! Ơ, anh cầm ngược điện thoại! [cười]
 # problem|phong_khach|👵 🥬 🟩 ❓|||
 V~ Bà nhờ đọc: chuông, muống, vuông.
 T~ Ba tiếng này đều nghe có uông.
@@ -327,7 +327,7 @@ T~ Ba tiếng này đều nghe có uông.
 T! Chờ uông chuông. Mờ uông muông, sắc muống.
 V! Vờ uông vuông. Cùng vần uông!
 T. Bé đọc theo: chuông, muống, vuông!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+T! Rau muống mà vuông vuông thì lạ lắm! [cười]
 # answer|phong_khach|📞 👵 😊|||
 V. Bà ơi, tụi con đọc xong rồi!
 T. Bà khen giỏi và hẹn mai gặp!
@@ -346,7 +346,7 @@ look: explorer,sport|flag,balloon
 tags: #ÔnVần #HànhTrình
 mau: Hành trình bốn bước
 # hook|san_choi|🗺️ 🏅 🚩|||
-T! Hành trình bốn trạm bắt đầu!
+T! Hành trình bốn trạm! Anh chạy trước nè! [cười]
 V! Qua hết trạm mới nhận huy hiệu!
 # problem|san_choi|🌊 🌱 🔔|||
 V. Trạm một: biển, vần iên.
@@ -355,7 +355,7 @@ T. Trạm hai: vườn, vần ươn.
 V. Trạm ba: chuông, vần uông.
 T! Bé đọc theo: biển, vườn, chuông!
 V. Trạm bốn là huy hiệu!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Anh đi trạm một, biển ướt hết giày! [cười]
 # answer|san_choi|🌊 🌱 🔔|||
 T. Biển vần iên, vườn vần ươn.
 V. Chuông vần uông. Ba vần khác nhau!
@@ -383,7 +383,7 @@ V~ Ba chữ này có đuôi giống nhau.
 T! Chờ ân chân. Cờ ân cân.
 V! Thờ ân thân, như thân cây. Cùng vần ân!
 T. Bé đọc theo: chân, cân, thân!
-V! Ha ha, vui như đi chơi vậy! [cười]
+T! Bác sĩ Tôm đeo ống nghe ngược rồi! [cười]
 # answer|phong_ngu|🦶 🛏️ 😊|||
 T. Bác dặn: ăn ngon và nghỉ chân.
 V. Em cảm ơn bác sĩ ạ!
@@ -411,7 +411,7 @@ V~ Chữ ơn nằm trong cả ba tiếng đó.
 V! Ơ nờ ơn. Sờ ơn sơn. Cờ ơn cơn.
 T! Cảm ơn cũng có vần ơn!
 V. Bé đọc theo: ơn, sơn, cơn!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh cảm ơn cả cơn mưa luôn! [cười]
 # answer|lop_hoc|🖍️ 🙏 😊|||
 T. Cảm ơn bạn đã tặng bút!
 V. Nghe lễ phép quá, bạn vui lắm.
@@ -431,7 +431,7 @@ tags: #VầnAch #NhiệmVụKhẩn
 mau: Nhiệm vụ khẩn
 # hook|phong_khach|📚 🟫 🚨|||
 V! Nhiệm vụ khẩn! Sách bị dính bùn!
-T! Mau lau sạch quyển sách thôi!
+T! Mau lau thôi! Ối, anh lau nhầm viên gạch! [cười]
 # problem|phong_khach|📚 🧱 🧽 ❓|||
 T~ Bùn từ viên gạch rơi xuống đó.
 V~ Sách, gạch, sạch. Ba tiếng cùng đuôi.
@@ -439,7 +439,7 @@ V~ Sách, gạch, sạch. Ba tiếng cùng đuôi.
 V! Sờ ach sach, sắc sách. Gờ ach gach, nặng gạch.
 T! Sờ ach sach, nặng sạch. Cùng vần ach!
 V. Bé đọc theo: sách, gạch, sạch!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Anh lau mạnh, gạch cũng sạch bong! [cười]
 # answer|phong_khach|📚 🧽 😊|||
 T. Lau xong rồi, sách sạch bong!
 V. Nhiệm vụ khẩn đã hoàn thành!
@@ -461,13 +461,13 @@ mau: Bài hát vần điệu
 V. Hoa nở bên sông, cá bơi không ngừng.
 T? Câu này có vần gì mà vui tai thế?
 # problem|dong_que|🌸 🏞️ ❓|||
-T~ Bông, sông, không. Nghe giống nhau ghê.
+T~ Bông, sông, không. Nghe như bài hát vui! [cười]
 V~ Mình đánh vần từng tiếng thử xem.
 # explore|dong_que|🌸 🏞️ 🐟|ông|r|
 V! Bờ ông bông. Sờ ông sông.
 T! Khờ ông không. Cùng vần ông!
 V. Bé đọc theo: bông, sông, không!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Cá bơi không ngừng, mệt chưa nè! [cười]
 # answer|dong_que|🌸 🏞️ 🐟 😊|||
 T. Hoa nở bên sông, đẹp biết bao.
 V. Cá bơi mãi, không dừng lại.
@@ -490,12 +490,12 @@ T! Phóng viên xin hỏi chú cá nhỏ!
 V? Chú cá ơi, chú bơi ở đâu?
 # problem|vuon|🐟 📝 ❓|||
 V~ Câu trả lời viết năm chữ liền nhau.
-T~ Ta đọc từng chữ một nhé.
+T~ Ta đọc từng chữ một nhé. Ơ, micro ướt rồi! [cười]
 # explore|vuon|🐟 💧 🏞️||r|
 T! Cá. Nhỏ. Bơi. Ở. Ao.
 V! Cá nhỏ bơi ở ao.
 T. Bé đọc theo năm chữ nhé!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Cá nhỏ nói gì cũng sủi bong bóng! [cười]
 # answer|vuon|🐟 🏞️ 😊|||
 V. Chú cá nhỏ bơi ở ao.
 T. Phóng viên đã có câu trả lời.
