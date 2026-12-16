@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 70, còn 932.**
+**Tổng: 1002 bài, đã đăng 76, còn 926.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 20, còn 230
@@ -259,7 +259,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 249 | ⏳ | Đi Một Vòng Quanh Hồ Tam Giác |  | Trò chơi nhập vai | Chu vi hình tam giác: ba cạnh ba, bốn, năm mét cộng lại bằng mười hai mét | C |
 | 250 | ⏳ | Bốn Ổ Khoá Cổng Lâu Đài |  | Kể chuyện cổ tích ngắn | Ôn tập: tính từ trái sang phải, tìm số bị trừ, đọc giờ kém, chu vi tam giác qua bốn ổ khoá lâu đài | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 10, còn 222
+## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 12, còn 220
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -273,8 +273,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 8 | ✅ | Ấm Trà, Mây Và Chữ Â Mũ Nhọn |  |  | Nhận biết chữ â (a đội mũ nhọn), âm ớ, phân biệt với ă | B |
 | 9 | ✅ | Chữ E Và Chiếc Xe Của Em Bé |  |  | Nhận biết chữ e, âm e | A |
 | 10 | ✅ | Ếch Con Đội Mũ Là Chữ Ê |  |  | Nhận biết chữ ê (e đội mũ), âm ê | B |
-| 11 | ⏳ | Quả Bóng Bò Bánh Chữ B |  |  | Nhận biết chữ b, âm bờ | B |
-| 12 | ⏳ | Dê Con Đi Dép Và Chữ D |  |  | Nhận biết chữ d, âm dờ | B |
+| 11 | ✅ | Quả Bóng Bò Bánh Chữ B |  |  | Nhận biết chữ b, âm bờ | B |
+| 12 | ✅ | Dê Con Đi Dép Và Chữ D |  |  | Nhận biết chữ d, âm dờ | B |
 | 13 | ⏳ | Đèn Biết Nói Chữ Đ Có Gạch |  |  | Nhận biết chữ đ (d có gạch ngang), âm đờ | B |
 | 14 | ⏳ | Dê Hay Đê? Hai Chữ Gần Giống |  |  | Phân biệt chữ d (dờ) và chữ đ (đờ) | B |
 | 15 | ⏳ | Ti Vi Biết Nói Chữ I |  |  | Nhận biết chữ i, âm i | A |
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 23, còn 256
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 27, còn 252
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -769,10 +769,10 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 21 | ✅ | Dạ, Thưa Ông Bà! | Giao tiếp & lễ phép |  | Biết chào hỏi và nói dạ, thưa với người lớn | B |
 | 22 | ✅ | Ổ Điện Không Phải Đồ Chơi | An toàn bản thân |  | Không nghịch ổ điện, gọi người lớn khi thấy nguy hiểm | B |
 | 23 | ✅ | Đồ Chơi Ơi, Về Nhà Thôi! | Việc nhà & trách nhiệm |  | Cất đồ chơi vào hộp sau khi chơi | A |
-| 24 | ⏳ | Nắm Tay Mẹ Khi Qua Đường | An toàn bản thân |  | Nắm tay người lớn, nhìn đèn tín hiệu khi qua đường | B |
-| 25 | ⏳ | Số Điện Thoại Của Mẹ Là Gì? | An toàn bản thân |  | Nhớ họ tên và số điện thoại của bố mẹ | C |
-| 26 | ⏳ | Bí Quyết Cầm Đũa Của Tôm | Tự phục vụ |  | Làm quen với cầm đũa đúng cách | C |
-| 27 | ⏳ | Tủ Đồ Chơi Mở Ra Là Đổ Ập | Việc nhà & trách nhiệm |  | Biết giữ tủ đồ gọn: phân loại và cất đúng chỗ, nhìn thấy dễ lấy | B |
+| 24 | ✅ | Nắm Tay Mẹ Khi Qua Đường | An toàn bản thân |  | Nắm tay người lớn, nhìn đèn tín hiệu khi qua đường | B |
+| 25 | ✅ | Số Điện Thoại Của Mẹ Là Gì? | An toàn bản thân |  | Nhớ họ tên và số điện thoại của bố mẹ | C |
+| 26 | ✅ | Bí Quyết Cầm Đũa Của Tôm | Tự phục vụ |  | Làm quen với cầm đũa đúng cách | C |
+| 27 | ✅ | Tủ Đồ Chơi Mở Ra Là Đổ Ập | Việc nhà & trách nhiệm |  | Biết giữ tủ đồ gọn: phân loại và cất đúng chỗ, nhìn thấy dễ lấy | B |
 | 28 | ⏳ | Bát Cơm Có Cả Thịt Cá Rau | Sức khỏe & nếp sống | Nhà hàng gọi món | Hiểu ăn đủ các nhóm thức ăn: cơm, thịt cá, rau củ, trái cây giúp cơ thể khỏe và lớn | B |
 | 29 | ⏳ | Hai Cái Tai Và Một Cái Miệng | Giao tiếp & lễ phép |  | Biết lắng nghe, không ngắt lời người khác | B |
 | 30 | ⏳ | Trằn Trọc Mãi Mà Chưa Ngủ Được | Cảm xúc |  | Biết cách thư giãn trước khi ngủ: tắt đèn, hít thở chậm, nghĩ điều vui | B |

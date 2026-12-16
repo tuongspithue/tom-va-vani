@@ -19,7 +19,7 @@ T~ Là mười hai. À, em quên mất một chục!
 # explore|cho_que|🧺x4 🥭x2|27+15|r|
 V! Mười hai quả là một rổ chục và hai quả lẻ.
 T! Hai chục, một chục, thêm một chục nữa là bốn chục!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ô, một chục xoài trốn mất, rổ của Tôm trống trơn! [cười]
 # answer|cho_que|🧺x4 🥭x2|42||
 V. Hai mươi bảy cộng mười lăm bằng bốn mươi hai.
 T. Nhớ thêm một chục, em sửa đúng rồi!
@@ -49,7 +49,7 @@ T~ Nhưng hai quả bóng đâu đủ bớt năm quả?
 V! Mình mượn một chục, hai thành mười hai bóng.
 T! Mười hai trừ năm còn bảy bóng.
 V! Ba chục trừ một chục còn hai chục.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ối, máy lấy số bé trừ số lớn, bóng bay ngơ ngác bay lung tung! [cười]
 # answer|san_choi|🤖 🧺x2 🎈x7|27||
 V. Bốn mươi hai trừ mười lăm bằng hai mươi bảy.
 T. Cạch! Máy bán bóng bay chạy lại rồi!
@@ -78,7 +78,7 @@ T~ Chú nào cũng hai tai, tất cả mấy tai?
 # explore|dong_que|👂x6|3x2|c|
 T! Một, hai, ba, bốn, năm, sáu.
 V! Sáu cái tai dài, vẫy vẫy chào!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Oa, sáu cái tai vẫy vẫy, chắc đang chào anh Tôm! [cười]
 # answer|dong_que|🐰x3 👂x6|6||
 V. Ba chú thỏ, ba lần hai bằng sáu tai.
 T. Một chú hai tai, hai chú bốn tai!
@@ -107,7 +107,7 @@ T~ Mỗi đĩa năm cái, đếm cách năm cho nhanh!
 # explore|bep|🥟x5 🥟x5 🥟x5 🥟x5|4x5|r|
 T! Năm, mười, mười lăm, hai mươi!
 V! Bốn đĩa, mỗi đĩa năm cái.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ô, bánh bao thơm quá, bụng bếp trưởng kêu ục ục! [cười]
 # answer|bep|🥟x20|20||
 V. Bốn lần năm bằng hai mươi cái bánh bao.
 T. Hai mươi cái, bếp trưởng bưng ra cho khách!
@@ -136,7 +136,7 @@ V~ Đếm từng viên thì lâu, có cách nhanh không?
 # explore|phong_khach|🍫x4 🍫x4 🍫x4|3x4|r|
 V! Hàng một bốn viên, hàng hai bốn viên, hàng ba bốn viên.
 T! Bốn, tám, mười hai. Ba lần bốn bằng mười hai!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, mắt anh Tôm tròn xoe như viên sô-cô-la! [cười]
 # answer|phong_khach|🍫x12|12||
 V. Xoay hộp lại thành bốn hàng, mỗi hàng ba viên.
 T. Bốn lần ba cũng bằng mười hai. Đổi chỗ vẫn đủ!
@@ -166,7 +166,7 @@ T. Anh nghĩ ngược: mấy lần ba bằng mười tám?
 # explore|bep|🍪x6 🍪x6 🍪x6|18÷3|r|
 T! Sáu lần ba bằng mười tám.
 V! Vậy mười tám chia ba bằng sáu!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh chia bánh bằng nhau, đĩa nào cũng sáu, không đĩa nào giận! [cười]
 # answer|bep|🍪x6|6||
 T. Nhân và chia là hai bạn thân, làm ngược nhau.
 V. Chia ba đĩa, mỗi đĩa sáu cái bánh!
@@ -195,7 +195,7 @@ T! Bảy cộng năm mười hai, nhớ một. Sáu mươi hai!
 # explore|lop_hoc|🧺x5|50-18|r|
 V. Vòng hai: năm mươi trừ mười tám.
 T! Mượn một chục, mười trừ tám còn hai. Ba chục, hai chục, ba mươi hai!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Oa, Tôm mượn một chục rồi quên trả, chục xoài đang đòi nợ! [cười]
 # answer|lop_hoc|🐰x5 👂x10|5x2||
 V. Vòng ba: năm chú thỏ, mỗi chú hai tai.
 T. Năm lần hai bằng mười tai.

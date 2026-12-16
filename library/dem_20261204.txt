@@ -222,7 +222,7 @@ T~ Còn đến hai mươi thì bảy bước, xa hơn.
 # explore|vuon|🐸 🌸|13|r|
 V! Gần hơn là mười, ếch nhảy về sen mười.
 T! Số cuối nhỏ thì gần chục dưới!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Oa! Ếch nhảy cái ùm, nước bắn tung tóe! [cười]
 # answer|vuon|🐸 🌸|10||
 V. Số cuối nhỏ thì gần chục dưới, số cuối lớn gần chục trên.
 T. Vậy mười tám gần hai mươi hơn!
@@ -251,7 +251,7 @@ T~ Đoán xem, mình nghĩ là bốn mặt thôi!
 # explore|san_choi|📄x6 🎁|6|c|
 V! Mặt trên, mặt dưới, trước, sau, trái, phải.
 T! Đếm nào: một, hai, ba, bốn, năm, sáu mặt!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, hộp quà bốn mặt thì hở hai lỗ, gió chui vào thổi bay quà mất! [cười]
 # answer|san_choi|🎲 🎁|6||
 V. Khối vuông như xúc xắc có sáu mặt.
 T. Mỗi mặt là một hình vuông bằng nhau!
@@ -280,7 +280,7 @@ T! Hai, bốn, sáu. Được ba túi!
 # explore|phong_khach|🎁 🎁|30+8|r|
 T? Hộp hai: ba mươi cộng tám.
 V! Ba chục và tám đơn vị, ba mươi tám!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Oa, ba mươi tám! Anh tưởng hộp hai nặng như cả núi! [cười]
 # answer|phong_khach|🎁 🎲|6||
 V. Hộp ba: xúc xắc có mấy mặt?
 T. Có sáu mặt, hình vuông hết!
@@ -309,7 +309,7 @@ T~ Từ hai giờ đến năm giờ là bao lâu nhỉ?
 # explore|san_choi|⏰ ⏰ ⏰||r|
 T! Đếm từng giờ nhé. Hai giờ đến ba giờ, một tiếng.
 V! Ba giờ đến bốn giờ, hai tiếng. Bốn giờ đến năm giờ, ba tiếng!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ôi, đá ba tiếng liền, chân cũng xẹp lép vì mệt! [cười]
 # answer|san_choi|⚽ ⏰|3||
 V. Từ hai giờ đến năm giờ là ba tiếng.
 T. Cũng là năm trừ hai bằng ba!
@@ -338,7 +338,7 @@ T~ Đủ tiền không nhỉ? Cộng lại xem!
 # explore|cho_que|💵x3|2+2+2|r|
 T! Hai cộng hai bằng bốn nghìn.
 V! Bốn cộng hai bằng sáu nghìn đồng!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Oa, vừa đủ! Ổ bánh mì thơm quá, bụng anh kêu ục ục! [cười]
 # answer|cho_que|💵x3 🥖|6||
 V. Ba tờ hai nghìn là sáu nghìn đồng.
 T. Vừa đủ mua ổ bánh mì rồi!
@@ -367,7 +367,7 @@ T~ Mỗi chú bốn chân. Đếm cách bốn nhé!
 # explore|vuon|🐕x5 🐾|4+4|r|
 V! Một chú bốn chân. Hai chú là bốn cộng bốn, tám!
 T! Ba chú mười hai. Bốn chú mười sáu. Năm chú hai mươi!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ôi, anh đừng đếm cả cái đuôi vẫy vẫy thành chân nhé! [cười]
 # answer|vuon|🐕x5 🐾|20||
 V. Mỗi chú thêm bốn chân: bốn, tám, mười hai, mười sáu, hai mươi.
 T. Dãy số này tăng thêm bốn mỗi lần!
@@ -396,7 +396,7 @@ V. Gợi ý hai: lớn hơn bốn mươi hai.
 # explore|lop_hoc|🔒 🔑||r|
 T~ Gợi ý ba: bé hơn bốn mươi bốn.
 V! Số nào nằm giữa bốn mươi hai và bốn mươi bốn?
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ối, anh thử bốn mươi hai, tủ sách lắc đầu: sai rồi! [cười]
 # answer|lop_hoc|🔓 📚|43||
 T! Là bốn mươi ba, liền sau bốn mươi hai!
 V. Tách! Khoá mở, tủ sách mở ra rồi!
@@ -426,7 +426,7 @@ T! Sáu trừ ba bằng ba, ba tiếng!
 # explore|bep|💵x3 ⭐|2+2+2|r|
 T? Vòng hai: ba tờ hai nghìn đồng.
 V! Hai, bốn, sáu. Sáu nghìn đồng!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Oa, sáu nghìn! Anh tưởng ba tờ này mua được cả cúp vàng! [cười]
 # answer|bep|🐕x2 🐾 ⭐|8||
 V. Vòng ba: hai chú chó có mấy chân?
 T. Bốn cộng bốn bằng tám chân!
@@ -455,7 +455,7 @@ V? Ơ, ba bóng tặng bạn thì sao?
 # explore|san_choi|🎈x12 🎈x3|15-3|r|
 T~ À quên! Mười lăm trừ ba.
 V! Mười lăm trừ ba bằng mười hai!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Hihi, anh quên bước hai, mấy quả bóng bay đang cười anh đó! [cười]
 # answer|san_choi|🎈x12|12||
 V. Có hai bước thì làm từng bước một.
 T. Hai mươi trừ năm trừ ba còn mười hai bóng!
@@ -484,7 +484,7 @@ V. Mình có chín vỏ sò, cho bạn một.
 # explore|bien|🐚x7 🐚x8|7<8|r|
 T~ Thử tính nhé. Ba cộng bốn bằng bảy.
 V! Chín trừ một bằng tám. Tám lớn hơn bảy!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ồ, tám lớn hơn bảy, vỏ sò của anh xấu hổ chui vào cát! [cười]
 # answer|bien|🐚x7 🐚x8|8||
 V. Muốn so sánh thì tính từng phép trước.
 T. Bảy bé hơn tám, Vani nhiều hơn!
@@ -513,7 +513,7 @@ T~ Hai hàng bằng nhau, cộng lại bao nhiêu?
 # explore|bep|🥚x6 🥚x6|6+6|r|
 T! Sáu quả trứng, thêm sáu quả trứng.
 V! Sáu cộng sáu bằng mười hai quả!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Oa, mười hai quả! Anh chiên trứng cả nhà ăn không hết! [cười]
 # answer|bep|🥚x12|12||
 V. Hai số giống nhau cộng lại ra số chẵn.
 T. Ba với ba là sáu, bốn với bốn là tám!
@@ -542,7 +542,7 @@ T~ Cách này lâu quá, có cách nhanh hơn không?
 # explore|dong_que|🍑x7 🍑x7|14|r|
 T! Một nửa là hai phần bằng nhau.
 V! Bảy cộng bảy bằng mười bốn, mỗi người bảy quả!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ôi, anh tưởng chia đôi là cắn đôi quả đào, nước chảy ướt tay! [cười]
 # answer|dong_que|🍑x7|7||
 V. Một nửa của mười bốn là bảy.
 T. Hai anh em vui vẻ, không ai thiệt!
@@ -571,7 +571,7 @@ V! Mười hai trừ ba bằng chín, chín trừ hai còn bảy!
 # explore|phong_khach|🍓x6 🍓x6|6+6|r|
 T? Món hai: chia đôi mười hai quả dâu.
 V! Một nửa là sáu, vì sáu cộng sáu bằng mười hai!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Oa, sáu quả dâu mỗi bên! Đầu bếp nhí nếm thử, ngọt tới nhắm tịt mắt! [cười]
 # answer|phong_khach|🍰x7 🍰x7|14||
 T. Món ba: bảy cái bánh nhỏ, thêm bảy cái nữa.
 V. Bảy cộng bảy bằng mười bốn cái bánh!
