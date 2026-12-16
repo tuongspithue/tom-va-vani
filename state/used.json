@@ -1,5 +1,5 @@
 {
- "n": 90,
+ "n": 91,
  "episodes": [
   {
    "code": "TV001",
@@ -1424,11 +1424,30 @@
    "topic": "BÉ HỌC CHỮ CÁI — Dê Con Đi Dép Và Chữ D",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-16"
+  },
+  {
+   "code": "TV091",
+   "series": "ky",
+   "opening": "Ôi! Hai chiếc đũa bắt chéo nhau rồi!",
+   "bg": "bep",
+   "emoji": [
+    "🥢",
+    "🍖",
+    "✋",
+    "👌",
+    "😋",
+    "👋",
+    "💛"
+   ],
+   "title": "Bí Quyết Cầm Đũa Của Tôm",
+   "topic": "BÉ HỌC KỸ NĂNG — Bí Quyết Cầm Đũa Của Tôm",
+   "age": "C (6–7 tuổi)",
+   "date": "2026-12-16"
   }
  ],
  "series": {
   "kham": 17,
-  "ky": 25,
+  "ky": 26,
   "dem": 20,
   "chu": 12
  }
