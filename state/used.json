@@ -1,5 +1,5 @@
 {
- "n": 94,
+ "n": 95,
  "episodes": [
   {
    "code": "TV001",
@@ -1501,12 +1501,29 @@
    "topic": "BÉ KHÁM PHÁ — Hình Tròn, Hình Vuông Và Tam Giác",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-16"
+  },
+  {
+   "code": "TV095",
+   "series": "chu",
+   "opening": "Đèn sáng lên rồi! Ai bật đèn thế?",
+   "bg": "phong_ngu",
+   "emoji": [
+    "💡",
+    "🍑",
+    "⏰",
+    "👋",
+    "💛"
+   ],
+   "title": "Đèn Biết Nói Chữ Đ Có Gạch",
+   "topic": "BÉ HỌC CHỮ CÁI — Đèn Biết Nói Chữ Đ Có Gạch",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-17"
   }
  ],
  "series": {
   "kham": 19,
   "ky": 27,
   "dem": 20,
-  "chu": 12
+  "chu": 13
  }
 }
