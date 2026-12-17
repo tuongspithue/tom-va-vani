@@ -515,7 +515,7 @@ tags: #ĐọcĐoạn #ChúOng
 mau: Kể chuyện từng bước
 # hook|dong_que|🐝 🌸 🍯|||
 V! Chú ong nhỏ đang đi tìm mật!
-T? Chú bay đi đâu thế nhỉ?
+T? Vo ve, vo ve! Chú bay đi đâu nhỉ? [cười]
 # problem|dong_que|🐝 📖 ❓|||
 T~ Đoạn truyện có ba câu ngắn.
 V~ Ta đọc từng câu rồi trả lời nhé.
@@ -523,7 +523,7 @@ V~ Ta đọc từng câu rồi trả lời nhé.
 T! Ong nhỏ bay đi. Ong đậu trên bông hoa.
 V! Ong mang mật về tổ. Chú ong chăm chỉ ghê!
 T. Bé đọc theo ba câu nhé!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Anh Tôm vo ve như ong luôn! [cười]
 # answer|dong_que|🐝 🌸 😊|||
 V. Ong đậu trên bông hoa đẹp.
 T. Rồi chú mang mật về tổ.
@@ -543,7 +543,7 @@ tags: #ThửThách #ÔnVần
 mau: Leo thang thử thách
 # hook|lop_hoc|🏅 🦶 📚 🌸|||
 T! Thử thách leo thang ba vòng!
-V! Qua hết ba vòng sẽ có huy hiệu!
+V! Ơ, thang đâu mà leo? Qua ba vòng có huy hiệu! [cười]
 # problem|lop_hoc|🦶 📚|||
 V. Vòng một: Chân, vần gì?
 T. Chờ ân chân. Là vần ân!
@@ -551,7 +551,7 @@ T. Chờ ân chân. Là vần ân!
 V. Vòng hai: Sách, vần ach.
 T. Vòng ba: Bông, vần ông.
 V. Bé đọc theo: chân, sách, bông!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Chân, sách, bông! Anh đọc nhanh như tàu hỏa! [cười]
 # answer|lop_hoc|🦶 📚 🌸|||
 T. Chân vần ân, sách vần ach.
 V. Bông vần ông. Ba vần khác nhau!
