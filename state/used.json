@@ -1,5 +1,5 @@
 {
- "n": 97,
+ "n": 98,
  "episodes": [
   {
    "code": "TV001",
@@ -1558,11 +1558,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Hai Cái Tai Và Một Cái Miệng",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-17"
+  },
+  {
+   "code": "TV098",
+   "series": "ky",
+   "opening": "Anh nằm mãi mà không ngủ được!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🌙",
+    "😵",
+    "💭",
+    "💡",
+    "🌬️",
+    "☁️",
+    "⭐",
+    "😴"
+   ],
+   "title": "Trằn Trọc Mãi Mà Chưa Ngủ Được",
+   "topic": "BÉ HỌC KỸ NĂNG — Trằn Trọc Mãi Mà Chưa Ngủ Được",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-17"
   }
  ],
  "series": {
   "kham": 19,
-  "ky": 29,
+  "ky": 30,
   "dem": 20,
   "chu": 13
  }
