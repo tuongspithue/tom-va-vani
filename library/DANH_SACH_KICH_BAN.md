@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 77, còn 925.**
+**Tổng: 1002 bài, đã đăng 82, còn 920.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 20, còn 230
@@ -259,7 +259,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 249 | ⏳ | Đi Một Vòng Quanh Hồ Tam Giác |  | Trò chơi nhập vai | Chu vi hình tam giác: ba cạnh ba, bốn, năm mét cộng lại bằng mười hai mét | C |
 | 250 | ⏳ | Bốn Ổ Khoá Cổng Lâu Đài |  | Kể chuyện cổ tích ngắn | Ôn tập: tính từ trái sang phải, tìm số bị trừ, đọc giờ kém, chu vi tam giác qua bốn ổ khoá lâu đài | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 12, còn 220
+## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 13, còn 219
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -275,7 +275,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 10 | ✅ | Ếch Con Đội Mũ Là Chữ Ê |  |  | Nhận biết chữ ê (e đội mũ), âm ê | B |
 | 11 | ✅ | Quả Bóng Bò Bánh Chữ B |  |  | Nhận biết chữ b, âm bờ | B |
 | 12 | ✅ | Dê Con Đi Dép Và Chữ D |  |  | Nhận biết chữ d, âm dờ | B |
-| 13 | ⏳ | Đèn Biết Nói Chữ Đ Có Gạch |  |  | Nhận biết chữ đ (d có gạch ngang), âm đờ | B |
+| 13 | ✅ | Đèn Biết Nói Chữ Đ Có Gạch |  |  | Nhận biết chữ đ (d có gạch ngang), âm đờ | B |
 | 14 | ⏳ | Dê Hay Đê? Hai Chữ Gần Giống |  |  | Phân biệt chữ d (dờ) và chữ đ (đờ) | B |
 | 15 | ⏳ | Ti Vi Biết Nói Chữ I |  |  | Nhận biết chữ i, âm i | A |
 | 16 | ⏳ | Cú Mèo Mũ Chữ U Cười Tươi |  |  | Nhận biết chữ u, âm u | A |
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 18, còn 223
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 19, còn 222
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -518,7 +518,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 16 | ✅ | Năm Cánh Cửa Bí Mật Của Cơ Thể | Cơ thể |  | Biết năm giác quan: nhìn, nghe, ngửi, nếm, sờ | B |
 | 17 | ✅ | Nổi Hay Chìm Đây? | Khoa học vui | Thí nghiệm dự đoán | Dự đoán và thử xem vật nổi hay chìm trong nước, nhận biết nổi và chìm | B |
 | 18 | ✅ | Bốn Mùa Đi Qua Vườn Nhà | Trái Đất & thời tiết | Hành trình bốn trạm | Nhận biết bốn mùa xuân, hạ, thu, đông qua thời tiết và hoa lá | B |
-| 19 | ⏳ | Hình Tròn, Hình Vuông Và Tam Giác | Màu sắc & hình |  | Nhận biết hình tròn, hình vuông, hình tam giác | B |
+| 19 | ✅ | Hình Tròn, Hình Vuông Và Tam Giác | Màu sắc & hình |  | Nhận biết hình tròn, hình vuông, hình tam giác | B |
 | 20 | ⏳ | Ai Làm Việc Gì Đây? | Thế giới quanh bé | Nhập vai nghề nghiệp | Biết một số nghề quen thuộc và việc mỗi nghề làm: bác sĩ, cô giáo, lính cứu hỏa, nông dân | B |
 | 21 | ⏳ | Bánh Chưng Xanh Ngày Tết | Văn hóa & quê hương |  | Hiểu một nét văn hóa Tết Việt: bánh chưng, hoa, lì xì | B |
 | 22 | ⏳ | Bông Hoa Nào Có Ong Ghé? | Thực vật | Thám tử tìm manh mối | Biết ong bay đến hoa để lấy mật, hoa giúp ong và ong giúp hoa | B |
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 27, còn 252
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 30, còn 249
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -773,9 +773,9 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 25 | ✅ | Số Điện Thoại Của Mẹ Là Gì? | An toàn bản thân |  | Nhớ họ tên và số điện thoại của bố mẹ | C |
 | 26 | ✅ | Bí Quyết Cầm Đũa Của Tôm | Tự phục vụ |  | Làm quen với cầm đũa đúng cách | C |
 | 27 | ✅ | Tủ Đồ Chơi Mở Ra Là Đổ Ập | Việc nhà & trách nhiệm |  | Biết giữ tủ đồ gọn: phân loại và cất đúng chỗ, nhìn thấy dễ lấy | B |
-| 28 | ⏳ | Bát Cơm Có Cả Thịt Cá Rau | Sức khỏe & nếp sống | Nhà hàng gọi món | Hiểu ăn đủ các nhóm thức ăn: cơm, thịt cá, rau củ, trái cây giúp cơ thể khỏe và lớn | B |
-| 29 | ⏳ | Hai Cái Tai Và Một Cái Miệng | Giao tiếp & lễ phép |  | Biết lắng nghe, không ngắt lời người khác | B |
-| 30 | ⏳ | Trằn Trọc Mãi Mà Chưa Ngủ Được | Cảm xúc |  | Biết cách thư giãn trước khi ngủ: tắt đèn, hít thở chậm, nghĩ điều vui | B |
+| 28 | ✅ | Bát Cơm Có Cả Thịt Cá Rau | Sức khỏe & nếp sống | Nhà hàng gọi món | Hiểu ăn đủ các nhóm thức ăn: cơm, thịt cá, rau củ, trái cây giúp cơ thể khỏe và lớn | B |
+| 29 | ✅ | Hai Cái Tai Và Một Cái Miệng | Giao tiếp & lễ phép |  | Biết lắng nghe, không ngắt lời người khác | B |
+| 30 | ✅ | Trằn Trọc Mãi Mà Chưa Ngủ Được | Cảm xúc |  | Biết cách thư giãn trước khi ngủ: tắt đèn, hít thở chậm, nghĩ điều vui | B |
 | 31 | ⏳ | Giận Nhau Rồi Làm Lành Sao? | Bạn bè & xã hội |  | Biết nói xin lỗi và tha thứ để làm lành với bạn | B |
 | 32 | ⏳ | Việc Gì Trước, Việc Gì Sau? | Tự chủ & tư duy |  | Biết sắp xếp thứ tự việc buổi sáng, hiểu trước – sau | B |
 | 33 | ⏳ | Lạc Mất Mẹ Ở Cửa Hàng | An toàn bản thân |  | Khi lạc: đứng yên, nhờ nhân viên cửa hàng hoặc cô chú mặc đồng phục | B |

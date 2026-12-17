@@ -12,14 +12,14 @@ field:
 mau: Thám tử tìm manh mối
 # hook|lop_hoc|🔍 ✋x4|||
 T? Có bốn bạn giơ tay. Mấy ngón tay nhỉ?
-V! Thám tử Vani sẽ tìm ra ngay!
+V! Thám tử Vani sẽ tìm ra ngay! Kính lúp to bằng cái mặt! [cười]
 # problem|lop_hoc|✋x4|||
 T~ Em đếm từng ngón thì bị lẫn mất.
 V~ Mỗi bàn tay có năm ngón, mình đếm theo nhóm.
 # explore|lop_hoc|✋x4|4x5|r|
 V! Năm, mười, mười lăm, hai mươi!
 T! Bốn lần năm bằng hai mươi ngón tay!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ối, anh Tôm đếm ngón tay em hai lần rồi! [cười]
 # answer|lop_hoc|✋x4 🔍|4x5||
 V. Bốn bàn tay có hai mươi ngón.
 T. Đếm cách năm nhanh hơn đếm từng ngón.
@@ -48,10 +48,10 @@ T~ Một trừ chín thì không đủ trừ, làm sao đây?
 # explore|vuon|🌸x9 🥀x9|31-9|r|
 V! Mượn một chục, một thành mười một.
 T! Mười một trừ chín còn hai, hai chục trừ không còn hai chục.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Phóng viên Vani cầm micro ngược rồi! [cười]
 # answer|vuon|🌸x9 🌷x9|22||
 V. Ba mươi mốt trừ chín bằng hai mươi hai.
-T. Còn hai mươi hai bông hoa tươi!
+T. Còn hai mươi hai bông hoa tươi rói! [cười]
 # interact|vuon|🌷x9 🥀x8|||5
 V? Bốn mươi hai bông, héo tám bông. Còn bao nhiêu bông?
 # end|vuon|🧺x3 🌷x4|34||
@@ -70,7 +70,7 @@ field:
 mau: Câu chuyện có vần
 # hook|phong_ngu|👟x2 ❓||||
 T? Giày xếp từng đôi, mà sao khó nhớ?
-V! Mình đọc vần cho dễ thuộc nhé!
+V! Mình đọc vần cho dễ thuộc nhé! Giày cũng muốn hát! [cười]
 # problem|phong_ngu|👟x2 👟x2 👟x2||||
 V~ Một đôi có hai chiếc, hai đôi thì sao?
 T~ Hai chiếc thêm hai chiếc là bốn chiếc!
@@ -78,7 +78,7 @@ T~ Hai chiếc thêm hai chiếc là bốn chiếc!
 V. Hai lần một là hai, hai lần hai là bốn.
 T. Hai lần ba là sáu, hai lần bốn là tám.
 V! Hai lần năm là mười, vần nghe thật vui!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ối, anh xỏ nhầm giày của Vani rồi! [cười]
 # answer|phong_ngu|👟x10|2x5||
 T! Năm đôi giày, mười chiếc giày.
 V. Mỗi lần thêm hai, ta đếm cách hai.
@@ -100,14 +100,14 @@ field:
 mau: Nhà hàng đi chợ gọi món
 # hook|cho_que|🥚x10 🧺x5||||
 V? Bà ơi, hai mươi quả trứng chia sao đây?
-T! Bà muốn chia đều vào năm rổ!
+T! Bà muốn chia đều vào năm rổ! Gà mẹ cũng muốn phụ! [cười]
 # problem|cho_que|🧺x5 🥚x5||||
 V~ Mỗi lần bỏ một quả vào mỗi rổ.
 T~ Bỏ mãi, hết bao nhiêu lượt thì xong?
 # explore|cho_que|🧺x5 🥚x4|20÷5|r|
 V! Mỗi rổ được bốn quả thì vừa hết trứng.
 T! Năm lần bốn bằng hai mươi, đúng rồi!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Trứng lăn tròn, bà ơi giữ chặt giúp con! [cười]
 # answer|cho_que|🧺x5 🥚x4|4||
 V. Hai mươi chia năm bằng bốn.
 T. Mỗi rổ bốn quả trứng, rổ nào cũng bằng nhau!
@@ -131,12 +131,12 @@ mau: Thư từ điện thoại
 T? Mẹ nhắn mười lăm phút nữa về!
 V? Mười lăm phút là lâu hay mau?
 # problem|phong_khach|⏰||12|
-V~ Bây giờ kim phút chỉ số mười hai.
+V~ Kim phút chỉ số mười hai. Anh chạy ra cửa đón rồi! [cười]
 T~ Kim phút chạy đến đâu thì mẹ về?
 # explore|phong_khach|⏰ ➡️|3||
 V! Số mười hai đến số ba là mười lăm phút.
 T! Một giờ chia bốn phần, mỗi phần mười lăm phút.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Mười lăm phút mà anh ra cửa ngó năm lần rồi! [cười]
 # answer|phong_khach|⏰ 🏠 👩|15||
 V. Mười lăm phút là một phần tư giờ.
 T. Kim phút chỉ số ba, mẹ về đến nhà!
@@ -158,14 +158,14 @@ field:
 mau: Đi chợ gọi món
 # hook|cho_que|💵x4 🛒||||
 T? Chú bán hàng hết tiền lẻ rồi!
-V? Chú muốn đổi bốn tờ năm nghìn.
+V? Chú muốn đổi bốn tờ năm nghìn. Ví chú xẹp lép! [cười]
 # problem|cho_que|💵x4|||
 V~ Một tờ năm nghìn, hai tờ mười nghìn.
 T~ Đếm tiếp: mười lăm nghìn, hai mươi nghìn!
 # explore|cho_que|💵x4 💴|20|r|
 V! Bốn tờ năm nghìn bằng hai mươi nghìn đồng.
 T! Vậy đổi lấy một tờ hai mươi nghìn được rồi!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ối, anh cầm ngược tờ tiền rồi! [cười]
 # answer|cho_que|💴 🍞|||
 V. Một tờ hai mươi nghìn đủ mua bánh mì.
 T. Hai mươi nghìn bằng bốn lần năm nghìn.
@@ -189,12 +189,12 @@ mau: Leo thang ba vòng
 T! Ếch con nhảy một bước qua ba lá sen!
 V? Nhảy tiếp nó sẽ đến lá thứ mấy?
 # problem|san_choi|🐸 🪷x6|||
-V~ Bước hai thì nhảy thêm ba lá nữa.
+V~ Bước hai nhảy thêm ba lá nữa. Ộp ộp, cao ghê! [cười]
 T~ Ba lá thêm ba lá là sáu lá!
 # explore|san_choi|🐸 🪷x12|3 6 9||
 V! Vòng một: ba. Vòng hai: sáu. Vòng ba: chín.
 T! Thêm ba nữa là mười hai, rồi mười lăm!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ùm! Ếch nhảy mạnh, nước văng cả vào mặt anh! [cười]
 # answer|san_choi|🐸 🪷x15|15||
 V. Ba, sáu, chín, mười hai, mười lăm.
 T. Mỗi bước ếch con nhảy thêm ba lá sen.

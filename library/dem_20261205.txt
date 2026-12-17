@@ -220,11 +220,11 @@ T! Bản tin nóng: vườn rau hình vuông!
 V? Đi một vòng hết bao nhiêu bước?
 # problem|vuon|🔲 👣x3||||
 V. Mỗi cạnh vườn dài ba bước chân.
-T~ Hình vuông có bốn cạnh, cạnh nào cũng bằng nhau.
+T~ Hình vuông có bốn cạnh bằng nhau. Cải ơi, nhìn anh nè! [cười]
 # explore|vuon|👣x12|4x3|c|
 T! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười, mười một, mười hai!
 V! Bốn cạnh, mỗi cạnh ba bước.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ôi, chân anh nhanh quá, thành phóng viên chạy bộ! [cười]
 # answer|vuon|🔲 👣x12|12||
 V. Đi hết một vòng là mười hai bước.
 T. Cộng độ dài cả bốn cạnh gọi là chu vi.
@@ -248,12 +248,12 @@ mau: Kể chuyện cổ tích ngắn
 V? Ba giỏ cam đầy ắp, đếm sao nổi?
 T. Ngày xưa, bác nông dân hái cam, mỗi giỏ một trăm quả.
 # problem|dong_que|🧺x3||||
-V~ Ba giỏ thì đếm từng quả mệt lắm.
+V~ Đếm từng quả mệt lắm, cam lăn tưng tưng! [cười]
 T! Đếm theo giỏ: một trăm, hai trăm, ba trăm.
 # explore|dong_que|🧺x3 🍊|100|r|
 T. Giỏ đầu tiên có một trăm quả cam.
 V! Thêm một giỏ nữa là hai trăm, thêm giỏ nữa là ba trăm!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ôi, bác ôm giỏ cam nặng đến đỏ cả mặt! [cười]
 # answer|dong_que|🧺x5 🍊|500||
 V. Năm giỏ là năm trăm quả cam.
 T. Mười giỏ như vậy thành một nghìn quả!
@@ -275,14 +275,14 @@ field:
 mau: Đi chợ
 # hook|cho_que|💵 🍅 🥬||||
 V? Mẹ cho tờ năm mươi nghìn đi chợ!
-T! Mình mua cà chua và rau nhé!
+T! Mình mua cà chua và rau nhé! Cà chua đỏ như má Vani! [cười]
 # problem|cho_que|🍅 🥬 💵||||
 T. Cà chua mười nghìn đồng, rau hai mươi nghìn đồng.
 V~ Hai món hết bao nhiêu? Rồi thối lại bao nhiêu?
 # explore|cho_que|💵x3|10+20|r|
 T! Mười nghìn, thêm hai mươi nghìn, bằng ba mươi nghìn.
 V! Mười, hai mươi, ba mươi. Hai món hết ba mươi nghìn.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Hai món rồi, anh còn muốn mua cả cái chợ nữa! [cười]
 # answer|cho_que|💵x3 💵x2|20||
 V. Trả tờ năm mươi nghìn, trừ ba mươi nghìn.
 T. Còn hai mươi nghìn, bác thối lại cho mình!
@@ -306,12 +306,12 @@ mau: Thí nghiệm dự đoán
 T? Hai chiếc bánh y hệt nhau!
 V! Bánh này cắt đôi, bánh kia cắt bốn.
 # problem|san_choi|🍕^1.7 🍕^1.2||||
-V~ Em muốn lấy miếng to hơn!
+V~ Em muốn lấy miếng to hơn! Bụng em kêu ọt ọt! [cười]
 T~ Em đoán miếng nào to hơn nhỉ?
 # explore|san_choi|🍕 🍕|1/2|r|
 T! Cắt đôi thành hai phần, mỗi phần là một nửa.
 V! Cắt bốn thành bốn phần, mỗi phần nhỏ hơn.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ôi, anh muốn ăn cả hai miếng cho công bằng! [cười]
 # answer|san_choi|🍕|1/2||
 V. Một nửa to hơn một phần tư.
 T. Chia thành ít phần hơn thì mỗi phần to hơn!
@@ -333,14 +333,14 @@ field:
 mau: Thư từ điện thoại
 # hook|phong_ngu|📱 💬||||
 V? Mẹ nhắn nửa tiếng nữa về!
-T? Nửa tiếng là bao lâu nhỉ?
+T? Nửa tiếng là bao lâu nhỉ? Anh tưởng cắt đôi đồng hồ! [cười]
 # problem|phong_ngu|⏰||||
 V~ Một giờ có sáu mươi phút.
 T~ Nửa tiếng là một nửa của sáu mươi!
 # explore|phong_ngu|⏰ ⏰|30|r|
 V! Một nửa của sáu mươi là ba mươi.
 T! Ba mươi cộng ba mươi bằng sáu mươi phút!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Ba mươi phút thôi, anh đừng cắt đôi cái đồng hồ nha! [cười]
 # answer|phong_ngu|⏰|30||
 V. Nửa giờ bằng ba mươi phút.
 T. Hai lần nửa giờ là đủ một giờ!
@@ -362,14 +362,14 @@ field:
 mau: Chuyến đi nhập vai
 # hook|cho_que|🛒 🍚x2||||
 T! Hai túi gạo, em xách mệt quá!
-V? Trong xe đẩy nặng bao nhiêu nhỉ?
+V? Trong xe đẩy nặng bao nhiêu nhỉ? Xe kêu ì ạch kìa! [cười]
 # problem|cho_que|🍚 🍚||||
 T. Một túi gạo hai ki-lô-gam.
 V~ Túi kia ba ki-lô-gam. Tất cả nặng bao nhiêu?
 # explore|cho_que|🍚x2 🍚x3|2+3|r|
 T! Hai ki-lô-gam, thêm ba ki-lô-gam.
 V! Hai cộng ba bằng năm ki-lô-gam!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ôi, gạo nặng quá, anh bước đi như chú vịt! [cười]
 # answer|cho_que|🛒 🍚x5|5||
 V. Xe đẩy nặng năm ki-lô-gam gạo.
 T. Ki-lô-gam là đơn vị để cân đồ nặng nhẹ.
@@ -393,12 +393,12 @@ mau: Hai bé tranh luận rồi cùng thử
 T! Chai cao chứa nhiều nước hơn bình thấp!
 V? Sao Tôm chắc chắn thế?
 # problem|vuon|🍼^1.8 🏺^1.1||||
-T. Chai này cao hơn mà!
+T. Chai này cao hơn mà! Cao như cột đèn! [cười]
 V~ Cao hơn chưa chắc nhiều hơn. Mình đong thử!
 # explore|vuon|🍼 🥛 🏺 🥛x2|1|r|
 V! Rót chai cao vào ca một lít, vừa đầy một ca.
 T! Rót bình thấp vào, đầy hai ca!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, bình lùn mà đầy hai ca, ngộ chưa! [cười]
 # answer|vuon|🏺 🥛x2|2||
 V. Bình thấp chứa hai lít, nhiều hơn một lít.
 T. Hóa ra thấp mà chứa nhiều, em nhận sai!
@@ -420,14 +420,14 @@ field:
 mau: Thi đấu đố vui
 # hook|lop_hoc|🏆 🎤||||
 T! Trận chung kết bắt đầu rồi!
-V? Hai nhà thông thái, sẵn sàng chưa?
+V? Hai nhà thông thái, sẵn sàng chưa? Em đội mũ ngược rồi! [cười]
 # problem|lop_hoc|🔲 👣x8||||
 V. Câu một: vườn vuông mỗi cạnh hai bước.
 T! Hai cộng hai cộng hai cộng hai bằng tám bước!
 # explore|lop_hoc|🧺x2 🧺x3|500|r|
 T. Câu hai: hai giỏ cam trăm quả, thêm ba giỏ nữa.
 V! Hai trăm cộng ba trăm bằng năm trăm!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ôi, hai nhà thông thái giành nhau micro rồi! [cười]
 # answer|lop_hoc|⏰|30||
 V. Câu ba: nửa giờ là mấy phút?
 T. Ba mươi phút, hai nửa giờ thành một giờ.
@@ -451,12 +451,12 @@ mau: Leo thang thử thách ba vòng
 T? Tháp gạch cát đổ mất tầng ba!
 V! Mình xếp lại từng tầng một nhé.
 # problem|bien|🧱||||
-V. Tầng một có một viên gạch.
+V. Tầng một có một viên gạch. Sóng nghịch ngợm quá! [cười]
 T~ Tầng hai thêm hai viên, tất cả mấy viên?
 # explore|bien|🧱x3|1+2|c|
 T! Một, hai, ba. Có ba viên gạch.
 V. Vòng một xong rồi, lên tầng ba thôi!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ối, tháp lắc lư như bạn đang tập múa! [cười]
 # answer|bien|🧱x6|6||
 V. Tầng ba thêm ba viên, ba cộng ba bằng sáu.
 T. Một, ba, sáu. Mỗi tầng thêm nhiều hơn một viên!
@@ -478,14 +478,14 @@ field:
 mau: Thám tử tìm manh mối
 # hook|phong_khach|🍬x6 🔍||||
 V? Hộp kẹo chỉ còn sáu viên!
-T! Anh chỉ lỡ ăn bốn viên thôi mà.
+T! Anh chỉ lỡ ăn bốn viên thôi mà. Kẹo tự nhảy vào miệng! [cười]
 # problem|phong_khach|🍬x6 🔍||||
 V~ Thám tử hỏi: hộp ban đầu có mấy viên?
 T~ Anh nhớ ăn bốn viên, giờ còn sáu viên.
 # explore|phong_khach|🍬x6 🍬x4|6+4|r|
 V! Làm ngược lại, kẹo đã ăn phải trả về hộp.
 T! Sáu viên còn, cộng bốn viên đã ăn.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Kẹo trốn vào bụng anh Tôm rồi hả? [cười]
 # answer|phong_khach|🍬x10|10||
 V. Sáu cộng bốn bằng mười viên.
 T. Ban đầu hộp có mười viên kẹo!
@@ -506,7 +506,7 @@ tags: #SốBaChữSố #XếpSố
 field:
 mau: Trò chơi nhập vai
 # hook|lop_hoc|📮 🔢||||
-T! Thẻ số nhà rơi lung tung rồi!
+T! Thẻ số nhà rơi lung tung, nhảy múa luôn! [cười]
 V? Ba thẻ: ba, năm, tám. Xếp sao đây?
 # problem|lop_hoc|📮 🔢||||
 V~ Nhà to nhất phải có số lớn nhất.
@@ -514,7 +514,7 @@ T~ Thẻ nào đặt ở hàng trăm thì số lớn hơn?
 # explore|lop_hoc|🏠|853|r|
 T! Đặt thẻ lớn nhất, tám, ở hàng trăm.
 V! Rồi năm, rồi ba: tám trăm năm mươi ba.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ối, thẻ tám đứng đầu như ông trưởng làng! [cười]
 # answer|lop_hoc|🏠|358||
 V. Số bé nhất thì đặt thẻ bé nhất lên đầu.
 T. Ba trăm năm mươi tám, nhà nhỏ nhất!
@@ -539,11 +539,11 @@ T! Rút bi xanh, chắc chắn luôn!
 V? Túi này chỉ có bi đỏ mà?
 # problem|dong_que|🔴x6||||
 V~ Trong túi có sáu viên bi đỏ.
-T. Anh vẫn nghĩ sẽ ra bi xanh!
+T. Anh vẫn nghĩ ra bi xanh, anh có phép thuật! [cười]
 # explore|dong_que|🔴x6||c|
 V! Mình đếm nhé: một, hai, ba, bốn, năm, sáu.
 T~ Ơ, toàn bi đỏ, không có viên xanh nào!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Anh Tôm đợi bi xanh bay ra từ túi đỏ à? [cười]
 # answer|dong_que|🔴x6||||
 V. Không có bi xanh thì không thể rút ra bi xanh.
 T. Chắc chắn chỉ rút được bi đỏ. Anh nói ngược rồi!
@@ -565,14 +565,14 @@ field:
 mau: Hành trình bốn bước
 # hook|vuon|💎 🚩||||
 V! Bản đồ kho báu có bốn chặng!
-T? Qua hết bốn chặng mới lấy được kho báu!
+T? Qua hết bốn chặng mới lấy được kho báu! Bản đồ cầm ngược rồi! [cười]
 # problem|vuon|🧺x4 🍎x6 🧺 🍎x7||||
 V. Chặng một: bốn mươi sáu cộng mười bảy.
 T! Sáu cộng bảy mười ba, nhớ một. Sáu mươi ba!
 # explore|vuon|🐰x6 👂x12|6x2|r|
 V. Chặng hai: sáu chú thỏ, mỗi chú hai tai.
 T! Sáu lần hai bằng mười hai tai!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Ôi, thỏ vẫy tai nhột quá, em đếm hoài không xong! [cười]
 # answer|vuon|🍬x16|16÷4||
 V. Chặng ba: mười sáu viên kẹo chia cho bốn bạn.
 T! Bốn lần bốn bằng mười sáu, mỗi bạn bốn viên.
