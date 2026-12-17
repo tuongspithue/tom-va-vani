@@ -1,5 +1,5 @@
 {
- "n": 95,
+ "n": 96,
  "episodes": [
   {
    "code": "TV001",
@@ -1518,11 +1518,31 @@
    "topic": "BÉ HỌC CHỮ CÁI — Đèn Biết Nói Chữ Đ Có Gạch",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-17"
+  },
+  {
+   "code": "TV096",
+   "series": "ky",
+   "opening": "Em chỉ ăn cơm thôi, không ăn rau cá!",
+   "bg": "bep",
+   "emoji": [
+    "🍚",
+    "🥦",
+    "🐟",
+    "🥩",
+    "🥕",
+    "🍎",
+    "👋",
+    "💛"
+   ],
+   "title": "Bát Cơm Có Cả Thịt Cá Rau",
+   "topic": "BÉ HỌC KỸ NĂNG — Bát Cơm Có Cả Thịt Cá Rau",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-17"
   }
  ],
  "series": {
   "kham": 19,
-  "ky": 27,
+  "ky": 28,
   "dem": 20,
   "chu": 13
  }
