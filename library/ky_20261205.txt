@@ -20,7 +20,7 @@ T? Vậy rót đến đâu thì vừa?
 # explore|bep|🚰 🥛 👀||r|0
 V! Rót chậm, mắt nhìn mực nước.
 T! Nước tới ngang lưng ly thì dừng.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Ly đầy quá, nước chạy trốn ra bàn! [cười]
 # answer|bep|🥛 🧻 😊|||0
 V. Lỡ tràn thì lấy khăn lau liền.
 T. Rót chậm, nước nằm yên trong ly.
@@ -46,14 +46,14 @@ T? Dép của anh đâu rồi nhỉ?
 V! Mũ của em cũng đi đâu mất!
 # problem|phong_khach|🔍 🩴 👒|||0
 V~ Mình làm thám tử đi tìm nào.
-T. Dép nằm dưới ghế, mũ trên sàn.
+T. Dép trốn dưới ghế, mũ ngủ trên sàn! [cười]
 # explore|phong_khach|🩴 🗄️ 👟||r|0
 V! Dép phải về kệ giày nhé anh.
 T! Kệ giày là nhà của đôi dép.
 # explore|phong_khach|👒 🧥 🪝||r|0
 T. Mũ thì treo lên móc cạnh cửa.
 V. Mai dậy là thấy ngay luôn.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Dép đi chơi, giờ về nhà thôi! [cười]
 # interact|phong_khach|🩴 👒 🗄️ 🙋|||5
 V? Bé cất dép ở đâu nào?
 # end|phong_khach|🩴 🗄️ 👒 😊|||0
@@ -80,10 +80,10 @@ T? Cách gì vậy bác sĩ?
 # explore|phong_ngu|🧻 👃 ✋||r|0
 V! Lấy khăn giấy, xì mũi nhẹ nhàng.
 T. Xong rồi bỏ khăn vào thùng rác.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Mũi anh kêu tè tè như kèn! [cười]
 # answer|phong_ngu|🗑️ 🧼 🚰|||0
 V. Nhớ rửa tay với xà phòng nữa.
-T! Mũi khô ráo, tay thơm phức.
+T! Mũi khô ráo, tay thơm phức, anh mê luôn! [cười]
 # interact|phong_ngu|🧻 🗑️ 🧼 🙋|||5
 V? Lau mũi xong, bé bỏ giấy ở đâu?
 # end|phong_ngu|🧻 🗑️ 🧼 😊|||0
@@ -113,10 +113,10 @@ T. Nhớ nhắm mắt cho bọt khỏi cay.
 # explore|phong_ngu|🧼 👂 💪 🦶||r|0
 V! Bước hai, xoa xà phòng tai, cổ, nách.
 T! Bước ba, tay, bụng, chân, rồi xả sạch.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Sau tai anh mọc bọt như nấm! [cười]
 # answer|phong_ngu|🧺 😊 ✨|||0
 V. Bước bốn, lau khô rồi mặc áo.
-T! Người thơm tho, sạch bong luôn.
+T! Anh sạch bong như quả trứng luộc! [cười]
 # interact|phong_ngu|🚿 🧼 👂 🙋|||5
 V? Bé chỉ xem, xà phòng xoa chỗ nào?
 # end|phong_ngu|🛁 🧼 👂 😊|||0
@@ -135,7 +135,7 @@ look: explorer,default|magnifier,flower
 tags: #MóngTay #SạchSẽ #BéHọcKỹNăng
 mau: Thí nghiệm dự đoán
 # hook|phong_khach|✋ 🔍 🟤|||0
-V! Móng tay anh có đất kìa!
+V! Móng tay anh trồng được cây kìa! [cười]
 T? Đâu? Anh rửa tay rồi mà.
 # problem|phong_khach|🔍 ✋ 🦠|||0
 V~ Móng dài thì bụi dễ chui vào.
@@ -143,7 +143,7 @@ T? Bụi đó đi đâu khi anh ăn cơm?
 # explore|phong_khach|✋ 🟤 🍚||r|0
 V. Em đoán bụi dính vào cơm luôn.
 T- Ôi, ăn vào bụng thì không tốt.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Cắt ngắn đi, bụi hết chỗ trốn! [cười]
 # answer|phong_khach|✂️ 👩 ✋|||0
 V! Nhờ mẹ cắt móng ngắn gọn nhé.
 T. Rồi rửa tay với xà phòng nữa.
@@ -166,14 +166,14 @@ tags: #MũBảoHiểm #AnToàn #BéHọcKỹNăng
 mau: Luyện tập tình huống
 # hook|san_choi|🪖 🏍️ 😬|||0
 V! Mũ anh Tôm đội lệch rồi!
-T. Quai mũ buông lủng lẳng nè.
+T. Quai mũ lủng lẳng như đuôi cá! [cười]
 # problem|san_choi|🪖 🏍️ ⚠️|||0
 V~ Mũ lỏng thì ngã dễ đau đầu.
 T? Vậy phải đội thế nào cho đúng?
 # explore|san_choi|🪖 👆 ✅||r|0
 V! Đội ngay ngắn, che trán và tóc.
 T. Cài quai chắc, vừa một ngón tay.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Đội lệch trông như quả bí ngô! [cười]
 # answer|san_choi|🪖 👩 🏍️|||0
 V. Mẹ kiểm tra lại cho chắc nhé.
 T! Xong rồi, mình lên xe an toàn.
@@ -203,10 +203,10 @@ T. Vậy mình đố vui ba vòng nhé.
 # explore|phong_khach|🐢 🪜 ✋||r|0
 V! Vòng một, đi nhanh hay đi chậm?
 T. Đi chậm, từng bậc một thôi.
-# explore|phong_khach|🤚 🪜 🎒||r|0
+# explore|phong_khach|🤚 🪜 🐢||r|0
 V. Vòng hai, tay nắm vào đâu?
 T! Tay nắm tay vịn thật chắc.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Đi chậm như chú rùa, ngoan lắm! [cười]
 # interact|phong_khach|🪜 🤚 🐢 🙋|||5
 V? Vòng ba, trên cầu thang bé có nhảy không?
 # end|phong_khach|🪜 🐢 🤚 😊|||0
@@ -236,7 +236,7 @@ T! Mắt nhìn giấy, tay giữ giấy chắc.
 # explore|lop_hoc|✂️ 🤝 📦||r|0
 V! Đưa kéo cho bạn thì khép lưỡi lại.
 T. Dùng xong cất vào hộp bút nhé.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Hộp bút là giường của chiếc kéo! [cười]
 # interact|lop_hoc|✂️ 🪑 📄 🙋|||5
 V? Cắt giấy, bé ngồi yên hay chạy nhảy?
 # end|lop_hoc|✂️ 🪑 📄 😊|||0
@@ -263,10 +263,10 @@ T. Ừ, tay anh run run nữa.
 # explore|lop_hoc|🌸 😮 🕯️||r|0
 V! Ngửi hoa thật sâu, thổi nến thật chậm.
 T! Anh hít vào, thở ra ba lần.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Anh thở mạnh như quạt máy! [cười]
 # answer|lop_hoc|🎤 😊 👏|||0
 V. Rồi tự nhủ, mình làm được mà.
-T. Tim anh nhẹ như bay luôn.
+T. Tim anh nhẹ như bong bóng, bay luôn! [cười]
 # interact|lop_hoc|🌸 🕯️ 💓 🙋|||5
 V? Bé thử hít vào ngửi hoa nào?
 # end|lop_hoc|🎤 👏 😊|||0
@@ -296,7 +296,7 @@ T. Anh thất vọng, nhưng anh ổn.
 # explore|troi_mua|🏠 🧩 🎨||r|0
 V. Bước hai, tìm trò vui ở nhà.
 T! Mình xếp hình rồi vẽ công viên nhé.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Công viên của anh có cả vịt bay! [cười]
 # interact|troi_mua|🧩 🎨 🎈 🙋|||5
 V? Bé chọn trò gì chơi ở nhà?
 # end|troi_mua|🏠 🧩 🎨 😊|||0

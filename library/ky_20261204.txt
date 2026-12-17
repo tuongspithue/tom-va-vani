@@ -321,8 +321,8 @@ V! Bạn không cố ý, chỉ vô ý thôi.
 T. Vậy anh nói không sao đâu bạn.
 # explore|lop_hoc|🧻 🧽 🤝||r|0
 V. Rồi hai bạn cùng lau bàn nhé.
-T! Vở ướt, mình hong khô là được.
-V! Ha ha, em thấy vui ghê! [cười]
+T! Vở ướt như tắm, hong khô là xong! [cười]
+V! Ôi, bàn sạch bóng như gương! [cười]
 # interact|lop_hoc|🥛 🧻 🤝 🙋|||5
 V? Bạn vô ý làm đổ, bé nói gì?
 # end|lop_hoc|🥛 🧻 😊|||0
@@ -348,11 +348,11 @@ V~ Bạn nghe được thì sẽ buồn đó.
 T. Ơ, anh làm bạn buồn rồi sao?
 # explore|san_choi|🤔 ❌ 🗣️||r|0
 V! Nói xấu sau lưng là chưa đúng.
-T. Vậy anh nói lại cho đúng nhé.
+T. Vậy miệng anh nói lại cho đúng nhé! [cười]
 # explore|san_choi|🎨 👍 😊||r|0
 T! Bạn vẽ có màu đẹp, mình khen nhé.
 V. Nếu chưa vui, nói nhẹ nhàng với bạn hoặc kể với cô.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh khen xong, bạn cười toe luôn! [cười]
 # interact|san_choi|🗣️ 👦 ❌ 🙋|||5
 V? Nói xấu sau lưng bạn, đúng hay sai?
 # end|san_choi|❌ 🎨 😊|||0
@@ -381,8 +381,8 @@ V! Gọi mẹ hoặc người lớn nhặt giúp nhé.
 T. Mẹ ơi, bóng sát cửa sổ rồi!
 # explore|phong_khach|🏞️ 🏀 😊||r|0
 V. Chơi bóng ở sân, ở nơi thoáng.
-T! Chơi gần người lớn thật an toàn.
-V! Hihi, em cười đau cả bụng! [cười]
+T! Chơi gần mẹ, bóng cũng ngoan hẳn! [cười]
+V! Bóng ra sân rồi, nó mừng lắm! [cười]
 # interact|phong_khach|🪟 👩 🙋|||5
 V? Bóng sát cửa sổ cao, bé làm gì?
 # end|phong_khach|👩 🏀 😊|||0
@@ -412,7 +412,7 @@ T~ Nếu lỡ bỏ vào rồi thì sao?
 # explore|phong_khach|👩 🆘 😊||r|0
 V! Báo ngay cho mẹ, mẹ sẽ giúp.
 T. Chỉ chơi hạt đậu trên bàn thôi.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Hạt đậu chỉ hợp nấu chè thôi! [cười]
 # interact|phong_khach|⚪ 👃 ❌ 🙋|||5
 V? Hạt nhỏ, bé bỏ vào đâu?
 # end|phong_khach|⚪ 🎁 😊|||0
@@ -442,7 +442,7 @@ T! Mẹ ơi, có người gõ cửa ạ.
 # explore|phong_khach|🔒 🚪 😊||r|0
 V. Mẹ dặn đợi ở trong, đóng cửa chắc chắn.
 T. Khi mẹ về mình mở cửa, thật an toàn.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Anh canh cửa như chú vệ sĩ nhỏ! [cười]
 # interact|phong_khach|🚪 🔒 📞 🙋|||5
 V? Có người gõ cửa, bé mở cửa không?
 # end|phong_khach|🔒 📞 😊|||0
@@ -472,7 +472,7 @@ T. Bước hai, hít thở thật chậm.
 # explore|phong_khach|👩 🗣️ ❤️||r|0
 V. Bước ba, chạy đến kể với mẹ.
 T! Mẹ ôm em và nói không sao.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Mẹ ôm chặt, anh thành bánh bao! [cười]
 # interact|phong_khach|📱 📴 👩 🙋|||5
 V? Thấy video làm sợ, bé làm gì?
 # end|phong_khach|📴 👩 😊|||0
@@ -501,8 +501,8 @@ V! Kim dài số sáu, giờ rưỡi đến rồi.
 T. Kim ngắn ở giữa hai số, anh nhớ rồi.
 # explore|lop_hoc|🕧 🍞 😊||r|0
 V. Bảy giờ rưỡi là giờ ăn sáng đó.
-T! Kim dài số sáu, giờ rưỡi, vui thay!
-V! Ha ha, em thấy vui ghê! [cười]
+T! Ôi, bụng anh réo ùng ục rồi! [cười]
+V! Kim ngắn lười, đứng nghỉ giữa hai số! [cười]
 # interact|lop_hoc|🕧 6️⃣ ⏰ 🙋|||5
 V? Kim dài chỉ số sáu là giờ gì?
 # end|lop_hoc|🕧 6️⃣ 😊|||0
@@ -521,7 +521,7 @@ look: default,party|flower,flag
 tags: #ĐiChợ #HỏiGiá #BéHọcKỹNăng
 mau: Đi chợ nhập vai
 # hook|cho_que|🥬 🍅 🥕|||0
-T! Rau tươi quá, anh lấy luôn nhé!
+T! Rau tươi quá, anh ôm về luôn nhé! [cười]
 V? Khoan, anh chưa hỏi giá mà.
 # problem|cho_que|🥬 💰 ❓|||0
 T~ Hỏi giá là hỏi thế nào?
@@ -532,7 +532,7 @@ V. Cô bán hàng cười và nói giá cho anh nghe.
 # explore|cho_que|🥬 💰 🙏||r|0
 V! Nếu mẹ nói chưa mua, mình không đòi.
 T. Cháu cảm ơn cô, hôm khác cháu mua.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Cô cười, rau cũng cười theo! [cười]
 # interact|cho_que|🥬 💰 💬 🙋|||5
 V? Trước khi mua, bé hỏi gì?
 # end|cho_que|🥬 💰 😊|||0
@@ -562,7 +562,7 @@ T! Bước hai, ngắt từng cọng rau non.
 # explore|bep|🚰 🥬 🧺||r|0
 V. Bước ba, rửa rau dưới nước sạch.
 T. Bước bốn, xếp rau vào rổ cho mẹ.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Chú sâu nhỏ chạy mất, rau sạch bong! [cười]
 # interact|bep|🍂 🥬 🧺 🙋|||5
 V? Lá úa bé bỏ đi hay giữ lại?
 # end|bep|🥬 🧺 👩 😊|||0
@@ -582,7 +582,7 @@ tags: #ÔnTập #ThửThách #BéHọcKỹNăng
 mau: Thử thách ba vòng
 # hook|san_choi|🏁 🏆 🎯|||0
 V! Thử thách ba vòng bắt đầu rồi!
-T. Anh sẵn sàng nhận cúp vàng!
+T. Anh sẵn sàng, cúp vàng to bằng cái nồi! [cười]
 # problem|san_choi|👟 🎀 ✨|||0
 V. Vòng một, anh buộc dây giày nhé.
 T! Bắt chéo, luồn, tạo vòng, thắt nơ!
@@ -592,7 +592,7 @@ V. Tắt đi rồi kể ngay với mẹ.
 # explore|san_choi|🥛 🧻 🤝||r|0
 V. Vòng ba, bạn vô ý làm đổ nước.
 T! Anh nói không sao, cùng lau nhé.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Lau xong, bàn bóng hơn cả cúp vàng! [cười]
 # interact|san_choi|👟 📴 🤝 🙋|||5
 T? Bé thích vòng nào nhất, một, hai hay ba?
 # end|san_choi|🏆 👟 📴 🤝|||0
