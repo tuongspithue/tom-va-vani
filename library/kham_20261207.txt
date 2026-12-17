@@ -11,9 +11,9 @@ tags: #CơThể #ĐôiMắt #KhoaHọcChoBé
 field: Cơ thể
 mau: Thí nghiệm dự đoán
 # hook|san_choi|☀️ 😎 ❓|||0
-T? Ối! Ra nắng chói quá, mắt híp lại!
+T? Ối! Ra nắng chói quá, mắt híp thành sợi chỉ! [cười]
 V! Tôm soi gương xem mắt mình đi.
-# problem|phong_khach|👁️ 🪞 ❓|||0
+# problem|phong_khach|👁️^1.8 🪞 ❓|||0
 V. Giữa mắt có một chấm đen nhỏ xíu.
 T~ Chấm đen ấy có to nhỏ khác nhau không nhỉ?
 # explore|san_choi|👁️ ☀️ 🪞|||0
@@ -22,7 +22,7 @@ T. Nhỏ lại để ánh sáng vào ít, mắt đỡ chói.
 # explore|phong_ngu|👁️ 🌙 🪞|||0
 V. Vào phòng tối, chấm đen to ra.
 T! To ra để hứng nhiều ánh sáng, nhìn rõ hơn.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Vào tối, mắt anh to như mắt mèo! [cười]
 # interact|phong_khach|👁️ ☀️ 🌙|||5
 V? Bé đoán xem, ở chỗ tối, chấm đen giữa mắt to ra hay nhỏ lại?
 # end|phong_khach|👁️ 🌙 ☀️|||0
