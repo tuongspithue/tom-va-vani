@@ -1,5 +1,5 @@
 {
- "n": 96,
+ "n": 97,
  "episodes": [
   {
    "code": "TV001",
@@ -1538,11 +1538,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Bát Cơm Có Cả Thịt Cá Rau",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-17"
+  },
+  {
+   "code": "TV097",
+   "series": "ky",
+   "opening": "Anh kể chuyện trước nè!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🗣️",
+    "🔊",
+    "👂",
+    "👄",
+    "🧸",
+    "😊",
+    "👋",
+    "💛"
+   ],
+   "title": "Hai Cái Tai Và Một Cái Miệng",
+   "topic": "BÉ HỌC KỸ NĂNG — Hai Cái Tai Và Một Cái Miệng",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-17"
   }
  ],
  "series": {
   "kham": 19,
-  "ky": 28,
+  "ky": 29,
   "dem": 20,
   "chu": 13
  }
