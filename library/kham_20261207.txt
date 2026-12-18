@@ -48,11 +48,12 @@ V. Bé thở bằng mũi, hít khí trên cao.
 T~ Cá ở dưới nước, thở bằng gì nhỉ?
 # explore|bien|🐟 🔍 💧|||0
 V! Nhìn kìa, hai bên đầu cá có khe nhỏ.
-T. Khe nhỏ ấy gọi là mang, mở ra rồi đóng lại.
+T. Khe ấy gọi là mang, mở ra rồi đóng lại. Cá há miệng như đang ngáp! [cười]
 # explore|bien|🐟 💧 🫧|||0
 V. Mang lấy khí hòa trong nước cho cá.
 T! Cá nhả nước ra, giữ khí lại để thở.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Anh thử thở bằng mang đi! Ùng ục! [cười]
+T! Ối, Tôm sặc rồi!
 # interact|bien|🐟 👃 🫧 💧|||5
 V? Bé chỉ xem, cá thở bằng mũi hay bằng mang?
 # end|bien|🐟 🫧 💧|||0
@@ -77,12 +78,13 @@ V! Mình đọc vần đố mướp nhé.
 V. Mướp nhỏ muốn lên cao đón nắng.
 T~ Mướp không có tay, không có chân, sao leo?
 # explore|vuon|🌿 🔍 🏡|||0
-V! Mướp có sợi tua nhỏ xoăn xoăn.
+V! Mướp có sợi tua nhỏ xoăn xoăn. Như tóc quăn vậy! [cười]
 T. Tua quấn quanh que, quanh giàn, bám thật chặt.
 # explore|vuon|🌿 ☀️ 🌼|||0
 V. Nhờ bám giàn mà mướp lên cao.
 T! Lên cao đón nắng, mướp ra hoa vàng.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Tôm mà có tua là thành quả mướp mất! [cười]
+T! Ôi, Tôm ra hoa vàng luôn nè!
 # interact|vuon|🌿 🏡 🌼|||5
 V? Bé nói xem, mướp bám giàn bằng sợi tua hay bằng chân?
 # end|vuon|🌿 🏡 🌼|||0
@@ -105,14 +107,14 @@ T? Ối! Nước đổ ra bàn rồi!
 V! Tôm lấy cái gì lau đi.
 # problem|bep|💧 🛍️ 😕|||0
 T. Tôm lấy túi ni lông lau bàn.
-V? Sao bàn vẫn ướt thế anh?
+V? Sao nước chạy trốn túi ni lông thế? [cười]
 # explore|bep|💧 🛍️ 🧻|||0
 V. Túi ni lông trơn, nước không thấm vào.
 T~ Vậy lấy giấy thấm thử xem.
 # explore|bep|🧻 🧽 💧|||0
 T! Giấy thấm nước vào hết rồi.
 V. Khăn bông cũng hút nước rất giỏi.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Tôm lau bằng tay áo luôn! Ối, áo ướt sũng! [cười]
 # interact|bep|🛍️ 🧻 🧽 💧|||5
 V? Bé chọn giúp Tôm, vật nào lau khô bàn nhanh nhất?
 # end|bep|🧻 🧽 💧|||0
@@ -131,18 +133,18 @@ tags: #GiọtSương #HơiNước #KhoaHọcChoBé
 field: Trái Đất & thời tiết
 mau: Bản tin phóng viên
 # hook|phong_khach|🥤 💧 ❓|||0
-T? Ly nước đá không rò mà ướt bên ngoài!
+T? Ly nước đá không rò mà ướt bên ngoài! Ly toát mồ hôi sao? [cười]
 V! Bản tin đặc biệt đây, Tôm nghe nhé.
 # problem|phong_khach|🥤 💧 ❓|||0
 V. Phóng viên Vani đưa tin, ly rất lạnh.
 T~ Nước ở bên ngoài từ đâu ra?
 # explore|phong_khach|💨 🥤 💧|||0
-V! Trong không khí có hơi nước nhỏ xíu.
+V! Trong không khí có hơi nước li ti.
 T. Gặp ly lạnh, hơi nước đọng thành giọt.
 # explore|vuon|🍃 💧 🌅|||0
 V. Buổi sáng sớm, lá cây cũng đọng giọt sương.
 T! Trời lạnh nên hơi nước thành giọt long lanh.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Lá cây tắm sương, mát rượi luôn! [cười]
 # interact|phong_khach|🥤 💧 🍃|||5
 V? Bé đoán xem, giọt nước ngoài ly là hơi nước hay nước trong ly rò ra?
 # end|phong_khach|🥤 💨 💧|||0
@@ -165,14 +167,14 @@ T? Oa! Bánh mì thơm quá! Làm từ gì thế?
 V! Mình vào bếp tiệm bánh xem nhé.
 # problem|bep|🥖 🌾 ❓|||0
 V. Chú thợ bánh bảo, bánh làm từ bột mì.
-T~ Bột trắng mịn sao thành bánh được?
+T~ Bột trắng mịn sao thành bánh? Tôm hít một cái, hắt xì! [cười]
 # explore|bep|🌾 💧 🥣|||0
 V! Chú trộn bột với nước và men.
 T. Nhào cho dẻo, rồi để bột nở phồng lên.
 # explore|bep|🥖 🔥 🍞|||0
 V. Chú cho bột vào lò nóng để nướng.
 T! Bột chín vàng, thành ổ bánh mì giòn thơm.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Đừng nằm lên bột nhé Tôm! Bột nở phồng như gối! [cười]
 # interact|bep|🥣 🥖 🍞|||5
 V? Bé chỉ xem, bánh mì làm từ bột mì hay làm từ cát?
 # end|bep|🌾 🥖 🔥|||0
@@ -192,7 +194,7 @@ field: Màu sắc & hình
 mau: Tranh luận Tôm sai Vani sửa
 # hook|lop_hoc|🎨 🖍️ ❓|||0
 T! Màu xanh nóng như lửa đấy!
-V? Không đúng! Mình thử xem nào.
+V? Không đúng! Anh nói ngược rồi! Mình thử xem nào. [cười]
 # problem|lop_hoc|🔥 🌊 ❓|||0
 V. Lửa màu đỏ, cam, vàng. Nhìn là thấy ấm.
 T~ Vậy nước màu gì nhỉ?
@@ -202,7 +204,8 @@ T. Đó là các màu ấm, đỏ, cam, vàng.
 # explore|lop_hoc|🌊 🍃 ❄️|||0
 V. Nước biển, lá cây, tuyết gợi cảm giác mát.
 T! Đó là các màu mát, xanh lam, xanh lá.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Áo đỏ của Tôm là áo sưởi hả? [cười]
+V. Chỉ là cảm giác ấm thôi anh!
 # interact|lop_hoc|🔥 🌊 🍃 ☀️|||5
 V? Bé chỉ xem, màu xanh lam ấm hay mát?
 # end|lop_hoc|🔥 🌊 🍃 🍊|||0
@@ -224,7 +227,7 @@ mau: Vani hỏi tại sao Tôm trả lời
 V? Vịt bơi cả ngày mà lông vẫn khô!
 T! Vani hỏi hay quá, Tôm kể nhé.
 # problem|vuon|🦆 🌊 🧥|||0
-V. Em bơi một lúc là áo em ướt sũng.
+V. Em bơi một lúc là ướt sũng, thành con gà ướt! [cười]
 T~ Sao lông vịt không ướt nhỉ?
 # explore|vuon|🦆 🪶 💧|||0
 T! Vịt có lớp dầu mỏng phủ trên lông.
@@ -232,7 +235,7 @@ V. Nên giọt nước lăn đi, không thấm vào.
 # explore|vuon|🦆 🪶 ❄️|||0
 T. Lông khô nên vịt ấm áp, không lạnh.
 V! Vịt dùng mỏ chải lông cho thật mượt.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Tôm xin ít dầu của vịt đi mưa! Quạc quạc! [cười]
 # interact|vuon|🦆 💧 🪶|||5
 V? Bé nói xem, nước thấm vào lông vịt hay lăn đi?
 # end|vuon|🦆 💧 🪶|||0
@@ -258,11 +261,11 @@ V. Bà bảo bát này mua ở làng gốm Bát Tràng.
 T? Bát Tràng ở đâu, làm bát thế nào?
 # explore|dong_que|🏺 🏘️ 🗺️|||0
 V! Bát Tràng ở Hà Nội, thủ đô của mình.
-T. Người thợ nặn đất sét thành bát, thành bình.
+T. Người thợ nặn đất sét thành bát, thành bình. Tay lem luốc bùn đất! [cười]
 # explore|dong_que|🏺 🔥 🎨|||0
 V. Rồi họ vẽ hoa lên, cho vào lò nung.
-T! Lửa nóng làm đất mềm thành bát cứng.
-V! Ha ha, em thấy vui ghê! [cười]
+T! Lửa nung làm đất cứng thành bát.
+T! Tôm nặn thử cái bát! Ối, méo như củ khoai! [cười]
 # interact|bep|🏺 🍚 🔥|||5
 V? Bé đoán xem, bát gốm nặn từ đất sét hay làm từ giấy?
 # end|bep|🏺 🔥 🍚|||0
@@ -284,20 +287,20 @@ mau: Đố vui ba vòng
 T! Thi đố vui ba vòng bắt đầu nào!
 V! Vòng một, nói về đôi mắt.
 # problem|lop_hoc|👁️ ☀️ 🌙|||0
-V? Ra chỗ sáng, chấm đen giữa mắt thế nào?
-T. Chấm đen nhỏ lại, vào tối thì to ra.
+V? Ra chỗ sáng, chấm đen giữa mắt thế nào? Tôm trợn mắt xem! [cười]
+T. Chấm đen co lại, vào tối thì giãn ra.
 # explore|bien|🐟 🫧 💧|||0
 V! Vòng hai, cá thở bằng gì nhỉ?
 T. Cá thở bằng mang, lấy khí trong nước.
 # explore|vuon|🍃 💧 🥤|||0
 V. Vòng ba, giọt nước trên ly lạnh từ đâu?
 T! Từ hơi nước trong không khí đọng lại.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Mang để thở dưới nước, còn Tôm thở bằng mũi! [cười]
 # interact|lop_hoc|👁️ 🐟 💧|||5
 V? Bé nhớ không, cá thở bằng mang hay bằng mũi?
 # end|lop_hoc|🏆 🐟 🎉|||0
 T. Cá thở bằng mang đấy.
-V! Bé trả lời giỏi lắm, cả ba vòng! [cười chung]
+V! Cả ba vòng: mắt, cá và sương! [cười chung]
 
 === kham 192
 title: Lưỡi Nếm Được Những Vị Gì?
@@ -317,12 +320,13 @@ V! Món nào cũng có vị khác nhau đấy.
 V. Bánh ngọt, muối mặn, chanh thì chua.
 T? Sao bé biết được vị của món ăn?
 # explore|bep|👅 🍰 🍬|||0
-V! Bé nếm bằng cái lưỡi nhỏ xinh.
+V! Bé nếm bằng cái lưỡi nhỏ xinh. Đâu có nếm bằng tai! [cười]
 T. Đường ngọt, muối mặn, chanh chua, mướp đắng thì đắng.
 # explore|bep|🧂 🍋 🥒|||0
 V. Lưỡi nhận ra từng vị rất nhanh.
 T! Nhờ vậy bé chọn món ngon mình thích.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Tôm thử nếm chanh đi!
+T! Chua quá! Mặt Tôm nhăn tít! [cười]
 # interact|bep|👅 🍬 🍋 🧂|||5
 V? Bé nói xem, quả chanh có vị ngọt hay chua?
 # end|bep|👅 🍋 🍬|||0
@@ -341,10 +345,10 @@ tags: #BóngNảy #ThíNghiệmVui #KhoaHọcVui
 field: Khoa học vui
 mau: Hai bé tranh luận rồi cùng thử
 # hook|san_choi|⚽ 🏀 🪨|||0
-T! Quả bóng cao su nảy cao nhất!
+T! Bóng cao su nảy tưng tưng nhất!
 V? Không đâu, bóng to mới nảy cao!
 # problem|san_choi|⚽ 🏀 ❓|||0
-V. Hai anh em cãi nhau mãi không xong.
+V. Hai anh em cãi nhau om sòm, bóng chóng mặt luôn! [cười]
 T~ Mình thả từng quả xuống đất thử nhé.
 # explore|san_choi|🏀 ⚽ ⬇️ ⬆️|||0
 T! Bóng cao su rơi xuống rồi nảy bật lên cao.
@@ -352,11 +356,11 @@ V. Bóng cao su co lại rồi bật ra, nên nảy cao.
 # explore|san_choi|🪨 ⚽ ⬇️|||0
 V! Hòn đá thì cứng, rơi xuống là nằm im.
 T. Bóng bông mềm, chỉ nảy lên một chút.
-V! Ha ha, em thấy vui ghê! [cười]
+T! Hòn đá lười ghê, chẳng chịu nảy! [cười]
 # interact|san_choi|🏀 ⚽ 🪨|||5
-V? Bé đoán xem, quả bóng cao su hay hòn đá nảy cao hơn?
+V? Bé đoán xem, quả bóng cao su hay hòn đá nảy tưng tưng hơn?
 # end|san_choi|🏀 ⚽ ⬆️ 🪨|||0
-T. Bóng cao su nảy cao hơn.
+T. Bóng cao su nảy tưng tưng hơn.
 V! Đá cứng không nảy được đâu. [cười chung]
 
 === kham 194
@@ -372,7 +376,7 @@ field: Trái Đất & thời tiết
 mau: Thám tử tìm manh mối
 # hook|phong_ngu|🌅 🪟 ❓|||0
 T? Ơ! Sáng nào nắng cũng vào cửa sổ này!
-V! Thám tử Vani tìm manh mối nhé.
+V! Thám tử Vani tìm manh mối nhé. Mặt Trời dậy sớm hơn Tôm đó! [cười]
 # problem|dong_que|🌅 🧭 ❓|||0
 V. Mặt Trời mọc lên từ phía nào nhỉ?
 T~ Nhìn bóng cây xem, bóng ngả về đâu?
@@ -382,7 +386,7 @@ T. Vì Mặt Trời mọc ở phía đông.
 # explore|dong_que|🌇 🌳 🧭|||0
 V. Chiều tối, Mặt Trời lặn ở phía tây.
 T! Biết hướng mặt trời, bé tìm được đường.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Tôm chui vào chăn, nắng chui theo! [cười]
 # interact|dong_que|🌅 🌇 🧭|||5
 V? Bé chỉ xem, Mặt Trời mọc ở hướng đông hay hướng tây?
 # end|dong_que|🌅 🧭 ☀️|||0
@@ -404,7 +408,7 @@ mau: Ngược đời cố tình sai
 T! Cua đi thẳng tới trước rất nhanh!
 V? Tôm nói sai rồi, nhìn kìa!
 # problem|bien|🦀 🏖️ 👀|||0
-V. Cua bò sang bên như đang đi ngang.
+V. Cua lạch bạch sang bên, như đang khiêu vũ! [cười]
 T~ Ơ, thật rồi! Tại sao thế nhỉ?
 # explore|bien|🦀 🔍 🦵|||0
 V! Chân cua có khớp gập sang hai bên.
@@ -412,7 +416,7 @@ T. Nên cua bước ngang thật nhanh và vững.
 # explore|bien|🦀 🦞 🐚|||0
 V. Cua có tám chân đi và hai cái càng to.
 T! Càng để cua kẹp thức ăn và tự vệ.
-V! Hihi, em cười đau cả bụng! [cười]
+T! Tôm bò ngang thử, ối, vấp chân mình! [cười]
 # interact|bien|🦀 🏖️ 🦵|||5
 V? Bé đoán xem, cua bò ngang hay bò thẳng tới trước?
 # end|bien|🦀 🏖️ 🦵|||0
@@ -432,17 +436,17 @@ field: Cơ thể
 mau: Bác sĩ nhập vai
 # hook|phong_khach|🦷 😟 ❓|||0
 T? Ôi! Răng của bạn Vani lung lay rồi!
-V. Bác sĩ Tôm khám cho em đi.
+V. Bác sĩ Tôm khám cho em đi. Nhẹ tay thôi nhé! [cười]
 # problem|phong_khach|🦷 🩺 😟|||0
 T~ Răng sữa lung lay có phải bị hỏng không?
 V. Không đâu, đó là bình thường mà.
 # explore|phong_khach|🦷 🪥 🪞|||0
-T! Bé có hai mươi chiếc răng sữa nhỏ xíu.
+T! Bé có hai mươi chiếc răng sữa xinh xắn.
 V. Lớn lên, răng sữa rụng đi từng chiếc.
 # explore|phong_khach|🦷 🌱 😁|||0
 V! Răng mới mọc lên thay vào chỗ cũ.
 T. Răng mới phải giữ gìn, đánh răng mỗi ngày.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Răng cũ nghỉ hưu, răng mới đi làm! [cười]
 # interact|phong_khach|🦷 🪥 😁|||5
 V? Bé nói xem, răng sữa rụng thì răng mới mọc lên hay không?
 # end|phong_khach|🦷 🌱 😁|||0
@@ -461,7 +465,7 @@ tags: #CâyDừa #QuàTặngTựNhiên #KhámPháThựcVật
 field: Thực vật
 mau: Hộp quà bí mật
 # hook|vuon|🎁 🥥 ❓|||0
-T? Hộp quà bí mật này có gì thế?
+T? Hộp quà bí mật này có gì thế? Lắc thử nghe ùng ục! [cười]
 V! Quà từ cây dừa đấy, mở ra xem.
 # problem|vuon|🥥 🌴 ❓|||0
 V. Cây dừa cao, có nhiều quả tròn to.
@@ -472,7 +476,7 @@ T. Cùi dừa trắng thơm, ăn rất ngon.
 # explore|vuon|🥥 🪢 🏠|||0
 V. Xơ dừa se thành dây, thành thảm.
 T! Lá dừa cũng được lợp làm mái nhà.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Cây dừa như ông già Noel của vườn! [cười]
 # interact|vuon|🥥 🥤 🌴|||5
 V? Bé nói xem, nước dừa uống được không?
 # end|vuon|🥥 🥤 🌴|||0
@@ -495,14 +499,14 @@ T? Ối! Xe chú hết xăng giữa đường rồi!
 V! Nhìn kìa, xe điện kia vẫn chạy.
 # problem|dong_que|🚗 ⛽ 🔋|||0
 V. Xe kia không có bình xăng đâu.
-T~ Vậy xe điện chạy bằng gì nhỉ?
+T~ Vậy xe ăn gì để chạy nhỉ? Ăn kẹo hả? [cười]
 # explore|dong_que|🚗 🔋 ⚡|||0
 V! Xe điện chạy bằng điện trong pin.
 T. Hết điện thì cắm vào trạm sạc.
 # explore|dong_que|🚗 🔌 🌳|||0
 V. Xe điện không xả khói đen ra ngoài.
 T! Không khí sạch hơn cho mọi người.
-V! Hihi, em cười đau cả bụng! [cười]
+T! Xe điện cắm sạc như điện thoại, ăn điện thay cơm! [cười]
 # interact|dong_que|🚗 🔋 ⛽|||5
 V? Bé chọn xem, xe điện chạy bằng pin hay chạy bằng nước?
 # end|dong_que|🚗 🔋 🔌|||0
@@ -525,14 +529,14 @@ T? Bát cơm nóng thơm quá! Gạo từ đâu ra?
 V! Vani kể hành trình hạt gạo nhé.
 # problem|dong_que|🌾 🗺️ 🏡|||0
 V. Bước một, ở Hải Lăng, Quảng Trị có ruộng lúa.
-T~ Lúa chín vàng rồi thì làm gì tiếp?
+T~ Lúa chín vàng, Tôm nhai luôn được không? [cười]
 # explore|dong_que|🌾 🚜 ☀️|||0
 V! Bước hai, bà con gặt lúa, phơi khô.
 T. Bước ba, xay lúa thành hạt gạo trắng.
 # explore|bep|🍚 🔥 🥣|||0
 V. Bước bốn, vo gạo, nấu thành cơm nóng.
 T! Mỗi hạt cơm là công sức của bác nông dân.
-V! Ha ha, em thấy vui ghê! [cười]
+T! Một bát cơm bao nhiêu hạt! Tôm đếm không nổi! [cười]
 # interact|dong_que|🌾 🍚 🏡|||5
 V? Bé nói xem, hạt gạo lấy từ cây lúa hay cây dừa?
 # end|bep|🌾 🍚 🏡|||0
@@ -554,7 +558,7 @@ mau: Gọi điện thoại
 T? Ơ! Trời nóng hay mát đây nhỉ?
 V! Gọi Tôm hỏi nhiệt kế đi.
 # problem|phong_khach|🌡️ ☀️ ❄️|||0
-V. Nhiệt kế là cây thước đo nóng lạnh.
+V. Nhiệt kế là cây thước đo nóng lạnh. Đâu có đo chiều cao! [cười]
 T? Nó chỉ cho mình biết thế nào?
 # explore|san_choi|🌡️ ☀️ 🥵|||0
 T! Số lên cao thì trời nóng bức.
@@ -562,7 +566,7 @@ V. Trưa nắng, nhiệt kế chỉ ba mươi lăm độ.
 # explore|phong_ngu|🌡️ ❄️ 🧥|||0
 V! Số xuống thấp thì trời lạnh.
 T. Biết thế bé mặc áo mỏng hay áo ấm.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Ba mươi lăm độ! Tôm tan chảy như kem rồi! [cười]
 # interact|phong_khach|🌡️ ☀️ ❄️|||5
 V? Bé nói xem, số cao thì trời nóng hay lạnh?
 # end|phong_khach|🌡️ ☀️ 🧥|||0
@@ -584,7 +588,7 @@ mau: Leo thang thử thách ba vòng
 T! Thử thách ba vòng bắt đầu nào!
 V! Vòng một dễ nhất, nói về cái lưỡi.
 # problem|bep|👅 🍋 🍬|||0
-V? Quả chanh có vị gì, đường có vị gì?
+V? Quả chanh có vị gì, đường có vị gì? Đừng liếm thử nhé Tôm! [cười]
 T. Chanh vị chua, đường vị ngọt.
 # explore|vuon|🥥 🥤 🌴|||0
 V! Vòng hai, cây dừa cho ta những gì?
@@ -592,7 +596,7 @@ T. Nước dừa để uống, cùi dừa để ăn.
 # explore|dong_que|🌅 🧭 🌇|||0
 V. Vòng ba khó nhất, Mặt Trời mọc hướng nào?
 T! Mặt Trời mọc ở hướng đông.
-V! Hihi, em cười đau cả bụng! [cười]
+T! Chanh chua làm Tôm méo mặt như quả táo! [cười]
 # interact|lop_hoc|🌅 🌇 🧭|||5
 V? Bé nhớ không, Mặt Trời lặn ở hướng đông hay hướng tây?
 # end|lop_hoc|🏆 🌇 ⭐|||0

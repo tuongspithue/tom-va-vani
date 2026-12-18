@@ -17,12 +17,12 @@ V! Thám tử Vani đi tìm manh mối nhé.
 V. Nhìn kìa, trên cành có hai mắt tròn to.
 T~ Mắt to sáng như đèn pin, là ai nhỉ?
 # explore|vuon|🦉 🌳 🌙|||0
-V! Là bạn cú mèo đấy.
+V! Là bạn cú mèo đấy. Hú hú, đừng sợ nhé! [cười]
 T. Cú mèo ngủ cả ngày, đêm mới thức dậy.
 # explore|vuon|🦉 👀 🐭|||0
 V. Cú có đôi mắt to để nhìn trong tối.
 T! Nhờ vậy cú tìm được chú chuột nhỏ.
-V! Hihi, em cười đau cả bụng! [cười]
+T! Tôm cũng muốn mắt to như cú, thấy kẹo từ xa! [cười]
 # interact|vuon|🦉 🌞 🌙|||5
 V? Bé chỉ xem, cú mèo thức dậy ban ngày hay ban đêm?
 # end|vuon|🦉 🌙 👀|||0
