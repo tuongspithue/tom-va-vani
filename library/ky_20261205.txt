@@ -323,10 +323,10 @@ T? Trong hộp có gì vậy em?
 # explore|phong_ngu|📦 📚 🎨 🧩||r|0
 V. Có đọc sách, vẽ tranh, xếp hình.
 T! Anh bốc được tờ vẽ tranh này.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Ôi, may mà không bốc phải tờ than thở! [cười]
 # answer|phong_ngu|🎨 🖍️ 😊|||0
 V. Anh vẽ con tôm to nhé.
-T! Chán biến mất đâu rồi ta?
+T! Ơ, chán chạy mất tiêu rồi! [cười]
 # interact|phong_ngu|📦 📚 🧩 🙋|||5
 V? Khi chán, bé chọn trò nào?
 # end|phong_ngu|📦 🎨 😊|||0
@@ -353,10 +353,10 @@ T? Lúa phải trồng lâu mới có sao?
 # explore|bep|🌾 🍚 🥕 🐟||r|0
 V! Cơm này, rau này, cá này.
 T. Mẹ nấu tình thương trong đó.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Ôi, bát cơm nhìn anh buồn thiu kìa! [cười]
 # answer|bep|🥣 😋 🍚|||0
 V. Ăn từng thìa, hết cơm là giỏi.
-T! Bát sạch, bụng no, vui vui.
+T! Bát sạch bong như mới rửa! [cười]
 # interact|bep|🍚 🥣 😋 🙋|||5
 V? Cơm còn thừa, bé ăn hết không?
 # end|bep|🥣 😋 ✨|||0
@@ -383,10 +383,10 @@ T? Vậy mình chào cô thế nào?
 # explore|cho_que|👀 🙇 👩||r|0
 V! Nhìn cô, cúi đầu một chút.
 T! Con chào cô ạ, nói rõ ràng.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Ôi, hồi nãy anh đứng im như tượng! [cười]
 # answer|cho_que|👩 😊 🥭|||0
 V. Cô cười rồi, cô khen anh ngoan.
-T. Chào cô xong anh thấy vui ghê.
+T. Chào xong, anh hết run chân luôn! [cười]
 # interact|cho_que|👩 🙇 😊 🙋|||5
 V? Bé thử chào cô nào, nói sao nhỉ?
 # end|cho_que|👩 🙇 😊|||0
@@ -413,7 +413,7 @@ V! Bố mẹ còn đang ăn mà anh.
 # explore|phong_khach|🙇 👨 👩||r|0
 V. Anh nói con ăn xong rồi ạ.
 T. Rồi xin phép bố mẹ cho con đi.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Ôi, bố mẹ còn ăn mà anh chạy mất tiêu! [cười]
 # answer|phong_khach|🍽️ 🥢 🚰|||0
 V! Xong thì đem bát vào bồn rửa.
 T. Nhớ xếp đũa gọn gàng nữa.
@@ -446,7 +446,7 @@ T! Nhưng mình chỉ bạn cách làm nhé.
 # explore|lop_hoc|🧒 ✏️ 💡||r|0
 T. Anh giảng từng bước cho bạn nghe.
 V! Bạn tự viết, bạn nhớ bài lâu hơn.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Chép luôn cả tên bạn thì ngộ lắm! [cười]
 # interact|lop_hoc|📓 🙅 🤝 🙋|||5
 V? Bạn nhờ chép bài, bé chỉ bạn hay cho chép?
 # end|lop_hoc|📓 🧒 🤝 😊|||0
@@ -476,7 +476,7 @@ V. Em nói điều em muốn, anh nghe.
 # explore|san_choi|⏳ ⚽ 🤝||r|0
 V! Mình chơi lần lượt, mỗi người ba phút.
 T! Hoặc đá chung với nhau luôn.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Ôi, quả bóng chắc chóng mặt vì bị giành! [cười]
 # interact|san_choi|⚽ ⏳ 🤝 🙋|||5
 V? Hai bạn cùng muốn bóng, bé chọn cách nào?
 # end|san_choi|⚽ ⏳ 🤝 😊|||0
@@ -506,7 +506,7 @@ V. Hôm qua anh còn làm rối dây mà.
 # explore|vuon|🔁 👟 🏆||r|0
 T. Anh tập đi tập lại nhiều lần.
 V! Cố gắng thì việc khó cũng thành.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Hôm qua dây giày rối như mớ mì! [cười]
 # interact|vuon|🌟 💪 😊 🙋|||5
 V? Bé tự làm được gì, kể em nghe nào?
 # end|vuon|🏆 🌟 😊|||0
@@ -533,7 +533,7 @@ V! Bà tự đan mũ cho anh mà.
 # explore|phong_khach|📞 🙂 💖||r|0
 V. Nhấc máy gọi bà cảm ơn nhé.
 T! Cháu cảm ơn bà, cháu nhớ bà lắm.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Chiếc mũ chật kêu ái ái trên đầu anh! [cười]
 # answer|phong_khach|👵 😊 🧶|||0
 V. Bà vui vì cháu nhận quà của bà.
 T. Có gì chưa vừa, anh nói riêng với mẹ.
@@ -566,7 +566,7 @@ T. Mỗi tuần anh bỏ vào heo một ít.
 # explore|phong_ngu|🐷 💰 ⭐||r|0
 V. Hết tuần thứ nhất, tô sao một.
 T! Cứ thế đến tuần bốn là đủ tiền.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Ôi, heo đất ăn no, bụng tròn xoe! [cười]
 # interact|phong_ngu|📅 🐷 🖍️ 🙋|||5
 V? Bé muốn mua gì, tiết kiệm bao nhiêu tuần?
 # end|phong_ngu|🐷 📅 🖍️ 😊|||0
@@ -596,7 +596,7 @@ T. Ngửi hoa, thổi nến, thở thật chậm.
 # explore|dong_que|🐷 💰 📅||r|0
 V! Vòng ba, muốn mua đồ thì sao?
 T! Bỏ heo đất mỗi tuần, tô một sao.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Thổi chậm quá, nến chưa kịp tắt! [cười]
 # interact|dong_que|🙇 💓 🐷 🙋|||5
 T? Bé thích vòng nào nhất, một, hai hay ba?
 # end|dong_que|🏆 🙇 💓 🐷|||0
