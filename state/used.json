@@ -1,5 +1,5 @@
 {
- "n": 101,
+ "n": 102,
  "episodes": [
   {
    "code": "TV001",
@@ -1636,12 +1636,27 @@
    "topic": "BÉ HỌC KỸ NĂNG — Giận Nhau Rồi Làm Lành Sao?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-18"
+  },
+  {
+   "code": "TV102",
+   "series": "dem",
+   "opening": "Hộp bi đầy rồi mà còn bi nè!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🔵",
+    "👋",
+    "💛"
+   ],
+   "title": "Mười Và Thêm Nữa: Số Mười Một",
+   "topic": "BÉ TẬP ĐẾM — Mười Và Thêm Nữa: Số Mười Một",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-18"
   }
  ],
  "series": {
   "kham": 20,
   "ky": 31,
-  "dem": 20,
+  "dem": 21,
   "chu": 14
  }
 }
