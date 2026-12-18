@@ -11,7 +11,7 @@ tags: #BảngBa #NhânBa
 field:
 mau: Câu chuyện có vần
 # hook|vuon|🌳 🍐x3|||
-T? Ơ! Cành nào cũng có ba quả lê!
+T? Ơ! Cành nào cũng có ba quả lê, cứ như hẹn nhau vậy! [cười]
 V! Mình đọc vần cho dễ nhớ nhé!
 # problem|vuon|🌳 🍐x3 🍐x3|||
 V~ Một cành ba quả. Hai cành thì sao?
@@ -20,7 +20,7 @@ T~ Ba quả thêm ba quả là sáu quả!
 V. Ba lần một là ba, ba lần hai là sáu.
 T. Ba lần ba là chín, ba lần bốn là mười hai.
 V! Ba lần năm là mười lăm, nghe thật vui!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Đọc vần mà cành lê rung rinh, như đang hát theo mình! [cười]
 # answer|vuon|🌳 🍐x15|3x5||
 T! Năm cành, mỗi cành ba quả lê.
 V. Tất cả là mười lăm quả lê.
@@ -44,13 +44,13 @@ mau: Tranh luận Tôm sai Vani sửa
 T! Hai bát, mỗi bát ba bánh rán.
 V? Còn ba bát, mỗi bát hai bánh. Bên nào nhiều hơn?
 # problem|san_choi|🥣x2 🍩x6 🥣x3|||
-T- Em chắc hai nhóm ba nhiều hơn!
+T- Em chắc hai nhóm ba nhiều hơn! Em đoán là thắng rồi nha! [cười]
 V~ Mình xếp ra rồi đếm thử nhé.
 # explore|san_choi|🥣x2 🍩x6|2x3|r|
 V. Hai lần ba là sáu bánh.
 T? Còn ba lần hai thì sao?
 V! Ba lần hai cũng là sáu bánh.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ơ, đổi chỗ hai số mà bánh rán không chịu nhiều thêm cái nào! [cười]
 # answer|san_choi|🥣x3 🍩x6|6||
 T. Vậy hai bên bằng nhau, đều sáu bánh.
 V. Đổi chỗ hai số, kết quả vẫn không đổi.
@@ -71,7 +71,7 @@ tags: #NhânVớiKhông #HộpQuàBíMật
 field:
 mau: Hộp quà bí mật
 # hook|phong_khach|🎁x3 🍬|||
-T? Hộp quà này có mấy viên kẹo?
+T? Hộp quà này có mấy viên kẹo? Anh ngửi thấy mùi kẹo rồi! [cười]
 V! Mở từng hộp ra xem nào!
 # problem|phong_khach|🎁x3 🍬x3|||
 V~ Ba hộp, mỗi hộp một viên kẹo.
@@ -80,7 +80,7 @@ T~ Ba lần một là ba viên kẹo.
 V~ Ba hộp kia thì trống, không có kẹo.
 T~ Ba hộp, mỗi hộp không viên, là không viên.
 V! Số nào nhân với không cũng bằng không.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Hộp trống tò mò mở ra, trong chỉ có gió thổi vù vù! [cười]
 # answer|phong_khach|🎁x5 🍬x5|5x1||
 V. Nhân với một thì giữ nguyên.
 T. Nhân với không thì về không.
@@ -101,7 +101,7 @@ tags: #GhépBộ #NhânHaiBa
 field:
 mau: Trò chơi nhập vai
 # hook|phong_ngu|👕x2 👖x3|||
-V? Tôm muốn mặc đẹp đi dự tiệc!
+V? Tôm muốn mặc đẹp đi dự tiệc, soi gương hoài chưa chịu ra! [cười]
 T! Em có hai áo và ba quần.
 # problem|phong_ngu|👕x2 👖x3|||
 V~ Mỗi áo mặc được với cả ba quần.
@@ -110,7 +110,7 @@ T~ Vậy hai áo thì mặc được mấy bộ?
 V. Áo thứ nhất mặc với ba quần, được ba bộ.
 T. Áo thứ hai cũng được ba bộ nữa!
 V! Ba thêm ba là sáu bộ.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Sáu bộ khác nhau, anh mặc ba ngày chưa hết bộ! [cười]
 # answer|phong_ngu|👕x2 👖x3 ✨x6|2x3||
 T. Hai lần ba bằng sáu bộ.
 V. Tôm có sáu cách mặc khác nhau!
@@ -132,14 +132,14 @@ field:
 mau: Đố vui ba vòng
 # hook|lop_hoc|🍓x2 🧺|||
 V? Vani có gấp ba lần dâu của Tôm!
-T! Em có hai quả dâu thôi.
+T! Em có hai quả dâu thôi, ăn một phát là hết! [cười]
 # problem|lop_hoc|🍓x2 🧺x3|||
 T~ Gấp ba nghĩa là lấy ba lần.
 V~ Hai quả dâu, lấy ba lần thì được mấy quả?
 # explore|lop_hoc|🍓x6 🧺x3|2x3|r|
 V. Hai thêm hai thêm hai là sáu.
 T! Vani có sáu quả dâu!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Dâu của Vani nhiều quá, Tôm nhìn mà thèm chảy nước miếng! [cười]
 # answer|lop_hoc|🍓x6 🧺|2x3||
 T. Gấp ba lần hai là sáu.
 V. Gấp lên là lấy nhiều lần số đó.
@@ -160,7 +160,7 @@ tags: #BảngBốn #BảnTin
 field:
 mau: Bản tin phóng viên
 # hook|san_choi|📺 🎤 🚗x4|||
-V! Tin nóng! Có bốn chiếc xe đỗ ở sân!
+V! Tin nóng! Có bốn chiếc xe đỗ ở sân, xe nào cũng bóng loáng! [cười]
 T? Bốn xe có tất cả mấy bánh xe?
 # problem|san_choi|🚗x4 ⭕x4|||
 V~ Mỗi chiếc xe có bốn bánh.
@@ -169,7 +169,7 @@ T~ Bốn xe thì đếm bốn lần bốn.
 V. Bốn, tám, mười hai, mười sáu.
 T! Đếm cách bốn nhanh hơn đếm từng bánh.
 V! Bốn lần bốn bằng mười sáu!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh đếm bánh xe lăn tròn, chóng cả mặt luôn! [cười]
 # answer|san_choi|🚗 ⭕x16|16||
 T. Bốn xe có mười sáu bánh xe.
 V. Bản tin đã có đáp án rồi!
@@ -190,7 +190,7 @@ tags: #CânBằng #PhépCộng
 field:
 mau: Thí nghiệm dự đoán
 # hook|lop_hoc|⚖️ 🍊x3 🍎x4|||
-T? Ơ, cái cân bị lệch rồi!
+T? Ơ, cái cân bị lệch rồi, nghiêng như bạn buồn ngủ! [cười]
 V! Bên trái ba cam cộng bốn táo.
 # problem|lop_hoc|⚖️ 🍊x5|||
 V~ Bên phải đã có năm quả cam.
@@ -199,7 +199,7 @@ T~ Cần thêm mấy quả nữa cho cân bằng?
 V. Bên trái ba cộng bốn bằng bảy.
 T~ Bên phải có năm, cần thành bảy.
 V! Năm thêm hai bằng bảy!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Hai quả táo nhảy lên đĩa cân, cái cân hết nghiêng rồi! [cười]
 # answer|lop_hoc|⚖️ 🍊x5 🍎x2|7||
 T. Ba cộng bốn bằng năm cộng hai.
 V. Hai bên bằng nhau thì cân thăng bằng.

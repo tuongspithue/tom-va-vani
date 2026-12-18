@@ -215,7 +215,7 @@ tags: #SốTrònTrăm #MáyTrụcTrặc
 field:
 mau: Máy móc trục trặc cần sửa
 # hook|phong_khach|🤖 🔧 ❌||||
-T? Máy cộng báo năm mươi! Sai rồi!
+T? Máy cộng kêu bíp bíp, báo năm mươi! Sai rồi! [cười]
 V? Hai trăm cộng ba trăm đâu phải năm mươi?
 # problem|phong_khach|📄x2 📄x3|200+300||
 V~ Hai trăm là hai tờ một trăm.
@@ -223,7 +223,7 @@ T~ Ba trăm là ba tờ một trăm.
 # explore|phong_khach|📄x5|2+3|c|
 V! Hai tờ cộng ba tờ là năm tờ.
 T! Mỗi tờ là một trăm, năm tờ là năm trăm!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Máy cộng ơi, máy tính nhầm ngón tay rồi hả? [cười]
 # answer|phong_khach|🤖 📄x5|500||
 V. Hai trăm cộng ba trăm bằng năm trăm.
 T. Cạch! Máy cộng chạy đúng rồi!
@@ -247,12 +247,12 @@ mau: Hai bé tranh luận rồi cùng thử
 T! Ba bạn giơ hai tay lên cao!
 V? Tất cả có bao nhiêu ngón tay?
 # problem|san_choi|🙌x3|||
-T~ Anh đếm từng ngón, một, hai, ba, bốn...
+T~ Anh đếm từng ngón, một, hai, ba, bốn... Ối, nhột quá, ngón nhúc nhích! [cười]
 V~ Mỗi bạn mười ngón. Đếm nhóm mười nhanh hơn!
 # explore|san_choi|🙌x3|3x10|r|
 V! Mười, hai mươi, ba mươi!
 T! Ba bạn, mỗi bạn mười ngón, là ba mươi ngón!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Mười ngón của ba bạn nhiều ghê, anh đếm hoài chưa hết! [cười]
 # answer|san_choi|🙌x3|30||
 V. Ba lần mười bằng ba mươi.
 T. Đếm nhóm mười nhanh hơn đếm từng ngón!
@@ -273,7 +273,7 @@ tags: #ÔnTập #CánhCửaBíMật
 field:
 mau: Hộp bí mật
 # hook|phong_khach|🚪x4 🔑||||
-V! Bốn cánh cửa bí mật đang chờ!
+V! Bốn cánh cửa bí mật đang chờ, cửa nào cũng kêu cót két! [cười]
 T? Phải trả lời đúng mới mở được cửa!
 # problem|phong_khach|🍪x5 🍪x5 🍪x5|3x5||
 V~ Cửa một: ba đĩa, mỗi đĩa năm cái bánh.
@@ -281,7 +281,7 @@ T! Năm, mười, mười lăm cái bánh. Cửa mở!
 # explore|phong_khach|👟x2 👟x2 👟x2 👟x2|2x4||
 V. Cửa hai: bốn đôi giày, mấy chiếc?
 T! Hai lần bốn bằng tám chiếc giày!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Hai lần bốn bằng tám, đôi giày nào cũng đủ cặp, không chiếc nào đi lạc! [cười]
 # answer|phong_khach|🍬x12 🧺x3|12÷3||
 V. Cửa ba: mười hai kẹo chia ba hộp.
 T! Ba lần bốn bằng mười hai, mỗi hộp bốn kẹo!
@@ -302,7 +302,7 @@ tags: #BùMười #TínhNhẩm
 field:
 mau: Vani hỏi tại sao Tôm trả lời
 # hook|bep|🥚x9 🥚x6||||
-V? Tôm ơi, chín cộng sáu là mấy?
+V? Tôm ơi, chín cộng sáu là mấy? Đừng đếm ngón chân nha! [cười]
 T! Nhanh lắm! Mười lăm đó!
 # problem|bep|🥚x9 🥚x6||||
 V~ Sao anh biết nhanh thế?
@@ -310,7 +310,7 @@ T~ Anh không đếm từng quả, anh làm cho đủ mười.
 # explore|bep|🥚x10 🥚x5|9+6|r|
 T! Lấy một quả từ sáu, thêm vào chín quả.
 V! Chín thành mười, sáu còn năm quả!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Chín quả mượn một quả của sáu, quả trứng nhảy sang đĩa bên cạnh! [cười]
 # answer|bep|🥚x10 🥚x5|15||
 T. Mười cộng năm bằng mười lăm.
 V. Nên chín cộng sáu bằng mười lăm!
@@ -331,7 +331,7 @@ tags: #ChuVi #HìnhChữNhật
 field:
 mau: Chuyến đi nhập vai
 # hook|vuon|🌳 🚧 🌻||||
-V! Chú nông dân muốn rào cả khu vườn!
+V! Chú nông dân muốn rào cả khu vườn, kẻo gà con chạy vào ăn hoa! [cười]
 T? Khu vườn hình chữ nhật, cần mấy mét rào?
 # problem|vuon|👣x3 👣x2 👣x3 👣x2|||
 V~ Cạnh dài ba mét, cạnh ngắn hai mét.
@@ -339,7 +339,7 @@ T~ Mình đi một vòng rồi cộng bốn cạnh lại!
 # explore|vuon|🚧x3 🚧x2 🚧x3 🚧x2|3+2+3+2|r|
 V! Ba cộng hai bằng năm, thêm ba là tám.
 T! Tám thêm hai bằng mười mét!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Anh đi một vòng quanh vườn, chóng cả mặt! [cười]
 # answer|vuon|🌻 🚧x10|10||
 V. Chu vi khu vườn là mười mét.
 T. Cần mười mét hàng rào, chú mua đủ rồi!
@@ -360,7 +360,7 @@ tags: #NhânBa #BắtLỗi
 field:
 mau: Ngược đời cố tình sai để bé bắt lỗi
 # hook|lop_hoc|📚x6||||
-T! Sáu lần ba bằng hai mươi!
+T! Sáu lần ba bằng hai mươi! Anh chắc chắn luôn! [cười]
 V? Hả? Anh nói đúng chưa?
 # problem|lop_hoc|🍬x3 🍬x3 🍬x3 🍬x3 🍬x3 🍬x3||||
 V~ Sáu nhóm, mỗi nhóm ba viên kẹo.
@@ -368,7 +368,7 @@ T~ Vậy mình đếm cách ba để kiểm tra!
 # explore|lop_hoc|🍬x3 🍬x3 🍬x3 🍬x3 🍬x3 🍬x3|6x3|r|
 V! Ba, sáu, chín, mười hai, mười lăm.
 T! Mười tám. Ơ, không phải hai mươi, anh đếm nhầm!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Anh Tôm đếm vội, kẹo chưa đủ đã hô hai mươi rồi! [cười]
 # answer|lop_hoc|🍬x18 ✅|18||
 V. Sáu lần ba bằng mười tám.
 T. Cảm ơn Vani đã bắt lỗi giúp anh!
@@ -393,11 +393,11 @@ T? Chùm nho này gần mười hay gần hai mươi?
 V! Mình đoán trước rồi đếm nhé!
 # problem|bep|🍇x10 🍇x7||||
 V~ Nhìn thấy nhiều lắm, chắc gần hai mươi.
-T~ Em đoán gần mười, nhìn là biết chứ!
+T~ Em đoán gần mười, nhìn là biết chứ! Nho ơi đừng giấu nha! [cười]
 # explore|bep|🍇x10 🍇x7||c|
 V! Mười quả rồi đếm tiếp: mười một đến mười bảy.
 T! Có mười bảy quả nho!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Chùm nho này tròn quay, đếm mà muốn ăn luôn! [cười]
 # answer|bep|🍇x10 🍇x7|17||
 V. Mười bảy gần hai mươi hơn gần mười.
 T. Vani đoán đúng rồi! Đếm lại thì chắc chắn.
@@ -418,7 +418,7 @@ tags: #QueGạch #NhómNăm
 field:
 mau: Bản tin phóng viên
 # hook|san_choi|📺 🎤 ⚽||||
-V! Tin thể thao! Trận bóng đang sôi nổi!
+V! Tin thể thao! Trận bóng sôi nổi, bóng bay vèo vào lưới! [cười]
 T? Mỗi bàn thắng ghi một gạch!
 # problem|san_choi|⚽x7 ⚽x6|||
 V~ Gạch nhiều quá, đếm từng gạch dễ nhầm.
@@ -426,7 +426,7 @@ T~ Bốn gạch đứng, gạch thứ năm gạch chéo!
 # explore|san_choi|⚽x5 ⚽x5 ⚽x3|5 5 3|r|
 V! Một nhóm năm, hai nhóm năm, thêm ba gạch.
 T! Năm, mười, mười một, mười hai, mười ba!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Anh đếm gạch mà chạy theo bóng, tay quơ loạn xạ! [cười]
 # answer|san_choi|⚽x13 🏆|13||
 V. Đội nhà ghi mười ba bàn thắng.
 T. Đếm nhóm năm vừa nhanh vừa chính xác!
@@ -447,7 +447,7 @@ tags: #Lịch #ĐếmNgày
 field:
 mau: Thư từ điện thoại
 # hook|phong_ngu|🎂 📅 🎈||||
-V? Còn mấy ngày nữa đến sinh nhật em?
+V? Còn mấy ngày nữa đến sinh nhật em? Em muốn bánh kem ngay bây giờ! [cười]
 T! Hôm nay ngày mười hai, anh xem lịch.
 # problem|phong_ngu|📅 🎂|12 20||
 V~ Sinh nhật em vào ngày hai mươi.
@@ -455,7 +455,7 @@ T~ Vậy mình đếm từ ngày mười hai đến ngày hai mươi.
 # explore|phong_ngu|📅 ⭕x8|20-12|r|
 T! Mười ba, mười bốn, mười lăm, mười sáu.
 V! Mười bảy, mười tám, mười chín, hai mươi!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh đếm ngày mà em nhảy tưng tưng chờ bánh kem! [cười]
 # answer|phong_ngu|📅 🎂 🎈|8||
 T. Hai mươi trừ mười hai bằng tám.
 V. Còn tám ngày nữa là sinh nhật em!
@@ -476,18 +476,18 @@ tags: #MộtNghìn #ĐếmCáchTrăm
 field:
 mau: Kể chuyện từng bước
 # hook|cho_que|📄x10 🛒||||
-T! Chú bán hàng hô giá một nghìn!
-V? Một nghìn là to hay nhỏ vậy?
+T! Chú bán hàng hô to giá một nghìn, nghe vang cả chợ! [cười]
+V? Một nghìn là nhiều hay ít vậy?
 # problem|cho_que|📄x5|||
 V~ Mình xếp từng tờ một trăm.
 T~ Một trăm, hai trăm, ba trăm, bốn trăm, năm trăm.
 # explore|cho_que|📄x10|1000|r|
 T! Sáu trăm, bảy trăm, tám trăm, chín trăm.
 V! Mười tờ một trăm, vậy là một nghìn!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Mười tờ chồng cao quá, che luôn mặt chú bán hàng! [cười]
 # answer|cho_que|📄x10 🏆|1000||
 V. Mười trăm bằng một nghìn.
-T. Một nghìn là số rất to, đếm cách trăm đến mười lần!
+T. Một nghìn là số rất nhiều, đếm cách trăm đến mười lần!
 # interact|cho_que|📄x10|||5
 V? Mười tờ, mỗi tờ một trăm. Tổng cộng là bao nhiêu?
 # end|cho_que|📄x10|1000||
@@ -505,7 +505,7 @@ tags: #GấpĐôi #SoSánh
 field:
 mau: Hai bé tranh luận rồi cùng thử
 # hook|lop_hoc|🍎x5 ❓||||
-T! Gấp đôi luôn nhiều hơn thêm hai!
+T! Gấp đôi luôn nhiều hơn thêm hai! Anh nói chắc nịch! [cười]
 V? Chưa chắc đâu, mình cùng thử nhé!
 # problem|lop_hoc|🍎x5|||
 V~ Có năm quả táo, gấp đôi là mấy?
@@ -513,7 +513,7 @@ T~ Năm cộng năm bằng mười quả!
 # explore|lop_hoc|🍎x5 🍏x2|5+2|r|
 V! Còn thêm hai thì sao? Năm thêm hai là bảy.
 T! Mười lớn hơn bảy, gấp đôi nhiều hơn!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Mười quả táo gấp đôi, anh Tôm ôm không xuể! [cười]
 # answer|lop_hoc|🍎x2 🍏x2|2+2||
 V. Nhưng với số hai thì sao? Hai gấp đôi là bốn.
 T~ Hai thêm hai cũng bằng bốn, bằng nhau!
@@ -534,7 +534,7 @@ tags: #LênXuống #CộngTrừ
 field:
 mau: Trò chơi nhập vai
 # hook|phong_khach|🛗 🏢 5️⃣||||
-V! Thang máy đang ở tầng năm!
+V! Thang máy đang ở tầng năm, kêu ting ting nghe vui tai ghê! [cười]
 T? Bấm nút lên bốn tầng thì đến đâu?
 # problem|phong_khach|🛗 ⬆️ 🏢|5+4||
 V~ Tầng năm lên bốn tầng, là năm cộng bốn.
@@ -542,7 +542,7 @@ T! Là tầng chín!
 # explore|phong_khach|🛗 ⬇️ 🏢|9-3|r|
 V! Giờ thang máy xuống ba tầng, chín trừ ba.
 T! Chín trừ ba bằng sáu, đến tầng sáu!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Thang máy lên xuống làm bụng anh nhộn nhạo như đi tàu lượn! [cười]
 # answer|phong_khach|🛗 🏢|6||
 V. Năm cộng bốn bằng chín, chín trừ ba bằng sáu.
 T. Thang máy dừng ở tầng sáu, bước ra thôi!
@@ -563,7 +563,7 @@ tags: #ÔnTập #ThủQuỹ
 field:
 mau: Trò chơi nhập vai
 # hook|lop_hoc|💵 🏫 📒||||
-V? Ơ, tiền quỹ lớp lẫn lộn hết rồi!
+V? Ơ, tiền quỹ lớp lẫn lộn hết rồi, tờ nào cũng nhăn nhúm! [cười]
 T! Anh làm thủ quỹ, Vani ra đố nhé!
 # problem|lop_hoc|💵x9 💵x6|9+6||
 V~ Câu một: chín nghìn cộng sáu nghìn.
@@ -571,7 +571,7 @@ T! Chín cộng sáu bằng mười lăm nghìn!
 # explore|lop_hoc|🍬x5 🍬x5 🍬x5 🍬x5|4x5|r|
 V. Câu hai: bốn bạn, mỗi bạn năm cái kẹo.
 T! Bốn lần năm bằng hai mươi cái kẹo!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Bốn bạn nhận kẹo, bạn nào cũng cười toe, miệng đầy kẹo! [cười]
 # answer|lop_hoc|🍬x10 🧺x2|10÷2||
 V. Câu ba: mười kẹo chia đều hai hộp.
 T! Hai lần năm bằng mười, mỗi hộp năm kẹo!
