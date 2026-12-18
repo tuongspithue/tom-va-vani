@@ -1,5 +1,5 @@
 {
- "n": 100,
+ "n": 101,
  "episodes": [
   {
    "code": "TV001",
@@ -1616,11 +1616,31 @@
    "topic": "BÉ KHÁM PHÁ — Ai Làm Việc Gì Đây?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-18"
+  },
+  {
+   "code": "TV101",
+   "series": "ky",
+   "opening": "Em giận anh rồi! Không chơi nữa!",
+   "bg": "phong_khach",
+   "emoji": [
+    "😠",
+    "💔",
+    "🙏",
+    "🤝",
+    "💖",
+    "😊",
+    "👋",
+    "💛"
+   ],
+   "title": "Giận Nhau Rồi Làm Lành Sao?",
+   "topic": "BÉ HỌC KỸ NĂNG — Giận Nhau Rồi Làm Lành Sao?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-18"
   }
  ],
  "series": {
   "kham": 20,
-  "ky": 30,
+  "ky": 31,
   "dem": 20,
   "chu": 14
  }
