@@ -1,5 +1,5 @@
 {
- "n": 99,
+ "n": 100,
  "episodes": [
   {
    "code": "TV001",
@@ -1596,10 +1596,30 @@
    "topic": "BÉ HỌC CHỮ CÁI — Dê Hay Đê? Hai Chữ Gần Giống",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-18"
+  },
+  {
+   "code": "TV100",
+   "series": "kham",
+   "opening": "Anh Tôm ơi, ai giúp mình khi bị ốm?",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🏥",
+    "🏫",
+    "🚒",
+    "🌾",
+    "🩺",
+    "💊",
+    "🔥",
+    "📚"
+   ],
+   "title": "Ai Làm Việc Gì Đây?",
+   "topic": "BÉ KHÁM PHÁ — Ai Làm Việc Gì Đây?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-18"
   }
  ],
  "series": {
-  "kham": 19,
+  "kham": 20,
   "ky": 30,
   "dem": 20,
   "chu": 14
