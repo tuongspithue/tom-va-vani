@@ -24,7 +24,7 @@ V. Chữ bờ, gậy đứng trước, bụng theo sau.
 # interact|bep|🩴||r|5
 V? Bé nghe nhé: dép. Bắt đầu bằng bờ hay dờ?
 # end|bep|🥣 🩴|d||
-T! Dép bắt đầu bằng dờ! Nhãn đúng hết rồi! [cười chung]
+T! Dép bắt đầu bằng dờ! Anh suýt dán nhãn lên dép! [cười chung]
 
 === chu 34
 title: Hai Tem Bí Mật Trên Hộp Quà
@@ -52,7 +52,7 @@ T. Mở hộp ra nào, có quần mới nè! [cười]
 # interact|phong_khach|🔋 👖||r|5
 T? Bé nhìn nhé: pin. Là chữ pờ hay chữ cu?
 # end|phong_khach|🔋 🎹|p||
-V! Pin là chữ pờ! Thám tử giỏi quá! [cười chung]
+V! Pin là chữ pờ! Thám tử nhí phá án xong! [cười chung]
 
 === chu 35
 title: Bảng Giá Ở Chợ Quê Bị Nhòe
