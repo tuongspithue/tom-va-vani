@@ -1,5 +1,5 @@
 {
- "n": 98,
+ "n": 99,
  "episodes": [
   {
    "code": "TV001",
@@ -1578,12 +1578,30 @@
    "topic": "BÉ HỌC KỸ NĂNG — Trằn Trọc Mãi Mà Chưa Ngủ Được",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-17"
+  },
+  {
+   "code": "TV099",
+   "series": "chu",
+   "opening": "Anh đọc: dờ, dèn, đúng không?",
+   "bg": "lop_hoc",
+   "emoji": [
+    "💡",
+    "🐐",
+    "🍑",
+    "🩴",
+    "👋",
+    "💛"
+   ],
+   "title": "Dê Hay Đê? Hai Chữ Gần Giống",
+   "topic": "BÉ HỌC CHỮ CÁI — Dê Hay Đê? Hai Chữ Gần Giống",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-18"
   }
  ],
  "series": {
   "kham": 19,
   "ky": 30,
   "dem": 20,
-  "chu": 13
+  "chu": 14
  }
 }
