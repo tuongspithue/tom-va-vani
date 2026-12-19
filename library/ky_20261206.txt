@@ -323,7 +323,7 @@ T. Không đâu, mẹ thương cả hai.
 # explore|phong_khach|🗣️ 🤗 👩||r|0
 V! Bạn nên nói con muốn mẹ ôm.
 T. Mẹ sẽ ôm bạn thật chặt.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Mẹ có hai tay mà! Một tay bế em, một tay ôm Na! [cười]
 # interact|phong_khach|👧 😢 👩 🙋|||5
 V? Bạn Na buồn thì nên nói với ai?
 # end|phong_khach|👩 🤗 👧 😊|||0
@@ -353,7 +353,7 @@ T. Mẹ sẽ biết anh có chuyện cần nói.
 # explore|bep|📞 🙏 🥛||r|0
 V! Mẹ nghe xong, anh nói xin lỗi mẹ.
 T. Mẹ ơi, con xin cốc nước ạ.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Bụng anh réo ọc ọc, vang cả căn bếp! [cười]
 # interact|bep|📞 ✋ 🙋|||5
 V? Mẹ đang gọi điện, bé hét to hay đứng đợi?
 # end|bep|📞 ✋ 😊|||0
@@ -383,7 +383,7 @@ T. Anh vẽ hai đứa chơi cùng nhau.
 # explore|dong_que|📞 👩 😊||r|0
 V. Rồi nhờ mẹ gọi điện cho bạn nữa.
 T! Xa nhà mà tình bạn vẫn còn.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Nhớ vẽ quả bóng to bằng cả ngôi nhà nha! [cười]
 # interact|dong_que|📞 ✉️ 🙋|||5
 V? Nhớ bạn ở xa, bé có thể làm gì?
 # end|dong_que|✉️ 📞 💛|||0
@@ -413,7 +413,7 @@ T. Nhiều bạn giơ tay hơn thì thắng.
 # explore|san_choi|🪁 🙌 ⚽||r|0
 V! Ba bạn chọn thả diều, một bạn chọn đá bóng.
 T. Được rồi, hôm nay thả diều, mai đá bóng.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Anh giơ cả hai tay, vẫn chỉ tính một phiếu thôi nhé! [cười]
 # interact|san_choi|✋ 🪁 ⚽ 🙋|||5
 V? Các bạn chọn trò khác nhau, mình làm sao?
 # end|san_choi|✋ 🪁 😊|||0
@@ -443,7 +443,7 @@ T. Giấy trắng cho bé thoải mái sáng tạo.
 # explore|lop_hoc|🧽 🧱 ✨||r|0
 V! Tường sạch thì ai cũng thấy vui.
 T. Nơi chung phải giữ gìn cùng nhau.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Bức tường mà biết nói, chắc kêu: Nhột quá, nhột quá! [cười]
 # interact|lop_hoc|🖍️ 🧱 📄 🙋|||5
 V? Bé muốn vẽ thì vẽ lên tường hay giấy?
 # end|lop_hoc|🎨 📄 😊|||0
@@ -470,10 +470,10 @@ V. Sóng có thể đến bất ngờ, ai cũng cần áo phao.
 # explore|bien|🦺 🧒 🌊||r|0
 V. Mặc áo phao trước khi lên thuyền.
 T. Cài khóa thật chặt, kéo dây cho vừa.
+V! Phồng lên tròn như chú vịt bông! [cười]
 # explore|bien|👨 🙋 ⛵||r|0
 V! Có người lớn đi cùng, ngồi yên trên thuyền.
 T. Không đứng lên, không nghịch nước.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
 # interact|bien|⛵ 🦺 🙋|||5
 V? Bé mặc áo phao trước hay sau khi lên thuyền?
 # end|bien|🦺 ⛵ 😊|||0
@@ -503,7 +503,7 @@ T. Vòng hai, tên đường hoặc thôn xóm.
 # explore|dong_que|🏘️ 🏙️ 📍||r|0
 V! Vòng ba, xã hoặc phường.
 T. Số nhà, tên đường, xã phường, anh nhớ rồi.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Nói có cổng xanh thì cả làng có cổng xanh! [cười]
 # interact|dong_que|🏠 📍 🙋|||5
 V? Bé nói địa chỉ nhà bé cho mình nghe nhé!
 # end|dong_que|📍 🏠 😊|||0
@@ -533,7 +533,7 @@ T. Ba ngày sau, anh còn thích không nhỉ?
 # explore|cho_que|🐷 💰 😊||r|0
 V! Còn thích thì mua cũng không muộn.
 T. Chán rồi thì tiền vẫn còn trong heo.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Heo đất kêu ụt ịt: Tiền của mình còn đây! [cười]
 # interact|cho_que|🛒 ⏳ 🙋|||5
 V? Thấy món đồ đẹp, bé mua ngay hay chờ ba ngày?
 # end|cho_que|⏳ 🐷 😊|||0
@@ -563,7 +563,7 @@ T. Vậy bài tập trước, chơi sau.
 # explore|phong_ngu|🐔 🌾 ⏰||r|0
 V! Vòng hai, việc gấp thì làm trước.
 T. Gà đói nên anh cho gà ăn ngay.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Gà kêu cục tác: Đói bụng, đói bụng! [cười]
 # interact|phong_ngu|📚 🎮 🙋|||5
 V? Vòng ba, bé chọn chơi hay làm bài trước?
 # end|phong_ngu|📋 ✅ 😊|||0
@@ -593,7 +593,7 @@ T. Không nhặt, gọi người lớn đến xem.
 # explore|vuon|🏠 📍 🛣️||r|0
 V! Vòng ba, nhà mình ở đâu?
 T. Số nhà, tên đường, xã phường.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Anh nói địa chỉ nhanh như tên lửa luôn! [cười]
 # interact|vuon|🚗 ✨ 🏠 🙋|||5
 V? Bé thích nhớ điều nào nhất, một, hai hay ba?
 # end|vuon|🏆 🚗 ✨ 🏠|||0

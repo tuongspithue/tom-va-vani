@@ -23,7 +23,7 @@ T. Anh treo áo khoác lên móc cho gọn.
 # explore|lop_hoc|🪝 🧥 ✨||r|0
 V! Áo sạch sẽ, không ai giẫm lên.
 T. Mai anh tìm áo là thấy liền.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Áo mà biết nói, chắc kêu: Đừng giẫm lên em! [cười]
 # interact|lop_hoc|🧥 🪝 🙋|||5
 V? Bé treo áo khoác lên đâu nhỉ?
 # end|lop_hoc|🧥 🪝 😊|||0
@@ -53,7 +53,7 @@ T. Hai, ăn xong thì nhặt hạt cơm rơi.
 # explore|vuon|🍱 🧻 🎒||r|0
 V! Ba, đậy nắp lại thật chặt.
 T. Bốn, cất hộp vào cặp.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Hộp sạch bóng, soi gương được luôn! [cười]
 # interact|vuon|🍱 🎒 🙋|||5
 V? Ăn xong, bé đậy nắp rồi cất đâu?
 # end|vuon|🍱 🎒 😊|||0
@@ -83,7 +83,7 @@ T. Anh đón quà bằng hai tay.
 # explore|phong_khach|🎁 👵 😊||r|0
 V! Rồi nhìn bà và nói lời cảm ơn.
 T. Con cảm ơn bà ạ!
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Hai tay nhận quà, còn miệng thì cười toe! [cười]
 # interact|phong_khach|🎁 🙌 🙋|||5
 V? Bé nhận quà bằng mấy tay nhỉ?
 # end|phong_khach|🎁 🙌 😊|||0
@@ -113,7 +113,7 @@ T. Anh nói nhỏ nhẹ: Cho mình đi qua với!
 # explore|san_choi|🚧 👧 😊||r|0
 V! Bạn tránh sang bên, mình nói cảm ơn.
 T. Không đẩy ai, ai cũng vui.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Câu thần chú Cho mình đi qua với, bạn nào cũng nhường! [cười]
 # interact|san_choi|🚧 🗣️ 🙋|||5
 V? Muốn đi qua, bé nói câu gì nhỉ?
 # end|san_choi|🚧 🗣️ 😊|||0
@@ -143,7 +143,7 @@ T. Ăn sáng như đổ xăng vào xe vậy.
 # explore|bep|🍞 🥚 🥛 🍌||r|0
 V! Có bánh mì, trứng, sữa, chuối thì khỏe.
 T. Ăn xong anh tỉnh như sáo luôn.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Bụng anh hết kêu ọc ọc, giờ kêu ực ực! [cười]
 # interact|bep|🍞 🥚 🥛 🍌 🙋|||5
 V? Bé thích ăn gì vào bữa sáng nhỉ?
 # end|bep|🥣 🍞 🥛 😊|||0
@@ -173,7 +173,7 @@ T. Anh không ngửi, không nếm, không đụng.
 # explore|bep|🧴 👩 🙋||r|0
 V! Thấy chai lạ, mình gọi mẹ ngay.
 T. Mẹ sẽ cất chai lên cao.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Chai giả làm nước ngọt, thám tử Vani không bị lừa! [cười]
 # interact|bep|🧴 🥤 👩 🙋|||5
 V? Thấy chai lạ, bé gọi ai nhỉ?
 # end|bep|🧴 👩 😊|||0
@@ -193,7 +193,7 @@ tags: #AnToàn #KhôngNghịchLửa #BéHọcKỹNăng
 mau: Hộp bí mật
 # hook|phong_khach|🎁 ❓ 🔒|||0
 V! Có chiếc hộp bí mật kìa!
-T? Hộp này đựng gì nhỉ?
+T? Chắc đựng bánh quy nhỉ? [cười]
 # problem|phong_khach|🔥 🚫 ⚠️|||0
 V~ Là hộp diêm, dùng tạo ra lửa.
 T- Lửa nóng lắm, bé không được đụng.
@@ -203,7 +203,7 @@ T. Thấy diêm, anh không chạm vào.
 # explore|phong_khach|🙋 👩 🗣️||r|0
 V! Mình chạy đi gọi mẹ hoặc bố.
 T. Rồi nhờ mẹ cất lên cao.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Hộp diêm đi ngủ trên cao, bé không với tới đâu.
 # interact|phong_khach|🔥 🚫 🙋|||5
 V? Bé thấy hộp diêm thì làm gì nhỉ?
 # end|phong_khach|🔥 👩 😊|||0
@@ -233,7 +233,7 @@ T. Anh đứng cạnh mẹ, đứng yên.
 # explore|san_choi|🛗 🔘 🚫||r|0
 V! Nút bấm để người lớn bấm thôi.
 T. Cửa mở ra, mình đi ra cùng mẹ.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Cửa mở rồi, Tôm đi ra như chú vịt theo mẹ! [cười]
 # interact|san_choi|🛗 🤝 👩 🙋|||5
 V? Trong thang máy, bé đứng cạnh ai nhỉ?
 # end|san_choi|🛗 🤝 😊|||0
@@ -263,7 +263,7 @@ T. Anh thấy ấm hơn một chút rồi.
 # explore|phong_ngu|🧸 🔍 🛏️||r|0
 V! Mình cùng tìm dưới gầm giường nào.
 T. Kìa, gấu bông ở đây rồi!
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Gấu bông trốn kỹ ghê, chơi trốn tìm với anh! [cười]
 # interact|phong_ngu|🧸 🤗 😢 🙋|||5
 V? Buồn quá thì bé nói với ai nhỉ?
 # end|phong_ngu|🧸 🤗 😊|||0
@@ -293,7 +293,7 @@ T. Cát chảy hết mới được dừng.
 # explore|phong_khach|🦷 🪥 ✨||r|0
 V! Chải mặt ngoài, mặt trong, mặt nhai.
 T. Răng sạch bóng, cười thật tươi.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Anh đánh nhanh quá, bọt chưa kịp nhảy múa! [cười]
 # interact|phong_khach|⏳ 🪥 🦷 🙋|||5
 V? Đánh răng, bé chải cho đủ mấy phút?
 # end|phong_khach|⏳ 🪥 😁|||0
