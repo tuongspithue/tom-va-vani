@@ -13,7 +13,7 @@ field:
 mau: Thám tử tìm manh mối
 # hook|vuon|🐞x4 🌿|||
 V? Ơ! Có bốn chú bọ rùa trên lá!
-T! Chú nào cũng bò lung tung!
+T! Chú nào cũng bò lung tung! Chắc đang thi chạy! [cười]
 # problem|vuon|🐞x4 🔍|||
 T~ Bọ rùa có sáu cái chân. Bốn chú thì có mấy chân?
 V~ Mình cộng sáu bốn lần nhé.
@@ -21,7 +21,7 @@ V~ Mình cộng sáu bốn lần nhé.
 V. Sáu, mười hai, mười tám, hai mươi bốn.
 T. Đếm cách sáu, được bốn lần.
 V! Bốn lần sáu bằng hai mươi bốn chân!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Sáu chân mà bò lung tung, chắc vấp chân nhau! [cười]
 # answer|vuon|🐞x4 🌿|24||
 T. Bốn chú bọ rùa có hai mươi bốn chân.
 V. Mỗi chú sáu chân, không thiếu chân nào!
@@ -51,7 +51,7 @@ T~ Ba tuần thì bảy, bảy, bảy. Cộng lại sao?
 V. Bảy, mười bốn, hai mươi mốt.
 T. Mình đếm cách bảy ba lần.
 V! Ba tuần là hai mươi mốt ngày!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Hai mươi mốt ngày! Anh gạch lịch mỏi cả tay! [cười]
 # answer|phong_khach|📅 ❤️|21||
 T. Hai mươi mốt ngày nữa mẹ về.
 V. Mình gạch lịch mỗi ngày, mẹ sẽ về thôi.
@@ -73,7 +73,7 @@ field:
 mau: Bản tin phóng viên
 # hook|troi_mua|🕷️x2 🌧️ 📺|||
 T! Tin nóng! Hai chú nhện trốn mưa!
-V? Phóng viên Vani hỏi: nhện có mấy chân?
+V? Phóng viên Vani hỏi: nhện có mấy chân? Chúng núp dưới lá như cầm ô! [cười]
 # problem|troi_mua|🕷️x2 🌧️|||
 T~ Nhện có tám cái chân.
 V~ Hai chú nhện thì có mấy chân?
@@ -81,7 +81,7 @@ V~ Hai chú nhện thì có mấy chân?
 V. Tám cộng tám bằng mười sáu chân.
 T. Bọ rùa chỉ có sáu chân.
 V! Nhện tám chân, bọ rùa sáu chân, khác nhau nhé!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Nhện tám chân, mang tám chiếc ủng chắc mệt lắm! [cười]
 # answer|troi_mua|🕷️x2 🐞|16||
 T. Hai chú nhện có mười sáu chân.
 V. Bản tin kết thúc, nhện đã hết ướt!
@@ -103,7 +103,7 @@ field:
 mau: Trò chơi nhập vai
 # hook|san_choi|🎩 ✨|||
 V! Tôm là nhà ảo thuật số!
-T! Chín lần hai bằng mười tám!
+T! Chín lần hai bằng mười tám! Khán giả chuẩn bị há miệng nhé! [cười]
 # problem|san_choi|🎩 ❓|||
 V? Sao Tôm nhẩm nhanh vậy?
 T~ Bí mật nằm ở bảng chín.
@@ -111,7 +111,7 @@ T~ Bí mật nằm ở bảng chín.
 V. Chín, mười tám, hai mươi bảy, ba mươi sáu.
 T. Hàng chục tăng một, hàng lẻ giảm một.
 V! Hai mươi bảy, ba mươi sáu, đúng thật!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Phép thuật xong! Mà mũ anh chưa ra con thỏ nào! [cười]
 # answer|san_choi|🎩 ✨|9x4||
 T. Chín lần bốn bằng ba mươi sáu.
 V. Ba cộng sáu bằng chín, bí mật đây rồi!
@@ -133,7 +133,7 @@ field:
 mau: Đố vui ba vòng
 # hook|cho_que|🛒 🎁 🏪|||
 V! Chợ quê có ba gian hàng đố vui!
-T! Trả lời đúng là được quà!
+T! Trả lời đúng là được quà! Anh nhìn quà mà chảy nước miếng! [cười]
 # problem|cho_que|🐞x4|||
 V~ Gian một: bốn bọ rùa, mỗi con sáu chân.
 T~ Gian hai: hai chú nhện. Gian ba: chín lần ba.
@@ -141,7 +141,7 @@ T~ Gian hai: hai chú nhện. Gian ba: chín lần ba.
 T. Bốn lần sáu bằng hai mươi bốn chân.
 V. Hai chú nhện bằng tám cộng tám, mười sáu chân.
 T! Chín lần ba bằng hai mươi bảy!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Tôm nhảy tưng tưng như bọ rùa luôn! [cười]
 # answer|cho_que|🎁 🏪|27||
 V. Ba gian hàng, ba câu trả lời đúng!
 T. Chúng mình nhận được ba món quà!
@@ -163,7 +163,7 @@ field:
 mau: Chia phần
 # hook|phong_ngu|🔵x14 🧸|||
 V! Tôm có mười bốn viên bi xanh!
-T? Chia cho bốn bạn sao cho đều?
+T? Chia cho bốn bạn sao cho đều? Bi cứ lăn đi trốn! [cười]
 # problem|phong_ngu|🔵x12 🔴x2|||
 T~ Mỗi bạn ba viên thì hết mười hai viên.
 V~ Còn mấy viên chưa chia?
@@ -171,7 +171,7 @@ V~ Còn mấy viên chưa chia?
 V. Bốn bạn, mỗi bạn ba viên, là mười hai viên.
 T. Mười bốn trừ mười hai còn hai viên đỏ.
 V! Hai viên không đủ chia cho bốn bạn!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Hai viên đỏ cô đơn, chẳng bạn nào nhận! [cười]
 # answer|phong_ngu|🔵x12 🔴x2|2||
 T. Mỗi bạn ba viên, dư hai viên.
 V. Dư nghĩa là còn thừa, không chia đều nữa.
@@ -193,7 +193,7 @@ field:
 mau: Máy móc trục trặc cần sửa
 # hook|bep|🍪x3 🍩x2 🤖|||
 T! Máy làm bánh kêu bíp bíp!
-V? Lệnh là ngoặc ba cộng hai, nhân hai. Máy rối rồi!
+V? Lệnh là ngoặc ba cộng hai, nhân hai. Máy rối rồi! Nói tiếng robot, anh nghe không hiểu! [cười]
 # problem|bep|🍪x3 🍩x2|||
 T~ Ngoặc nghĩa là tính trong ngoặc trước.
 V~ Ba cộng hai trước, rồi mới nhân hai.
@@ -201,7 +201,7 @@ V~ Ba cộng hai trước, rồi mới nhân hai.
 V. Ba cộng hai bằng năm.
 T. Năm nhân hai bằng mười.
 V! Máy phải làm mười cái bánh!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Mười bánh! Máy bíp bíp mừng quá, quay tròn luôn! [cười]
 # answer|bep|🍪x5 🍩x5|10||
 T. Mười cái bánh thơm lừng!
 V. Nhớ nhé, trong ngoặc tính trước.

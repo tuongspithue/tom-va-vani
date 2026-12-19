@@ -220,7 +220,7 @@ tags: #HơnKémTuổi #PhépCộng
 field:
 mau: Thám tử tìm manh mối
 # hook|phong_khach|🔍 🎂 🎈x7|||
-T? Bạn Na bảy tuổi. Anh Na mấy tuổi?
+T? Bạn Na bảy tuổi. Anh Na mấy tuổi? Chắc cao như cột đèn! [cười]
 V! Manh mối: anh hơn Na ba tuổi.
 # problem|phong_khach|🎈x7 🎂x3|||
 T~ Hơn ba tuổi nghĩa là sao nhỉ?
@@ -228,7 +228,7 @@ V~ Là bảy tuổi, rồi thêm ba nữa.
 # explore|phong_khach|🎈x7 🎂x3|7+3|r|
 V. Từ bảy đếm thêm ba: tám, chín, mười.
 T! Bảy cộng ba bằng mười!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Mười tuổi rồi, anh Na tự nhận là người lớn đó! [cười]
 # answer|phong_khach|🎂x10 🔍|10||
 V. Anh Na mười tuổi.
 T. Vì anh hơn Na ba tuổi, nên mình cộng.
@@ -249,7 +249,7 @@ tags: #NhiệtKế #CộngTrừChục
 field:
 mau: Hai bé tranh luận rồi cùng thử
 # hook|vuon|🌡️ ☀️|||
-T? Sáng nay mát. Trưa nay sao nóng quá?
+T? Sáng nay mát. Trưa nay sao nóng quá? Cái quạt cũng thở dốc! [cười]
 V! Mình xem nhiệt kế đi!
 # problem|vuon|🌡️ ☀️|||
 V~ Sáng nhiệt kế chỉ hai mươi độ.
@@ -258,7 +258,7 @@ T~ Trưa nóng thêm mười độ thì là bao nhiêu?
 V. Hai chục thêm một chục là ba chục.
 T! Hai mươi cộng mười bằng ba mươi độ.
 V. Số độ càng lớn thì trời càng nóng.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ba mươi độ! Cây kem của anh chảy thành nước rồi! [cười]
 # answer|vuon|☀️ 🌡️ 💧 🧢|30||
 T. Trưa nay ba mươi độ, nóng thật!
 V. Mình nhớ uống nước và đội mũ nhé.
@@ -279,7 +279,7 @@ tags: #MộtNgày #ĐồngHồ
 field:
 mau: Vani hỏi tại sao Tôm trả lời
 # hook|phong_ngu|⏰ 🌞 🌙|||
-T? Hết một vòng rồi, sao ngày chưa hết?
+T? Hết một vòng rồi, sao ngày chưa hết? Anh buồn ngủ rồi mà! [cười]
 V! Mỗi ngày kim ngắn quay hai vòng đó!
 # problem|phong_ngu|⏰ 🌞 🌙|||
 V~ Một vòng kim ngắn là mười hai giờ.
@@ -288,7 +288,7 @@ T~ Hai vòng thì bao nhiêu giờ?
 V. Vòng một từ nửa đêm đến trưa.
 T. Vòng hai từ trưa đến nửa đêm.
 V! Mười hai cộng mười hai bằng hai mươi bốn!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Kim ngắn chạy hai vòng, chắc nó chóng mặt lắm! [cười]
 # answer|phong_ngu|⏰x2 🌞 🌙|24||
 T. Một ngày có hai mươi bốn giờ.
 V. Kim ngắn quay hai vòng là một ngày.
@@ -312,13 +312,13 @@ mau: Thí nghiệm dự đoán
 T? Em tung đồng xu, ra mặt nào đây?
 V! Đồng xu có hai mặt, sấp và ngửa.
 # problem|san_choi|🪙x4|||
-T~ Em chắc chắn sẽ ra mặt ngửa!
+T~ Em chắc chắn sẽ ra mặt ngửa! Đồng xu phải nghe lời em! [cười]
 V~ Mình tung bốn lần rồi đếm nhé.
 # explore|san_choi|🪙x4 ✨|2+2|r|
 V. Lần một ngửa, lần hai sấp.
 T. Lần ba sấp, lần bốn ngửa.
 V! Hai lần ngửa, hai lần sấp.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Anh chắc ngửa mà toàn ra sấp, đồng xu trêu anh! [cười]
 # answer|san_choi|🪙x4 🤔|2+2||
 T. Hai lần ngửa cộng hai lần sấp là bốn lần.
 V. Không ai đoán chắc trước được mặt nào đâu.
@@ -340,7 +340,7 @@ field:
 mau: Chuyến đi nhập vai
 # hook|dong_que|🌄 🚩|||
 V! Cột mốc đầu tiên là số bốn!
-T? Cột sau sẽ là số mấy nhỉ?
+T? Cột sau sẽ là số mấy nhỉ? Chắc nó trốn sau núi! [cười]
 # problem|dong_que|🌄 🚩x2|||
 T~ Mỗi cột mốc cách nhau bốn bước.
 V~ Mình đếm cách bốn để leo núi.
@@ -348,7 +348,7 @@ V~ Mình đếm cách bốn để leo núi.
 V. Bốn, tám, mười hai.
 T! Mười sáu, hai mươi!
 V. Mỗi lần thêm bốn bước.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh đếm bốn bước, chân anh tự dừng lại nghỉ! [cười]
 # answer|dong_que|🌄 🚩x5|20||
 T. Các cột mốc là bốn, tám, mười hai, mười sáu, hai mươi.
 V. Hai mươi là cột mốc cuối cùng.
@@ -370,7 +370,7 @@ field:
 mau: Nhà hàng đi chợ gọi món
 # hook|bep|📦x3 🧁x2|||
 V. Cháu mua ba hộp bánh nhỏ ạ.
-T? Mỗi hộp bốn cái, thêm hai cái lẻ nữa nhé?
+T? Mỗi hộp bốn cái, thêm hai cái lẻ nữa nhé? Bánh thơm quá, anh ngửi hoài! [cười]
 # problem|bep|📦x3 🧁x2|||
 T~ Vậy khách được tất cả mấy cái bánh?
 V~ Mình tính hai bước nhé.
@@ -378,7 +378,7 @@ V~ Mình tính hai bước nhé.
 V. Bước một, ba hộp, mỗi hộp bốn cái.
 T. Bốn, tám, mười hai cái.
 V! Bước hai, thêm hai cái lẻ nữa.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh nhìn bánh mà bụng kêu ùng ục! [cười]
 # answer|bep|📦x3 🧁x14|12+2||
 T. Mười hai thêm hai bằng mười bốn.
 V. Khách có tất cả mười bốn cái bánh!
@@ -400,14 +400,14 @@ field:
 mau: Thư từ điện thoại
 # hook|lop_hoc|📞 ✏️x4|||
 V? Cô gọi nhờ mình đếm bút chì đó!
-T! Hai chục cây, thêm ba chục cây.
+T! Hai chục cây, thêm ba chục cây. Cô muốn mở tiệm bút chì hả? [cười]
 # problem|lop_hoc|📦x2 📦x3 ✏️|||
 V~ Chục là một bó mười cây.
 T~ Hai bó cộng ba bó là mấy bó?
 # explore|lop_hoc|📦x5 ✏️|20+30|r|
 V. Hai chục cộng ba chục là năm chục.
 T! Năm chục là năm mươi cây.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Năm mươi cây! Cô cầm chắc không nổi! [cười]
 # answer|lop_hoc|📞 ✏️ 📦x5|50||
 V. Hai mươi cộng ba mươi bằng năm mươi.
 T. Cô cần năm mươi cây bút chì!
@@ -429,14 +429,14 @@ field:
 mau: Máy móc trục trặc cần sửa
 # hook|bep|🍪x20|||
 V? Hộp bánh quy có hai mươi cái đó!
-T! Em lấy ba cái, chị lấy bốn cái.
+T! Em lấy ba cái, chị lấy bốn cái. Tay anh tự thò vào hộp! [cười]
 # problem|bep|🍪x20|||
 V~ Hai lần lấy bánh, ta trừ hai lần.
 T~ Hai mươi trừ ba rồi trừ bốn.
 # explore|bep|🍪x17 🥛|20-3|r|
 V. Hai mươi trừ ba bằng mười bảy.
 T! Mười bảy trừ bốn bằng mười ba.
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Hộp bánh gầy đi thấy rõ, còn mười ba cái! [cười]
 # answer|bep|🍪x13 🥛|13||
 T. Hai mươi trừ ba trừ bốn bằng mười ba.
 V. Hộp còn mười ba cái bánh quy!
@@ -457,7 +457,7 @@ tags: #TiếtKiệm #NhânHai
 field:
 mau: Kể chuyện từng bước
 # hook|phong_khach|🐷 🎁|||
-T! Em muốn mua quà cho mẹ!
+T! Em muốn mua quà cho mẹ! Heo ơi, nhả tiền ra nào! [cười]
 V? Em có đủ tiền chưa?
 # problem|phong_khach|🐷 💰|||
 V~ Mỗi ngày em bỏ heo hai nghìn đồng.
@@ -466,7 +466,7 @@ T~ Năm ngày thì được bao nhiêu nghìn?
 V. Một ngày hai nghìn, hai ngày bốn nghìn.
 T. Ba ngày sáu nghìn, bốn ngày tám nghìn.
 V! Năm ngày được mười nghìn đồng!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Heo đất ăn tiền, bụng nặng dần như heo thật! [cười]
 # answer|phong_khach|🐷 💰x5|10||
 T. Năm lần hai bằng mười.
 V. Heo đất có mười nghìn đồng rồi!
@@ -487,7 +487,7 @@ tags: #CộngDồn #THápLon
 field:
 mau: Hành trình bốn bước
 # hook|san_choi|🥫 ❓|||
-T? Tháp lon bốn tầng này có mấy lon?
+T? Tháp lon bốn tầng này có mấy lon? Anh đếm hoài mà cứ nhầm! [cười]
 V! Tầng trên cùng một lon thôi!
 # problem|san_choi|🥫x6|||
 V~ Tầng hai có hai lon, tầng ba có ba lon.
@@ -496,7 +496,7 @@ T~ Tầng dưới cùng có bốn lon.
 V. Một cộng hai bằng ba.
 T. Ba cộng ba bằng sáu.
 V! Sáu cộng bốn bằng mười!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Tháp lon cao thế, anh sợ nó ngã cái ầm! [cười]
 # answer|san_choi|🥫x10|10||
 T. Tháp có mười lon, thật nhiều!
 V. Cộng dồn từng tầng thì không bị nhầm.
@@ -518,7 +518,7 @@ field:
 mau: Thư từ điện thoại
 # hook|dong_que|✉️ 🍑x2|||
 V! Có thư của ông gửi tới!
-T? Ông hái hai mươi ba quả đào sáng nay.
+T? Ông hái hai mươi ba quả đào sáng nay. Anh nghe mà thèm! [cười]
 # problem|dong_que|🍑x4 🧺|||
 V~ Chiều ông hái thêm mười sáu quả đào.
 T~ Tất cả là bao nhiêu quả đào?
@@ -526,7 +526,7 @@ T~ Tất cả là bao nhiêu quả đào?
 V. Cộng chục trước: hai chục cộng một chục là ba chục.
 T. Cộng lẻ sau: ba cộng sáu bằng chín.
 V! Ba chục thêm chín là ba mươi chín!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ba mươi chín quả! Cái rổ đầy kêu ái ái! [cười]
 # answer|dong_que|🧺x3 🍑x9|39||
 T. Hai mươi ba cộng mười sáu bằng ba mươi chín.
 V. Ông có ba mươi chín quả đào!
@@ -546,17 +546,17 @@ look: default,pajama|magnifier,book
 tags: #SoSánhCột #NhiềuHơn
 field:
 mau: Thám tử tìm manh mối
-# hook|lop_hoc|🍎x5 🍌x3 🍇x4|||
+# hook|lop_hoc|🍎^1.3x5 🍌^0.8x3 🍇x4|||
 T? Lớp mình xếp quả thành ba cột.
-V! Cột nào cao nhất nhỉ?
+V! Cột nào cao nhất nhỉ? Anh thèm ăn cột táo quá! [cười]
 # problem|lop_hoc|🍎x5 🍌x3 🍇x4|||
 V~ Cột táo có năm quả.
 T~ Cột chuối ba quả, cột nho bốn quả.
-# explore|lop_hoc|🍎x5 🍌x3 🍇x4|5>4|r|
+# explore|lop_hoc|🍎^1.3x5 🍌^0.8x3 🍇x4|5>4|r|
 V. Cột nào dài hơn thì nhiều hơn.
 T. Năm lớn hơn bốn, bốn lớn hơn ba.
 V! Cột táo cao nhất, cột chuối thấp nhất.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Cột chuối nhìn buồn thiu, chắc bị ăn trước rồi! [cười]
 # answer|lop_hoc|🍎x5 🍌x3|5-3||
 T. Táo nhiều nhất, năm quả.
 V. Táo nhiều hơn chuối hai quả.
@@ -578,7 +578,7 @@ field:
 mau: Leo thang thử thách ba vòng
 # hook|bien|🌊 🦀x3|||
 V! Ba chú cua phải qua ba cổng!
-T? Trả lời đúng mới được qua cổng!
+T? Trả lời đúng mới được qua cổng! Cua đi ngang, lo muốn đi lùi luôn! [cười]
 # problem|bien|🌊 🦀x3|||
 V~ Cổng một: ba lần ba. Cổng hai: cộng sáu.
 T~ Cổng ba: trừ năm. Cuối cùng ra số mấy?
@@ -586,7 +586,7 @@ T~ Cổng ba: trừ năm. Cuối cùng ra số mấy?
 V. Ba lần ba bằng chín.
 T. Chín cộng sáu bằng mười lăm.
 V! Mười lăm trừ năm bằng mười!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Mười! Mấy chú cua vỗ càng khen mình giỏi! [cười]
 # answer|bien|🏆 🦀x3|10||
 T. Cổng cuối ra số mười.
 V. Ba chú cua qua hết ba cổng!
