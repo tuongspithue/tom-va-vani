@@ -1,5 +1,5 @@
 {
- "n": 105,
+ "n": 106,
  "episodes": [
   {
    "code": "TV001",
@@ -1707,10 +1707,29 @@
    "topic": "BÉ HỌC KỸ NĂNG — Việc Gì Trước, Việc Gì Sau?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-19"
+  },
+  {
+   "code": "TV106",
+   "series": "kham",
+   "opening": "Ong ơi! Sao ong cứ bay quanh hoa vậy?",
+   "bg": "vuon",
+   "emoji": [
+    "🐝",
+    "🌸",
+    "🌼",
+    "🌺",
+    "🍯",
+    "👋",
+    "💛"
+   ],
+   "title": "Bông Hoa Nào Có Ong Ghé?",
+   "topic": "BÉ KHÁM PHÁ — Bông Hoa Nào Có Ong Ghé?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-19"
   }
  ],
  "series": {
-  "kham": 21,
+  "kham": 22,
   "ky": 32,
   "dem": 21,
   "chu": 15
