@@ -1,5 +1,5 @@
 {
- "n": 104,
+ "n": 105,
  "episodes": [
   {
    "code": "TV001",
@@ -1687,11 +1687,31 @@
    "topic": "BÉ KHÁM PHÁ — Bánh Chưng Xanh Ngày Tết",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-19"
+  },
+  {
+   "code": "TV105",
+   "series": "ky",
+   "opening": "Á! Trễ giờ học rồi!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "⏰",
+    "😱",
+    "🛏️",
+    "🪥",
+    "🍳",
+    "🎒",
+    "✅",
+    "😊"
+   ],
+   "title": "Việc Gì Trước, Việc Gì Sau?",
+   "topic": "BÉ HỌC KỸ NĂNG — Việc Gì Trước, Việc Gì Sau?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-19"
   }
  ],
  "series": {
   "kham": 21,
-  "ky": 31,
+  "ky": 32,
   "dem": 21,
   "chu": 15
  }
