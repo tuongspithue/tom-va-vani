@@ -1,5 +1,5 @@
 {
- "n": 102,
+ "n": 103,
  "episodes": [
   {
    "code": "TV001",
@@ -1651,12 +1651,29 @@
    "topic": "BÉ TẬP ĐẾM — Mười Và Thêm Nữa: Số Mười Một",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-18"
+  },
+  {
+   "code": "TV103",
+   "series": "chu",
+   "opening": "Ti vi ơi! Sao chỉ có một nét thẳng?",
+   "bg": "phong_khach",
+   "emoji": [
+    "📺",
+    "🔵",
+    "🧧",
+    "👋",
+    "💛"
+   ],
+   "title": "Ti Vi Biết Nói Chữ I",
+   "topic": "BÉ HỌC CHỮ CÁI — Ti Vi Biết Nói Chữ I",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-19"
   }
  ],
  "series": {
   "kham": 20,
   "ky": 31,
   "dem": 21,
-  "chu": 14
+  "chu": 15
  }
 }
