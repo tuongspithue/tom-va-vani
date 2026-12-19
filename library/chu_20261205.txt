@@ -523,14 +523,14 @@ V~ Mình đặt hai sợi cạnh nhau thử!
 T! Đặt hai đầu bằng nhau nhé.
 V! Dây xanh dài hơn. Dây đỏ ngắn hơn.
 T. Bé đọc theo: dài, ngắn!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Oa, dây đỏ ngắn cũn như đuôi chuột! [cười]
 # answer|lop_hoc|🔴^0.8 🔵^1.8 😊|||
-T. Anh nhầm rồi. Dây xanh dài.
+T. Ối, anh nhầm rồi! Dây xanh dài. [cười]
 V. Dây đỏ ngắn hơn dây xanh.
 # interact|lop_hoc|🔴^0.8 🔵^1.8 📏||r|5
 V? Dây nào ngắn? Dây xanh hay dây đỏ? Bé chọn nhé!
 # end|lop_hoc|🔴 📏 🎉|ngắn||
-T! Dây đỏ ngắn! Giỏi lắm! [cười chung]
+T! Dây đỏ ngắn! Ngắn mà xinh nhé! [cười chung]
 === chu 172
 title: Hộp Quà Chữ: Cún Con Ăn Bún
 cover: Đọc câu bốn chữ
@@ -551,11 +551,11 @@ T~ Mình đọc từng thẻ rồi sắp lại thành câu nhé.
 T! Cún. Con. Ăn. Bún.
 V! Cún con ăn bún.
 T. Bé đọc theo bốn chữ nhé!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Cún con ăn bún. Sợi bún dài ghê! [cười]
 # answer|phong_ngu|🐶 🍜 😊|||
-V. Cún con ăn bún. Nghe vui quá!
+V. Cún con ăn bún. Bún dính đầy mũi cún! [cười]
 T. Câu đọc xuôi tai, ai cũng hiểu ngay!
 # interact|phong_ngu|🐶 🍜||r|5
 V? Cún con ăn gì? Bé đọc to cả câu nhé!
 # end|phong_ngu|🐶 🍜 🎉|bún||
-T! Cún con ăn bún! Giỏi lắm! [cười chung]
+T! Cún con ăn bún! Ngon nhé cún! [cười chung]
