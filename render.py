@@ -109,9 +109,47 @@ def tts(who, text, mode, emotion="happy"):
     return wav
 
 
+
+def _env(path, hz=30):
+    """Đường bao âm lượng (0..1) mỗi 1/hz giây để môi nhép theo giọng nói thật."""
+    try:
+        import numpy as np, sfx
+        v = np.abs(sfx.read_wav_array(path)); n = int(sfx.SR / hz)
+        k = len(v) // n
+        if k < 2:
+            return None
+        e = np.sqrt((v[:k * n].reshape(k, n) ** 2).mean(axis=1))
+        ref = np.percentile(e, 92) or 1.0
+        return [round(float(min(1.0, x / ref)), 2) for x in e]
+    except Exception:
+        return None
+
 PRAISE = ["Bé giỏi quá!", "Hoan hô bé!", "Đúng rồi, tuyệt vời!", "Bé thông minh ghê!", "Giỏi lắm, vỗ tay nào!"]
 LEAD = 0.55  # giây dạo đầu: tiếng "tách" mở màn trước câu thoại đầu tiên
 
+
+
+# Câu giới thiệu (nói ở cuối cảnh mở đầu) và câu chào cuối riêng cho từng loạt; xoay vòng theo số tập để không lặp
+BUMPER = {
+    "dem": [("tom", "Bé Tập Đếm đây! Một, hai, ba, vào học thôi!"), ("vani", "Giờ đếm vui đến rồi! Bé đếm cùng anh em nhé!"),
+            ("tom", "Tôm và Vani mở lớp đếm số nè! Chuẩn bị ngón tay nào!"), ("vani", "Bé Tập Đếm bắt đầu! Ba, hai, một, đếm!")],
+    "chu": [("vani", "Bé Học Chữ Cái đây! Cùng tìm chữ nào!"), ("tom", "Giờ học chữ vui đến rồi! Bé đọc to cùng anh em nhé!"),
+            ("vani", "Chữ cái ơi, ra đây chơi nào! Bé Học Chữ Cái!"), ("tom", "Tôm và Vani mở lớp chữ nè! Đọc to lên nào!")],
+    "kham": [("tom", "Bé Khám Phá đây! Đi tìm điều kỳ diệu nào!"), ("vani", "Có bí mật mới rồi! Bé Khám Phá bắt đầu!"),
+             ("tom", "Mang kính lúp theo nào! Bé Khám Phá xuất phát!"), ("vani", "Hôm nay mình biết thêm điều mới nè! Đi thôi!")],
+    "ky": [("vani", "Bé Học Kỹ Năng đây! Bé làm giỏi cùng anh em nhé!"), ("tom", "Kỹ năng nhỏ, bé giỏi to! Cùng học nào!"),
+           ("vani", "Bé tự làm được mà! Bé Học Kỹ Năng bắt đầu!"), ("tom", "Tôm và Vani dạy bé làm giỏi nè! Vào thôi!")],
+}
+OUTRO = {
+    "dem": [[("tom", "excited", "Mai mình đếm tiếp nhé!"), ("vani", "happy", "Bye bye bé, một hai ba!")],
+            [("vani", "excited", "Bé đếm giỏi lắm! Hẹn gặp lại!"), ("tom", "happy", "Bye bye bé nhé!")]],
+    "chu": [[("vani", "excited", "Mai mình tìm chữ mới nhé!"), ("tom", "happy", "Bye bye bé, cờ, bê, a!")],
+            [("tom", "excited", "Bé đọc chữ giỏi lắm! Hẹn gặp lại!"), ("vani", "happy", "Bye bye bé nhé!")]],
+    "kham": [[("tom", "excited", "Mai còn nhiều điều thú vị lắm nhé!"), ("vani", "happy", "Bye bye bé, hẹn gặp lại!")],
+             [("vani", "excited", "Bé khám phá giỏi quá! Hẹn gặp lại!"), ("tom", "happy", "Bye bye bé nhé!")]],
+    "ky": [[("vani", "excited", "Bé tự làm giỏi lắm! Hẹn gặp lại!"), ("tom", "happy", "Bye bye bé nhé!")],
+           [("tom", "excited", "Mai mình học kỹ năng mới nhé!"), ("vani", "happy", "Bye bye bé, bé giỏi lắm!")]],
+}
 
 def add_extras(script):
     """Thêm lời khen sau khi bé trả lời và cảnh chào cuối (chỉ một lần cho mỗi kịch bản)."""
@@ -151,10 +189,15 @@ def add_extras(script):
                 s_["lines"][-1]["text"] += " [cười]"
                 break
         sc[-1]["lines"][-1]["text"] += " [cười chung]"
+    ser_ = script.get("series")
+    if ser_ in BUMPER and sc and sc[0]["lines"] and not any(l_.get("_bump") for l_ in sc[0]["lines"]):
+        b = BUMPER[ser_][ep % len(BUMPER[ser_])]
+        sc[0]["lines"].append({"who": b[0], "emotion": "excited", "text": b[1], "_bump": True})
+    outro = OUTRO.get(ser_, [("tom", "excited", "Hẹn gặp lại bé nhé!"), ("vani", "happy", "Bye bye bé!")])
+    outro = outro[ep % len(outro)] if isinstance(outro[0], list) else outro
     last = sc[-1]
     sc.append({"phase": "outro", "bg": last.get("bg", "sky"), "props": ["👋", "💛"], "big": "", "count_up": False,
-               "pause_seconds": 0, "lines": [{"who": "tom", "emotion": "excited", "text": "Hẹn gặp lại bé nhé!"},
-                                              {"who": "vani", "emotion": "happy", "text": "Bye bye bé!"}]})
+               "pause_seconds": 0, "lines": [{"who": w_, "emotion": e_, "text": t_} for w_, e_, t_ in outro]})
     script["_extras"] = True
     return script
 
@@ -234,7 +277,7 @@ def build_audio(script, mode):
                 wav = tts(ln["who"], spoken, mode, emo)
                 d = duration(wav)
                 segs.append(dict(kind="line", start=t, end=t + d, scene=si, who=ln["who"], text=spoken,
-                                 emotion=emo, praise=bool(ln.get("_praise"))))
+                                 emotion=emo, praise=bool(ln.get("_praise")), env=_env(wav)))
                 files += [wav, sil]; t += d + GAP
             if mk:
                 import numpy as np, sfx
@@ -251,7 +294,7 @@ def build_audio(script, mode):
                 sfx.write_wav(lw, v1)
                 d = len(v1) / sfx.SR
                 segs.append(dict(kind="line", start=t, end=t + d, scene=si, who=ln["who"],
-                                 text=("Ha ha ha!" if ln["who"] == "tom" else "Hi hi hi!"), emotion="excited", laugh=True))
+                                 text=("Ha ha ha!" if ln["who"] == "tom" else "Hi hi hi!"), emotion="excited", laugh=True, env=_env(lw)))
                 files += [lw, sil]; t += d + GAP
         p = float(sc.get("pause_seconds", 0) or 0)
         if p > 0:
@@ -488,24 +531,75 @@ def frame(script, segs, t, total, nosub=False):
 
     # nhân vật
     speaking = seg["kind"] == "line" and seg["start"] <= t < seg["end"]
+    scs = [x for x in segs if x["scene"] == seg["scene"]]
+    since_scene = t - scs[0]["start"]
+    joy = seg["kind"] == "line" and (seg.get("laugh") or seg.get("praise"))
+    lvl = 0.0
+    if speaking:
+        ev_ = seg.get("env")
+        if ev_:
+            lvl = ev_[min(len(ev_) - 1, int((t - seg["start"]) * 30))]
+        else:
+            lvl = 1.0 if int(t * 8) % 2 == 0 else 0.0
     for who, cx, scale in (("tom", 195, 0.70), ("vani", 535, 0.62)):
         is_sp = speaking and seg["who"] == who
-        emo = seg.get("emotion", "happy") if is_sp else ("thinking" if seg["kind"] == "pause" else
-                                                          ("happy" if seg["kind"] == "line" else "happy"))
-        opened = is_sp and int(t * 8) % 2 == 0
-        blink = (t + (0.7 if who == "vani" else 0)) % 3.2 < 0.14
-        sp = draw_char(who, emo, opened, blink, script.get(f'{who}_outfit', 'default'), sc.get(f'{who}_item', script.get(f'{who}_item', '')))
-        sw, sh = int(sp.width * scale), int(sp.height * scale)
-        sp = sp.resize((sw, sh), Image.BILINEAR)
-        joy = seg["kind"] == "line" and (seg.get("laugh") or seg.get("praise"))
+        sgn = 1 if who == "vani" else -1          # chiều nghiêng vào giữa
+        if is_sp:
+            emo = seg.get("emotion", "happy")
+        elif seg["kind"] == "pause":
+            emo = "thinking"
+        elif speaking:  # người nghe phản ứng theo cảm xúc người nói
+            emo = {"excited": "happy", "surprised": "surprised", "sad": "sad", "thinking": "thinking"}.get(seg.get("emotion"), "happy")
+            if seg.get("laugh") or seg.get("praise"):
+                emo = "excited"
+        else:
+            emo = "happy"
         if joy:
-            emo = "excited"; opened = int(t * 10) % 2 == 0
-        bob = int(30 * abs(math.sin(t * 10 + (0.8 if who == "vani" else 0)))) if joy else \
-            int(14 * abs(math.sin(t * 9))) if is_sp else int(4 * math.sin(t * 2 + (1 if who == "vani" else 0)))
-        tilt = 4 * math.sin(t * 7) if is_sp else 0
+            emo = "excited"
+        opened = is_sp and lvl > 0.33
+        blink = ((t + (0.7 if who == "vani" else 0)) % 3.2 < 0.14) or ((t + 1.3) % 7.1 < 0.1 and who == "tom")
+        sp = draw_char(who, emo, opened, blink, script.get(f'{who}_outfit', 'default'), sc.get(f'{who}_item', script.get(f'{who}_item', '')))
+        breathe = 1 + 0.012 * math.sin(t * 2.4 + (1 if who == "vani" else 0))
+        stretch = 1 + 0.05 * lvl if is_sp else 1
+        sw, sh = int(sp.width * scale * (2 - stretch) * breathe), int(sp.height * scale * stretch * breathe)
+        sp = sp.resize((sw, sh), Image.BILINEAR)
+        k0 = (t - seg["start"]) if is_sp else 9
+        hop = int(26 * math.sin(math.pi * min(1.0, k0 / 0.28))) if (is_sp and k0 < 0.28) else 0   # nhún lấy đà khi bắt đầu nói
+        if joy:
+            bob = int(30 * abs(math.sin(t * 10 + (0.8 if who == "vani" else 0))))
+        elif is_sp:
+            bob = int(8 * abs(math.sin(t * 9)) + 8 * lvl) + hop
+        elif speaking:
+            bob = int(3 * abs(math.sin(t * 5)) + 4 * lvl)  # gật gù theo
+        else:
+            bob = int(4 * math.sin(t * 2 + (1 if who == "vani" else 0)))
+        if since_scene < 0.45:  # vào cảnh mới: nhảy lên chào
+            q = since_scene / 0.45
+            bob += int(34 * math.sin(math.pi * q) * (1 - 0.4 * q)) if seg["scene"] > 0 else int(160 * (1 - q) ** 2)
+        if joy:
+            tilt = 7 * math.sin(t * 8 + (1 if who == "vani" else 0))
+        elif is_sp:
+            tilt = sgn * 3 + 3.5 * math.sin(t * 7)
+        elif speaking:
+            tilt = sgn * 2.5 + 1.2 * math.sin(t * 3)
+        else:
+            tilt = 1.5 * math.sin(t * 1.7 + (1 if who == "vani" else 0))
         sp = sp.rotate(tilt, resample=Image.BILINEAR, expand=True)
-        d.ellipse([cx - sw // 3, 1140 - 12, cx + sw // 3, 1140 + 14], fill=(0, 0, 0, 45))  # bóng
-        img.paste(sp, (cx - sp.width // 2, 1148 - sp.height - bob), sp)
+        d.ellipse([cx - sw // 3, 1140 - 12, cx + sw // 3, 1140 + 14], fill=(0, 0, 0, max(20, 45 - bob)))  # bóng
+        px_, py_ = cx - sp.width // 2, 1148 - sp.height - bob
+        img.paste(sp, (px_, py_), sp)
+        # dấu hiệu cảm xúc trên đầu
+        hx_, hy_ = cx + sgn * -0 - 0, py_ + int(sp.height * 0.10)
+        if emo == "sad" and (is_sp or speaking):
+            ty_ = int((t * 160) % 90)
+            d.ellipse([cx + 44, py_ + int(sp.height * 0.30) + ty_, cx + 62, py_ + int(sp.height * 0.30) + ty_ + 28], fill=(110, 190, 255, 230))
+        elif emo == "thinking":
+            for j, r_ in enumerate((7, 11, 17)):
+                d.ellipse([cx + 52 + j * 18 - r_, hy_ - 4 - j * 20 - r_, cx + 52 + j * 18 + r_, hy_ - 4 - j * 20 + r_],
+                          fill=(255, 255, 255, 235), outline=(150, 150, 170, 255), width=2)
+            d.text((cx + 52 + 2 * 18, hy_ - 44 - 2), "?", font=font(26), fill=(120, 90, 200), anchor="mm")
+        elif emo == "surprised" and is_sp and k0 < 0.6:
+            d.text((cx + sgn * -50 + 40, hy_ - 4), "!", font=font(64 + int(14 * math.sin(k0 * 14))), fill=(255, 90, 40), anchor="mm")
 
     # pháo giấy khi bé được khen hoặc khi cả nhà cười
     if seg["kind"] == "line" and (seg.get("laugh") or seg.get("praise")) and not nosub:
