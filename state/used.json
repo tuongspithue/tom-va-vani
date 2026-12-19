@@ -1,5 +1,5 @@
 {
- "n": 103,
+ "n": 104,
  "episodes": [
   {
    "code": "TV001",
@@ -1668,10 +1668,29 @@
    "topic": "BÉ HỌC CHỮ CÁI — Ti Vi Biết Nói Chữ I",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-19"
+  },
+  {
+   "code": "TV104",
+   "series": "kham",
+   "opening": "Ôi! Nhà mình đầy đồ đỏ đẹp quá!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🧧",
+    "🌸",
+    "🟩",
+    "🏮",
+    "👪",
+    "👋",
+    "💛"
+   ],
+   "title": "Bánh Chưng Xanh Ngày Tết",
+   "topic": "BÉ KHÁM PHÁ — Bánh Chưng Xanh Ngày Tết",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-19"
   }
  ],
  "series": {
-  "kham": 20,
+  "kham": 21,
   "ky": 31,
   "dem": 21,
   "chu": 15
