@@ -534,7 +534,7 @@ tags: #ChínhTả #SữaSửa
 mau: Hai bé tranh luận rồi cùng thử
 # hook|lop_hoc|🥛 🚲 ❓|||
 T! Anh viết: Bố sữa xe đạp nè!
-V? Anh Tôm viết nhầm rồi!
+V? Ơ! Xe đạp uống sữa sao anh? [cười]
 # problem|lop_hoc|🥛 🚲 ❓|||
 V~ Sữa để uống. Còn sửa là làm hết hỏng.
 T~ Hai chữ giống nhau mà dấu khác nhau!
@@ -542,14 +542,14 @@ T~ Hai chữ giống nhau mà dấu khác nhau!
 V! Sờ ưa sưa, ngã sữa. Bé uống sữa.
 T! Sờ ưa sưa, hỏi sửa. Bố sửa xe đạp.
 V. Bé đọc theo: sữa, sửa!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh đổ sữa vào xe cho xe khỏe! [cười]
 # answer|lop_hoc|🥛 🔧 🚲|||
 T. Anh sửa lại rồi. Bố sửa xe đạp.
 V. Còn sữa thì để bé uống ngon!
 # interact|lop_hoc|🥛 🔧 🚲||r|5
 V? Xe hỏng thì sữa hay sửa? Bé chọn nhé!
 # end|lop_hoc|🔧 🚲 🎉|sửa||
-T! Sửa, dấu hỏi! Xe hỏng thì sửa! [cười chung]
+T! Xe uống sữa? Không! Xe cần sửa! [cười chung]
 
 === chu 192
 title: Hành Trình Bốn Trạm Ôn Bài Cũ Nè
@@ -572,11 +572,11 @@ T! Trạm một: voi vần oi.
 V! Trạm hai: nhanh và chậm là hai từ trái nghĩa.
 T! Trạm ba: cà chua màu đỏ. Trạm bốn: Quảng Trị viết hoa!
 V. Bé đọc theo: voi, chậm, đỏ!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Voi thi chạy với rùa. Rùa còn đang vươn vai! [cười]
 # answer|san_choi|🗺️ ⭐ 😊|||
-V. Bốn trạm xong rồi!
+V. Bốn trạm xong rồi! Em đi mỏi chân luôn! [cười]
 T. Bé trả lời đúng cả bốn trạm đó!
 # interact|san_choi|🐢 💨 ❓||r|5
 V? Rùa bò nhanh hay chậm? Bé chọn nhé!
-# end|san_choi|🐢 ⭐ 🎉|chậm||
-T! Rùa bò chậm! Bé nhận bốn ngôi sao! [cười chung]
+# end|san_choi|🐢 🐘 ⭐ 🎉|chậm||
+T! Rùa bò chậm rì. Voi đợi mỏi cả chân! [cười chung]
