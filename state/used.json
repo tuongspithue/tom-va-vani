@@ -1,5 +1,5 @@
 {
- "n": 109,
+ "n": 110,
  "episodes": [
   {
    "code": "TV001",
@@ -1783,10 +1783,30 @@
    "topic": "BÉ HỌC KỸ NĂNG — Lạc Mất Mẹ Ở Cửa Hàng",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-20"
+  },
+  {
+   "code": "TV110",
+   "series": "kham",
+   "opening": "Ơ, cái bóng cứ đi theo Vani!",
+   "bg": "san_choi",
+   "emoji": [
+    "🧒",
+    "☀️",
+    "🌑",
+    "🔦",
+    "🖐️",
+    "🐰",
+    "👋",
+    "💛"
+   ],
+   "title": "Cái Bóng Theo Tôm Khắp Nơi",
+   "topic": "BÉ KHÁM PHÁ — Cái Bóng Theo Tôm Khắp Nơi",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-20"
   }
  ],
  "series": {
-  "kham": 23,
+  "kham": 24,
   "ky": 33,
   "dem": 21,
   "chu": 16
