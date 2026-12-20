@@ -1,5 +1,5 @@
 {
- "n": 106,
+ "n": 107,
  "episodes": [
   {
    "code": "TV001",
@@ -1726,12 +1726,29 @@
    "topic": "BÉ KHÁM PHÁ — Bông Hoa Nào Có Ong Ghé?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-19"
+  },
+  {
+   "code": "TV107",
+   "series": "chu",
+   "opening": "Hu hu! Cú mèo ơi, đừng khóc!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🦉",
+    "🧢",
+    "✏️",
+    "👋",
+    "💛"
+   ],
+   "title": "Cú Mèo Mũ Chữ U Cười Tươi",
+   "topic": "BÉ HỌC CHỮ CÁI — Cú Mèo Mũ Chữ U Cười Tươi",
+   "age": "A (2–3 tuổi)",
+   "date": "2026-12-20"
   }
  ],
  "series": {
   "kham": 22,
   "ky": 32,
   "dem": 21,
-  "chu": 15
+  "chu": 16
  }
 }
