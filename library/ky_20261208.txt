@@ -18,11 +18,11 @@ V. Anh ngáp dài, chơi không nổi nữa.
 T- Đầu anh nặng, tay anh mỏi.
 # explore|phong_ngu|🛏️ 🧸 🌙||r|0
 V! Mình nằm xuống ôm gấu bông nhé.
-T. Nhắm mắt, nghe thật yên tĩnh.
-# explore|phong_ngu|😊 ⚡ ⚽||r|0
+T. Nhắm mắt, nghe yên tĩnh. Khò khò! [cười]
+# explore|phong_ngu|😊 ⚡ ⚽ 🧸||r|0
 V. Nghỉ xong, người khỏe lại ngay.
 T! Chiều nay anh chơi bóng được rồi.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Gấu bông cũng ngáy khò khò nè! [cười]
 # interact|phong_ngu|😴 🛏️ 🧸 🙋|||5
 V? Buồn ngủ buổi trưa, bé nên làm gì?
 # end|phong_ngu|🛏️ 😊 ⚡|||0
@@ -52,7 +52,7 @@ T. Mẹ ơi, con ngứa sau khi ăn!
 # explore|phong_khach|👩 🏥 🚫||r|0
 V. Mẹ sẽ xem và nhờ bác sĩ giúp.
 T. Anh sẽ không tự ăn món đó nữa.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Anh Tôm mà bị ngứa vì tôm, lạ ghê nha! [cười]
 # interact|bep|🍤 🤚 👩 🙋|||5
 V? Ăn xong thấy ngứa, bé nói với ai?
 # end|phong_khach|👩 😣 😊|||0
@@ -77,12 +77,12 @@ T! Đèn giao thông, thi đố vui nhé!
 T. Vòng một, đèn đỏ thì sao?
 V! Đèn đỏ thì dừng lại chờ.
 # explore|san_choi|🟡 👀 🐢||r|0
-T. Vòng hai, đèn vàng thì sao?
+T. Vòng hai, đèn vàng như quả chuối nháy mắt! Thì sao? [cười]
 V~ Đèn vàng, mình đứng lại, nhìn kỹ.
 # explore|san_choi|🟢 🚶 👩||r|0
 V. Vòng ba, đèn xanh mình đi, nắm tay mẹ.
 T! Nắm tay người lớn mới an toàn.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Anh Tôm nhớ rồi, đèn đỏ là chân dính keo! [cười]
 # interact|san_choi|🔴 🟢 🚦 🙋|||5
 T? Đèn đỏ thì bé làm gì?
 # end|san_choi|🔴 🛑 🚦|||0
@@ -111,8 +111,8 @@ V! Mình nói to, con không nhận ạ.
 T. Rồi anh quay lại chỗ mẹ ngay.
 # explore|san_choi|👩 🤗 🏠||r|0
 V. Kể cho mẹ nghe chuyện vừa rồi.
-T! Mẹ khen anh làm đúng lắm.
-V! Ha ha, em thấy vui ghê! [cười]
+T! Mẹ khen anh, còn ôm anh ba cái! [cười]
+V! Anh tập nói không, nghe oai như tướng quân! [cười]
 # interact|san_choi|🍬 🧑 🙅 🙋|||5
 V? Người lạ cho kẹo, bé nói gì?
 # end|san_choi|🙅 👩 😊|||0
@@ -130,7 +130,7 @@ field: An toàn bản thân
 look: explorer,default|flag,flower
 tags: #ĐiSiêuThị #AnToàn #BéHọcKỹNăng
 mau: Kể chuyện từng bước
-# hook|cho_que|🛒 🧸 🏃|||0
+# hook|cho_que|🛒 🧸^1.8 🏃|||0
 V! Tôm ơi, anh chạy đi đâu thế?
 T? Anh thấy gấu bông to quá!
 # problem|cho_que|🛒 🧸 😟|||0
@@ -139,10 +139,10 @@ V~ Siêu thị rộng, dễ lạc lắm.
 # explore|cho_que|🛒 🧍 ✋||r|0
 V. Mình đứng yên tại chỗ, không chạy.
 T. Anh nhờ cô nhân viên gọi mẹ.
-# explore|cho_que|👩 🤗 🛒||r|0
+# explore|cho_que|👩 🤗 🛒 🧸||r|0
 V! Mẹ đến rồi, anh nắm tay mẹ.
-T. Lần sau anh đi cạnh xe đẩy.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T. Lần sau anh dính chặt xe đẩy như kẹo cao su! [cười]
+V! Gấu bông còn ngẩn ngơ nhìn anh đi mất! [cười]
 # interact|cho_que|🛒 👩 😟 🙋|||5
 V? Lạc mẹ trong siêu thị, bé làm gì?
 # end|cho_que|🧍 👩 😊|||0
@@ -168,11 +168,11 @@ V. Bạn nhìn bút lăn khắp sàn, buồn lắm.
 T~ Chỉ nói xin lỗi thôi có đủ không?
 # explore|lop_hoc|🗣️ 🙏 😊||r|0
 V! Nói xin lỗi bạn nhé, mình lỡ rồi.
-T. Rồi anh cùng bạn nhặt bút lên.
+T. Rồi anh nhặt bút, cây nào cũng lăn trốn! [cười]
 # explore|lop_hoc|✏️ 🧰 🤝||r|0
 T. Anh xếp bút gọn vào hộp cho bạn.
 V. Bạn mỉm cười, vui lại rồi.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Bút về hộp rồi, ngủ ngoan nhé! [cười]
 # interact|lop_hoc|✏️ 🖍️ 🙏 🙋|||5
 V? Lỡ làm rơi đồ bạn, bé làm gì?
 # end|lop_hoc|🙏 ✏️ 🤝|||0
@@ -197,12 +197,12 @@ V? Sao tay anh run run vậy?
 T. Anh sợ nói sai, các bạn nhìn anh.
 V. Run một chút là bình thường mà.
 # explore|lop_hoc|🌬️ 🧍 😮||r|0
-V! Bước một, hít vào thật sâu.
+V! Bước một, hít sâu, phồng bụng như bóng bay! [cười]
 T. Bước hai, đứng thẳng, nhìn các bạn.
 # explore|lop_hoc|🗣️ 🐢 👏||r|0
 V. Bước ba, nói thật chậm và rõ.
 T! Bước bốn, kể xong, mình mỉm cười.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Anh nói chậm như bạn rùa, ai cũng nghe rõ! [cười]
 # interact|lop_hoc|🎤 🌬️ 🧍 🙋|||5
 V? Sắp kể trước lớp, bé thở thế nào?
 # end|lop_hoc|🎤 😊 👏|||0
@@ -225,14 +225,14 @@ T! Anh mua bánh mì bằng tờ lớn!
 V? Cô bán hàng thối lại bao nhiêu?
 # problem|cho_que|💵 🪙 🤔|||0
 T~ Cô đưa anh một nắm tiền lẻ.
-V. Đừng bỏ vào túi vội nhé.
+V. Đừng nhét túi vội, tiền lẻ chạy trốn mất! [cười]
 # explore|cho_que|🪙 💵 👀||r|0
 V! Mình đếm lại từng tờ tiền thối.
 T. Đủ rồi, anh nói cảm ơn cô.
 # explore|cho_que|🥖 🙏 👩||r|0
 T. Anh đưa tiền thối cho mẹ giữ.
 V. Mẹ khen anh cẩn thận lắm.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Tiền lẻ leng keng, anh như ông chủ tiệm! [cười]
 # interact|cho_que|💵 🪙 👀 🙋|||5
 V? Nhận tiền thối rồi, bé làm gì?
 # end|cho_que|🪙 ✅ 😊|||0
@@ -252,7 +252,7 @@ tags: #ThờiKhóaBiểu #SắpCặp #BéHọcKỹNăng
 mau: Tôm làm sai Vani sửa
 # hook|phong_ngu|🎒 📖 ❓|||0
 V? Anh mang sách toán, mà mai học vẽ!
-T- Ôi, anh sắp cặp sai rồi.
+T- Ôi, anh sắp cặp sai, bỏ cả dép vào luôn! [cười]
 # problem|phong_ngu|📅 🎒 😟|||0
 T~ Làm sao anh biết mai học gì?
 V. Mình xem thời khóa biểu trước.
@@ -262,7 +262,7 @@ T. Vậy anh cần bút màu và sách đọc.
 # explore|phong_ngu|🎒 🖍️ 📖||r|0
 T. Anh xếp bút màu và sách vào cặp.
 V. Sắp cặp từ tối, sáng đỡ vội.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Sách toán ở nhà ngủ nướng một ngày! [cười]
 # interact|phong_ngu|📅 🎒 🖍️ 🙋|||5
 V? Muốn biết mai học gì, bé xem gì?
 # end|phong_ngu|📅 🎒 😊|||0
@@ -285,14 +285,14 @@ V! Thử thách ba vòng bắt đầu nào!
 T? Mình cùng vượt qua nhé, Vani!
 # problem|san_choi|😴 🛏️ 🧸|||0
 V. Vòng một: buổi trưa mệt, ta làm gì?
-T. Mình nằm nghỉ một chút.
+T. Mình nằm nghỉ, gấu bông ngáy khò khò! [cười]
 # explore|san_choi|🚦 🔴 🛑||r|0
 V! Vòng hai: gặp đèn đỏ thì sao?
 T. Mình dừng lại, nắm tay người lớn.
 # explore|san_choi|✏️ 🙏 🤝||r|0
 V. Vòng ba: lỡ làm rơi bút của bạn?
 T. Xin lỗi, rồi nhặt giúp bạn.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Cây bút lăn mãi, anh đuổi theo như đua xe! [cười]
 # interact|san_choi|🚦 🔴 🛑 🙋|||5
 V? Bé chọn đáp án đúng ở vòng hai nhé!
 # end|san_choi|🏆 😊 🎉|||0

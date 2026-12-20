@@ -319,11 +319,11 @@ V. Vòng một: việc của lớp nhỏ thôi.
 T~ Quét lớp, xếp ghế, đổ rác.
 # explore|lop_hoc|🧹 🪑||r|0
 V! Vòng hai: ai làm cho đến cuối?
-T. Anh làm tới khi xong mới nghỉ.
+T. Anh quét mãi, bụi chạy trốn hết rồi! [cười]
 # explore|lop_hoc|🧹 🪑 🗑️ ✨||r|0
 V. Vòng ba: lớp sạch thì ai vui?
 T. Cả lớp vui, anh cũng tự hào.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Ghế xếp thẳng hàng, nhìn như lính nhí! [cười]
 # interact|lop_hoc|🧹 🪑 🗑️ 🙋|||5
 V? Đến phiên bé, bé làm hết việc không?
 # end|lop_hoc|🧹 🪑 😊|||0
@@ -346,14 +346,14 @@ T! Cà chua đỏ thật đẹp, bao nhiêu ạ?
 V? Anh hỏi lịch sự nhé, không hét lên đâu.
 # problem|cho_que|🍅 💰 ❓|||0
 V~ Nếu thấy hơi mắc thì làm sao?
-T. Bác ơi, bớt cho con chút được không ạ?
+T. Bác ơi, bớt cho con chút được không ạ? Con xin nhỏ nhẹ nè! [cười]
 # explore|cho_que|🍅 🙏 💰||r|0
 V. Bác nói được, mình cảm ơn bác.
 T. Bác nói không được, mình vẫn cảm ơn.
 # explore|cho_que|🍅 🥬 🧺 😊||r|0
 V! Nói nhỏ nhẹ, người bán vui, mình cũng vui.
 T. Không nài nỉ, không giận dỗi.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Cà chua nghe lịch sự, đỏ mặt luôn! [cười]
 # interact|cho_que|🍅 💰 🙏 🙋|||5
 V? Bác không bớt giá, bé nói câu gì?
 # end|cho_que|🍅 🙏 😊|||0
@@ -375,7 +375,7 @@ mau: Hành trình bốn bước
 T! Sắp sinh nhật mẹ rồi, mua gì đây?
 V? Muốn có quà thì mình làm sao?
 # problem|phong_khach|💰 🐷 ❓|||0
-V~ Quà thì cần tiền mà ống heo còn ít.
+V~ Ống heo lắc lên, kêu lẹt xẹt, còn ít tiền! [cười]
 T. Mình cần một kế hoạch nhỏ.
 # explore|phong_khach|🎁 🌸 📝||r|0
 V. Một, chọn món quà vừa với tiền.
@@ -383,7 +383,7 @@ T. Hai, anh chọn một bông hoa giấy.
 # explore|phong_khach|🐷 💰 📅||r|0
 V! Ba, mỗi ngày bỏ thêm một ít tiền.
 T. Bốn, đủ tiền thì cùng đi mua.
-V! Hihi, em cười đau cả bụng! [cười]
+T! Ống heo đói, đòi ăn thêm tiền! [cười]
 # interact|phong_khach|🐷 💰 🎁 🙋|||5
 V? Muốn mua quà, bé để dành vào đâu?
 # end|phong_khach|🐷 🎁 😊|||0
@@ -401,19 +401,19 @@ field: Tự chủ & tư duy
 look: sport,party|flag,balloon
 tags: #ThờiGian #ĐồngHồ #BéHọcKỹNăng
 mau: Thí nghiệm dự đoán
-# hook|vuon|⏱️ 🌳 ❓|||0
+# hook|vuon|⏱️^1.8 🌳 ❓^0.8|||0
 T? Một phút dài hay ngắn nhỉ?
 V! Mình cùng thử đo xem nào!
 # problem|vuon|⏱️ 🤔 ⏳|||0
 V~ Anh đoán một phút làm được gì?
-T. Chắc chẳng làm được gì đâu.
+T. Chắc chỉ đủ ngáp một cái thôi! [cười]
 # explore|vuon|⏱️ 🧱||r|0
 V. Em bấm giờ, anh xếp khối nhé.
 T. Một phút, anh xếp được nhiều khối ghê.
 # explore|vuon|⏱️ 🧹 🧸 ✨||r|0
 V! Một phút còn đủ cất đồ chơi nữa.
 T. Hóa ra một phút làm được nhiều việc.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Gấu bông chưa kịp ngáp, mình đã xong! [cười]
 # interact|vuon|⏱️ 🧱 🧸 🙋|||5
 V? Trong một phút, bé làm được việc gì?
 # end|vuon|⏱️ 🧸 😊|||0
@@ -439,11 +439,11 @@ T. Ừm, tranh bạn vẽ xấu quá à!
 V- Bạn Na buồn rồi, mình nói lại nhé.
 # explore|lop_hoc|🖼️ 🌈 👍||r|0
 V. Bước một: khen điều mình thích.
-T. Bạn tô màu cầu vồng đẹp quá!
+T. Bạn tô cầu vồng đẹp quá, anh muốn nhảy vào luôn! [cười]
 # explore|lop_hoc|🖼️ 🖍️ 💬||r|0
 V! Bước hai: góp ý bằng lời dịu dàng.
 T. Nếu thêm mặt trời thì tranh càng đẹp.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Mặt trời cười toe, chắc muốn vào tranh lắm! [cười]
 # interact|lop_hoc|🖼️ 👍 💬 🙋|||5
 V? Xem tranh bạn, bé nói điều gì trước?
 # end|lop_hoc|🖼️ 👍 😊|||0
@@ -469,11 +469,11 @@ T- Viết tay phải mới đúng chứ!
 V~ Ai nói vậy? Mình cùng thử xem.
 # explore|san_choi|✏️ 🖐️ 📄||r|0
 V. Em viết bằng tay phải này.
-T. Anh thử viết bằng tay trái nhé.
+T. Anh thử tay trái nhé. Ôi, chữ nhảy múa! [cười]
 # explore|san_choi|✏️ 🖐️ 😊||r|0
 V! Ai cũng viết được, chỉ khác tay thôi.
 T. Mỗi bạn một cách, đều bình thường.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Chữ anh như sâu bò, mà vẫn đọc được! [cười]
 # interact|san_choi|✏️ 🖐️ 🙋|||5
 V? Bạn viết tay trái có sai không nhỉ?
 # end|san_choi|✏️ 🖐️ 😊|||0
@@ -499,11 +499,11 @@ V~ Bấm mua là mất tiền thật của mẹ.
 T- Suýt nữa anh bấm rồi.
 # explore|phong_khach|📱 ✋ 🚫||r|0
 V. Mình dừng tay lại, không bấm.
-T. Thấy nút mua là anh dừng ngay.
+T. Thấy nút mua, tay anh rụt như rùa! [cười]
 # explore|phong_khach|📱 👩 🗣️||r|0
 V! Rồi chạy đi hỏi mẹ hoặc bố.
 T. Mẹ sẽ quyết định giúp con.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Kim cương lấp lánh, ví mẹ thì không nha! [cười]
 # interact|phong_khach|📱 💎 👩 🙋|||5
 V? Thấy nút mua trên máy, bé làm gì?
 # end|phong_khach|📱 👩 😊|||0
@@ -532,8 +532,8 @@ V. Mình hít vào thật chậm, thở ra từ từ.
 T. Anh thấy tim bớt đập nhanh rồi.
 # explore|phong_ngu|📚 ✅ 📝||r|0
 V! Rồi ôn từng phần nhỏ thôi.
-T. Mỗi tối anh ôn một bài, vừa sức.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T. Mỗi tối ôn một bài, vừa sức. Còn lại ngủ ngon! [cười]
+V! Hít sâu, thở ra, nỗi lo xẹp như bong bóng! [cười]
 # interact|phong_ngu|📚 🌬️ 😟 🙋|||5
 V? Bé thấy lo thì làm gì nhỉ?
 # end|phong_ngu|📚 🌬️ 😊|||0
@@ -551,7 +551,7 @@ field: An toàn bản thân
 look: rain,rain|umbrella,book
 tags: #AnToàn #TrờiBão #BéHọcKỹNăng
 mau: Luyện tập tình huống
-# hook|troi_mua|🌧️ 💨 🏠|||0
+# hook|troi_mua|🌧️^1.7 💨^1.5 🏠^0.8|||0
 V! Gió to quá, mưa đổ ào ào!
 T? Anh muốn chạy ra sân chơi.
 # problem|troi_mua|⛈️ 🌳 ⚠️|||0
@@ -562,8 +562,8 @@ V. Mình ở trong nhà cùng cả nhà.
 T. Anh đứng xa cửa sổ cho an toàn.
 # explore|troi_mua|📚 🎲 🧩||r|0
 V! Trong nhà vẫn có trò vui đó.
-T. Mình đọc sách và xếp hình nhé.
-V! Hihi, em cười đau cả bụng! [cười]
+T. Mình đọc sách, xếp hình. Anh xếp mèo thành thuyền! [cười]
+V! Gió hú hu ngoài kia, mình hát oai oái trong này! [cười]
 # interact|troi_mua|⛈️ 🏠 👪 🙋|||5
 V? Trời bão, bé ở ngoài hay trong nhà?
 # end|troi_mua|🏠 👪 😊|||0
@@ -586,14 +586,13 @@ V! Thử thách ba vòng bắt đầu rồi!
 T? Mình cùng vượt qua nhé, Vani!
 # problem|san_choi|⏱️ 🧱 🧸|||0
 V. Vòng một: một phút, ta làm việc gì?
-T. Mình cất đồ chơi cho gọn.
+T. Mình cất đồ chơi gọn, gấu bông xếp hàng! [cười]
 # explore|san_choi|🐷 💰 🎁||r|0
 V! Vòng hai: có tiền thì để dành.
-T. Để dành từng ít, sẽ mua được quà.
+T. Heo đất ăn dần, no căng bụng rồi! [cười]
 # explore|san_choi|🔥 🚫 👩||r|0
 V. Vòng ba: thấy lửa, mình làm gì?
 T. Không chạm, gọi người lớn ngay.
-V! Ha ha, em thấy vui ghê! [cười]
 # interact|san_choi|⏱️ 🐷 👩 🙋|||5
 V? Bé chọn câu đúng ở vòng ba nhé!
 # end|san_choi|🏆 😊 🎉|||0
