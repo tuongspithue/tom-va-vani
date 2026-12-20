@@ -20,7 +20,7 @@ T~ Em giúp anh tính với nhé!
 V. Ba trăm hai mươi gồm ba trăm và hai chục.
 T. Hai chục cộng ba chục là năm chục.
 V! Hàng trăm cứ giữ nguyên!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh đọc nhanh quá, cuốn sách xin nghỉ luôn! [cười]
 # answer|phong_ngu|📖 🌙|350||
 T. Ba trăm hai mươi cộng ba mươi bằng ba trăm năm mươi.
 V. Anh đọc tới trang ba trăm năm mươi rồi đi ngủ.
@@ -42,7 +42,7 @@ field:
 mau: Tôm làm sai, Vani sửa
 # hook|lop_hoc|🔵 🏪 ❌|||
 V? Anh Tôm ơi, anh tính sai rồi!
-T? Có năm trăm viên bi, bán hai trăm viên. Còn bốn trăm, đúng không?
+T? Có năm trăm viên bi, bán hai trăm viên. Còn bốn trăm, đúng không? Anh tự tin lắm! [cười]
 # problem|lop_hoc|🔵 🏪|||
 V~ Năm trăm trừ hai trăm. Anh thử nghĩ lại xem.
 T~ Ừ, anh cũng chưa chắc lắm.
@@ -50,7 +50,7 @@ T~ Ừ, anh cũng chưa chắc lắm.
 V. Một trăm cũng như một nhóm. Năm nhóm trừ hai nhóm.
 T. Năm trừ hai bằng ba.
 V! Vậy là ba trăm!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ối! Anh tính sai, bi lăn đi đâu hết rồi! [cười]
 # answer|lop_hoc|🔵x3|300||
 T. Còn ba trăm viên bi. Anh hiểu rồi.
 V. Anh nhớ nhé, trăm trừ trăm!
@@ -80,7 +80,7 @@ V~ Ba cỏ, bốn cỏ, năm cỏ nữa.
 V. Bốn lần một bằng bốn. Bốn lần hai bằng tám.
 T. Bốn lần ba mười hai. Bốn lần bốn mười sáu.
 V! Bốn lần năm hai mươi!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Đọc đồng dao một hồi, cỏ cũng nhảy theo nhịp! [cười]
 # answer|vuon|🍀x5 🌿|20||
 T. Năm cỏ có hai mươi lá.
 V. Đọc đồng dao nên nhớ lâu.
@@ -110,7 +110,7 @@ V~ Nghĩ bảng bốn đi anh!
 V. Bốn lần tám bằng ba mươi hai.
 T. Vậy ba mươi hai chia bốn bằng tám!
 V! Chia là làm ngược của nhân.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Trứng chui vào hộp như đi ngủ! Chúc trứng ngủ ngon! [cười]
 # answer|bep|📦 🥚x8|8||
 T. Mỗi hộp có tám quả trứng.
 V. Bếp trưởng khen hai anh em.
@@ -140,7 +140,7 @@ T. Ba trăm năm mươi!
 V. Vòng hai. Bảy trăm trừ ba trăm bằng bốn trăm.
 T. Vòng ba. Bốn lần ba bằng mười hai.
 V! Anh em đều đúng cả ba vòng.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Cả hai đều đúng, ban giám khảo gãi đầu luôn! [cười]
 # answer|san_choi|🏆 🏅|||
 T. Vậy cúp vàng chia đôi nhé!
 V. Còn một câu hỏi phụ nữa.
@@ -171,7 +171,7 @@ V? Tại sao ạ?
 T. Một năm chia mười hai tháng. Tháng hai được chia ít ngày nhất.
 V. Có năm tháng hai thêm một ngày không?
 T. Có! Năm nhuận tháng hai có hai mươi chín ngày.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Ối, tháng hai ngắn như cái bánh bị cắn mất một miếng! [cười]
 # answer|phong_khach|📅 ✅|28||
 T. Bình thường tháng hai có hai mươi tám ngày.
 V. Đếm trên lịch cho chắc!
@@ -201,7 +201,7 @@ V~ Mình cộng thử cho chắc.
 V. Năm trăm cộng năm trăm là một nghìn.
 T. Một nghìn gam bằng một ki-lô-gam.
 V! Đặt lên cân, kim chỉ đúng một!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Cân kêu một ki-lô rồi! Cân cũng biết đếm! [cười]
 # answer|cho_que|⚖️ 🍚|1000||
 T. Hai túi gạo nặng một nghìn gam.
 V. Một nghìn gam chính là một ki-lô-gam.

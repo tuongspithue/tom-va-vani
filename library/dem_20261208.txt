@@ -223,7 +223,7 @@ field:
 mau: Tôm làm sai, Vani sửa
 # hook|lop_hoc|🍐x2 🍊x3 ❌|||
 V! Tôm tính sai rồi!
-T? Hai cộng ba nhân bốn bằng hai mươi!
+T? Hai cộng ba nhân bốn bằng hai mươi! Anh giỏi chưa? [cười]
 # problem|lop_hoc|🍐x2 🍊x12|||
 V~ Có hai quả ổi, thêm ba túi cam.
 T~ Mỗi túi bốn quả cam. Tất cả mấy quả?
@@ -231,7 +231,7 @@ T~ Mỗi túi bốn quả cam. Tất cả mấy quả?
 V. Nhân trước, cộng sau nhé.
 T. Ba túi mỗi túi bốn quả, là mười hai quả cam.
 V! Mười hai cộng hai quả ổi bằng mười bốn!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ối! Anh cộng trước nên cam giận bỏ đi rồi! [cười]
 # answer|lop_hoc|🍐x2 🍊x12|14||
 T. Mười bốn quả mới đúng.
 V. Nhân trước, cộng sau, đừng quên nhé!
@@ -255,13 +255,13 @@ mau: Kể chuyện từng bước
 T! Bác nông dân có ba giỏ trứng!
 V? Mỗi giỏ hai chục quả. Tất cả mấy quả?
 # problem|dong_que|🧺x3 🥚|||
-T~ Hai chục là hai mươi, đếm mệt lắm.
+T~ Hai chục là hai mươi, đếm hoài trứng nở luôn! [cười]
 V~ Mình nhân chục, chỉ cần nhân hai trước.
 # explore|dong_que|🧺x3 🥚|3x2|r|
 V. Ba lần hai bằng sáu.
 T. Vậy ba lần hai chục bằng sáu chục.
 V! Sáu chục là sáu mươi quả trứng!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Sáu mươi quả! Gà mái chắc mệt lả rồi! [cười]
 # answer|dong_que|🧺x3 🥚|60||
 T. Ba giỏ có sáu mươi quả trứng.
 V. Nhân chục thì thêm chữ chục vào sau.
@@ -283,7 +283,7 @@ field:
 mau: Hành trình bốn bước
 # hook|bien|⛵ 🌊 🏝️|||
 V! Thuyền của mình qua bốn bến toán!
-T? Trả lời đúng mới được cập bến!
+T? Trả lời sai là thuyền quay vòng vòng đó! [cười]
 # problem|bien|⛵ 🏝️|||
 V~ Bến một: ngoặc hai cộng ba, nhân hai.
 T~ Bến hai: hai cộng ba nhân hai.
@@ -291,7 +291,7 @@ T~ Bến hai: hai cộng ba nhân hai.
 T. Bến một: hai cộng ba bằng năm, nhân hai là mười.
 V. Bến hai: nhân trước, ba nhân hai bằng sáu, cộng hai bằng tám.
 T! Bến ba: ba lần hai chục là sáu mươi!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Oa, thuyền bay như tên lửa luôn! [cười]
 # answer|bien|⛵ 🏝️ 🔵x13|60||
 V. Bến bốn: mười ba viên bi chia bốn bạn, dư một.
 T. Cập bến cả bốn nơi rồi!
@@ -321,7 +321,7 @@ V~ Đặt đầu bút đúng vạch không rồi đọc số.
 V. Bút chì dài chín xăng-ti-mét.
 T. Thước dài mười lăm xăng-ti-mét.
 V! Chín bé hơn mười lăm, thước dài hơn!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Ôi, bút chì lùn tịt bên cạnh thước cao lênh khênh! [cười]
 # answer|lop_hoc|✏️^1.2 📏^2.0|15-9||
 T. Mười lăm trừ chín bằng sáu.
 V. Thước dài hơn bút sáu xăng-ti-mét.
@@ -351,7 +351,7 @@ T~ Ruy băng dài hơn nhiều, nên dùng mét.
 V. Một mét bằng một trăm xăng-ti-mét.
 T. Một trăm cộng một trăm là hai trăm.
 V! Hai mét bằng hai trăm xăng-ti-mét!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Hai mét! Quấn Tôm thành cái kẹo luôn! [cười]
 # answer|vuon|🎀^2.0 📏^0.6|200||
 T. Cuộn ruy băng dài hai trăm xăng-ti-mét.
 V. Dài hơn thước kẻ rất nhiều!
@@ -381,7 +381,7 @@ T~ Mỗi hàng có bốn viên gạch.
 V. Một hàng bốn viên, hai hàng tám viên.
 T. Ba hàng là mười hai viên.
 V! Ba lần bốn bằng mười hai viên gạch!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Nền sạch bóng, soi thấy cả mặt Tôm! [cười]
 # answer|phong_khach|🟦x12|12||
 T. Nền nhà cần mười hai viên gạch.
 V. Đếm theo hàng nhanh hơn đếm từng viên.
@@ -411,9 +411,9 @@ V~ Từ tám, lùi ba bước, thỏ đến đâu?
 V. Tám, bảy, sáu, năm.
 T. Thỏ lùi ba bước đến số năm.
 V! Tám trừ ba bằng năm!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Thỏ lùi bước nào, tai cũng rung rinh! [cười]
 # answer|san_choi|🐇 🥕|5||
-T. Giờ thỏ nhảy tới bốn bước.
+T. Giờ thỏ thấy cà rốt, nhảy tới bốn bước! [cười]
 V. Năm, sáu, bảy, tám, chín. Thỏ đến số chín!
 # interact|san_choi|🐇 🔢|||5
 V? Thỏ ở số sáu, nhảy tới ba bước. Thỏ đến số mấy?
@@ -441,10 +441,10 @@ T~ Câu hai: hai hàng, mỗi hàng ba viên gạch.
 T. Hai mét bằng hai trăm xăng-ti-mét.
 V. Hai lần ba bằng sáu viên gạch.
 T! Thỏ ở số mười, lùi bốn bước đến sáu!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Anh đoán trúng liên tục, mưa cũng ngạc nhiên! [cười]
 # answer|troi_mua|🏆 🐇|6||
 V. Cả ba câu mình đều đúng!
-T. Hòa nhau rồi, vui quá!
+T. Hòa nhau rồi, cúp vàng đang cười kìa! [cười]
 # interact|troi_mua|🐇 🔢|||5
 V? Câu cuối: thỏ ở số bảy, nhảy tới hai bước. Đến số mấy?
 # end|troi_mua|🏆 🐇|7+2||
@@ -471,7 +471,7 @@ T~ Hai số na ná nhau, so sao đây?
 V. So hàng trăm trước, cùng là ba trăm.
 T. So hàng chục: bốn chục bé hơn năm chục.
 V! Ba trăm bốn mươi lăm bé hơn ba trăm năm mươi tư!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Ôi, hai số như anh em sinh đôi, chỉ đổi chỗ chữ số! [cười]
 # answer|phong_ngu|📚|354||
 T. Sách của Vani dày hơn.
 V. Số trang nhiều hơn thì sách dày hơn.
@@ -501,7 +501,7 @@ V~ Một trăm nghìn đổi được mấy tờ?
 V. Hai mươi, bốn mươi, sáu mươi.
 T. Tám mươi, một trăm.
 V! Đếm cách hai mươi năm lần thì đủ một trăm!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Một tờ to chia thành năm tờ nhỏ, như chia kẹo! [cười]
 # answer|cho_que|💰x5 🥬|5||
 T. Đổi được năm tờ hai mươi nghìn.
 V. Cô bán rau cười vui vẻ.
@@ -531,7 +531,7 @@ T~ Giờ ra chơi mười lăm phút. Tất cả mấy phút?
 V. Bốn mươi lăm cộng năm là năm mươi.
 T. Năm mươi cộng mười là sáu mươi.
 V! Sáu mươi phút bằng một giờ!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Giờ học thì lâu, giờ ra chơi thì vèo một cái! [cười]
 # answer|lop_hoc|⏰ 🔔|60||
 T. Tiết học cộng ra chơi là một giờ.
 V. Chuông lại reng, vào học thôi!
@@ -561,7 +561,7 @@ T~ Nhưng nhìn kỹ còn một hình nữa.
 V. Bốn hình vuông nhỏ.
 T. Cả viên gạch lớn cũng là hình vuông.
 V! Bốn cộng một bằng năm hình vuông!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Hình lớn trốn trong hình nhỏ, nấp giỏi thật! [cười]
 # answer|bep|🟥x4 🔲|5||
 T. Tất cả có năm hình vuông.
 V. Thám tử nhớ đếm cả hình lớn nhé!
@@ -591,7 +591,7 @@ V~ Hộp hai: một trăm nghìn đổi mấy tờ hai mươi nghìn?
 V. Hộp một: tám lớn hơn không, nên hai trăm bảy mươi tám lớn hơn.
 T. Hộp hai: đếm cách hai mươi năm lần là năm tờ.
 V! Hộp ba: bốn mươi lăm cộng mười lăm bằng sáu mươi phút!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Hộp quà rung rung, chắc kẹo trong đó đang nhảy múa! [cười]
 # answer|dong_que|🎁x3 ✨|60||
 T. Cả ba hộp mình đều trả lời đúng!
 V. Mở quà thôi, quà là kẹo ngọt!
