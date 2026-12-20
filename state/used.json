@@ -1,5 +1,5 @@
 {
- "n": 107,
+ "n": 108,
  "episodes": [
   {
    "code": "TV001",
@@ -1743,10 +1743,30 @@
    "topic": "BÉ HỌC CHỮ CÁI — Cú Mèo Mũ Chữ U Cười Tươi",
    "age": "A (2–3 tuổi)",
    "date": "2026-12-20"
+  },
+  {
+   "code": "TV108",
+   "series": "kham",
+   "opening": "Em không ăn rau đâu! Chán lắm!",
+   "bg": "bep",
+   "emoji": [
+    "🥬",
+    "🥦",
+    "🥕",
+    "🌽",
+    "💪",
+    "✨",
+    "👋",
+    "💛"
+   ],
+   "title": "Rau Xanh Có Phép Thuật Gì?",
+   "topic": "BÉ KHÁM PHÁ — Rau Xanh Có Phép Thuật Gì?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-20"
   }
  ],
  "series": {
-  "kham": 22,
+  "kham": 23,
   "ky": 32,
   "dem": 21,
   "chu": 16
