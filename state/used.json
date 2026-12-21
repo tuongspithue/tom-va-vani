@@ -1,5 +1,5 @@
 {
- "n": 112,
+ "n": 113,
  "episodes": [
   {
    "code": "TV001",
@@ -1840,12 +1840,28 @@
    "topic": "BÉ HỌC KỸ NĂNG — Áo Nhăn Nhúm Trong Ngăn Kéo",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-21"
+  },
+  {
+   "code": "TV113",
+   "series": "dem",
+   "opening": "Oa! Anh ơi, sao rơi xuống đầy phòng này!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "✨",
+    "⭐",
+    "👋",
+    "💛"
+   ],
+   "title": "Đếm Sao Trên Trời Đến Hai Mươi",
+   "topic": "BÉ TẬP ĐẾM — Đếm Sao Trên Trời Đến Hai Mươi",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-21"
   }
  ],
  "series": {
   "kham": 24,
   "ky": 34,
-  "dem": 21,
+  "dem": 22,
   "chu": 17
  }
 }
