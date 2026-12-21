@@ -314,7 +314,7 @@ mau: Hai bé tranh luận rồi cùng thử
 T- Bạn có xe đạp mới, đẹp quá!
 V? Sao mặt anh buồn xìu vậy?
 # problem|san_choi|🚲 💭 😔|||0
-T~ Anh cũng muốn có, anh hơi ghen tị.
+T~ Anh cũng muốn có. Bụng anh chua như quả chanh! [cười]
 V. Ghen tị là cảm xúc ai cũng có mà.
 # explore|san_choi|🗣️ 💬 🤝||r|0
 V! Anh nói với bạn, xe đẹp quá nhé.
@@ -322,7 +322,7 @@ T. Rồi anh hỏi, mình chơi chung được không?
 # explore|san_choi|🚲 😊 🧒||r|0
 T! Bạn cho anh thử một vòng.
 V. Hai bạn cùng cười vui vẻ.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Oa, chuông xe kêu kính coong! Ghen tị bay mất tiêu! [cười]
 # interact|san_choi|🚲 😒 💬 🙋|||5
 V? Thấy ghen tị với bạn, bé làm gì?
 # end|san_choi|😊 🤝 🚲|||0
@@ -344,7 +344,7 @@ mau: Chuyến đi nhập vai
 T! Phim sắp chiếu rồi, vui quá!
 V? Anh ơi, nói nhỏ thôi nhé.
 # problem|phong_khach|🎬 🔊 😮|||0
-T- Anh nói to, bạn bên cạnh nhăn mặt.
+T- Anh hét, bạn bên cạnh giật mình nhảy dựng! [cười]
 V. Mọi người cần nghe phim, anh ạ.
 # explore|phong_khach|🤫 💺 🍿||r|0
 V! Mình ngồi yên, thì thầm thôi.
@@ -352,7 +352,7 @@ T. Anh cầm bỏng ngô, không làm rơi.
 # explore|phong_khach|📱 🔇 🎬||r|0
 V. Tiếng đồ chơi và điện thoại cũng tắt.
 T! Cả rạp cùng xem, ai cũng vui.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Ôi, bỏng ngô nhai rộp rộp cũng phải nhẹ thôi! [cười]
 # interact|phong_khach|🎬 🤫 💺 🙋|||5
 V? Ở rạp phim, bé nói to hay nhỏ?
 # end|phong_khach|🤫 🎬 😊|||0
@@ -378,11 +378,11 @@ V- Khoan đã, dây sạc có điện đó.
 T~ Ừ nhỉ, nghịch dây sạc không an toàn.
 # explore|phong_khach|✋ 🚫 🔌||r|0
 V. Mình không chạm vào ổ điện.
-T. Anh đứng cách xa, nhìn thôi.
+T. Anh đứng thật xa, hai tay giấu sau lưng! [cười]
 # explore|phong_khach|👩 🗣️ 🧰||r|0
 V! Mình gọi mẹ đến cất dây đi.
 T. Mẹ ơi, dây sạc bị lủng lẳng!
-V! Ha ha, em thấy vui ghê! [cười]
+V! Ôi, mẹ chạy tới nhanh như siêu nhân!
 # interact|phong_khach|🔌 ⚡ 👩 🙋|||5
 V? Thấy dây sạc, bé có nghịch không?
 # end|phong_khach|🔌 🚫 👩|||0
@@ -408,11 +408,11 @@ T- Ơ, nước nóng quá, tay anh đỏ lên.
 V. Nước nóng làm bỏng da, nguy hiểm lắm.
 # explore|phong_ngu|👩 🚿 ✋||r|0
 V! Bước một, nhờ mẹ pha nước ấm.
-T. Bước hai, anh thử bằng đầu ngón tay.
+T. Bước hai, anh chấm ngón tay như chấm nước mắm! [cười]
 # explore|phong_ngu|🛁 😊 🧼||r|0
 T. Bước ba, nước ấm vừa, anh mới vào.
 V! Bước bốn, tắm xong cùng lau khô.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Anh tắm xong thơm phức như cục xà phòng! [cười]
 # interact|phong_ngu|🛁 🔥 👩 🙋|||5
 V? Trước khi tắm, bé làm gì với nước?
 # end|phong_ngu|🛁 ✋ 😊|||0
@@ -432,7 +432,7 @@ tags: #TiếtKiệmGiấy #MôiTrường #BéHọcKỹNăng
 mau: Câu chuyện có vần
 # hook|lop_hoc|📄 🖍️ 😅|||0
 V? Anh vo tròn tờ giấy làm gì thế?
-T. Anh vẽ xong rồi, vứt đi nhé.
+T. Anh vẽ xong rồi, vo thành quả bóng ném đi! [cười]
 # problem|lop_hoc|📄 🌳 🤔|||0
 V~ Giấy làm từ cây, mà mặt sau còn trắng.
 T- Ừ nhỉ, vứt đi thì phí quá.
@@ -442,7 +442,7 @@ T. Anh vẽ thêm một chú cá nhỏ.
 # explore|lop_hoc|🌳 📦 😊||r|0
 V. Giấy dùng hai mặt, cây xanh đỡ mất.
 T! Giấy đã dùng, anh cất vào hộp.
-V! Hihi, em cười đau cả bụng! [cười]
+V! Ôi, chú cá bơi sang cả hai mặt giấy! [cười]
 # interact|lop_hoc|📄 🖍️ 🔄 🙋|||5
 V? Giấy còn mặt trắng, bé làm gì?
 # end|lop_hoc|📄 🌳 😊|||0
@@ -462,17 +462,17 @@ tags: #ĂnThử #MónMới #BéHọcKỹNăng
 mau: Hộp quà bí mật
 # hook|bep|🍲 🥬 😬|||0
 T- Món canh lạ quá, anh không ăn đâu!
-V? Anh chưa ăn mà đã sợ rồi?
+V? Anh chưa ăn mà đã bịt mũi rồi à? [cười]
 # problem|bep|🍲 🤢 🙅|||0
 T~ Anh sợ nó có vị lạ lắm.
 V. Mình thử một miếng nhỏ thôi nhé.
 # explore|bep|🥄 🍲 👀||r|0
 V! Mình múc một thìa nhỏ xíu.
-T. Anh nếm thử, ừm, hơi lạ.
+T. Anh nếm thử, ừm... lưỡi anh nhảy múa luôn!
 # explore|bep|👩 🙏 😊||r|0
 T. Món này hơi chua, anh nói nhẹ nhàng.
 V! Cảm ơn mẹ đã nấu cho mình.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Ôi, canh ngon hơn anh tưởng, lưỡi hết nhảy rồi! [cười]
 # interact|bep|🍲 🥄 😬 🙋|||5
 V? Món lạ, bé thử bao nhiêu?
 # end|bep|🥄 😊 🙏|||0
@@ -494,7 +494,7 @@ mau: Thư từ điện thoại
 V? Tối rồi, anh ôm cuốn vở làm gì?
 T! Anh vẽ nhật ký một ngày của anh.
 # problem|phong_ngu|📔 💭 🤔|||0
-T~ Hôm nay có chuyện gì nhỉ?
+T~ Hôm nay có chuyện gì nhỉ? Anh quên sạch rồi! [cười]
 V. Mình nhớ lại từ sáng đến giờ nhé.
 # explore|phong_ngu|☀️ 🍚 ⚽||r|0
 V! Sáng anh ăn cơm, rồi đá bóng.
@@ -502,7 +502,7 @@ T. Anh vẽ quả bóng thật to.
 # explore|phong_ngu|🧸 🤝 😊||r|0
 T. Anh còn giúp bạn nhặt đồ chơi.
 V! Việc tốt, anh vẽ thêm trái tim.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Oa, anh vẽ thêm trái tim nhảy tưng tưng! [cười]
 # interact|phong_ngu|📔 🖍️ 🌙 🙋|||5
 V? Hôm nay bé vui nhất chuyện gì?
 # end|phong_ngu|📔 ❤️ 😊|||0
@@ -521,18 +521,18 @@ look: default,party|brush,flower
 tags: #SửaSai #KiênTrì #BéHọcKỹNăng
 mau: Tôm làm sai Vani sửa
 # hook|lop_hoc|🖍️ 📄 😤|||0
-T- Hừ, anh vẽ lệch mất rồi!
+T- Hừ, anh vẽ mèo mà thành con chuột!
 V? Anh định xé tờ giấy hả?
 # problem|lop_hoc|📄 ✂️ 😠|||0
 T. Anh giận quá, vẽ lại từ đầu luôn.
 V~ Xé đi thì mất cả bức tranh đẹp.
 # explore|lop_hoc|🧽 ✏️ 😮||r|0
 V! Mình hít thở, rồi lấy cục tẩy.
-T. Anh tẩy nhẹ nét bị lệch.
+T. Anh tẩy nhẹ, tẩy luôn cái đuôi chuột! [cười]
 # explore|lop_hoc|🖍️ 🖼️ 😊||r|0
 T. Anh vẽ lại, lần này đẹp hơn.
 V! Sai thì sửa, không cần giận đâu.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Oa, chuột lột xác thành mèo có ria! [cười]
 # interact|lop_hoc|🖍️ 🧽 📄 🙋|||5
 V? Vẽ sai rồi, bé làm gì?
 # end|lop_hoc|🧽 🖼️ 😊|||0
@@ -551,7 +551,7 @@ look: sport,default|flag,flower
 tags: #BạnMới #KếtBạn #BéHọcKỹNăng
 mau: Bản tin phóng viên
 # hook|dong_que|📺 🎤 🌟|||0
-V! Bản tin: lớp mình có bạn mới!
+V! Tin nóng hổi: lớp mình có bạn mới! [cười]
 T? Bạn đứng một mình ở góc kia.
 # problem|dong_que|🧒 🏫 😟|||0
 T. Bạn chưa biết ai, chắc lo lắm.
@@ -562,7 +562,7 @@ T. Chào bạn, mình là Tôm, bạn tên gì?
 # explore|dong_que|⚽ 🧒 🤝||r|0
 T! Bạn có muốn chơi đá bóng không?
 V. Bạn cười tươi, cùng chạy vào sân.
-T! Ha ha, em thấy vui ghê! [cười]
+T! Oa, bạn chạy nhanh như tên lửa! [cười]
 # interact|dong_que|🧒 👋 ⚽ 🙋|||5
 V? Gặp bạn mới, bé nói gì với bạn?
 # end|dong_que|👋 🤝 😊|||0
@@ -585,14 +585,14 @@ T! Thử thách ba vòng đây rồi!
 V? Mình cùng thử sức nhé, Tôm!
 # problem|vuon|🎤 🌬️ 😰|||0
 V. Vòng một: sắp nói trước lớp, tim run.
-T. Mình hít thở sâu, nói thật chậm.
+T. Mình hít thở sâu, phồng bụng như bóng bay! [cười]
 # explore|vuon|💵 🪙 👀||r|0
 V! Vòng hai: nhận tiền thối thì sao?
 T. Mình đếm lại từng tờ cho đủ.
 # explore|vuon|🖍️ 🧽 🖼️||r|0
 V. Vòng ba: vẽ sai thì làm gì?
 T. Bình tĩnh tẩy đi, vẽ lại.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Ôi, tẩy mãi tẩy mãi, giấy sắp thủng luôn! [cười]
 # interact|vuon|🎤 🌬️ 😰 🙋|||5
 V? Bé chọn việc đúng ở vòng một nhé!
 # end|vuon|🏆 😊 🎉|||0
