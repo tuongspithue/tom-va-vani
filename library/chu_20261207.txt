@@ -534,7 +534,7 @@ look: pajama,party|balloon,flower
 tags: #ĐọcThơ #VầnAng
 mau: Bài hát vần điệu
 # hook|san_choi|🌕 ✨ 🏡|||
-V! Trăng rằm lên sáng quá anh ơi!
+V! Oa, trăng rằm sáng quá anh ơi!
 T! Mình ra sân đọc thơ đi!
 # problem|san_choi|🌕 👂 ❓|||
 T~ Bài thơ có bốn câu.
@@ -543,10 +543,10 @@ V~ Nghe kỹ tiếng cuối mỗi câu nhé.
 T! Trăng tròn trăng sáng. Bé ngắm trăng vàng.
 V! Ngoài sân thênh thang. Cả nhà rộn ràng.
 T. Bé đọc theo: sáng, vàng, thang, ràng!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Anh đọc vang quá, trăng giật mình luôn! [cười]
 # answer|san_choi|🌕 🏡 😊|||
 V. Sáng, vàng, thang, ràng cùng vần ang.
-T. Đọc thơ nghe vui tai quá!
+T. Đọc xong, chú Cuội cũng cười theo! [cười]
 # interact|san_choi|🌕 ✨ ❓||r|5
 V? Sáng, vàng cùng vần gì? Bé nói nhé!
 # end|san_choi|🌕 🏡 🎉|ang||
@@ -572,9 +572,9 @@ T~ Bé cùng trả lời với anh em nhé!
 T! Trạm một: tôm vần ôm. Trạm hai: mở và đóng trái nghĩa nhau.
 V! Trạm ba: heo và lợn cùng nghĩa. Trạm bốn: y tá viết chữ y.
 T. Bé đọc theo: tôm, mở, heo, y!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Nghe đọc tới tôm, anh thèm chảy nước miếng! [cười]
 # answer|vuon|🗺️ ⭐ 😊|||
-V. Bốn trạm xong rồi!
+V. Bốn trạm xong, chân anh mỏi nhừ! [cười]
 T. Bé trả lời đúng cả bốn trạm đó!
 # interact|vuon|🚪 🔓 🔒||r|5
 V? Mở và đóng cùng nghĩa hay trái nghĩa? Bé chọn nhé!

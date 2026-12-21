@@ -20,10 +20,10 @@ V~ Đọc đúng thì tìm lại được dép.
 T! E pờ ep. Đờ ep đep, sắc dép.
 V! Ca ep kep, nặng kẹp. Xờ ep xep, nặng xẹp.
 T. Bé đọc theo: dép, kẹp, xẹp!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Bóng xẹp lép như cái bánh tráng! [cười]
 # answer|phong_khach|🩴 ⚽ 😊|||
 V. Chiếc dép nằm dưới ghế nè!
-T. Anh bơm bóng lên là hết xẹp!
+T. Anh bơm phù phù, bóng phồng lên là hết xẹp! [cười]
 # interact|phong_khach|🩴 📎 ⚽||r|5
 V? Dép, kẹp, xẹp cùng vần gì? Bé nói nhé!
 # end|phong_khach|🩴 ⚽ 🎉|ep||
@@ -49,10 +49,10 @@ T~ Đọc đúng ba tiếng thì hộp mở.
 T! Hờ ôp hôp, nặng hộp. Lờ ôp lôp, sắc lốp.
 V! Xờ ôp xôp, sắc xốp. Cùng vần ôp!
 T. Bé đọc theo: hộp, lốp, xốp!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Lốp xẹp kêu xì xì như con rắn! [cười]
 # answer|san_choi|🧰 🔧 🚲|||
 V. Hộp mở rồi! Có bơm với miếng xốp.
-T. Bơm lốp lên là đi được!
+T. Bơm phù phù, bánh xe tròn lại rồi! [cười]
 # interact|san_choi|🧰 🚲 🧽||r|5
 V? Hộp, lốp, xốp cùng vần gì? Bé nói nhé!
 # end|san_choi|🧰 🚲 🎉|ôp||
@@ -74,14 +74,14 @@ T? Thật hả? Anh chưa nghe thấy!
 # problem|lop_hoc|📺 🎤 📷|||
 T~ Để anh chụp ảnh đưa tin.
 V~ Nhưng phải đọc đúng ba tiếng đã.
-# explore|lop_hoc|🪆 🏆 📷|up|r|
+# explore|lop_hoc|🪆^0.8 🏆^1.6 📷|up|r|
 V! Bờ up bup, sắc búp. Cờ up cup, sắc cúp.
 T! Chờ up chup, nặng chụp. Cùng vần up!
 V. Bé đọc theo: búp, cúp, chụp!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Búp bê ôm cúp to hơn cả búp bê! [cười]
 # answer|lop_hoc|🪆 🏆 📷|||
 T. Tách! Anh chụp được ảnh búp bê rồi.
-V. Búp bê ôm cúp trông vui ghê!
+V. Búp bê ôm cúp, nghiêng ngả luôn! [cười]
 # interact|lop_hoc|🪆 🏆 📷||r|5
 V? Búp, cúp, chụp cùng vần gì? Bé nói nhé!
 # end|lop_hoc|🪆 🏆 🎉|up||
@@ -107,10 +107,10 @@ T~ Bé nói vần của tiếng đó nhé!
 T! Vòng một: dép. Vòng hai: hộp.
 V! Vòng ba: cúp. Dép vần ep, hộp vần ôp, cúp vần up.
 T. Bé đọc theo: dép, hộp, cúp!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Đố anh: dép đội lên đầu được không? [cười]
 # answer|phong_khach|🩴 🧰 🏆|||
 V. Mỗi tiếng có một vần riêng.
-T. Nghe kỹ cuối tiếng là biết ngay!
+T. Anh đội cúp lên đầu, giống vua luôn! [cười]
 # interact|phong_khach|🧰 🩴 🏆||r|5
 V? Hộp vần ep, ôp hay up? Bé chọn nhé!
 # end|phong_khach|🧰 🏆 🎉|ôp||
@@ -136,9 +136,9 @@ V~ Đọc đúng thì thấy thủ phạm ngay.
 T! Tờ âp tâp, nặng tập. Gờ âp gâp, nặng gập.
 V! Mờ âp mâp, nặng mập. Cùng vần âp!
 T. Bé đọc theo: tập, gập, mập!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Tập mà biết nói, chắc kêu ái ái! [cười]
 # answer|phong_ngu|🧸 📓 😊|||
-V. Chú gấu bông mập ngồi lên tập nè!
+V. Chú gấu bông mập ngồi lên tập nè! Mập ú luôn! [cười]
 T. Mình vuốt phẳng tập, bế gấu ra.
 # interact|phong_ngu|📓 🧸 ❓||r|5
 V? Tập, gập, mập cùng vần gì? Bé nói nhé!
@@ -165,9 +165,9 @@ T~ Nhưng không đọc được ba tiếng trên cổng.
 V! Hờ oc hoc, nặng học. Sờ oc soc, sắc sóc.
 T! Tờ oc toc, sắc tóc. Cùng vần oc!
 V. Bé đọc theo: học, sóc, tóc!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Sóc đọc nhanh quá, đuôi cũng lắc lư! [cười]
 # answer|vuon|🐿️ 🏫 😊|||
-T. Sóc con vui rồi, buộc nơ lên tóc.
+T. Sóc con buộc nơ, xinh như công chúa! [cười]
 V. Sóc con đi học thôi!
 # interact|vuon|🐿️ 🏫 🎀||r|5
 V? Học, sóc, tóc cùng vần gì? Bé nói nhé!
@@ -194,10 +194,10 @@ T~ Đọc ba tiếng thì cúc hiện ra.
 T! Cờ uc cuc, sắc cúc. Bờ uc buc, nặng bục.
 V! Chờ uc chuc, nặng chục. Cùng vần uc!
 T. Bé đọc theo: cúc, bục, chục!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Cúc áo lăn lông lốc như bánh xe! [cười]
 # answer|lop_hoc|🔘 👕 😊|||
 V. Cúc áo lăn dưới bục kìa!
-T. Anh cài lại rồi lên bục giảng!
+T. Ối, anh cài lệch cúc! Cài lại nè! [cười]
 # interact|lop_hoc|🔘 👕 ❓||r|5
 V? Cúc, bục, chục cùng vần gì? Bé nói nhé!
 # end|lop_hoc|🔘 👕 🎉|uc||
@@ -223,10 +223,10 @@ T~ Ừ, hai anh em cùng lau vậy.
 V! Mờ ưc mưc, nặng mực. Sờ ưc sưc, sắc sức.
 T! Thờ ưc thưc, sắc thức. Cùng vần ưc!
 V. Bé đọc theo: mực, sức, thức!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Mực dính mũi anh thành râu mèo! [cười]
 # answer|bep|🧽 🖋️ 😊|||
 T. Cả hai cùng góp sức lau nè.
-V. Bàn sạch rồi, hai anh em vui ghê!
+V. Bàn sạch bong, mặt anh còn lem mực! [cười]
 # interact|bep|🖋️ 💪 ⏰||r|5
 V? Mực, sức, thức cùng vần gì? Bé nói nhé!
 # end|bep|🖋️ 💪 🎉|ưc||
@@ -252,10 +252,10 @@ T~ Hai từ này trái nghĩa nhau đó.
 T! Nóng như canh mới nấu, phải thổi mới ăn.
 V! Lạnh như nước đá, cầm nghe buốt tay.
 T. Bé nói theo: nóng, lạnh!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Anh thổi canh phù phù như cá thổi bong bóng! [cười]
 # answer|bep|🍲 🧊 😊|||
 V. Chờ canh bớt nóng rồi ăn nhé.
-T. Nước đá thì uống từ từ thôi!
+T. Nước đá lạnh, anh run cầm cập! [cười]
 # interact|bep|🍲 🧊 ❓||r|5
 V? Nước đá nóng hay lạnh? Bé trả lời nhé!
 # end|bep|🧊 ❄️ 🎉|lạnh||
@@ -281,9 +281,9 @@ T~ Đọc đúng mới leo lên được.
 T! Bậc một: học vần oc. Bậc hai: cúc vần uc.
 V! Bậc ba: mực vần ưc. Leo đến nơi rồi!
 T. Bé đọc theo: học, cúc, mực!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Bậc ba cao quá, anh với tay chạm mây! [cười]
 # answer|san_choi|🪜 ⭐ 😊|||
-V. Anh em leo hết ba bậc rồi!
+V. Leo xong, chân anh em run bần bật! [cười]
 T. Mỗi vần một cách đọc riêng đó.
 # interact|san_choi|📚 🔘 🖋️||r|5
 V? Mực vần oc, uc hay ưc? Bé chọn nhé!
@@ -310,9 +310,9 @@ V~ Mình đọc ba tiếng, rồi viết thử nhé.
 V! Vờ iêt viêt, sắc viết. Bờ iêt biêt, sắc biết.
 T! Tờ iêt tiêt, sắc tiết. Cùng vần iêt!
 V. Bé đọc theo: viết, biết, tiết!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh viết chữ, cây bút chạy lung tung! [cười]
 # answer|lop_hoc|✏️ 📓 😊|||
-T. Anh biết viết rồi, viết chậm thôi.
+T. Anh viết chậm, chữ đỡ nhảy múa! [cười]
 V. Chữ anh ngay ngắn đẹp ghê!
 # interact|lop_hoc|✏️ 📓 ❓||r|5
 V? Viết, biết, tiết cùng vần gì? Bé nói nhé!
@@ -339,10 +339,10 @@ T~ Bà dặn đọc đúng ba tiếng mới thấy.
 T! Chờ uôt chuôt, nặng chuột. Sờ uôt suôt, sắc suốt.
 V! Tờ uôt tuôt, nặng tuột. Cùng vần uôt!
 T. Bé đọc theo: chuột, suốt, tuột!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Chuột tuột khỏi hang, đuôi còn ngoe nguẩy! [cười]
 # answer|cho_que|🐭 🧀 😊|||
 V. Chuột nhắt đang ăn miếng phô mai!
-T. Chạy suốt buổi chắc đói lắm.
+T. Chạy suốt buổi, chuột đói meo! [cười]
 # interact|cho_que|🐭 🕳️ ⏰||r|5
 V? Chuột, suốt, tuột cùng vần gì? Bé nói nhé!
 # end|cho_que|🐭 📞 🎉|uôt||
@@ -368,9 +368,9 @@ T~ Mình đọc ba tiếng rồi đi nhé.
 V! Ớ ươt ướt, sắc ướt. Mờ ươt mượt, nặng mượt.
 T! Trờ ươt trượt, nặng trượt. Cùng vần ươt!
 V. Bé đọc theo: ướt, mượt, trượt!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh đọc ướt, mượt, trượt, líu cả lưỡi! [cười]
 # answer|troi_mua|☔ 🌧️ 😊|||
-T. Có ô thì không bị ướt tóc.
+T. Anh che ô, tóc khô mượt luôn! [cười]
 V. Đi chậm thì không trượt đâu!
 # interact|troi_mua|☔ 🌧️ ❓||r|5
 V? Ướt, mượt, trượt cùng vần gì? Bé nói nhé!
@@ -397,10 +397,10 @@ T~ Đọc đúng vần thì hộp mở ra.
 T! Viết vần iêt. Chuột vần uôt.
 V! Ướt vần ươt. Mỗi tiếng một vần riêng!
 T. Bé đọc theo: viết, chuột, ướt!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Hộp quà rung rung, nó sốt ruột rồi! [cười]
 # answer|phong_khach|🎁 🔓 😊|||
 V. Tách! Hộp mở ra rồi!
-T. Trong hộp có chiếc cúp nhỏ!
+T. Oa, trong hộp có chiếc cúp nhỏ!
 # interact|phong_khach|🐭 ✏️ 💧||r|5
 V? Chuột vần iêt, uôt hay ươt? Bé chọn nhé!
 # end|phong_khach|🎁 🐭 🎉|uôt||
@@ -426,10 +426,10 @@ V~ Hai từ này khác nhau hay giống?
 V! Ở Quảng Trị nói quả cam, quả táo.
 T! Ở miền Nam nói trái cam, trái táo.
 V. Bé đọc theo: quả, trái!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Quả cam hay trái cam, cam vẫn tròn! [cười]
 # answer|cho_que|🍊 🍎 😊|||
 T. Quả và trái là cùng nghĩa.
-V. Cam của anh mua đúng rồi!
+V. Cam anh mua đúng rồi, bà khỏi giận! [cười]
 # interact|cho_que|🍊 🍎 ❓||r|5
 V? Quả cam và trái cam có giống nhau không?
 # end|cho_que|🍊 🍎 🎉|trái||
@@ -455,10 +455,10 @@ V~ Mình đọc đồng dao rồi đứng nhìn thôi.
 T! Trờ ưng trưng, sắc trứng. Mờ ưng mưng, huyền mừng.
 V! Đờ ưng đưng, huyền đừng. Cùng vần ưng!
 T. Bé đọc theo: trứng, mừng, đừng!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Gà mẹ cục tác, còn ồn hơn đọc thơ! [cười]
 # answer|dong_que|🐔 🥚 😊|||
 V. Gà mẹ mừng vì trứng còn nguyên.
-T. Mình đứng xa nhìn là giỏi rồi!
+T. Mình đứng xa, nhón chân rón rén! [cười]
 # interact|dong_que|🥚 🐔 ❓||r|5
 V? Trứng, mừng, đừng cùng vần gì? Bé nói nhé!
 # end|dong_que|🥚 🐔 🎉|ưng||
@@ -484,9 +484,9 @@ T~ Ừ, anh sai. Bé bắt lỗi giúp anh nhé!
 V! Xờ inh xinh, xinh xắn. Bờ inh binh, huyền bình.
 T! Mờ inh minh, huyền mình. Cùng vần inh!
 V. Bé đọc theo: xinh, bình, mình!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh nói xấu, bình hoa dỗi quay đi! [cười]
 # answer|phong_khach|🏺 🌸 😊|||
-T. Bình hoa xinh thật, anh xin lỗi.
+T. Bình hoa xinh thật! Anh xin lỗi bình! [cười]
 V. Mình cắm hoa vào bình cho đẹp!
 # interact|phong_khach|🏺 🌸 ❓||r|5
 V? Xinh, bình, mình cùng vần gì? Bé nói nhé!

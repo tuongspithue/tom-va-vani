@@ -47,7 +47,7 @@ T~ Tên chú là nghé. Bắt đầu bằng ngh, đọc là ngờ.
 V! Ngờ, ê, nghê. Dấu sắc thành nghé!
 T! Mẹ trâu nghe tiếng, chạy tới ngay.
 V. Bé đọc theo: ngờ, nghé, nghé!
-T! Nghé con kêu nghé ọ, nghe ngộ ghê! [cười]
+T! Nghé ọ! Anh kêu thử, giống nghé chưa? [cười]
 # answer|phong_ngu|🐃 🌾 🏠|nghé||
 T. Nghé gặp mẹ rồi, vui quá!
 V. Hai mẹ con cùng về nhà, nghé nhảy tưng tưng! [cười]
