@@ -693,7 +693,7 @@ T~ Dãy số này là một, hai, ba, bốn, năm.
 V. Nhưng em thấy một, hai, bốn, năm.
 # explore|san_choi|🔢||c|
 T! Sau hai là số mấy?
-V! Là số ba! Số ba ngã bịch xuống ổ gà!
+V! Là số ba! Số ba ngã bịch xuống ổ gà! [cười]
 T. Đếm lại một, hai, ba, bốn, năm. Đủ rồi!
 V! Số ba trốn mất, chắc đi chơi ú tim! [cười]
 # answer|san_choi|🔢||||
@@ -715,7 +715,7 @@ look: chef,chef|book,flower
 tags: #NhiềuNhất
 # hook|cho_que|🍓 🍇 🍌||||
 V? Rổ nào có nhiều trái cây nhất?
-T? Nhìn thôi thì khó biết lắm! Chuối cũng dài, nho cũng tròn!
+T? Nhìn thôi khó biết lắm! Anh nhìn mãi, thấy chuối cười với anh! [cười]
 # problem|cho_que|🍓 🍓 🍇 🍇 🍇 🍌 🍌 🍌 🍌||||
 T~ Mình phải đếm từng rổ.
 V. Rồi so sánh mấy trái với nhau.
@@ -746,7 +746,7 @@ V? Cốc cốc! Ai gõ cửa nhà mình đó?
 T? Nghe kỹ xem có mấy tiếng!
 # problem|phong_khach|🚪||||
 V~ Em nhắm mắt lại rồi.
-T. Anh gõ thật chậm, em đếm nhé.
+T. Anh gõ thật chậm, em đếm nhé. Đừng ngủ gật nha! [cười]
 # explore|phong_khach|🔔 🔔 🔔||c|
 T! Cốc, cốc, cốc.
 V! Một, hai, ba tiếng!
@@ -799,7 +799,8 @@ look: sport,sport|flag,balloon
 tags: #ÔnTậpĐếm
 # hook|san_choi|🏆||||
 V? Ôi! Cúp vô địch bị khoá rồi!
-T? Phải trả lời ba câu hỏi mới mở!
+T? Anh ôm cúp mãi mà cúp lì ra! [cười]
+V. Phải trả lời ba câu hỏi mới mở!
 # problem|san_choi|🔒||||
 T~ Câu một: đếm sao.
 V. Câu hai: thêm bớt. Câu ba: đếm ngược.
@@ -827,7 +828,7 @@ look: explorer,explorer|magnifier,flag
 tags: #KhoBáuĐếmSố
 # hook|bien|🗺️||||
 V? Bản đồ kho báu bị rách rồi!
-T? Chỉ còn nhớ có mười viên ngọc!
+T? Chuột gặm mất nửa tấm bản đồ! Chỉ nhớ có mười viên ngọc! [cười]
 # problem|bien|💎 💎 💎||||
 T~ Anh tìm được ba viên rồi.
 V. Còn thiếu mấy viên nữa nhỉ?

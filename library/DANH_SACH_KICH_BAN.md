@@ -1,10 +1,10 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 94, còn 908.**
+**Tổng: 1002 bài, đã đăng 97, còn 905.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 21, còn 229
+## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 22, còn 228
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -29,7 +29,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 19 | ✅ | Hai Cộng Một Là Mấy? |  |  | Phép cộng trong phạm vi 5 bằng đồ vật (2 thêm 1 là 3) | B |
 | 20 | ✅ | Ba Chú Chim, Bay Mất Một |  |  | Phép trừ trong phạm vi 5 (3 bớt 1 còn 2) | B |
 | 21 | ✅ | Mười Và Thêm Nữa: Số Mười Một |  |  | Số 11 đến 15: mười và một, mười và hai... | B |
-| 22 | ⏳ | Đếm Sao Trên Trời Đến Hai Mươi |  |  | Số 16 đến 20, đếm tiếp qua mười lăm | B |
+| 22 | ✅ | Đếm Sao Trên Trời Đến Hai Mươi |  |  | Số 16 đến 20, đếm tiếp qua mười lăm | B |
 | 23 | ⏳ | Đếm Nhanh Bằng Nhóm Năm |  |  | Đếm nhanh bằng cách chia nhóm 5 | B |
 | 24 | ⏳ | Giày Đi Đôi, Tất Đi Đôi |  |  | Đếm theo nhóm hai (hai, bốn, sáu) | B |
 | 25 | ⏳ | Số Nào Biến Mất Trên Đường? |  |  | Tìm số còn thiếu trong dãy 1-5, dãy 1-10 | B |
@@ -259,7 +259,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 249 | ⏳ | Đi Một Vòng Quanh Hồ Tam Giác |  | Trò chơi nhập vai | Chu vi hình tam giác: ba cạnh ba, bốn, năm mét cộng lại bằng mười hai mét | C |
 | 250 | ⏳ | Bốn Ổ Khoá Cổng Lâu Đài |  | Kể chuyện cổ tích ngắn | Ôn tập: tính từ trái sang phải, tìm số bị trừ, đọc giờ kém, chu vi tam giác qua bốn ổ khoá lâu đài | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 16, còn 216
+## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 17, còn 215
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -279,7 +279,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 14 | ✅ | Dê Hay Đê? Hai Chữ Gần Giống |  |  | Phân biệt chữ d (dờ) và chữ đ (đờ) | B |
 | 15 | ✅ | Ti Vi Biết Nói Chữ I |  |  | Nhận biết chữ i, âm i | A |
 | 16 | ✅ | Cú Mèo Mũ Chữ U Cười Tươi |  |  | Nhận biết chữ u, âm u | A |
-| 17 | ⏳ | Sư Tử Gửi Thư Chữ Ư Có Râu |  |  | Nhận biết chữ ư (u có râu), âm ư | B |
+| 17 | ✅ | Sư Tử Gửi Thư Chữ Ư Có Râu |  |  | Nhận biết chữ ư (u có râu), âm ư | B |
 | 18 | ⏳ | Tôm Táo Tàu Và Chữ T |  |  | Nhận biết chữ t, âm tờ | B |
 | 19 | ⏳ | Lá Lê Lợn Con Và Chữ L |  |  | Nhận biết chữ l, âm lờ | B |
 | 20 | ⏳ | Hoa Hổ Hộp Quà: Chữ H Có Gì? |  |  | Nhận biết chữ h, âm hờ | B |
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 33, còn 246
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 34, còn 245
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -779,7 +779,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 31 | ✅ | Giận Nhau Rồi Làm Lành Sao? | Bạn bè & xã hội |  | Biết nói xin lỗi và tha thứ để làm lành với bạn | B |
 | 32 | ✅ | Việc Gì Trước, Việc Gì Sau? | Tự chủ & tư duy |  | Biết sắp xếp thứ tự việc buổi sáng, hiểu trước – sau | B |
 | 33 | ✅ | Lạc Mất Mẹ Ở Cửa Hàng | An toàn bản thân |  | Khi lạc: đứng yên, nhờ nhân viên cửa hàng hoặc cô chú mặc đồng phục | B |
-| 34 | ⏳ | Áo Nhăn Nhúm Trong Ngăn Kéo | Tự phục vụ |  | Biết tự gấp áo: trải phẳng, gập hai tay vào, gập đôi | B |
+| 34 | ✅ | Áo Nhăn Nhúm Trong Ngăn Kéo | Tự phục vụ |  | Biết tự gấp áo: trải phẳng, gập hai tay vào, gập đôi | B |
 | 35 | ⏳ | Rác Ơi, Về Nhà Thôi! | Việc nhà & trách nhiệm |  | Bỏ rác vào thùng rác, giữ môi trường sạch | B |
 | 36 | ⏳ | Muốn Mượn Phải Hỏi Trước | Giao tiếp & lễ phép |  | Biết xin phép trước khi lấy đồ của người khác | B |
 | 37 | ⏳ | Bạn Khóc Rồi, Mình Giúp Gì Đây? | Bạn bè & xã hội |  | Biết đồng cảm khi bạn buồn: hỏi han, ngồi cạnh, ôm hoặc chia sẻ | B |

@@ -10,7 +10,7 @@ look: explorer,explorer|flag,flower
 tags: #ĐếmĐếnHaiMươi
 # hook|dong_que|🚂||||
 V? Ôi! Tàu hỏa không chạy được!
-T? Chú lái tàu nói thiếu toa!
+T? Chú lái tàu nói thiếu toa! Tàu xì xì giận dỗi! [cười]
 # problem|dong_que|🚂 🚃 🚃||||
 T~ Tàu cần đủ hai mươi toa mới chạy.
 V. Mình đếm xem có đủ không nhé.
@@ -64,14 +64,14 @@ look: party,default|balloon,magnifier
 tags: #LớnHơnBéHơn
 # hook|vuon|🐊||||
 V? Cá sấu há miệng đòi ăn bánh!
-T? Nó chỉ chịu ăn bên nhiều hơn!
+T? Nó chỉ chịu ăn bên nhiều hơn! Bên ít thì nó ngoảnh mặt đi! [cười]
 # problem|vuon|🍪 🍪 🍪 🍩 🍩||||
 T~ Bên này ba cái bánh quy, bên kia hai cái bánh vòng.
 V. Miệng cá sấu mở về phía số lớn hơn.
 # explore|vuon|🍪 🍪 🍪 🍩 🍩|3>2||
 T! Ba lớn hơn hai, nên miệng há về bên ba.
 V! Hai bé hơn ba, nên đuôi quay về bên hai.
-T! Cá sấu há miệng to, nuốt cả cái bánh vòng! Ngoạm! [cười]
+T! Cá sấu ngoạm ba cái bánh quy, kêu ngon ơi là ngon! [cười]
 # answer|vuon|🐊 🍪 🍪 🍪|3>2||
 V. Miệng há rộng về phía số lớn.
 T. Ba lớn hơn hai, hai bé hơn ba.

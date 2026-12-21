@@ -223,22 +223,22 @@ field:
 mau: Kể chuyện từng bước
 # hook|bep|🥧 😋|||
 V? Bánh bị ăn mất một miếng!
-T? Bánh chia bốn miếng bằng nhau. Còn mấy miếng?
+T? Không phải anh! Vụn bánh tự nhảy lên má anh! [cười]
 # problem|bep|🥧 ❓|||
-V~ Bánh có bốn phần bằng nhau.
-T~ Mất một phần thì còn ba phần.
+V~ Bánh chia bốn phần bằng nhau. Mất một phần.
+T~ Vậy còn mấy phần nhỉ? Còn ba phần.
 # explore|bep|🥧x3|3/4|r
 V. Ba phần trong bốn phần gọi là ba phần tư.
 T. Một phần tư là một miếng.
 V! Ba miếng là ba phần tư!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ba phần tư! Bụng anh kêu ùng ục đòi thêm! [cười]
 # answer|bep|🥧x3|||
 T. Còn ba phần tư cái bánh.
 V. Em chia cho bố và mẹ nhé.
 # interact|bep|🥧x2 ❓|||5
 V? Bánh chia bốn phần, lấy hai phần. Đó là mấy phần tư?
 # end|bep|🥧x2|2/4||
-T! Hai phần tư, cũng bằng một nửa cái bánh! [cười chung]
+T! Hai phần tư, cũng bằng một nửa! Anh hứa hết ăn vụng! [cười chung]
 
 === dem 239
 title: Ba Bạn Chia Kẹo Chưa Đều, Sửa Sao?
@@ -253,7 +253,7 @@ field:
 mau: Chia phần
 # hook|san_choi|🍬 😢|||
 V? Ba bạn chia kẹo không đều!
-T? Na có hai viên, Mai bốn viên, Lan sáu viên.
+T? Na hai viên, Mai bốn viên, Lan sáu viên. Na buồn thiu.
 # problem|san_choi|🍬x12|||
 T~ Gộp hết lại. Hai cộng bốn cộng sáu bằng mười hai.
 V~ Rồi chia đều cho ba bạn.
@@ -261,14 +261,14 @@ V~ Rồi chia đều cho ba bạn.
 V. Mười hai chia ba bằng bốn.
 T. Vì ba lần bốn bằng mười hai.
 V! Mỗi bạn được bốn viên!
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Lan trả lại hai viên, mà miệng còn nhai nhóp nhép! [cười]
 # answer|san_choi|🍬x4 😊|4||
 T. Ba bạn đều có bốn viên kẹo.
 V. Ai cũng vui, không ai buồn.
 # interact|san_choi|🍬x12 ❓|||5
 V? Hai bạn có bốn viên và tám viên. Chia đều, mỗi bạn mấy viên?
 # end|san_choi|🍬x6|6||
-T! Bốn cộng tám là mười hai, chia hai bằng sáu! [cười chung]
+T! Bốn cộng tám là mười hai, chia hai bằng sáu! Kẹo đều, ai cũng cười toe! [cười chung]
 
 === dem 240
 title: Ba Hộp Quà, Ba Câu Đố Ôn Tập
@@ -283,7 +283,7 @@ field:
 mau: Hộp quà bí mật
 # hook|phong_khach|🎁x3 ❓|||
 V! Ba hộp quà kìa! Mỗi hộp một câu đố.
-T? Đố đúng mới được mở!
+T? Đố đúng mới được mở! Anh lắc thử nghe lạch cạch! [cười]
 # problem|phong_khach|🎁 📅|||
 V~ Hộp một. Tháng hai có mấy ngày?
 T. Hai mươi tám ngày!
@@ -292,14 +292,14 @@ V. Hộp hai. Một ki-lô-gam bằng mấy gam?
 T. Một nghìn gam!
 V. Hộp ba. Chia bánh bốn phần, lấy ba phần là gì?
 T. Ba phần tư!
-V! Ha ha, vui như đi chơi vậy! [cười]
+V! Cả ba đều đúng! Bụng anh Tôm kêu ọc ọc đòi mở hộp! [cười]
 # answer|phong_khach|🎁 🍬|||
 T. Cả ba hộp đều mở ra rồi.
 V. Bên trong đầy kẹo ngon!
 # interact|phong_khach|🍬x12 ❓|||5
 V? Mười hai viên kẹo chia hai bạn. Mỗi bạn mấy viên?
 # end|phong_khach|🍬x6|6||
-T! Sáu viên, vì hai lần sáu bằng mười hai! [cười chung]
+T! Sáu viên, vì hai lần sáu bằng mười hai! Anh mở hộp nhanh như chớp! [cười chung]
 
 === dem 241
 title: Thám Tử Đếm Cạnh Cái Hộp
@@ -314,7 +314,7 @@ field:
 mau: Thám tử tìm manh mối
 # hook|phong_ngu|📦 🔍|||
 V? Thám tử ơi, hộp này có mấy cạnh?
-T! Mình sờ từng cạnh rồi đếm!
+T! Mình sờ từng cạnh! Hộp ơi, đừng nhột nha! [cười]
 # problem|phong_ngu|📦 🔍|||
 T~ Anh sờ được bốn cạnh ở trên.
 V~ Còn cạnh dưới và cạnh đứng nữa.
@@ -322,14 +322,14 @@ V~ Còn cạnh dưới và cạnh đứng nữa.
 V. Bốn cạnh trên, bốn cạnh dưới.
 T. Còn bốn cạnh đứng.
 V! Bốn cộng bốn cộng bốn bằng mười hai!
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Anh đếm một cạnh hai lần, hộp kêu ui da! [cười]
 # answer|phong_ngu|📦 🔍|12||
 T. Hộp có mười hai cạnh và tám đỉnh.
 V. Đỉnh là mỗi góc nhọn của hộp.
 # interact|phong_ngu|📦 🔍|||5
 V? Hộp có bốn cạnh trên và bốn cạnh dưới. Hai nhóm cộng lại là mấy cạnh?
 # end|phong_ngu|📦 🔍|8||
-T! Bốn cộng bốn bằng tám cạnh, chưa kể cạnh đứng! [cười chung]
+T! Tám cạnh! Còn bốn cạnh đứng đang trốn kìa! [cười chung]
 
 === dem 242
 title: Bản Tin: Cánh Bướm Có Mấy Chấm?
@@ -343,8 +343,9 @@ tags: #ĐốiXứng #CánhBướm
 field:
 mau: Bản tin phóng viên
 # hook|vuon|🦋 📺 🎤|||
-T! Bản tin! Cánh bướm trái có ba chấm!
-V? Cánh bên phải có mấy chấm?
+T! Bản tin! Cánh bướm trái ba chấm!
+V? Anh cầm micro ngược kìa! [cười]
+T? Ờ! Vậy cánh phải có mấy chấm?
 # problem|vuon|🦋 🔴|||
 V~ Gập đôi cánh lại thì hai bên trùng khít.
 T~ Vậy hai bên giống hệt nhau.
@@ -352,14 +353,14 @@ T~ Vậy hai bên giống hệt nhau.
 T. Bên trái ba chấm.
 V. Bên phải cũng ba chấm.
 T! Hai bên giống nhau gọi là đối xứng.
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Gập đôi mặt anh Tôm cũng đối xứng đó! [cười]
 # answer|vuon|🦋 🔴x6|6||
 V. Ba cộng ba bằng sáu chấm.
 T. Chú bướm có tất cả sáu chấm.
 # interact|vuon|🦋 🔴x4|||5
 T? Cánh trái bốn chấm. Cánh phải có mấy chấm?
 # end|vuon|🦋 🔴x4|4||
-V! Bốn chấm, vì hai bên giống nhau! [cười chung]
+V! Bốn chấm! Bướm không chơi lệch đâu nha! [cười chung]
 
 === dem 243
 title: Ba Cây Bút Hết Bao Nhiêu Tiền?
@@ -373,22 +374,23 @@ tags: #Tiền #Nhân
 field:
 mau: Nhà hàng đi chợ gọi món
 # hook|cho_que|✏️ 💵|||
-T? Ba cây bút, phải trả bao nhiêu tiền?
+T? Ba cây bút, trả bao nhiêu tiền?
 V. Mỗi cây bút giá năm nghìn đồng.
+T! Anh cầm làm kiếm hiệp luôn! [cười]
 # problem|cho_que|✏️x3 🛒|||
 V~ Ba cây, mỗi cây năm nghìn.
 T~ Mình cộng ba lần năm nghìn.
 # explore|cho_que|✏️x3|3x5|r
 T. Năm nghìn, mười nghìn, mười lăm nghìn.
 V! Ba lần năm bằng mười lăm!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh nhẩm tiền rổn rảng, cả chợ nghe thấy luôn! [cười]
 # answer|cho_que|✏️x3 💵|15||
 T. Phải trả mười lăm nghìn đồng.
 V. Trả một tờ mười nghìn và một tờ năm nghìn.
 # interact|cho_que|✏️x2 💵|||5
 V? Hai cây bút, mỗi cây năm nghìn. Phải trả mấy nghìn?
 # end|cho_que|✏️x2 💵|10||
-T! Hai lần năm bằng mười nghìn đồng! [cười chung]
+T! Hai lần năm bằng mười nghìn đồng! Anh cất tiền kỹ kẻo bay! [cười chung]
 
 === dem 244
 title: Mười Ba Quả Táo Chia Ba, Hết Hay Dư?
@@ -402,23 +404,22 @@ tags: #ChiaHết #ChiaDư
 field:
 mau: Ngược đời bắt lỗi
 # hook|lop_hoc|🍎x13|||
-T! Mười ba quả táo chia ba bạn, vừa hết!
-V? Anh nói sai rồi!
+T! Mười ba quả táo chia ba, vừa hết!
+V? Ô! Anh nói sai rồi!
 # problem|lop_hoc|🍎x12 🍎|||
 V~ Ba lần bốn bằng mười hai. Còn dư một quả.
 T~ À, mười ba không chia hết cho ba.
 # explore|lop_hoc|🍎x12 🍎|13:3|r
 V. Mười hai chia ba bằng bốn, vừa hết.
-T. Mười ba thì thừa một quả.
-V! Còn thừa nghĩa là không chia hết.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T. Mười ba thì thừa một quả. Anh ăn nó nhé? [cười]
+V! Không được! Còn thừa là không chia hết.
 # answer|lop_hoc|🍎x12 🍎|||
 T. Mười hai chia hết cho ba.
 V. Mười ba chia ba còn dư một.
 # interact|lop_hoc|🍎x10 ❓|||5
 V? Mười quả táo chia hai bạn. Có dư không?
 # end|lop_hoc|🍎x10|5||
-T! Không dư, mỗi bạn năm quả! [cười chung]
+T! Không dư, mỗi bạn năm quả! Anh hết ăn vụng rồi! [cười chung]
 
 === dem 245
 title: Bốn Bước Ghép Bản Đồ Kho Báu
@@ -433,6 +434,7 @@ field:
 mau: Hành trình bốn bước
 # hook|bien|🗺️ 🏝️|||
 T? Bản đồ kho báu bị rách rồi!
+V! Chuột nào gặm đây? [cười]
 V! Giải bốn câu đố mới ghép lại được.
 # problem|bien|🗺️ 📦|||
 V~ Bước một. Cái hộp có mấy cạnh?
@@ -442,14 +444,14 @@ V. Bước hai. Cánh bướm trái ba chấm, cánh phải mấy chấm?
 T. Ba chấm, vì đối xứng.
 V. Bước ba. Hai cây bút, mỗi cây năm nghìn, hết mấy nghìn?
 T. Mười nghìn!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Anh đếm tiền to đến nỗi cá cũng nghe! [cười]
 # answer|bien|🗺️ ✅|||
 T. Bản đồ ghép lại rồi!
 V. Còn một bước cuối nữa.
 # interact|bien|🍎x12 🗺️|||5
 V? Mười hai quả táo chia ba bạn. Mỗi bạn mấy quả?
 # end|bien|🍎x4 🏝️|4||
-T! Bốn quả! Mình tới đảo kho báu rồi! [cười chung]
+T! Bốn quả! Đảo kho báu kìa, anh chạy trước nhé! [cười chung]
 
 === dem 246
 title: Máy Tính Bấm Ra Mười, Sai Ở Đâu?
@@ -464,7 +466,7 @@ field:
 mau: Máy móc trục trặc cần sửa
 # hook|dong_que|🧮 ❌|||
 V? Máy tính ra mười, sai rồi!
-T? Mười tám trừ sáu cộng hai mà!
+T? Mười tám trừ sáu cộng hai mà! Máy ngủ gật rồi! [cười]
 # problem|dong_que|🧮 🤖|||
 V~ Máy cộng sáu với hai trước.
 T~ Phải tính từ trái sang phải mới đúng.
@@ -472,14 +474,14 @@ T~ Phải tính từ trái sang phải mới đúng.
 V. Mười tám trừ sáu bằng mười hai.
 T. Mười hai cộng hai bằng mười bốn.
 V! Tính lần lượt từ trái sang phải.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Máy ơi, đừng nhảy cóc nữa! [cười]
 # answer|dong_que|🧮 ✅|14||
 T. Kết quả đúng là mười bốn.
 V. Máy đã được sửa xong rồi.
 # interact|dong_que|🧮 ❓|||5
 V? Mười hai trừ hai cộng ba bằng mấy?
 # end|dong_que|🧮 ✅|13||
-T! Mười hai trừ hai bằng mười, cộng ba là mười ba! [cười chung]
+T! Mười hai trừ hai bằng mười, cộng ba là mười ba! Máy kêu bíp bíp vui ghê! [cười chung]
 
 === dem 247
 title: Tin Nhắn Của Mẹ Bị Che Mất Số
@@ -493,8 +495,9 @@ tags: #TìmSốBịTrừ #CộngNgược
 field:
 mau: Thư từ điện thoại
 # hook|phong_khach|📱 🍬 ❓|||
-V? Tin nhắn của mẹ bị che mất số!
-T? Mẹ cho con sáu viên, mẹ còn chín viên.
+V? Ơ! Tin nhắn của mẹ bị che mất số!
+T? Mèo ngồi lên điện thoại à? [cười]
+V? Mẹ cho con sáu viên, mẹ còn chín viên.
 # problem|phong_khach|🍬x6 🍬|||
 V~ Mẹ cho đi sáu viên. Mẹ còn chín viên.
 T~ Lúc đầu mẹ có mấy viên?
@@ -502,14 +505,14 @@ T~ Lúc đầu mẹ có mấy viên?
 T. Làm ngược lại. Chín cộng sáu.
 V. Chín cộng sáu bằng mười lăm.
 T! Mẹ có mười lăm viên kẹo.
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Mẹ cho đi mà còn chín viên, mẹ giấu kẹo giỏi ghê! [cười]
 # answer|phong_khach|📱 🍬x15|15||
 V. Thử lại. Mười lăm trừ sáu bằng chín.
 T. Đúng rồi! Cộng ngược để tìm số đầu.
 # interact|phong_khach|📱 🍬x8 ❓|||5
 V? Cho đi bốn viên, còn tám viên. Lúc đầu có mấy viên?
 # end|phong_khach|📱 🍬x12|12||
-T! Tám cộng bốn bằng mười hai viên! [cười chung]
+T! Tám cộng bốn bằng mười hai viên! Kẹo của mẹ đây rồi! [cười chung]
 
 === dem 248
 title: Chín Giờ Kém Mười Lăm Là Mấy Giờ?
@@ -532,14 +535,14 @@ T~ Còn mười lăm phút nữa là chín giờ.
 V. Sáu mươi trừ bốn mươi lăm bằng mười lăm.
 T. Nên gọi là chín giờ kém mười lăm.
 V! Cũng là tám giờ bốn mươi lăm.
-T! Ôi, buồn cười quá đi mất! [cười]
+T! Kim ơi, đừng chạy nhanh hơn anh! [cười]
 # answer|san_choi|⏰ 🚌|||
 T. Xe buýt đến lúc chín giờ.
 V. Mình còn kịp chạy ra trạm.
 # interact|san_choi|⏰ ❓|||5
 V? Kim dài chỉ số mười là năm mươi phút. Còn mấy phút nữa đủ một giờ?
 # end|san_choi|⏰ ✅|10||
-T! Sáu mươi trừ năm mươi bằng mười phút! [cười chung]
+T! Sáu mươi trừ năm mươi bằng mười phút! Kịp buộc dây giày rồi! [cười chung]
 
 === dem 249
 title: Đi Một Vòng Quanh Hồ Tam Giác
@@ -554,7 +557,7 @@ field:
 mau: Trò chơi nhập vai
 # hook|bien|🏞️ 🚶 ❓|||
 V? Đi một vòng quanh hồ mất mấy mét?
-T! Hồ hình tam giác, ba cạnh khác nhau.
+T! Hồ hình tam giác! Cá bơi một vòng cũng chóng mặt! [cười]
 # problem|bien|🔺 🚶|||
 T~ Cạnh một ba mét, cạnh hai bốn mét.
 V~ Cạnh ba dài năm mét.
@@ -562,14 +565,14 @@ V~ Cạnh ba dài năm mét.
 V. Ba cộng bốn bằng bảy.
 T. Bảy cộng năm bằng mười hai.
 V! Đi hết ba cạnh là đủ một vòng.
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Đi đủ ba cạnh, chân anh mỏi bụng anh đói! [cười]
 # answer|bien|🔺 🏞️|12||
 T. Một vòng quanh hồ dài mười hai mét.
 V. Tổng ba cạnh gọi là chu vi.
 # interact|bien|🔺 🚶|||5
 V? Tam giác có ba cạnh đều hai mét. Một vòng dài mấy mét?
 # end|bien|🔺 🚶|6||
-T! Hai cộng hai cộng hai bằng sáu mét! [cười chung]
+T! Hai cộng hai cộng hai bằng sáu mét! Vòng hồ ngắn như đuôi cá! [cười chung]
 
 === dem 250
 title: Bốn Ổ Khoá Cổng Lâu Đài
@@ -585,6 +588,7 @@ mau: Kể chuyện cổ tích ngắn
 # hook|vuon|🏰 🔒 ❓|||
 T? Cổng lâu đài đóng chặt rồi!
 V! Có bốn ổ khoá, mỗi ổ một câu đố.
+T! Anh gõ cốc cốc, không ai mở! [cười]
 # problem|vuon|🏰 👸 🔒|||
 V~ Ngày xưa, công chúa bị nhốt trong lâu đài.
 T~ Giải đúng bốn câu đố thì cửa mới mở.
@@ -592,11 +596,11 @@ T~ Giải đúng bốn câu đố thì cửa mới mở.
 V. Ổ một. Mười tám trừ sáu cộng hai bằng mười bốn.
 T. Ổ hai. Số trừ sáu còn chín là mười lăm.
 V. Ổ ba. Kim dài chỉ số chín là chín giờ kém mười lăm.
-T! Hihi, anh nói nghe ngộ quá! [cười]
+T! Ổ khoá nào cũng kêu cạch cạch như ếch! [cười]
 # answer|vuon|🔓 👸|||
 T. Ba ổ khoá kêu tách tách mở ra!
 V. Còn ổ cuối cùng nữa thôi.
 # interact|vuon|🔺 🔒|||5
 V? Tam giác ba cạnh hai, ba, bốn mét. Một vòng dài mấy mét?
 # end|vuon|🔓 🏰 👸|9||
-T! Hai cộng ba cộng bốn bằng chín mét! Cửa mở rồi! [cười chung]
+T! Hai cộng ba cộng bốn bằng chín mét! Cửa mở rồi, ùm! [cười chung]
