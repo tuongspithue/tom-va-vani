@@ -1,5 +1,5 @@
 {
- "n": 110,
+ "n": 111,
  "episodes": [
   {
    "code": "TV001",
@@ -1803,12 +1803,29 @@
    "topic": "BÉ KHÁM PHÁ — Cái Bóng Theo Tôm Khắp Nơi",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-20"
+  },
+  {
+   "code": "TV111",
+   "series": "chu",
+   "opening": "Thư của ai gửi đến nhà mình?",
+   "bg": "dong_que",
+   "emoji": [
+    "✉️",
+    "🦁",
+    "🐑",
+    "👋",
+    "💛"
+   ],
+   "title": "Sư Tử Gửi Thư Chữ Ư Có Râu",
+   "topic": "BÉ HỌC CHỮ CÁI — Sư Tử Gửi Thư Chữ Ư Có Râu",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-21"
   }
  ],
  "series": {
   "kham": 24,
   "ky": 33,
   "dem": 21,
-  "chu": 16
+  "chu": 17
  }
 }
