@@ -1,5 +1,5 @@
 {
- "n": 113,
+ "n": 114,
  "episodes": [
   {
    "code": "TV001",
@@ -1856,12 +1856,27 @@
    "topic": "BÉ TẬP ĐẾM — Đếm Sao Trên Trời Đến Hai Mươi",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-21"
+  },
+  {
+   "code": "TV114",
+   "series": "dem",
+   "opening": "Ôi! Kẹo nhiều quá, đếm hoa cả mắt! [cười]",
+   "bg": "phong_khach",
+   "emoji": [
+    "🍬",
+    "👋",
+    "💛"
+   ],
+   "title": "Đếm Nhanh Bằng Nhóm Năm",
+   "topic": "BÉ TẬP ĐẾM — Đếm Nhanh Bằng Nhóm Năm",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-21"
   }
  ],
  "series": {
   "kham": 24,
   "ky": 34,
-  "dem": 22,
+  "dem": 23,
   "chu": 17
  }
 }
