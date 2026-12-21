@@ -1,5 +1,5 @@
 {
- "n": 111,
+ "n": 112,
  "episodes": [
   {
    "code": "TV001",
@@ -1820,11 +1820,31 @@
    "topic": "BÉ HỌC CHỮ CÁI — Sư Tử Gửi Thư Chữ Ư Có Râu",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-21"
+  },
+  {
+   "code": "TV112",
+   "series": "ky",
+   "opening": "Ôi! Áo trong ngăn kéo nhăn nhúm hết!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "👕",
+    "🧺",
+    "😟",
+    "🙌",
+    "😄",
+    "🗄️",
+    "👋",
+    "💛"
+   ],
+   "title": "Áo Nhăn Nhúm Trong Ngăn Kéo",
+   "topic": "BÉ HỌC KỸ NĂNG — Áo Nhăn Nhúm Trong Ngăn Kéo",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-21"
   }
  ],
  "series": {
   "kham": 24,
-  "ky": 33,
+  "ky": 34,
   "dem": 21,
   "chu": 17
  }
