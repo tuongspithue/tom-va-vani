@@ -1,5 +1,5 @@
 {
- "n": 117,
+ "n": 118,
  "episodes": [
   {
    "code": "TV001",
@@ -1930,11 +1930,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Muốn Mượn Phải Hỏi Trước",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-22"
+  },
+  {
+   "code": "TV118",
+   "series": "ky",
+   "opening": "Bạn Mi làm rơi kem, bạn khóc kìa!",
+   "bg": "vuon",
+   "emoji": [
+    "🍦",
+    "😢",
+    "🧒",
+    "🤗",
+    "🌸",
+    "😊",
+    "👋",
+    "💛"
+   ],
+   "title": "Bạn Khóc Rồi, Mình Giúp Gì Đây?",
+   "topic": "BÉ HỌC KỸ NĂNG — Bạn Khóc Rồi, Mình Giúp Gì Đây?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-22"
   }
  ],
  "series": {
   "kham": 25,
-  "ky": 36,
+  "ky": 37,
   "dem": 23,
   "chu": 17
  }
