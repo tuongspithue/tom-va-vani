@@ -1,5 +1,5 @@
 {
- "n": 115,
+ "n": 116,
  "episodes": [
   {
    "code": "TV001",
@@ -1890,11 +1890,31 @@
    "topic": "BÉ KHÁM PHÁ — Gió Ơi, Gió Ở Đâu?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-22"
+  },
+  {
+   "code": "TV116",
+   "series": "ky",
+   "opening": "Ôi! Sân chơi đầy vỏ kẹo!",
+   "bg": "san_choi",
+   "emoji": [
+    "🍬",
+    "🧃",
+    "🥤",
+    "🗑️",
+    "🌳",
+    "✨",
+    "👋",
+    "💛"
+   ],
+   "title": "Rác Ơi, Về Nhà Thôi!",
+   "topic": "BÉ HỌC KỸ NĂNG — Rác Ơi, Về Nhà Thôi!",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-22"
   }
  ],
  "series": {
   "kham": 25,
-  "ky": 34,
+  "ky": 35,
   "dem": 23,
   "chu": 17
  }
