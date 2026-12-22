@@ -505,7 +505,7 @@ tags: #VầnIch #PhỏngVấn
 mau: Phỏng vấn phóng viên
 # hook|phong_ngu|🎤 📅 😊|||
 V! Phóng viên Vani phỏng vấn đây!
-T? Hỏi anh gì về tờ lịch thế?
+T? Hỏi anh gì về tờ lịch thế? Anh chưa chải đầu đâu! [cười]
 # problem|phong_ngu|🎤 📅 🎭|||
 V~ Ngày nào trên lịch anh thích nhất?
 T~ Anh thích ngày xem kịch ở trường.
@@ -513,14 +513,14 @@ T~ Anh thích ngày xem kịch ở trường.
 T! Lờ ich lich, nặng lịch. Thờ ich thich, sắc thích.
 V! Ca ich kich, nặng kịch. Cùng vần ich!
 T. Bé đọc theo: lịch, thích, kịch!
-V! Ôi, buồn cười quá đi mất! [cười]
+V! Em đoán anh đóng vai cái cây, đứng im re! [cười]
 # answer|phong_ngu|📅 🎭 😊|||
 V. Ngày xem kịch đã khoanh đỏ trên lịch.
 T. Anh thích lắm, chờ mãi mới tới!
 # interact|phong_ngu|📅 🎭 ❓||r|5
 V? Lịch, thích, kịch cùng vần gì? Bé nói nhé!
 # end|phong_ngu|📅 🎭 🎉|ich||
-T! Vần ich! Bé trả lời hay quá! [cười chung]
+T! Vần ich! Đọc nhanh nghe như hắt xì: ich! [cười chung]
 
 === chu 231
 title: Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi
@@ -542,14 +542,14 @@ V~ Mình đọc to rồi trả lời nhé.
 V! Xuân đến. Hoa mai nở.
 T! Cả nhà vui Tết.
 V. Bé đọc theo từng câu nhé!
-T! Ha ha, vui như đi chơi vậy! [cười]
+T! Anh ngửi hoa mai thơm quá, mũi cười luôn! [cười]
 # answer|vuon|🌸 🏡 😊|||
 T. Câu hai nói hoa mai nở.
 V. Câu ba nói cả nhà vui Tết.
 # interact|vuon|🌸 🏡 ❓||r|5
 V? Trong đoạn văn, hoa gì nở? Bé nói nhé!
 # end|vuon|🌸 🧧 🎉|mai||
-T! Hoa mai! Bé đọc hiểu giỏi quá! [cười chung]
+T! Hoa mai! Cả nhà vui Tết, hoa mai cũng vui! [cười chung]
 
 === chu 232
 title: Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng
@@ -562,7 +562,7 @@ look: explorer,party|flag,wand
 tags: #ÔnTậpTổngHợp #HànhTrình
 mau: Hành trình bốn bước
 # hook|dong_que|🗺️ 🏁 ⭐ ❓|||
-T! Đường về đích có bốn trạm nè!
+T! Có bốn trạm! Anh chạy trước, lạc luôn! [cười]
 V! Qua đủ bốn trạm là nhận sao!
 # problem|dong_que|🗺️ ⭐|||
 V~ Mỗi trạm có một câu hỏi nhỏ.
@@ -571,7 +571,7 @@ T~ Bé cùng trả lời với anh em nhé!
 T! Trạm một: cúp vần up. Trạm hai: chuột vần uôt.
 V! Trạm ba: nóng và lạnh trái nghĩa. Trạm bốn: mừng vần ưng.
 T. Bé đọc theo: cúp, chuột, nóng, mừng!
-V! Hihi, anh nói nghe ngộ quá! [cười]
+V! Anh đọc cúp, chuột, nóng, mừng nghe như bài hát! [cười]
 # answer|dong_que|🗺️ ⭐ 😊|||
 V. Bốn trạm xong rồi!
 T. Bé trả lời đúng cả bốn đó!

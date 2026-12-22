@@ -12,7 +12,7 @@ tags: #ChữB #ChữD
 V? Anh Tôm ơi! Nhãn cái bát sai rồi!
 T? Anh viết chữ dờ, mà bát là chữ bờ!
 # problem|bep|🥣||||
-T~ Hai chữ giống nhau quá, anh nhầm mất.
+T~ Hai chữ giống anh em sinh đôi! Anh nhầm mất! [cười]
 V. Em chỉ cách phân biệt cho anh nhé.
 # explore|bep|🥣 ⚽ 🩴 🍉|b|r|
 T! Chữ bờ: gậy bên trái, bụng bên phải. Bát, bóng.
@@ -52,7 +52,7 @@ T. Mở hộp ra nào, có quần mới nè! [cười]
 # interact|phong_khach|🔋 👖||r|5
 T? Bé nhìn nhé: pin. Là chữ pờ hay chữ cu?
 # end|phong_khach|🔋 🎹|p||
-V! Pin là chữ pờ! Thám tử nhí phá án xong! [cười chung]
+V! Pin là chữ pờ! Quần mà dán pờ, quần cũng phải cười! [cười chung]
 
 === chu 35
 title: Bảng Giá Ở Chợ Quê Bị Nhòe
