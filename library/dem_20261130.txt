@@ -144,7 +144,7 @@ age: B
 look: party,default|balloon,flower
 tags: #QuyLuật #XếpHình
 # hook|phong_khach|🔴 🔵 🔴 🔵||||
-V? Ôi! Chuỗi hạt của em bị đứt rồi! Hạt lăn tròn tròn! [cười]
+V? Ôi! Chuỗi hạt của em bị đứt rồi! Hạt lăn lốc cốc chui xuống gầm bàn! [cười]
 T? Mấy hạt này xâu theo thứ tự nào nhỉ?
 # problem|phong_khach|🔴 🔵 🔴 🔵 🔴||||
 T~ Đỏ, xanh, đỏ, xanh, đỏ, và tiếp theo là gì?
@@ -152,7 +152,7 @@ V. Mình tìm quy luật của chuỗi hạt nhé!
 # explore|phong_khach|🔴 🔵 🔴 🔵 🔴 🔵||||
 V! Cứ một hạt đỏ lại đến một hạt xanh.
 T. Đỏ, xanh, đỏ, xanh, cứ lặp đi lặp lại.
-V! Hạt đỏ hạt xanh đứng xếp hàng đều tăm tắp! [cười]
+V! Hạt đỏ nhường hạt xanh, hạt xanh nhường hạt đỏ! Lịch sự ghê! [cười]
 # answer|phong_khach|🔴 🔵 🔴 🔵 🔴 🔵 🔴||||
 T. Sau hạt đỏ thì phải là hạt xanh.
 V! Quy luật là đỏ, xanh, đỏ, xanh.
@@ -172,7 +172,7 @@ look: explorer,explorer|magnifier,flower
 tags: #QuyLuật #ThámTử
 # hook|vuon|🌹 🌹 🌼 🌹 🌹 🌼||||
 T? Hàng rào hoa có bí ẩn gì đây?
-V! Thám tử Vani sẽ tìm ra quy luật! Kính lúp đâu rồi? [cười]
+V! Thám tử Vani ra quân! Ơ, chú ong cũng muốn làm thám tử! [cười]
 # problem|vuon|🌹 🌹 🌼 🌹 🌹 🌼 🌹||||
 V~ Hồng, hồng, cúc, hồng, hồng, cúc, hồng.
 T? Còn thiếu chỗ trống, trồng hoa gì tiếp?
@@ -206,7 +206,7 @@ V. Mình đọc là hai mươi mốt, hai mươi hai.
 # explore|dong_que|🚌 🚏 🚏|22||
 T! Hai mươi mốt, hai mươi hai, hai mươi ba.
 V. Hai mươi bốn, hai mươi lăm, hai mươi sáu!
-V! Bíp bíp! Xe buýt chào từng trạm một! [cười]
+V! Bíp bíp! Xe buýt chào từng trạm, trạm nào cũng gật đầu! [cười]
 # answer|dong_que|🚌 🚏 🚏|30||
 V! Hai mươi bảy, hai mươi tám, hai mươi chín.
 T. Rồi đến ba mươi. Xe buýt đến nơi!
@@ -290,7 +290,7 @@ T! Mười, rồi đếm tiếp: mười một, mười hai, mười ba, mười
 V! Bánh bao nóng hổi, thổi phù phù! [cười]
 # answer|bep|🥟x10 🍩x5|10+5||
 V. Mười cộng năm bằng mười lăm.
-T. Mười cộng một số, dễ như ăn bánh! [cười]
+T. Mười cộng một số, dễ như ăn bánh! Mà anh ăn thật luôn! [cười]
 # interact|bep|🥟x10 🍩x3|||5
 T? Có mười bánh bao, thêm ba bánh rán. Tất cả mấy cái?
 # end|bep|🥟x10 🍩x3|10+3||
@@ -307,7 +307,7 @@ look: pajama,pajama|book,flower
 tags: #CộngKhôngNhớ
 # hook|phong_ngu|✉️ 🍊x12||||
 V! Có thư của bà gửi cho hai anh em!
-T? Ôi! Thư gì mà thơm mùi cam thế! [cười]
+T? Ôi! Thư gì mà thơm mùi cam thế! Anh hắt xì luôn! [cười]
 # problem|phong_ngu|✉️ 🍊x12 🍋x3||||
 T~ Bà viết: mười hai quả cam.
 V. Bà gửi thêm ba quả chanh. Tất cả bao nhiêu?
@@ -334,9 +334,9 @@ look: sport,party|balloon,flag
 tags: #TrừKhôngNhớ
 # hook|san_choi|🎈x15||||
 T! Máy thổi được mười lăm quả bóng bay!
-V? Ô! Có quả bay lên trời đi chơi mất rồi! [cười]
+V? Ô! Có quả bay lên trời đi chơi mất rồi!
 # problem|san_choi|🎈x12 ☁️||||
-V~ Có ba quả bay mất.
+V~ Ba quả bay mất, chắc đi tìm mây chơi! [cười]
 T? Mười lăm trừ ba, còn lại mấy quả?
 # explore|san_choi|🎈x12|15-3|c|
 T! Mình đếm những quả còn lại nhé.
@@ -368,10 +368,10 @@ V. Mười bốn trừ bốn còn bao nhiêu chú?
 # explore|bien|🐟x10|14-4|c|
 V! Mười bốn gồm một chục và bốn.
 T! Bớt bốn đi, còn lại một chục. Đếm xem nhé!
-V! Mấy chú cá nhảy múa, bắn nước tung tóe! [cười]
+V! Mấy chú cá nhảy múa, bắn nước ướt cả mũi Tôm! [cười]
 # answer|bien|🐟x10|14-4||
 V. Mười bốn trừ bốn bằng mười.
-T. Mẹo: bớt số lẻ lẻ, còn tròn một chục! [cười]
+T. Mẹo: bớt số lẻ trước, còn tròn một chục, gọn như cái rổ!
 # interact|bien|🐟x13|||5
 T? Có mười ba chú cá, bớt ba chú. Còn bao nhiêu chú?
 # end|bien|🐟x10|13-3||
@@ -395,7 +395,7 @@ T. Mười sáu! Tên lửa bay vèo vèo!
 # explore|phong_ngu|🚀 🌙 ⭐||||
 T! Trạm hai: mười tám trừ năm bằng mấy?
 V. Mười ba! Chúng ta tới Mặt Trăng!
-T! Mặt Trăng tròn vo, vẫy tay chào kìa! [cười]
+T! Mặt Trăng tròn như cái bánh, anh muốn cắn thử! [cười]
 # answer|phong_ngu|🚀 🌙 ⭐||||
 V. Trạm ba: mười cộng chín bằng mấy?
 T. Đếm tiếp từ mười, được mười chín.

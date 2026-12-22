@@ -37,7 +37,7 @@ look: sport,sport|flag,book
 tags: #ĐếmNgược
 # hook|san_choi|🙈||||
 T? Trốn tìm nào! Anh đếm ngược nhé!
-V? Anh đếm to, em mới kịp trốn!
+V? Anh đếm thật to nha! Chân em ngắn, chạy chậm lắm! [cười]
 # problem|san_choi|🙈 🙈||||
 V~ Đếm ngược là sao hả anh?
 T. Đi từ số lớn về số bé, bớt dần một.
@@ -89,7 +89,7 @@ age: B
 look: rain,default|umbrella,flower
 tags: #LiềnTrướcLiềnSau
 # hook|san_choi|✉️ 🏠||||
-V? Bức thư này gửi nhầm nhà rồi!
+V? Bức thư này gửi nhầm nhà rồi! Nó đỏ mặt xấu hổ kìa! [cười]
 T? Thư phải đến nhà số tám!
 # problem|san_choi|✉️ 🏠 🏠 🏠||||
 T~ Nhà số bảy và nhà số chín có đây.
@@ -116,7 +116,7 @@ age: B
 look: explorer,sport|flower,flag
 tags: #ĐếmCáchHai
 # hook|dong_que|🐸||||
-V? Chú ếch nhảy từng lá, mệt quá!
+V? Chú ếch nhảy từng lá, mệt đến lè lưỡi! [cười]
 T? Ếch muốn qua ao thật nhanh!
 # problem|dong_que|🐸 🍃 🍃 🍃 🍃 🍃 🍃||||
 T~ Ếch nhảy cách một lá cho nhanh.
@@ -143,7 +143,7 @@ age: B
 look: chef,default|book,wand
 tags: #ĐếmCáchNăm
 # hook|lop_hoc|🍬||||
-T? Ôi! Kẹo nhiều quá, đếm lâu lắm!
+T? Ôi! Kẹo nhiều quá, đếm tới mai chưa xong! [cười]
 V? Anh đếm từng viên sao kịp giờ học?
 # problem|lop_hoc|🍬 🍬 🍬 🍬 🍬 ✋||||
 V~ Em có cách này, dùng bàn tay.
@@ -179,7 +179,7 @@ T. Em đếm đi, anh xem.
 V! Một, hai, ba, bốn! Có bốn chú thôi!
 T? Thì ra một cộng ba là bốn!
 V. Anh phải đếm hết cả hai nhóm.
-T! Anh đếm gà mà quên cả gà mẹ! Cục tác! [cười]
+T! Anh nói năm chú, gà con cười anh: chíp chíp! [cười]
 # answer|phong_ngu|🐥 🐤 🐤 🐤|1+3||
 T. Một cộng ba bằng bốn.
 V. Gộp hai nhóm lại rồi đếm là ra.
@@ -225,7 +225,7 @@ look: party,party|balloon,flower
 tags: #PhépTrừ
 # hook|san_choi|🎈 🎈 🎈 🎈 🎈||||
 V? Ôi! Gió thổi bóng bay đi mất! Vèo! [cười]
-T? Hai quả bay lên trời rồi!
+T? Hai quả bay lên trời, anh níu theo không kịp!
 # problem|san_choi|🎈 🎈 🎈 🌬️||||
 T~ Lúc đầu có năm bóng bay.
 V. Bay mất hai quả, còn lại mấy quả?
@@ -267,7 +267,7 @@ T. Câu ba: một cộng bốn bằng năm!
 # interact|phong_khach|🎁 🔑|||5
 V? Câu cuối: ba cộng hai bằng mấy?
 # end|phong_khach|🎁 🔑|5||
-T! Bằng năm! Hộp quà mở ra rồi! [cười chung]
+T! Bằng năm! Tách! Hộp quà há miệng ra rồi! [cười chung]
 === dem 41
 title: Bản Tin Vườn Hoa Nở Thêm
 cover: Bản tin: hoa nở thêm!
@@ -278,7 +278,7 @@ age: B
 look: default,default|flag,flower
 tags: #CộngTrongMười
 # hook|vuon|📺 🌸||||
-T? Bản tin nóng hổi! Hoa nở thêm hoa! Thơm phức! [cười]
+T? Bản tin nóng hổi! Hoa nở thêm hoa! Thơm phức!
 V? Anh đếm nhanh xem có bao nhiêu bông!
 # problem|vuon|🌸 🌸 🌸 🌸 🌷 🌷 🌷||||
 T~ Lúc sáng có bốn bông hoa đào.
@@ -290,7 +290,7 @@ T. Bốn cộng ba bằng bảy.
 V! Oa, hoa nở nhanh hơn anh đọc tin! [cười]
 # answer|vuon|🌸 🌸 🌸 🌸 🌷 🌷 🌷|4+3||
 V. Bốn bông cộng ba bông là bảy bông.
-T. Em tính nhanh quá, thưa quý khán giả!
+T. Em tính nhanh quá, thưa quý khán giả! Micro đâu rồi nhỉ? [cười]
 # interact|vuon|🌸 🌸 🌸 🌷 🌷 🌷 🌷|||5
 V? Ba bông đào và bốn bông tulip. Cộng lại mấy bông?
 # end|vuon|🌸 🌸 🌸 🌷 🌷 🌷 🌷|3+4||
@@ -375,7 +375,7 @@ V. Năm có thể tách thành hai và ba, hoặc một và bốn.
 # interact|phong_khach|🍬 🍬 🍬 🍬 🍬|||5
 T? Túi đỏ có ba viên. Túi xanh có mấy viên?
 # end|phong_khach|🍬 🍬 🍬 🍭 🍭|3+2||
-V! Hai viên! Ba và hai là năm! [cười chung]
+V! Hai viên! Ba và hai là năm! Túi đầy, miệng anh Tôm thì trống! [cười chung]
 === dem 45
 title: Mười Quả Dâu, Hai Cái Rổ
 cover: Tách mười: bốn và sáu
@@ -394,14 +394,14 @@ T. Vậy rổ phải cần mấy quả để đủ mười?
 # explore|cho_que|🍓 🍓 🍓 🍓 🍇 🍇 🍇 🍇 🍇 🍇|4+6|c|
 T! Bốn quả dâu, rồi nho: một, hai, ba, bốn, năm, sáu.
 V! Bốn cộng sáu bằng mười!
-T! Dâu với nho, rổ nào cũng ngon! [cười]
+T! Dâu chua chua, nho ngọt ngọt, anh ăn thử cả hai! [cười]
 # answer|cho_que|🍓 🍓 🍓 🍓 🍇 🍇 🍇 🍇 🍇 🍇|4+6||
 T. Mười có thể tách thành bốn và sáu.
 V. Gộp lại vẫn đủ mười quả.
 # interact|cho_que|🍓 🍓 🍓 🍓 🍓 🧺|||5
 T? Rổ này có năm quả dâu. Rổ kia cần mấy quả để đủ mười?
 # end|cho_que|🍓 🍓 🍓 🍓 🍓 🍇 🍇 🍇 🍇 🍇|5+5||
-V! Cũng năm quả! Năm cộng năm bằng mười! [cười chung]
+V! Cũng năm quả! Năm cộng năm bằng mười! Dâu nào cũng có nhà! [cười chung]
 === dem 46
 title: Ghép Đôi Bạn Thân Của Mười
 cover: Ai cộng với ai bằng mười?
@@ -412,7 +412,7 @@ age: B
 look: default,party|book,wand
 tags: #CặpSốMười
 # hook|lop_hoc|🧩 🔟||||
-V? Các số đang tìm bạn ghép đôi! Như đi xem mắt vậy! [cười]
+V? Các số đang tìm bạn ghép đôi! Như chơi trò tìm bạn nhảy vậy! [cười]
 T? Mỗi cặp phải cộng lại thành mười!
 # problem|lop_hoc|🧩 🧩||||
 T~ Số bảy cần bạn nào để thành mười?
@@ -466,7 +466,7 @@ age: B
 look: sport,sport|flag,balloon
 tags: #ÔnTậpCộngTrừ
 # hook|san_choi|🏎️ 🏁||||
-T! Cuộc đua bắt đầu! Vroom vroom! [cười]
+T! Cuộc đua bắt đầu! Anh kêu vroom vroom thật vang! [cười]
 V? Trả lời sai là xe không chạy được!
 # problem|san_choi|🏎️ 🏁||||
 V~ Vòng một: sáu cộng ba bằng mấy?

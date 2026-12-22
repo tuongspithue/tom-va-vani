@@ -1,10 +1,10 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 97, còn 905.**
+**Tổng: 1002 bài, đã đăng 101, còn 901.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 22, còn 228
+## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 23, còn 227
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 20 | ✅ | Ba Chú Chim, Bay Mất Một |  |  | Phép trừ trong phạm vi 5 (3 bớt 1 còn 2) | B |
 | 21 | ✅ | Mười Và Thêm Nữa: Số Mười Một |  |  | Số 11 đến 15: mười và một, mười và hai... | B |
 | 22 | ✅ | Đếm Sao Trên Trời Đến Hai Mươi |  |  | Số 16 đến 20, đếm tiếp qua mười lăm | B |
-| 23 | ⏳ | Đếm Nhanh Bằng Nhóm Năm |  |  | Đếm nhanh bằng cách chia nhóm 5 | B |
+| 23 | ✅ | Đếm Nhanh Bằng Nhóm Năm |  |  | Đếm nhanh bằng cách chia nhóm 5 | B |
 | 24 | ⏳ | Giày Đi Đôi, Tất Đi Đôi |  |  | Đếm theo nhóm hai (hai, bốn, sáu) | B |
 | 25 | ⏳ | Số Nào Biến Mất Trên Đường? |  |  | Tìm số còn thiếu trong dãy 1-5, dãy 1-10 | B |
 | 26 | ⏳ | Rổ Nào Nhiều Nhất? |  |  | So sánh ba nhóm, tìm nhóm nhiều nhất bằng đếm | B |
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 24, còn 217
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 25, còn 216
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -524,7 +524,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 22 | ✅ | Bông Hoa Nào Có Ong Ghé? | Thực vật | Thám tử tìm manh mối | Biết ong bay đến hoa để lấy mật, hoa giúp ong và ong giúp hoa | B |
 | 23 | ✅ | Rau Xanh Có Phép Thuật Gì? | Cơ thể |  | Hiểu ăn rau xanh giúp cơ thể khỏe mạnh | B |
 | 24 | ✅ | Cái Bóng Theo Tôm Khắp Nơi | Khoa học vui | Thám tử tìm manh mối | Hiểu bóng xuất hiện khi vật cản ánh sáng, bóng thay đổi khi di chuyển nguồn sáng | B |
-| 25 | ⏳ | Gió Ơi, Gió Ở Đâu? | Trái Đất & thời tiết | Thám tử tìm manh mối | Nhận biết gió qua tác động lên đồ vật, dù không nhìn thấy gió | B |
+| 25 | ✅ | Gió Ơi, Gió Ở Đâu? | Trái Đất & thời tiết | Thám tử tìm manh mối | Nhận biết gió qua tác động lên đồ vật, dù không nhìn thấy gió | B |
 | 26 | ⏳ | Phép Màu Trộn Màu Nước | Màu sắc & hình |  | Trộn màu vàng với xanh dương thành xanh lá | B |
 | 27 | ⏳ | Đèn Lồng Rước Trung Thu | Văn hóa & quê hương |  | Hiểu nét văn hóa Trung thu: đèn lồng, bánh, mặt trăng | B |
 | 28 | ⏳ | Hàm Răng Nhỏ Làm Gì Đây? | Cơ thể | Bác sĩ nhập vai | Biết răng giúp cắn, nhai thức ăn, và cần giữ gìn sạch sẽ để răng khỏe | B |
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 34, còn 245
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 36, còn 243
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -780,8 +780,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 32 | ✅ | Việc Gì Trước, Việc Gì Sau? | Tự chủ & tư duy |  | Biết sắp xếp thứ tự việc buổi sáng, hiểu trước – sau | B |
 | 33 | ✅ | Lạc Mất Mẹ Ở Cửa Hàng | An toàn bản thân |  | Khi lạc: đứng yên, nhờ nhân viên cửa hàng hoặc cô chú mặc đồng phục | B |
 | 34 | ✅ | Áo Nhăn Nhúm Trong Ngăn Kéo | Tự phục vụ |  | Biết tự gấp áo: trải phẳng, gập hai tay vào, gập đôi | B |
-| 35 | ⏳ | Rác Ơi, Về Nhà Thôi! | Việc nhà & trách nhiệm |  | Bỏ rác vào thùng rác, giữ môi trường sạch | B |
-| 36 | ⏳ | Muốn Mượn Phải Hỏi Trước | Giao tiếp & lễ phép |  | Biết xin phép trước khi lấy đồ của người khác | B |
+| 35 | ✅ | Rác Ơi, Về Nhà Thôi! | Việc nhà & trách nhiệm |  | Bỏ rác vào thùng rác, giữ môi trường sạch | B |
+| 36 | ✅ | Muốn Mượn Phải Hỏi Trước | Giao tiếp & lễ phép |  | Biết xin phép trước khi lấy đồ của người khác | B |
 | 37 | ⏳ | Bạn Khóc Rồi, Mình Giúp Gì Đây? | Bạn bè & xã hội |  | Biết đồng cảm khi bạn buồn: hỏi han, ngồi cạnh, ôm hoặc chia sẻ | B |
 | 38 | ⏳ | Tay Trái Tay Phải | Tự chủ & tư duy |  | Phân biệt trái – phải | C |
 | 39 | ⏳ | Cơ Thể Của Con Là Của Con | An toàn bản thân |  | Hiểu cơ thể là của mình, được nói không và kể với người lớn tin cậy | B |
