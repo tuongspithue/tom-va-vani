@@ -1,5 +1,5 @@
 {
- "n": 116,
+ "n": 117,
  "episodes": [
   {
    "code": "TV001",
@@ -1910,11 +1910,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Rác Ơi, Về Nhà Thôi!",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-22"
+  },
+  {
+   "code": "TV117",
+   "series": "ky",
+   "opening": "Xe của em! Sao anh lấy mà không hỏi?",
+   "bg": "phong_khach",
+   "emoji": [
+    "🚙",
+    "😢",
+    "🙏",
+    "💬",
+    "😊",
+    "🤝",
+    "👋",
+    "💛"
+   ],
+   "title": "Muốn Mượn Phải Hỏi Trước",
+   "topic": "BÉ HỌC KỸ NĂNG — Muốn Mượn Phải Hỏi Trước",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-22"
   }
  ],
  "series": {
   "kham": 25,
-  "ky": 35,
+  "ky": 36,
   "dem": 23,
   "chu": 17
  }
