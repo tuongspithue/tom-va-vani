@@ -1457,7 +1457,7 @@ look: doctor,doctor|magnifier,book
 tags: #SứcKhỏe
 # hook|phong_ngu|🤒||||
 V? Em thấy nóng và mệt quá...
-T? Em ốm rồi à? Sao không nói?
+T? Em ốm rồi à? Mặt đỏ như quả cà chua! [cười]
 # problem|phong_ngu|🌡️||||
 V~ Em sợ mẹ lo.
 T. Mẹ sẽ lo hơn nếu em giấu.
@@ -1543,7 +1543,7 @@ T? Á! Bình hoa của mẹ rơi vỡ rồi!
 V? Anh Tôm làm vỡ rồi!
 # problem|phong_khach|🏺||||
 T~ Anh sợ mẹ giận quá.
-V. Hay mình giấu đi nhé?
+V. Hay mình giấu mảnh vỡ vào túi nhé? Chắc túi kêu loảng xoảng! [cười]
 # explore|phong_khach|🏺 💔||r|
 T! Không, nói thật với mẹ mới đúng.
 V! Anh nói: mẹ ơi, con xin lỗi.
@@ -1597,7 +1597,7 @@ field: Tự chủ & tư duy
 look: chef,chef|book,flower
 tags: #NóiThật
 # hook|bep|🍰||||
-T? Ơ! Bánh của anh đâu mất rồi?
+T? Bánh của anh mọc chân chạy rồi à? [cười]
 V? Hu hu, em lỡ ăn mất...
 # problem|bep|🍰 😟||||
 V~ Em sợ anh giận.
@@ -1628,7 +1628,7 @@ tags: #AnToànGiaoThông #KỹNăngSống #BéHọcKỹNăng
 mau: Bản tin phóng viên
 # hook|san_choi|🚲 🛵 🚗|||0
 T! Alo alo! Bản tin an toàn giao thông!
-V? Anh Tôm, đi xe cần làm gì trước tiên?
+V? Anh Tôm, đi xe cần làm gì trước tiên? Anh phát thanh viên ơi! [cười]
 # explore|san_choi|⛑️ 🚲 🛵 🚗|||0
 T. Đi xe đạp, xe máy phải đội mũ bảo hiểm.
 V. Mũ che đầu, bảo vệ mình khi bị ngã!
@@ -1682,7 +1682,7 @@ field: Tự phục vụ
 look: sport,default|book,balloon
 tags: #TựLập #CặpSách
 # hook|phong_khach|🎒||||
-T? Chết rồi! Sắp đến giờ học mà cặp trống!
+T? Ối! Cặp trống trơn, chỉ có gió! [cười]
 V? Vở của anh đâu? Bút đâu rồi?
 # problem|phong_khach|📓 ✏️ ⏰||||
 T~ Anh cứ tìm mãi, càng tìm càng rối.
@@ -1713,7 +1713,7 @@ tags: #MànHình #KỹNăngSống #BéHọcKỹNăng
 mau: Tranh luận Tôm sai Vani sửa
 # hook|phong_khach|📺 📱 😵|||0
 V! Anh Tôm xem ti vi hoài, mắt đỏ rồi!
-T- Thêm một chút nữa thôi mà…
+T- Thêm một chút nữa thôi mà… ti vi cứ níu anh lại! [cười]
 # problem|phong_khach|📺 👀 ⏰|||0
 V~ Xem lâu quá, mắt mỏi và đau đầu.
 T~ Ừ nhỉ, anh thấy mắt cay cay.
@@ -1742,7 +1742,7 @@ look: default,default|flower,flag
 tags: #TừChối #LịchSự
 # hook|phong_khach|🚗 🧒||||
 V? Bạn xin mượn xe, mà em chưa muốn cho!
-T? Em nói không cộc lốc là bạn buồn đó.
+T? Em nói không cộc lốc như cục đá là bạn buồn đó! [cười]
 # problem|phong_khach|🚗 😟||||
 V~ Em sợ bạn giận em mất.
 T. Em có thể từ chối thật nhẹ nhàng.
@@ -1771,7 +1771,7 @@ look: default,rain|umbrella,flower
 tags: #ThíchỨng #CảmXúc
 # hook|troi_mua|👵 ☔||||
 V? Ơ! Bà đón em, mẹ đâu rồi?
-T? Em đừng lo, anh ở đây mà.
+T? Em đừng lo, anh ở đây mà. Anh đi theo bà như cái đuôi! [cười]
 # problem|troi_mua|👩 💼 😟||||
 V~ Em sợ mẹ không quay về nữa.
 T. Mẹ đang đi làm, tối mẹ về nhà.

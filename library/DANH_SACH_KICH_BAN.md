@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 101, còn 901.**
+**Tổng: 1002 bài, đã đăng 102, còn 900.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 23, còn 227
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 36, còn 243
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 37, còn 242
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -782,7 +782,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 34 | ✅ | Áo Nhăn Nhúm Trong Ngăn Kéo | Tự phục vụ |  | Biết tự gấp áo: trải phẳng, gập hai tay vào, gập đôi | B |
 | 35 | ✅ | Rác Ơi, Về Nhà Thôi! | Việc nhà & trách nhiệm |  | Bỏ rác vào thùng rác, giữ môi trường sạch | B |
 | 36 | ✅ | Muốn Mượn Phải Hỏi Trước | Giao tiếp & lễ phép |  | Biết xin phép trước khi lấy đồ của người khác | B |
-| 37 | ⏳ | Bạn Khóc Rồi, Mình Giúp Gì Đây? | Bạn bè & xã hội |  | Biết đồng cảm khi bạn buồn: hỏi han, ngồi cạnh, ôm hoặc chia sẻ | B |
+| 37 | ✅ | Bạn Khóc Rồi, Mình Giúp Gì Đây? | Bạn bè & xã hội |  | Biết đồng cảm khi bạn buồn: hỏi han, ngồi cạnh, ôm hoặc chia sẻ | B |
 | 38 | ⏳ | Tay Trái Tay Phải | Tự chủ & tư duy |  | Phân biệt trái – phải | C |
 | 39 | ⏳ | Cơ Thể Của Con Là Của Con | An toàn bản thân |  | Hiểu cơ thể là của mình, được nói không và kể với người lớn tin cậy | B |
 | 40 | ⏳ | Bọt Xà Phòng Biến Mất Đâu Rồi? | Tự phục vụ |  | Biết tự tắm gội theo thứ tự: làm ướt, xà phòng, kỳ cọ, xả sạch, lau khô | B |

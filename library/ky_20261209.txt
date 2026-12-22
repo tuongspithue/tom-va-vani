@@ -319,11 +319,11 @@ T- Nhiều đồ chơi quá, anh sợ lâu lắm.
 V~ Mình thử đo thời gian xem sao.
 # explore|phong_ngu|⏳ 🚗 🧸||r|0
 V! Lật đồng hồ cát, ba phút bắt đầu!
-T. Anh cất xe vào hộp, gấu lên kệ.
+T. Anh cất xe vào hộp. Gấu bông ơi, lên kệ ngồi nhé! [cười]
 # explore|phong_ngu|📚 🧸 ✅||r|0
 T! Sách về giá, gấu bông về giường.
 V. Cát chảy hết, phòng đã gọn rồi.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Anh dọn nhanh như chong chóng, gấu bông chóng mặt luôn! [cười]
 # interact|phong_ngu|⏳ 🧸 🚗 🙋|||5
 V? Dọn xong trong ba phút, bé thấy sao?
 # end|phong_ngu|⏳ ✅ 😊|||0
@@ -353,7 +353,7 @@ T. Cô ơi, mật khẩu nhà con là gì ạ?
 # explore|lop_hoc|🏫 🙋 🤝||r|0
 V. Cô không nói được, mình không đi theo.
 T! Anh nhờ cô giáo gọi điện cho mẹ.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Mật khẩu phải kín, đừng nói to như cái loa nhé! [cười]
 # interact|lop_hoc|🧑 🔑 🏫 🙋|||5
 V? Người lạ đến đón, bé làm gì?
 # end|lop_hoc|🔑 🏫 😊|||0
@@ -383,7 +383,7 @@ T. Anh biết bạn không cố ý đâu.
 # explore|vuon|🏫 ✏️ 🤝||r|0
 T. Mình nhờ cô gọt lại ngòi bút nhé.
 V! Hai bạn cười, lại chơi vui như cũ.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Bút ngắn lại, nụ cười hai bạn dài ra! [cười]
 # interact|vuon|🧒 ✏️ 💬 🙋|||5
 V? Bạn lỡ làm hỏng đồ, bé nói gì?
 # end|vuon|🤝 😊 ✏️|||0
@@ -403,7 +403,7 @@ tags: #TưDuy #TừngBước #BéHọcKỹNăng
 mau: Máy móc trục trặc cần sửa
 # hook|phong_khach|🧩 🏠 😵|||0
 T? Sao mô hình nhà của anh bị lệch?
-V. Còn thừa hai mảnh nằm trên sàn nữa.
+V. Nhà lệch như tháp nghiêng, còn thừa hai mảnh nữa! [cười]
 # problem|phong_khach|🧩 🧩 😤|||0
 V~ Tôm lắp mà chưa xem hướng dẫn.
 T- Anh làm sai ngay từ bước đầu rồi.
@@ -413,7 +413,7 @@ T. Bước một, ghép hai mảnh dưới đáy.
 # explore|phong_khach|🧩 ➡️ 🏠||r|0
 T. Bước hai, lắp tường, rồi đến mái nhà.
 V! Từng bước đúng, mô hình thẳng tắp.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Hai mảnh thừa ngồi trên sàn, chắc chúng đợi mình xem hướng dẫn! [cười]
 # interact|phong_khach|📋 🧩 🏠 🙋|||5
 V? Trước khi lắp, bé nên làm gì?
 # end|phong_khach|📋 🏠 😊|||0
@@ -433,7 +433,7 @@ tags: #ÔnTập #ThửThách #BéHọcKỹNăng
 mau: Thử thách ba vòng
 # hook|bien|🏆 🚩 ❓|||0
 V! Thử thách ba vòng lại tới rồi!
-T? Lần này Tôm có làm được không?
+T? Lần này anh có làm được không nhỉ? Tim anh nhảy tưng tưng! [cười]
 # problem|bien|🍊 💵 🔍|||0
 V. Vòng một: hai sạp cam giá khác nhau.
 T. Mình so giá và nhìn cam có tươi không.
@@ -443,7 +443,7 @@ T. Mình dọn thật nhanh trước khi cát hết.
 # explore|bien|📋 🧩 🏠||r|0
 V. Vòng ba: lắp mô hình, làm sao đúng?
 T. Đọc hướng dẫn rồi làm từng bước.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Vòng ba xong, mô hình đứng thẳng như chú lính gác! [cười]
 # interact|bien|📋 🧩 🏠 🙋|||5
 V? Ở vòng ba, bé làm gì trước?
 # end|bien|🏆 😊 🎉|||0
@@ -462,7 +462,7 @@ look: default,rain|umbrella,flower
 tags: #ChiaSẻ #TốtBụng #BéHọcKỹNăng
 mau: Hộp quà bí mật
 # hook|phong_ngu|🧥 😕 📏|||0
-T? Chiếc áo ấm này chật quá rồi!
+T? Áo ấm chật quá, anh thành bánh chưng! [cười]
 V. Anh lớn lên nên mặc không vừa nữa.
 # problem|phong_ngu|🧥 🥶 🧒|||0
 V~ Có bạn nhỏ chưa có áo ấm đó.
@@ -473,7 +473,7 @@ T. Anh chọn thêm vài cái áo còn tốt.
 # explore|phong_ngu|📦 🎁 ❤️||r|0
 T. Anh viết thiệp chúc bạn ấm áp nhé.
 V! Cho đi đồ tốt, lòng mình cũng ấm.
-T! Hihi, hay ghê, em muốn nghe nữa! [cười]
+T! Món quà đi du lịch, đến nhà bạn cho ấm! [cười]
 # interact|phong_ngu|🧥 👕 📦 🙋|||5
 V? Áo còn tốt mà chật, bé làm gì?
 # end|phong_ngu|📦 ❤️ 😊|||0
@@ -503,7 +503,7 @@ T. Ly nằm yên, không ai chạm vào được.
 # explore|bep|🧽 🥛 😊||r|0
 T. Nghĩ trước thì không phải lau sàn.
 V! Làm xong rồi nhớ lau bàn nữa.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Ly nước nằm giữa bàn, ngồi yên như chú bé ngoan! [cười]
 # interact|bep|🥛 🪑 ❓ 🙋|||5
 V? Bé đặt ly nước ở đâu cho an toàn?
 # end|bep|🥛 🤔 😊|||0
@@ -533,7 +533,7 @@ T. Nước lọc mát mà không ngọt gắt.
 # explore|san_choi|🥛 🍉 🥤||r|0
 V. Có hôm vui, mình uống nước ngọt một ly nhỏ.
 T! Còn hằng ngày thì uống nước lọc.
-V! Ha ha, em thấy vui ghê! [cười]
+V! Nước lọc mát rượi, bụng anh reo ùng ục! [cười]
 # interact|san_choi|💧 🥤 🥵 🙋|||5
 V? Khát nước, hằng ngày bé uống gì?
 # end|san_choi|💧 😊 🦷|||0
@@ -563,7 +563,7 @@ T. Răng lung lay, nhưng không cần kéo.
 # explore|phong_ngu|🪥 👩 😁||r|0
 V. Anh đánh răng nhẹ và nói với mẹ.
 T! Mẹ sẽ giúp anh khi răng sẵn sàng.
-V! Hihi, hay ghê, em muốn nghe nữa! [cười]
+V! Răng sữa nhường chỗ, như bạn nhường ghế cho răng mới! [cười]
 # interact|phong_ngu|🦷 👩 🪥 🙋|||5
 V? Răng lung lay, bé nên làm gì?
 # end|phong_ngu|🦷 😁 👩|||0
@@ -593,7 +593,7 @@ T. Anh dán lên cặp để nhìn thấy.
 # explore|lop_hoc|🎒 📚 🏫||r|0
 T. Sáng mai anh bỏ sách vào cặp đầu tiên.
 V! Trả đúng hạn, bạn cũng được đọc.
-T! Hihi, em cười đau cả bụng! [cười]
+T! Sách ở nhà chắc nhớ anh, đòi đi thư viện! [cười]
 # interact|lop_hoc|📚 📅 🎒 🙋|||5
 V? Mượn sách thì bé nhớ làm gì?
 # end|lop_hoc|📚 📅 😊|||0
