@@ -136,7 +136,7 @@ V. Chữ ê có mũ, đọc là ê.
 # interact|phong_ngu|🚗||r|5
 T? Bé nghe nhé: xe. Có mũ hay không có mũ?
 # end|phong_ngu|🚗 🐸|e||
-V! Xe không mũ, là chữ e! Bé giỏi lắm! [cười chung]
+V! Xe không mũ, là chữ e! Ếch nghe xong cũng gật đầu! [cười chung]
 
 === chu 38
 title: Thư Gửi Bạn Bông, Sao Chữ Đầu To Thế?
