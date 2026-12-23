@@ -1,5 +1,5 @@
 {
- "n": 118,
+ "n": 119,
  "episodes": [
   {
    "code": "TV001",
@@ -1950,12 +1950,30 @@
    "topic": "BÉ HỌC KỸ NĂNG — Bạn Khóc Rồi, Mình Giúp Gì Đây?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-22"
+  },
+  {
+   "code": "TV119",
+   "series": "chu",
+   "opening": "Anh Tôm ơi! Tên anh bắt đầu bằng chữ gì?",
+   "bg": "bien",
+   "emoji": [
+    "🦐",
+    "🍎",
+    "🚢",
+    "🍌",
+    "👋",
+    "💛"
+   ],
+   "title": "Tôm Táo Tàu Và Chữ T",
+   "topic": "BÉ HỌC CHỮ CÁI — Tôm Táo Tàu Và Chữ T",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-23"
   }
  ],
  "series": {
   "kham": 25,
   "ky": 37,
   "dem": 23,
-  "chu": 17
+  "chu": 18
  }
 }
