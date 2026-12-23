@@ -1,5 +1,5 @@
 {
- "n": 120,
+ "n": 121,
  "episodes": [
   {
    "code": "TV001",
@@ -1988,11 +1988,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Tay Trái Tay Phải",
    "age": "C (6–7 tuổi)",
    "date": "2026-12-23"
+  },
+  {
+   "code": "TV121",
+   "series": "ky",
+   "opening": "Em không muốn bạn ôm mạnh đâu!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🤗",
+    "😟",
+    "🙅",
+    "🗣️",
+    "👩",
+    "💖",
+    "👋",
+    "💛"
+   ],
+   "title": "Cơ Thể Của Con Là Của Con",
+   "topic": "BÉ HỌC KỸ NĂNG — Cơ Thể Của Con Là Của Con",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-23"
   }
  ],
  "series": {
   "kham": 25,
-  "ky": 38,
+  "ky": 39,
   "dem": 23,
   "chu": 18
  }
