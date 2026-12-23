@@ -1148,14 +1148,14 @@ V. Mình tắm lại đúng thứ tự nhé.
 V! Làm ướt người, xoa xà phòng thơm.
 T! Kỳ cọ cổ, tai, nách và hai bàn chân.
 V! Xả nước thật sạch bọt, lau khô người.
-T! Anh sạch bong, trơn tuột như cá chạch! [cười]
+T! Ối! Anh trơn tuột như cá chạch, em đừng bắt nhé! [cười]
 # answer|phong_ngu|🧖 🧴 😄||||
 T. Người thơm tho, mát rượi như cục xà phòng biết đi! [cười]
 V. Có mẹ ở gần, mình tắm rất an toàn.
 # interact|phong_ngu|🫧 🚿||r|5
 T? Tắm xong còn bọt, bé phải làm gì?
 # end|phong_ngu|🚿 🧼|||
-V! Xả nước cho sạch bọt! Anh hết râu bọt rồi nhé! [cười chung]
+V! Xả nước cho sạch bọt! Anh hết râu ông Bụt rồi! [cười chung]
 
 === ky 41
 title: Ai Quên Tắt Đèn Rồi?
@@ -1177,7 +1177,7 @@ V. Điện tốn thì tốn tiền của mẹ.
 T! Mình bấm công tắc để tắt đèn.
 V! Ra khỏi phòng nhớ tắt đèn nhé.
 T. Tiết kiệm điện cũng bảo vệ môi trường.
-V! Em bấm tách! Đèn đi ngủ rồi! [cười]
+V! Tách! Ôi, đèn ngủ ngoan hơn anh! [cười]
 # answer|phong_khach|💡 🌙 💤 🌳||||
 V. Phòng tối, đèn nghỉ, mình đi chơi thôi.
 T. Ban ngày có mặt trời, sáng miễn phí luôn! [cười]
@@ -1206,7 +1206,7 @@ V. Nói thật lòng, nhưng nhẹ nhàng.
 V! Màu bạn tô thật tươi đẹp.
 T! Bạn vẽ nhiều chi tiết dễ thương.
 V. Khen đúng điều mình thấy ấn tượng.
-T! Anh khen thử: màu bạn tươi như cầu vồng! [cười]
+T! Ô! Màu bạn tươi như cầu vồng mới tắm! [cười]
 # answer|lop_hoc|😊 💖 🖼️||||
 T. Bạn Mai cười rồi, vẽ tiếp, vẽ cả mặt trời cười! [cười]
 V. Lời khen làm bạn vui và tự tin.
@@ -1235,7 +1235,7 @@ T. Anh với em đi cùng nhau nhé.
 T! Mình mỉm cười, nói: chào bạn!
 V! Bạn tên là gì? Mình chơi cùng nhé?
 T! Rồi rủ bạn vào nhóm chơi bóng.
-V! Em nói rõ rồi, hết kêu như muỗi! [cười]
+V! Oa! Em nói to rồi, hết kêu như muỗi! [cười]
 # answer|san_choi|🧒 ⚽ 😄||||
 V. Bạn cười toe, bạn chạy vào chơi cùng.
 T. Bạn mới đá giỏi, anh phải chạy theo hụt hơi! [cười]
@@ -1264,7 +1264,7 @@ T. Mình tìm trò chơi để chờ nhé.
 T! Mình hát một bài hát ngắn.
 V! Rồi xếp hình trong lúc chờ.
 T. Thấy chưa, thời gian trôi nhanh lắm!
-V! Bụng em kêu ọc ọc, em hát to át luôn! [cười]
+V! Bụng ọc ọc hát bè với em nè! [cười]
 # answer|bep|🍬 😋 🍚||||
 V. Ăn cơm xong, em được ăn kẹo rồi.
 T. Chờ đợi làm kẹo ngon hơn nữa. Em liếm môi chùn chụt! [cười]
@@ -1300,7 +1300,7 @@ T. Chỉ mẹ hay bố được đưa thuốc.
 # interact|phong_khach|💊 🚫||r|4
 T? Thấy viên thuốc, bé nên làm gì?
 # end|phong_khach|👩 💖|||
-V! Không chạm vào, gọi mẹ ngay! Chạy nhanh như tên lửa! [cười chung]
+V! Thuốc để mẹ lo, mình chỉ ăn kẹo mẹ cho! [cười chung]
 
 === ky 46
 title: Trời Mưa Rồi, Mặc Gì Đây?
@@ -1349,7 +1349,7 @@ T. Sách rách thì không đọc được nữa.
 T! Lật sách bằng ngón tay, nhẹ nhàng thôi.
 V! Không viết vẽ lên sách của thư viện.
 T. Đọc xong thì cất lên giá sách.
-V! Em lật nhẹ như cánh bướm nè! [cười]
+V! Em lật nhẹ như bướm đậu! Sách còn không biết! [cười]
 # answer|phong_khach|📚 ✨||||
 V. Em dán băng dính, trang sách còn nhăn mặt! [cười]
 T. Giữ sách cẩn thận, sách đọc được lâu.
@@ -1370,7 +1370,7 @@ look: party,party|balloon,flower
 tags: #BiếtƠn
 # hook|phong_khach|💌||||
 V? Anh ơi, có thư trên bàn nè!
-T? Thư thơm mùi bánh, chắc của mẹ rồi! [cười]
+T? Oa! Thư thơm mùi bánh, chắc của mẹ rồi! [cười]
 # problem|phong_khach|💌||||
 T~ Mẹ hỏi, hai con biết mẹ làm gì không?
 V. Em chưa nghĩ ra nữa.
@@ -1407,7 +1407,7 @@ V. Em nhỏ hơn mà!
 T! Anh nhường em ngồi ghế mát nhé.
 V! Cảm ơn anh. Em cũng đẩy ghế cạnh cho anh.
 T. Mình ngồi cạnh nhau, mát cả hai.
-V! Quạt thổi tóc anh bay như sư tử! [cười]
+V! Oa! Quạt thổi tóc anh bay như sư tử! [cười]
 # answer|phong_khach|🪑 🪑 😊||||
 V. Nhường nhau thì ai cũng vui, quạt cũng vui! [cười]
 T. Em nhỏ cần được nhường, anh cũng thương em.
@@ -1436,7 +1436,7 @@ V. Mình tìm cách khác xem sao.
 V! Xếp khối to ở dưới, khối nhỏ ở trên.
 T! Đặt chắc chắn từng khối một.
 V. Mỗi lần đổ là một lần học thêm.
-T! Lúc nãy tháp đổ kêu ầm như cái trống! [cười]
+T! Lúc nãy tháp đổ ầm một cái, anh nhảy dựng! [cười]
 # answer|phong_khach|🏗️ 🧱 🎉||||
 T. Tháp cao lên và đứng vững rồi!
 V. Cố thêm một lần là được. Tháp cao vút tận mây! [cười]
@@ -1457,7 +1457,7 @@ look: doctor,doctor|magnifier,book
 tags: #SứcKhỏe
 # hook|phong_ngu|🤒||||
 V? Em thấy nóng và mệt quá...
-T? Em ốm rồi à? Mặt đỏ như quả cà chua! [cười]
+T? Em ốm rồi à? Để anh sờ trán em nhé!
 # problem|phong_ngu|🌡️||||
 V~ Em sợ mẹ lo.
 T. Mẹ sẽ lo hơn nếu em giấu.
@@ -1472,7 +1472,7 @@ T. Nói sớm thì khỏi bệnh nhanh hơn.
 # interact|phong_ngu|🤒 👩||r|4
 V? Khi thấy mệt, bé nên nói với ai?
 # end|phong_ngu|👩 🤗|||
-T! Nói với mẹ! Chúc em mau khỏe! [cười chung]
+T! Nói với mẹ! Em sẽ mau khỏe lại thôi! [cười chung]
 
 === ky 52
 title: Vòi Nước Quên Khóa Rồi
@@ -1487,7 +1487,7 @@ tags: #TiếtKiệmNước #KỹNăngSống #BéHọcKỹNăng
 mau: Thám tử tìm manh mối
 # hook|bep|🚰 💧 💧|||0
 V? Ơ, nước chảy hoài kìa anh!
-T! Vòi nước hát ào ào, ai quên khóa rồi? [cười]
+T! Ô! Vòi nước hát ào ào, ai quên khóa rồi? [cười]
 # problem|bep|🚰 🪣 💦|||0
 T~ Nước chảy đầy cả xô luôn rồi.
 V. Phí nước quá, nước quý lắm đó!
@@ -1521,7 +1521,7 @@ T- Ối, anh to như cái loa! Xin lỗi nhé! [cười]
 # explore|lop_hoc|🚶 🤫 📖|||0
 V. Mình đi nhẹ nhàng, nói thật nhỏ.
 T. Rồi chọn sách đọc cùng nhau nhé.
-V! Đi nhẹ như mèo, nói nhỏ như muỗi! [cười]
+V! Đi nhẹ như mèo, nói nhỏ như muỗi! Suỵt! [cười]
 # interact|lop_hoc|📚 🤫 🏃|||4
 V? Trong thư viện, bé nên chạy hay đi nhẹ?
 # end|lop_hoc|📚 🤫 ⭐|||0
@@ -1543,11 +1543,11 @@ T? Á! Bình hoa của mẹ rơi vỡ rồi!
 V? Anh Tôm làm vỡ rồi!
 # problem|phong_khach|🏺||||
 T~ Anh sợ mẹ giận quá.
-V. Hay mình giấu mảnh vỡ vào túi nhé? Chắc túi kêu loảng xoảng! [cười]
+V. Hay anh chui gầm bàn trốn? Mẹ vẫn thấy chân anh đó! [cười]
 # explore|phong_khach|🏺 💔||r|
 T! Không, nói thật với mẹ mới đúng.
 V! Anh nói: mẹ ơi, con xin lỗi.
-T. Rồi con sẽ giúp mẹ dọn mảnh vỡ.
+T. Mảnh vỡ sắc, để mẹ dọn, con đứng xa nhé.
 V! Tim anh đập thình thịch như trống! [cười]
 # answer|phong_khach|👩 🤗 🌸||||
 V. Mẹ ôm anh và không giận nữa.
@@ -1577,14 +1577,14 @@ V. Chú rủ em đi lấy kẹo nhiều hơn.
 T! Mình nói không to: không, cháu không đi!
 V! Rồi chạy ngay đến chỗ mẹ.
 T. Kể mẹ nghe chuyện vừa xảy ra.
-V! Em chạy vèo như tên lửa luôn! [cười]
+V! Em nói không thật to, rồi chạy về chỗ mẹ!
 # answer|san_choi|👩 🤗 💖||||
-V. Em nói không rồi, em an toàn.
+V. Em nói không rồi, em an toàn. Tim hết đập thình thịch! [cười]
 T. Chỉ đi khi mẹ hay người thân đồng ý.
 # interact|san_choi|🙅 👩||r|4
 V? Có người lạ rủ bé đi, bé nói gì?
 # end|san_choi|👩 🤗|||
-T! Không! Rồi chạy tìm mẹ ngay! [cười chung]
+T! Không! Rồi tìm mẹ ngay! Mẹ ôm em chặt cứng! [cười chung]
 
 === ky 56
 title: Nói Thật Để Không Phải Giấu
@@ -1662,9 +1662,9 @@ T. Làm điều nguy hiểm không phải dũng cảm.
 T! Em nói to: mình không đi, nguy hiểm lắm!
 V! Em rủ bạn chơi trong sân thôi.
 T! Nếu bóng ra đường, mình gọi người lớn.
-V! Bóng ơi, bóng ra đường là bóng hư! [cười]
+V! Bóng ơi, ở yên trong sân với tụi mình nhé!
 # answer|san_choi|🧒 ⚽ 😊||||
-V. Các bạn đồng ý ở lại trong sân.
+V. Các bạn đồng ý ở lại trong sân. Bóng lăn tròn vui ghê! [cười]
 T. Dám nói không là dũng cảm thật sự.
 # interact|san_choi|🛣️ 🙅||r|5
 V? Bạn rủ chạy ra đường, bé nên nói gì?

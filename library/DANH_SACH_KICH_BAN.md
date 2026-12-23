@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 105, còn 897.**
+**Tổng: 1002 bài, đã đăng 106, còn 896.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 23, còn 227
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 25, còn 216
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 26, còn 215
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -525,7 +525,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 23 | ✅ | Rau Xanh Có Phép Thuật Gì? | Cơ thể |  | Hiểu ăn rau xanh giúp cơ thể khỏe mạnh | B |
 | 24 | ✅ | Cái Bóng Theo Tôm Khắp Nơi | Khoa học vui | Thám tử tìm manh mối | Hiểu bóng xuất hiện khi vật cản ánh sáng, bóng thay đổi khi di chuyển nguồn sáng | B |
 | 25 | ✅ | Gió Ơi, Gió Ở Đâu? | Trái Đất & thời tiết | Thám tử tìm manh mối | Nhận biết gió qua tác động lên đồ vật, dù không nhìn thấy gió | B |
-| 26 | ⏳ | Phép Màu Trộn Màu Nước | Màu sắc & hình |  | Trộn màu vàng với xanh dương thành xanh lá | B |
+| 26 | ✅ | Phép Màu Trộn Màu Nước | Màu sắc & hình |  | Trộn màu vàng với xanh dương thành xanh lá | B |
 | 27 | ⏳ | Đèn Lồng Rước Trung Thu | Văn hóa & quê hương |  | Hiểu nét văn hóa Trung thu: đèn lồng, bánh, mặt trăng | B |
 | 28 | ⏳ | Hàm Răng Nhỏ Làm Gì Đây? | Cơ thể | Bác sĩ nhập vai | Biết răng giúp cắn, nhai thức ăn, và cần giữ gìn sạch sẽ để răng khỏe | B |
 | 29 | ⏳ | Cục Đá Đang Khóc | Khoa học vui | Thí nghiệm dự đoán | Biết nước lạnh thành đá, đá gặp nóng tan thành nước | B |
