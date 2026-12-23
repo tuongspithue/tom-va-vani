@@ -1,5 +1,5 @@
 {
- "n": 119,
+ "n": 120,
  "episodes": [
   {
    "code": "TV001",
@@ -1968,11 +1968,31 @@
    "topic": "BÉ HỌC CHỮ CÁI — Tôm Táo Tàu Và Chữ T",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-23"
+  },
+  {
+   "code": "TV120",
+   "series": "ky",
+   "opening": "Bản đồ nói rẽ trái, mà anh nhầm!",
+   "bg": "dong_que",
+   "emoji": [
+    "🗺️",
+    "↩️",
+    "↪️",
+    "✋",
+    "🤚",
+    "✏️",
+    "💎",
+    "✨"
+   ],
+   "title": "Tay Trái Tay Phải",
+   "topic": "BÉ HỌC KỸ NĂNG — Tay Trái Tay Phải",
+   "age": "C (6–7 tuổi)",
+   "date": "2026-12-23"
   }
  ],
  "series": {
   "kham": 25,
-  "ky": 37,
+  "ky": 38,
   "dem": 23,
   "chu": 18
  }
