@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 102, còn 900.**
+**Tổng: 1002 bài, đã đăng 105, còn 897.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 23, còn 227
@@ -259,7 +259,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 249 | ⏳ | Đi Một Vòng Quanh Hồ Tam Giác |  | Trò chơi nhập vai | Chu vi hình tam giác: ba cạnh ba, bốn, năm mét cộng lại bằng mười hai mét | C |
 | 250 | ⏳ | Bốn Ổ Khoá Cổng Lâu Đài |  | Kể chuyện cổ tích ngắn | Ôn tập: tính từ trái sang phải, tìm số bị trừ, đọc giờ kém, chu vi tam giác qua bốn ổ khoá lâu đài | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 17, còn 215
+## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 18, còn 214
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -280,7 +280,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 15 | ✅ | Ti Vi Biết Nói Chữ I |  |  | Nhận biết chữ i, âm i | A |
 | 16 | ✅ | Cú Mèo Mũ Chữ U Cười Tươi |  |  | Nhận biết chữ u, âm u | A |
 | 17 | ✅ | Sư Tử Gửi Thư Chữ Ư Có Râu |  |  | Nhận biết chữ ư (u có râu), âm ư | B |
-| 18 | ⏳ | Tôm Táo Tàu Và Chữ T |  |  | Nhận biết chữ t, âm tờ | B |
+| 18 | ✅ | Tôm Táo Tàu Và Chữ T |  |  | Nhận biết chữ t, âm tờ | B |
 | 19 | ⏳ | Lá Lê Lợn Con Và Chữ L |  |  | Nhận biết chữ l, âm lờ | B |
 | 20 | ⏳ | Hoa Hổ Hộp Quà: Chữ H Có Gì? |  |  | Nhận biết chữ h, âm hờ | B |
 | 21 | ⏳ | Kẹo Kem Kéo Và Chữ K Nghịch Ngợm |  |  | Nhận biết chữ k, âm ca (đọc ca) | B |
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 37, còn 242
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 39, còn 240
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -783,8 +783,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 35 | ✅ | Rác Ơi, Về Nhà Thôi! | Việc nhà & trách nhiệm |  | Bỏ rác vào thùng rác, giữ môi trường sạch | B |
 | 36 | ✅ | Muốn Mượn Phải Hỏi Trước | Giao tiếp & lễ phép |  | Biết xin phép trước khi lấy đồ của người khác | B |
 | 37 | ✅ | Bạn Khóc Rồi, Mình Giúp Gì Đây? | Bạn bè & xã hội |  | Biết đồng cảm khi bạn buồn: hỏi han, ngồi cạnh, ôm hoặc chia sẻ | B |
-| 38 | ⏳ | Tay Trái Tay Phải | Tự chủ & tư duy |  | Phân biệt trái – phải | C |
-| 39 | ⏳ | Cơ Thể Của Con Là Của Con | An toàn bản thân |  | Hiểu cơ thể là của mình, được nói không và kể với người lớn tin cậy | B |
+| 38 | ✅ | Tay Trái Tay Phải | Tự chủ & tư duy |  | Phân biệt trái – phải | C |
+| 39 | ✅ | Cơ Thể Của Con Là Của Con | An toàn bản thân |  | Hiểu cơ thể là của mình, được nói không và kể với người lớn tin cậy | B |
 | 40 | ⏳ | Bọt Xà Phòng Biến Mất Đâu Rồi? | Tự phục vụ |  | Biết tự tắm gội theo thứ tự: làm ướt, xà phòng, kỳ cọ, xả sạch, lau khô | B |
 | 41 | ⏳ | Ai Quên Tắt Đèn Rồi? | Việc nhà & trách nhiệm |  | Biết tắt đèn khi không dùng, tiết kiệm điện | B |
 | 42 | ⏳ | Lời Khen Làm Bạn Vui | Giao tiếp & lễ phép |  | Biết khen ngợi bạn một cách chân thành | B |
