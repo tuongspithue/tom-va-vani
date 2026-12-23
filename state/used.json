@@ -1,5 +1,5 @@
 {
- "n": 121,
+ "n": 122,
  "episodes": [
   {
    "code": "TV001",
@@ -2008,10 +2008,30 @@
    "topic": "BÉ HỌC KỸ NĂNG — Cơ Thể Của Con Là Của Con",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-23"
+  },
+  {
+   "code": "TV122",
+   "series": "kham",
+   "opening": "Ôi! Hết màu xanh lá rồi!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🎨",
+    "🟡",
+    "🔵",
+    "🟢",
+    "🌳",
+    "🌿",
+    "👋",
+    "💛"
+   ],
+   "title": "Phép Màu Trộn Màu Nước",
+   "topic": "BÉ KHÁM PHÁ — Phép Màu Trộn Màu Nước",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-23"
   }
  ],
  "series": {
-  "kham": 25,
+  "kham": 26,
   "ky": 39,
   "dem": 23,
   "chu": 18
