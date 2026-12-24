@@ -659,7 +659,7 @@ look: default,default|book,flower
 tags: #ĐếmTheoĐôi
 # hook|phong_khach|👟||||
 V? Ôi! Một chiếc giày của em trốn đi đâu rồi?
-T? Hay em định đội giày lên đầu? [cười]
+T? Hay một chiếc giày đi chơi riêng rồi? [cười]
 # problem|phong_khach|👟 👟 👟 👟 👟 👟||||
 T~ Anh gom hết giày lại rồi.
 V. Mình ghép thành từng đôi nhé!
@@ -667,7 +667,7 @@ V. Mình ghép thành từng đôi nhé!
 T! Một đôi là hai chiếc. Hai đôi là bốn chiếc.
 V! Ba đôi là sáu chiếc. Đủ rồi!
 T. Đếm theo đôi: hai, bốn, sáu.
-V! Ôi, ba đôi giày xếp hàng như vịt con! [cười]
+V! Ôi, ba đôi giày xếp hàng như vịt con, cạc cạc! [cười]
 # answer|phong_khach|👟 👟 👟 👟 👟 👟|6||
 V. Đếm theo đôi nhanh hơn đếm từng chiếc.
 T. Ba đôi giày, sáu chiếc.
@@ -687,7 +687,7 @@ look: explorer,explorer|magnifier,flag
 tags: #SốCònThiếu
 # hook|san_choi|🛣️||||
 V? Ơ! Con đường bị đứt một khúc!
-T? Mất một số rồi, không đi qua được!
+T? Mất một số rồi! Chú ếch đứng gãi đầu, không qua được! [cười]
 # problem|san_choi|🔢||||
 T~ Dãy số này là một, hai, ba, bốn, năm.
 V. Nhưng em thấy một, hai, bốn, năm.
@@ -730,7 +730,7 @@ T. Rổ dâu có ít nhất.
 # interact|cho_que|🍓 🍓 🍇 🍇 🍇 🍌 🍌 🍌 🍌|||4
 T? Bé nhớ không, rổ nào ít nhất?
 # end|cho_que|🍓 🍓|2||
-V! Rổ dâu! Hai quả dâu ngồi thu lu một góc! [cười chung]
+V! Rổ dâu! Hai quả dâu ngồi thu lu, run lập cập! [cười chung]
 
 === dem 27
 title: Đếm Bằng Tai: Tiếng Gõ Cửa
@@ -758,7 +758,7 @@ T. Có thể đếm cả tiếng trống, tiếng chuông.
 # interact|phong_khach|🥁|||5
 T? Bé nhắm mắt nhé. Cốc, cốc, cốc, cốc. Mấy tiếng?
 # end|phong_khach|🥁 🥁 🥁 🥁|4||
-V! Bốn tiếng! Gà con mổ cửa bốn cái! [cười chung]
+V! Bốn tiếng! Gà con mổ cửa, cốc cốc cốc cốc! [cười chung]
 
 === dem 28
 title: Chia Kẹo Cho Hai Bạn Gấu
@@ -779,14 +779,14 @@ V. Làm sao chia cho công bằng?
 T! Một viên cho gấu nâu, một cho gấu trắng.
 V! Cứ thế, mỗi lần mỗi bạn một viên.
 T. Hết kẹo, mỗi bạn được ba viên.
-V! Oa, gấu nâu chảy nước miếng, gấu trắng cũng chảy! [cười]
+V! Oa, hai gấu nhìn kẹo, nước miếng chảy ròng ròng! [cười]
 # answer|phong_khach|🍬 🍬 🍬|3||
 V. Chia đều là hai bạn bằng nhau.
 T. Sáu viên chia hai bạn, mỗi bạn ba viên.
 # interact|phong_khach|🍬 🍬 🍬 🍬|||4
 V? Bốn viên chia hai bạn, mỗi bạn mấy viên?
 # end|phong_khach|🍬 🍬|2||
-T! Mỗi bạn hai viên! Hai gấu liếm mép luôn! [cười chung]
+T! Mỗi bạn hai viên! Hai gấu liếm mép chùn chụt! [cười chung]
 
 === dem 29
 title: Thử Thách Đếm Giỏi Nhất
@@ -808,7 +808,7 @@ V. Câu hai: thêm bớt. Câu ba: đếm ngược.
 V! Một, hai, ba, bốn, năm, sáu, bảy! Sao lấp lánh nháy mắt!
 T! Bảy ngôi sao! Câu hai: bảy bớt hai?
 V. Em bớt hai ngôi sao, còn năm!
-T! Ôi, hai ngôi sao chui tọt vào túi anh! [cười]
+T! Ơ, hai ngôi sao chui tọt vào túi anh! Anh có xin đâu! [cười]
 # answer|san_choi|⭐ ⭐ ⭐ ⭐ ⭐|5||
 T. Đúng! Câu ba: đếm ngược từ năm.
 V! Năm, bốn, ba, hai, một!
