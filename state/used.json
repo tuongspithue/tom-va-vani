@@ -1,5 +1,5 @@
 {
- "n": 122,
+ "n": 123,
  "episodes": [
   {
    "code": "TV001",
@@ -2028,12 +2028,30 @@
    "topic": "BÉ KHÁM PHÁ — Phép Màu Trộn Màu Nước",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-23"
+  },
+  {
+   "code": "TV123",
+   "series": "chu",
+   "opening": "Ôi! Lá bay khắp nơi rồi!",
+   "bg": "vuon",
+   "emoji": [
+    "🍃",
+    "🍐",
+    "🐷",
+    "🍎",
+    "👋",
+    "💛"
+   ],
+   "title": "Lá Lê Lợn Con Và Chữ L",
+   "topic": "BÉ HỌC CHỮ CÁI — Lá Lê Lợn Con Và Chữ L",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-24"
   }
  ],
  "series": {
   "kham": 26,
   "ky": 39,
   "dem": 23,
-  "chu": 18
+  "chu": 19
  }
 }
