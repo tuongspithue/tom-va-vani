@@ -10,7 +10,7 @@ look: chef,chef|book,flower
 tags: #ChữB #ChữD
 # hook|bep|🥣||||
 V? Anh Tôm ơi! Nhãn cái bát sai rồi!
-T? Anh viết chữ dờ, mà bát là chữ bờ!
+T? Ối! Anh dán chữ dờ, mà bát là chữ bờ!
 # problem|bep|🥣||||
 T~ Hai chữ giống anh em sinh đôi! Anh nhầm mất! [cười]
 V. Em chỉ cách phân biệt cho anh nhé.
@@ -48,7 +48,7 @@ T. Chữ q luôn đi với chữ u nhé.
 V! Quần mà dán chữ pờ, quần kêu: ơ kìa! [cười]
 # answer|phong_khach|🔋 👖|q||
 V. Tem bên phải là pờ, tem bên trái là cu.
-T. Mở hộp ra nào, có quần mới nè! [cười]
+T! Mở hộp nào! Ôi, quần mới rộng thùng thình! [cười]
 # interact|phong_khach|🔋 👖||r|5
 T? Bé nhìn nhé: pin. Là chữ pờ hay chữ cu?
 # end|phong_khach|🔋 🎹|p||
@@ -73,7 +73,7 @@ V. Mình nhìn chữ đầu của từng cái.
 T! Chữ mờ có hai cái cầu. Mũ, mèo.
 V! Chữ nờ chỉ có một cái cầu. Nón, nơ.
 T. Hai cầu là mờ, một cầu là nờ.
-V! Ối, mũ nhầm thành nón, đầu anh chui ra hết! [cười]
+V! Ối, anh đội nón mà gọi là mũ, nón giận luôn! [cười]
 # answer|cho_que|🧢 👒|m||
 V. Mũ bắt đầu bằng mờ, nón bắt đầu bằng nờ.
 T. Mình mua đủ cả hai, đội cả hai luôn! [cười]
@@ -104,7 +104,7 @@ V. Cua bò ngang, cưa dùng để cắt gỗ.
 T! Ối, cua mà cầm cưa là thành thợ mộc! [cười]
 # answer|bien|🦀 🪚|ư||
 T. Cua không râu, cưa có râu. Anh nhớ rồi!
-V. Cái cưa này của chú thợ mộc đó.
+V! Cưa của chú thợ mộc, đâu phải của cua! [cười]
 # interact|bien|🦀||r|5
 V? Bé nhìn nhé: con cua. Có râu hay không râu?
 # end|bien|🦀 🪚|u||
@@ -136,7 +136,7 @@ V. Chữ ê có mũ, đọc là ê.
 # interact|phong_ngu|🚗||r|5
 T? Bé nghe nhé: xe. Có mũ hay không có mũ?
 # end|phong_ngu|🚗 🐸|e||
-V! Xe không mũ, là chữ e! Ếch nghe xong cũng gật đầu! [cười chung]
+V! Xe không mũ, là chữ e! Ếch nghe xong, ộp ộp gật đầu! [cười chung]
 
 === chu 38
 title: Thư Gửi Bạn Bông, Sao Chữ Đầu To Thế?
@@ -159,7 +159,7 @@ V! Chữ thường ở giữa: ô, ng. Bờ hoa, bờ thường.
 T. Tên bạn nào cũng bắt đầu bằng chữ hoa.
 V! Chữ B to như ông vua, chữ nhỏ xếp hàng sau! [cười]
 # answer|phong_khach|✉️|B||
-V. Thư đã viết đúng. Mình bỏ vào hòm thư nhé!
+V! Tèn ten! Thư đúng rồi, bỏ vào hòm thư nhé!
 T. Bạn Bông nhận thư sẽ vui lắm.
 # interact|phong_khach|✉️||r|5
 T? Bé nghĩ xem, chữ đầu tên người to hay nhỏ?
@@ -192,7 +192,7 @@ V. Mỗi bạn có một chữ cái đầu tên riêng.
 # interact|lop_hoc|📋||r|5
 V? Bé ơi, tên bé bắt đầu bằng chữ gì? Nói to nhé!
 # end|lop_hoc|📋 🔤 🎉|||
-T! Bé nói đúng rồi! Cô khen cả lớp! [cười chung]
+T! Giờ anh nhớ rồi: Tôm, tờ Tôm! [cười chung]
 
 === chu 40
 title: Vani Đi Chợ Mua Đồ Bắt Đầu Bằng Sờ
