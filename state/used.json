@@ -1,5 +1,5 @@
 {
- "n": 123,
+ "n": 124,
  "episodes": [
   {
    "code": "TV001",
@@ -2046,11 +2046,31 @@
    "topic": "BÉ HỌC CHỮ CÁI — Lá Lê Lợn Con Và Chữ L",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-24"
+  },
+  {
+   "code": "TV124",
+   "series": "ky",
+   "opening": "Anh Tôm ơi! Sau tai còn bọt trắng kìa!",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🛁",
+    "🫧",
+    "😅",
+    "🚿",
+    "🧼",
+    "🧽",
+    "🧴",
+    "🧖"
+   ],
+   "title": "Bọt Xà Phòng Biến Mất Đâu Rồi?",
+   "topic": "BÉ HỌC KỸ NĂNG — Bọt Xà Phòng Biến Mất Đâu Rồi?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-24"
   }
  ],
  "series": {
   "kham": 26,
-  "ky": 39,
+  "ky": 40,
   "dem": 23,
   "chu": 19
  }
