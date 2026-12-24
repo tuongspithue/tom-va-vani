@@ -298,7 +298,7 @@ V! Ba bạn chơi chung, cười vang cả sân! [cười]
 T? Bạn chơi với người khác, bé nói gì?
 # end|san_choi|🧒 🧒 🧒 😊|||0
 V. Mình nói: cho mình chơi cùng nhé.
-T! Bạn bè càng đông càng vui. [cười chung]
+T! Bạn bè càng đông càng vui, sân chật cứng luôn! [cười chung]
 
 === ky 150
 title: Bạn Làm Em Buồn, Em Nói Thế Nào?
@@ -358,7 +358,7 @@ V! Bạn Nam cười toe, còn đòi chạy thêm vòng nữa! [cười]
 T? Bạn về cuối, bé nói gì?
 # end|san_choi|🏃 👏 😊|||0
 V. Bạn về cuối, mình vẫn cổ vũ.
-T! Cố lên bạn, bạn giỏi lắm. [cười chung]
+T! Cố lên bạn! Cả lớp vỗ tay rát cả tay! [cười chung]
 
 === ky 152
 title: Cô Giảng Mà Con Chưa Hiểu Bài
@@ -418,7 +418,7 @@ V! Chú vẫy tay lại, vẫy mạnh suýt bay mũ! [cười]
 T? Bé không muốn ôm, bé chọn cách nào?
 # end|phong_khach|👋 🙅 👩 😊|||0
 V. Con được chọn cách chào của mình.
-T! Không thích thì nói và kể mẹ. [cười chung]
+T! Không thích thì nói, kể mẹ, rồi vẫy tay như chú cò! [cười chung]
 
 === ky 154
 title: Tiền Lì Xì Chia Làm Ba Phần

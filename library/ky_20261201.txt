@@ -388,7 +388,7 @@ V! Cả lớp xếp hàng chào, cửa mở toang luôn! [cười]
 T? Muốn giúp bạn, bé làm gì trước?
 # end|lop_hoc|♿ 🤝 😊|||0
 V. Hỏi bạn trước khi giúp.
-T! Bạn nào cũng cần được tôn trọng. [cười chung]
+T! Hỏi trước, tôn trọng bạn, ai cũng vui như hội! [cười chung]
 
 === ky 113
 title: Bài Khó Quá, Mình Thử Từng Bước
@@ -448,7 +448,7 @@ V! Anh hít sâu quá, bay luôn cái mũ! [cười]
 T? Khi hồi hộp, bé làm gì cho bình tĩnh?
 # end|lop_hoc|🌬️ 👋 😊|||0
 V. Hít thở sâu và chào bạn.
-T! Hồi hộp rồi sẽ qua thôi. [cười chung]
+T! Hồi hộp qua rồi, tim anh hết thình thịch, chuyển sang tưng tưng! [cười chung]
 
 === ky 115
 title: Hai Bạn Cùng Kể, Mình Cùng Nghe
@@ -492,7 +492,7 @@ look: pajama,default|balloon,flower
 tags: #BíMật #KểVớiNgườiLớn #BéHọcKỹNăng
 mau: Hộp bí mật
 # hook|phong_khach|🎁 🤫 🎂|||0
-V! Em có bí mật vui: quà sinh nhật cho mẹ!
+V! Em có bí mật vui: quà sinh nhật cho mẹ! Em giấu kỹ như sóc giấu hạt! [cười]
 T. Bí mật vui làm mình háo hức.
 # problem|phong_khach|🤫 😟 🧒|||0
 V~ Còn bí mật làm em lo thì sao?
@@ -508,7 +508,7 @@ V! Bụng nhẹ tênh, em bay lên luôn nè! [cười]
 T? Bí mật làm bé lo thì kể cho ai?
 # end|phong_khach|🤫 👩 😊|||0
 V. Bí mật làm lo thì kể mẹ.
-T! Kể ra rồi bụng sẽ nhẹ ngay. [cười chung]
+T! Kể ra là bụng nhẹ như mây bông! [cười chung]
 
 === ky 117
 title: Bàn Tay Năm Người Tin Cậy
@@ -522,7 +522,7 @@ look: default,default|flower,book
 tags: #NgườiTinCậy #BànTay #BéHọcKỹNăng
 mau: Kể chuyện từng bước
 # hook|phong_khach|🖐️ 🎨 🖍️|||0
-V! Anh nhìn bàn tay em vẽ nè!
+V! Anh nhìn bàn tay em vẽ nè! Giống cái lá quá! [cười]
 T? Bàn tay có năm ngón, mỗi ngón để làm gì?
 # problem|phong_khach|🖐️ 😟 🤷|||0
 V. Mỗi ngón là một người em tin cậy.
@@ -538,7 +538,7 @@ V! Ôi, em vẽ thừa một ngón, sáu ngón luôn! [cười]
 T? Bé có năm người tin cậy là ai?
 # end|phong_khach|🖐️ ❤️ 😊|||0
 V. Có việc lo thì tìm người tin cậy.
-T! Mình luôn có người giúp. [cười chung]
+T! Năm ngón, năm người, em đếm không sót ai! [cười chung]
 
 === ky 118
 title: Ai Đánh Rơi Chiếc Ví Nhỏ?

@@ -74,7 +74,7 @@ mau: Tôm làm sai Vani sửa
 # hook|san_choi|🙉 💬 ⚽|||0
 V? Tôm nói gì mà Vani không nghe?
 T- Anh xin mượn quả bóng mà.
-# problem|san_choi|⚽ 🗣️ 😕|||0
+# problem|san_choi|⚽ 🗣️^0.5 😕|||0
 T. Anh nói nhỏ xíu, nhỏ như tiếng kiến bò! [cười]
 V~ Vani đứng xa nên nghe không ra.
 # explore|san_choi|⚽ 👀 🗣️ 📢||r|0

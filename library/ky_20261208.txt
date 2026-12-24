@@ -353,7 +353,7 @@ T. Anh cầm bỏng ngô, không làm rơi.
 V. Tiếng đồ chơi và điện thoại cũng tắt.
 T! Cả rạp cùng xem, ai cũng vui.
 V! Ôi, bỏng ngô nhai rộp rộp cũng phải nhẹ thôi! [cười]
-# interact|phong_khach|🎬 🤫 💺 🙋|||5
+# interact|phong_khach|🎬^1.8 🤫^0.5 💺 🙋|||5
 V? Ở rạp phim, bé nói to hay nhỏ?
 # end|phong_khach|🤫 🎬 😊|||0
 T. Nơi đông người, mình nói nhỏ.
@@ -466,7 +466,7 @@ V? Anh chưa ăn mà đã bịt mũi rồi à? [cười]
 # problem|bep|🍲 🤢 🙅|||0
 T~ Anh sợ nó có vị lạ lắm.
 V. Mình thử một miếng nhỏ thôi nhé.
-# explore|bep|🥄 🍲 👀||r|0
+# explore|bep|🥄^0.6 🍲^1.6 👀||r|0
 V! Mình múc một thìa nhỏ xíu.
 T. Anh nếm thử, ừm... lưỡi anh nhảy múa luôn!
 # explore|bep|👩 🙏 😊||r|0

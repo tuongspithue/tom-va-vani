@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 109, còn 893.**
+**Tổng: 1002 bài, đã đăng 110, còn 892.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 23, còn 227
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 41, còn 238
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 42, còn 237
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -787,7 +787,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 39 | ✅ | Cơ Thể Của Con Là Của Con | An toàn bản thân |  | Hiểu cơ thể là của mình, được nói không và kể với người lớn tin cậy | B |
 | 40 | ✅ | Bọt Xà Phòng Biến Mất Đâu Rồi? | Tự phục vụ |  | Biết tự tắm gội theo thứ tự: làm ướt, xà phòng, kỳ cọ, xả sạch, lau khô | B |
 | 41 | ✅ | Ai Quên Tắt Đèn Rồi? | Việc nhà & trách nhiệm |  | Biết tắt đèn khi không dùng, tiết kiệm điện | B |
-| 42 | ⏳ | Lời Khen Làm Bạn Vui | Giao tiếp & lễ phép |  | Biết khen ngợi bạn một cách chân thành | B |
+| 42 | ✅ | Lời Khen Làm Bạn Vui | Giao tiếp & lễ phép |  | Biết khen ngợi bạn một cách chân thành | B |
 | 43 | ⏳ | Bạn Mới Đứng Một Mình Ở Góc Sân | Bạn bè & xã hội |  | Biết làm quen bạn mới, chào hỏi, rủ bạn vào nhóm chơi | B |
 | 44 | ⏳ | Kẹo Ngon Mà Phải Chờ | Tự chủ & tư duy |  | Biết kiên nhẫn chờ đợi, hoãn thỏa mãn ngắn | B |
 | 45 | ⏳ | Viên Thuốc Không Phải Kẹo | An toàn bản thân |  | Không tự ý uống thuốc, chỉ uống khi người lớn đưa | B |

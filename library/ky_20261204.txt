@@ -207,7 +207,7 @@ V! Gấu bông ôm anh, nhưng gấu ngáy khò khò! [cười]
 V? Bé nhớ mẹ thì làm gì đây?
 # end|phong_ngu|📞 🧸 😴|||0
 T. Gọi mẹ, ôm gấu, nghĩ điều vui.
-V! Chúc bé ngủ thật ngon. [cười chung]
+V! Chúc bé ngủ ngon, gấu bông ngáy nhỏ thôi nhé! [cười chung]
 
 === ky 167
 title: Cục Giận Chạy Vào Chiếc Gối
@@ -417,7 +417,7 @@ V! Hạt đậu chỉ hợp nấu chè thôi! [cười]
 V? Hạt nhỏ, bé bỏ vào đâu?
 # end|phong_khach|⚪ 🎁 😊|||0
 T. Không bỏ vào mũi, tai, miệng.
-V! Chơi trên bàn là an toàn. [cười chung]
+V! Hạt đậu chơi trên bàn, mũi để thở thôi! [cười chung]
 
 === ky 174
 title: Một Mình Ở Nhà, Có Tiếng Gõ Cửa
@@ -447,7 +447,7 @@ V! Anh canh cửa như chú vệ sĩ nhỏ! [cười]
 V? Có người gõ cửa, bé mở cửa không?
 # end|phong_khach|🔒 📞 😊|||0
 T. Không mở, gọi báo bố mẹ ngay.
-V! Ở nhà thật an toàn. [cười chung]
+V! Vệ sĩ nhí ở trong nhà là an toàn nhất! [cười chung]
 
 === ky 175
 title: Video Lạ Làm Con Sợ Quá
@@ -477,7 +477,7 @@ V! Mẹ ôm chặt, anh thành bánh bao! [cười]
 V? Thấy video làm sợ, bé làm gì?
 # end|phong_khach|📴 👩 😊|||0
 T. Tắt đi rồi kể với mẹ.
-V! Bé không có lỗi, mẹ luôn giúp bé. [cười chung]
+V! Bé không có lỗi, mẹ ôm là hết sợ ngay! [cười chung]
 
 === ky 176
 title: Kim Dài Chỉ Số Sáu Là Giờ Rưỡi

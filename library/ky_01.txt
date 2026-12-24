@@ -1862,7 +1862,7 @@ V- Ui da! Đầu gối em xước rồi!
 T! Bác sĩ Tôm đến đây!
 # explore|san_choi|🗣️ 👩|||0
 T. Việc đầu tiên: gọi người lớn đến.
-V. Em kêu mẹ ơi, mẹ chạy đến!
+V. Em kêu mẹ ơi, mẹ chạy đến nhanh như tên lửa! [cười]
 # explore|bep|🚰 💧 🩹|||0
 T. Mẹ rửa vết xước bằng nước sạch.
 V. Rồi dán băng cá nhân cho con.
@@ -1871,7 +1871,7 @@ T! Dán băng xong, em thành siêu anh hùng! [cười]
 T? Bé bị xước, bé sẽ nói với ai nào?
 # end|bep|🩹 💛|||0
 V. Bị đau phải báo người lớn.
-T! Có người lớn, em không sợ nữa. [cười chung]
+T! Băng gắn hình gấu, đầu gối em oai quá! [cười chung]
 
 === ky 66
 title: Con Nói Trước Cả Lớp Được Không?
@@ -1892,13 +1892,13 @@ T. Hít vào thật sâu như thổi bóng bay.
 V. Rồi thở ra từ từ, chậm chậm.
 # explore|lop_hoc|🎤 🗣️ 👥|||0
 T. Em nói chậm, to và nhìn các bạn.
-V! Em nói được rồi, các bạn vỗ tay!
+V! Em nói được rồi, các bạn vỗ tay rầm rầm! [cười]
 T! Hít sâu, bụng phồng như bóng bay! [cười]
 # interact|lop_hoc|🎤 🎈 👏|||4
 T? Bé thử hít sâu rồi nói tên mình thật to!
 # end|lop_hoc|🎤 👏 ⭐|||0
 V. Thử một lần, em sẽ giỏi hơn.
-T! Hít sâu, nói chậm là tự tin. [cười chung]
+T! Hít sâu, nói chậm, tự tin lên! Em nói to đến ruồi cũng nghe! [cười chung]
 
 === ky 67
 title: Ghen Tị Đỏ Mặt Vì Cái Diều Mới
@@ -1985,7 +1985,7 @@ T. Chọn có suy nghĩ làm mình vui lâu.
 # interact|bep|🍬 🍎||r|4
 V? Bé sẽ chọn gì? Nói lý do nhé!
 # end|bep|🍎 😋|||
-T! Bé chọn rất khôn ngoan! [cười chung]
+T! Táo giòn rụm, ai nghe cũng thèm! [cười chung]
 
 === ky 70
 title: Có Khói, Chạy Đi Gọi Người Lớn!
@@ -2007,12 +2007,12 @@ V. Việc hai: đi ra khỏi nhà thật nhanh.
 # explore|san_choi|🚪 🏃 📞|||0
 T. Đứng ngoài, người lớn gọi một một bốn.
 V! Chú cứu hỏa sẽ đến ngay!
-T! Xe cứu hỏa kêu ú ù, oai ghê! [cười]
+T! Chú cứu hỏa sẽ đến ngay, xe kêu ú ù!
 # interact|san_choi|🗣️ 🚪 📞|||4
 T? Bé nhớ: thấy khói, bé hô to cho ai biết?
 # end|san_choi|🚒 🚪 👪|||0
 V. Không chơi với lửa, thấy khói là báo.
-T! Ra ngoài thật nhanh, thật an toàn. [cười chung]
+T! Mình tập thôi nhé, ra ngoài nhanh như tên lửa! [cười chung]
 
 === ky 71
 title: Ngã Ở Sân Trường, Mặt Nóng Bừng

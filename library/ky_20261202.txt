@@ -82,12 +82,12 @@ V. Một một bốn, gọi chú cứu hỏa khi có cháy.
 # explore|phong_khach|🚑 👩 📞|||0
 V! Một một năm, gọi cấp cứu khi có người bị thương.
 T. Nói rõ nhà ở đâu, nói bình tĩnh nhé.
-V. Em nhớ rồi! Một một ba, như ba bánh bao! [cười]
+V. Em nhớ rồi! Một một ba: một kem, một bánh, ba kẹo! [cười]
 # interact|phong_khach|👮 🚒 🚑 🙋|||5
 T? Có cháy, bé nhờ gọi số nào?
 # end|phong_khach|🚒 📞 🏠 😊|||0
 V. Có cháy thì gọi một một bốn.
-T! Nhờ người lớn gọi cùng con. [cười chung]
+T. Nhớ số rồi, nhờ người lớn gọi cùng con nhé.
 
 === ky 123
 title: Bạn Trêu Tôm Mãi, Tôm Kể Với Cô
@@ -147,7 +147,7 @@ T! Em làm bài mỗi ngày, bút cũng mừng! [cười]
 T? Làm chưa tốt, bé nên làm gì?
 # end|lop_hoc|📝 💪 😊|||0
 V. Buồn một chút, rồi thử lại.
-T! Cố gắng là điều quý nhất. [cười chung]
+T! Mai em làm bài, bút ngứa tay muốn viết ngay! [cười chung]
 
 === ky 125
 title: Cái Bóng Lạ Trong Phòng Tối
@@ -177,7 +177,7 @@ T! Áo khoác giơ tay chào: chào em nhé! [cười]
 T? Sợ bóng tối, bé làm gì đầu tiên?
 # end|phong_ngu|💡 👩 😊|||0
 V. Bật đèn ngủ, nhìn thật kỹ.
-T. Còn sợ thì gọi mẹ đến ngay. [cười chung]
+T! Còn sợ thì gọi mẹ, thám tử nhí nào cũng có mẹ! [cười chung]
 
 === ky 126
 title: Mẹ Nói Không Mua, Con Làm Gì?
@@ -297,7 +297,7 @@ T! Mỗi giọng một điệu, nghe như bài hát! [cười]
 T? Bạn nói giọng lạ, bé làm gì?
 # end|lop_hoc|🧒 🤝 😊|||0
 V. Không cười chê, mà làm quen bạn.
-T! Ai cũng cần được tôn trọng. [cười chung]
+T! Giọng nào cũng hay, như cả dàn hợp xướng! [cười chung]
 
 === ky 130
 title: Chụp Ảnh Bạn Phải Hỏi Trước
