@@ -1,5 +1,5 @@
 {
- "n": 125,
+ "n": 126,
  "episodes": [
   {
    "code": "TV001",
@@ -2086,11 +2086,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Ai Quên Tắt Đèn Rồi?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-24"
+  },
+  {
+   "code": "TV126",
+   "series": "ky",
+   "opening": "Bạn Mai buồn vì tranh bị chê xấu!",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🖼️",
+    "😞",
+    "🎨",
+    "⭐",
+    "😊",
+    "💖",
+    "👋",
+    "💛"
+   ],
+   "title": "Lời Khen Làm Bạn Vui",
+   "topic": "BÉ HỌC KỸ NĂNG — Lời Khen Làm Bạn Vui",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-24"
   }
  ],
  "series": {
   "kham": 26,
-  "ky": 41,
+  "ky": 42,
   "dem": 23,
   "chu": 19
  }
