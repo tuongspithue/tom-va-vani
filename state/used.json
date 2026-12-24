@@ -1,5 +1,5 @@
 {
- "n": 124,
+ "n": 125,
  "episodes": [
   {
    "code": "TV001",
@@ -2066,11 +2066,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Bọt Xà Phòng Biến Mất Đâu Rồi?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-24"
+  },
+  {
+   "code": "TV125",
+   "series": "ky",
+   "opening": "Ơ! Phòng không ai mà đèn vẫn sáng!",
+   "bg": "phong_khach",
+   "emoji": [
+    "💡",
+    "⚡",
+    "🔘",
+    "🌳",
+    "🌙",
+    "💤",
+    "👋",
+    "💛"
+   ],
+   "title": "Ai Quên Tắt Đèn Rồi?",
+   "topic": "BÉ HỌC KỸ NĂNG — Ai Quên Tắt Đèn Rồi?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-24"
   }
  ],
  "series": {
   "kham": 26,
-  "ky": 40,
+  "ky": 41,
   "dem": 23,
   "chu": 19
  }
