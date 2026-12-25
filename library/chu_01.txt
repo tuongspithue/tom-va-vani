@@ -542,10 +542,10 @@ age: B
 look: party,party|balloon,flag
 tags: #ChữH
 # hook|phong_khach|🎁||||
-V? Hộp quà này bị khoá rồi!
+V? Ôi! Hộp quà bị khoá rồi!
 T? Phải nói đúng âm hờ mới mở!
 # problem|phong_khach|🎁||||
-T~ Thở ra nhẹ nhẹ: hờ, hờ.
+T~ Thở nhẹ như thổi nến: hờ, hờ.
 V! Hờ, hờ! Em thở mạnh, tóc anh Tôm dựng đứng! [cười]
 # explore|phong_khach|🎁 🌸 🐯|h|r|
 T! Hộp, hoa, hổ. Cùng bắt đầu bằng hờ!
@@ -574,12 +574,12 @@ V? Kẹo và kem đâu rồi anh ơi?
 T? Tủ lạnh khóa rồi! Kem ơi, đừng khóc nhè! [cười]
 # problem|bep|🍬 🍦||||
 T~ Mật khẩu là chữ cái đầu của kẹo.
-V. Chữ k! Em đoán là chữ k!
+V! Ồ! Em đoán là chữ k!
 # explore|bep|🍬 🍦 ✂️|k|r|
 T! Kẹo, kem, kéo. Cùng bắt đầu bằng chữ k!
 V! Chữ k có một gậy đứng và hai chân dang ra.
 T. Chữ k đọc là ca.
-V! Chữ k dang chân, một, hai! Tập thể dục nè! [cười]
+V! Oa! Chữ k dang chân tập thể dục! Một, hai! [cười]
 # answer|bep|🍬|k||
 V. Chữ k, đọc là ca. Ca, ca, ca!
 T. Tủ lạnh mở rồi, có kẹo và kem.
@@ -599,7 +599,7 @@ look: rain,rain|umbrella,flower
 tags: #ChữM
 # hook|troi_mua|🐱||||
 V? Mèo ơi, sao con ướt hết thế?
-T? Mèo ướt như chuột lột, meo meo! [cười]
+T? Ôi! Mèo ướt như chuột lột, meo meo! [cười]
 # problem|troi_mua|🌧️||||
 T~ Mèo kêu: mờ meo. Mờ, mèo.
 V. Mờ, mưa! Mờ, mũ!
@@ -630,12 +630,12 @@ T? Anh bán mho, mho tươi đây!
 V? Ơ, mho? Em chưa ăn mho bao giờ! [cười]
 # problem|cho_que|🍇||||
 V~ Là nho chứ! Bắt đầu bằng nờ.
-T. Anh đọc nhầm rồi, cảm ơn em.
+T! Ối, anh nói ngọng! Cảm ơn em! [cười]
 # explore|cho_que|🍇 👒 🕯️|n|r|
 V! Nho, nón, nến. Cùng bắt đầu bằng nờ!
 T! Chữ n có một vòm, chữ m có hai vòm.
 V. Lưỡi chạm vào sau răng khi nói nờ.
-T! Nho đội một mũ là n, hai mũ là m! [cười]
+T! Nho đội một vòm là n! Hai vòm là m, nặng đầu! [cười]
 # answer|cho_que|🍇|n||
 T. Chữ n, đọc là nờ. Nờ, nờ, nờ!
 V. Một vòm là n, hai vòm là m.
@@ -654,7 +654,7 @@ age: B
 look: explorer,explorer|magnifier,flower
 tags: #ChữG
 # hook|dong_que|🐔||||
-V? Ò ó o! Gà trống gáy gì thế?
+V? Ò ó o! Oa, gà gáy to quá!
 T? Gà đang nhờ mình tìm một chữ!
 # problem|dong_que|🐔||||
 T~ Gà nói: gờ, gà. Gờ, gà.
@@ -683,7 +683,7 @@ look: sport,sport|flag,balloon
 tags: #ChữR
 # hook|dong_que|🐢||||
 V? Rùa con thi chạy với rồng kìa!
-T? Rồng chạy vù vù, rùa còn đang vươn cổ!
+T? Rồng chạy vù vù! Rùa còn vươn cổ! [cười]
 # problem|dong_que|🐢 🐉||||
 T~ Rùa ơi, nói: rờ, rùa. Rờ, rồng.
 V. Có chữ nào giống nhau không?
@@ -710,7 +710,7 @@ age: B
 look: pajama,pajama|wand,book
 tags: #ChữS
 # hook|phong_ngu|⭐||||
-V? Ngôi sao rơi xuống vườn rồi!
+V? Ô! Ngôi sao rơi xuống vườn rồi!
 T? Nó đang kêu: sờ, sờ!
 # problem|phong_ngu|⭐ 🐛||||
 T~ Sâu và sao cãi nhau chí chóe! [cười]
@@ -737,7 +737,7 @@ desc: Vịt và voi cùng xếp hành lý đi du lịch. Anh em tìm đồ vật
 age: B
 look: explorer,explorer|magnifier,flag
 tags: #ChữV
-# hook|dong_que|🦆 🐘||||
+# hook|dong_que|🦆^0.7 🐘^1.8||||
 V? Vịt và voi đòi đi du lịch!
 T? Voi nhét cả vòi vào va li! [cười]
 # problem|dong_que|🧳||||
@@ -767,14 +767,14 @@ look: chef,chef|book,flower
 tags: #ChữX
 # hook|cho_que|🚗||||
 V? Xe chở xoài bị đổ kìa!
-T? Xoài lăn lông lốc, xe chạy theo! [cười]
+T? Ối! Xoài lăn lông lốc, xe chạy theo! [cười]
 # problem|cho_que|🥭||||
 T~ Nhặt xoài bỏ vào xô nhé.
 V. Xe, xoài, xô giống nhau chỗ nào?
 # explore|cho_que|🚗 🥭 🪣|x|r|
 V! Xe, xoài, xô. Cùng bắt đầu bằng xờ!
 T! Chữ x là hai nét chéo nhau.
-V. Em khoanh tay làm chữ x nè!
+V! Em khoanh tay làm chữ x nè!
 T! Anh khoanh tay, quên giữ xô, xoài rơi bịch! [cười]
 # answer|cho_que|🚗|x||
 T. Chữ x, đọc là xờ. Xờ, xờ, xờ!
@@ -806,7 +806,7 @@ T. Chữ b có gậy ở trên, bụng ở dưới.
 V! Chữ p với chữ b, một bạn lộn ngược! [cười]
 # answer|phong_ngu|🔋|p||
 V. Chữ p, đọc là pờ. Pờ, pờ, pờ!
-T. Pin mới vào, đèn tỉnh ngủ, chớp chớp! [cười]
+T! Ô! Pin mới vào, đèn tỉnh ngủ, chớp chớp! [cười]
 # interact|phong_ngu|🍕||r|4
 V? Bé nghe nhé: pizza. Bắt đầu bằng pờ không?
 # end|phong_ngu|🔋 🍕 🎹|p||
@@ -823,7 +823,7 @@ look: party,party|balloon,flag
 tags: #ChữQ
 # hook|phong_khach|🎁||||
 V? Quà sinh nhật của em đến rồi!
-T? Quà rung rung, có gì nhảy trong đó! [cười]
+T? Ô! Quà rung rung, có gì nhảy trong đó! [cười]
 # problem|phong_khach|🎁||||
 T~ Ơ, mật mã là chữ q.
 V. Chữ q hình gì hả anh?
@@ -850,7 +850,7 @@ age: B
 look: doctor,doctor|magnifier,book
 tags: #ChữY
 # hook|phong_khach|🐦||||
-V? Chim yến bị đau chân rồi!
+V? Ôi! Chim yến bị đau chân rồi!
 T? Mình mời y tá nhỏ đến khám!
 # problem|phong_khach|💉||||
 T~ Y tá bắt đầu bằng chữ y.
@@ -887,7 +887,7 @@ V. Mình xếp lại từng nhóm nhé!
 T! A, ă, â. Bờ, cờ, dờ, đờ.
 V! E, ê. Gờ, hờ, i. Ca, lờ, mờ, nờ.
 T! O, ô, ơ. Pờ, cu, rờ, sờ, tờ.
-V! Ôi, gió thổi chữ bờ bay vào mũ anh Tôm! [cười]
+V! Ối! Chữ bờ bay vào mũ anh Tôm! [cười]
 # answer|lop_hoc|🔤 ✨||||
 V. U, ư. Vờ, xờ, i dài.
 T! Tèn ten! Đủ hai mươi chín chữ, về nhà hết! [cười]

@@ -13,7 +13,7 @@ V? Anh Tôm ơi! Nhãn cái bát sai rồi!
 T? Ối! Anh dán chữ dờ, mà bát là chữ bờ!
 # problem|bep|🥣||||
 T~ Hai chữ giống anh em sinh đôi! Anh nhầm mất! [cười]
-V. Em chỉ cách phân biệt cho anh nhé.
+V! Tèn ten! Em chỉ cách cho anh nhé!
 # explore|bep|🥣 ⚽ 🩴 🍉|b|r|
 T! Chữ bờ: gậy bên trái, bụng bên phải. Bát, bóng.
 V! Chữ dờ: bụng bên trái, gậy bên phải. Dép, dưa hấu.
@@ -39,7 +39,7 @@ tags: #ChữP #ChữQ
 V? Hộp quà này có hai chiếc tem lạ!
 T? Tem nào cũng là một vòng tròn với cái gậy!
 # problem|phong_khach|📦 🔍||||
-T~ Thám tử phải nhìn thật kỹ mới biết.
+T~ Thám tử phải soi thật kỹ! Kính lúp đâu?
 V. Gậy chui xuống dưới, bụng quay đi đâu?
 # explore|phong_khach|🔋 🎹 👖 🎁|p|r|
 T! Chữ pờ: bụng quay sang phải. Pin, pi-a-nô.
@@ -80,7 +80,7 @@ T. Mình mua đủ cả hai, đội cả hai luôn! [cười]
 # interact|cho_que|🎀||r|5
 V? Bé nghe nhé: nơ. Có hai cầu hay một cầu?
 # end|cho_que|🎀 👒|n||
-T! Một cầu, là nờ! Nơ xinh quá! [cười chung]
+T! Một cầu, là nờ! Nơ trên đầu anh xinh chưa? [cười chung]
 
 === chu 36
 title: Con Cưa Bò Ngang Ở Bãi Biển
@@ -108,7 +108,7 @@ V! Cưa của chú thợ mộc, đâu phải của cua! [cười]
 # interact|bien|🦀||r|5
 V? Bé nhìn nhé: con cua. Có râu hay không râu?
 # end|bien|🦀 🪚|u||
-T! Không râu, là chữ u! Con cua ngộ nghĩnh! [cười chung]
+T! Không râu, là chữ u! Cua cười, kẹp kẹp càng! [cười chung]
 
 === chu 37
 title: Ếch Bắt Đầu Bằng Chữ E? Sai Rồi!
@@ -120,7 +120,7 @@ age: B
 look: pajama,pajama|book,balloon
 tags: #ChữE #ChữÊ
 # hook|phong_ngu|🐸||||
-T. Anh biết rồi! Ếch bắt đầu bằng chữ e!
+T! Anh biết rồi! Ếch bắt đầu bằng chữ e!
 V? Ơ? Anh nói đúng chưa nhỉ?
 # problem|phong_ngu|🐸 🚗||||
 V~ Em thấy con ếch đội mũ nhỏ.
@@ -164,7 +164,7 @@ T. Bạn Bông nhận thư sẽ vui lắm.
 # interact|phong_khach|✉️||r|5
 T? Bé nghĩ xem, chữ đầu tên người to hay nhỏ?
 # end|phong_khach|✉️ 📮 🌸|B||
-V! Chữ to, chữ hoa! Thư bay đến nhà bạn Bông! [cười chung]
+V! Chữ to là chữ hoa! Thư bay vù đến nhà bạn Bông! [cười chung]
 
 === chu 39
 title: Cô Giáo Vani Điểm Danh, Tôm Quên Tên
@@ -192,7 +192,7 @@ V. Mỗi bạn có một chữ cái đầu tên riêng.
 # interact|lop_hoc|📋||r|5
 V? Bé ơi, tên bé bắt đầu bằng chữ gì? Nói to nhé!
 # end|lop_hoc|📋 🔤 🎉|||
-T! Giờ anh nhớ rồi: Tôm, tờ Tôm! [cười chung]
+T! Anh nhớ rồi: Tôm, tờ Tôm! Cô ơi, anh có mặt! [cười chung]
 
 === chu 40
 title: Vani Đi Chợ Mua Đồ Bắt Đầu Bằng Sờ

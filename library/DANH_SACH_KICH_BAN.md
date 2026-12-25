@@ -1,10 +1,10 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 113, còn 889.**
+**Tổng: 1002 bài, đã đăng 114, còn 888.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 23, còn 227
+## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 24, còn 226
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 21 | ✅ | Mười Và Thêm Nữa: Số Mười Một |  |  | Số 11 đến 15: mười và một, mười và hai... | B |
 | 22 | ✅ | Đếm Sao Trên Trời Đến Hai Mươi |  |  | Số 16 đến 20, đếm tiếp qua mười lăm | B |
 | 23 | ✅ | Đếm Nhanh Bằng Nhóm Năm |  |  | Đếm nhanh bằng cách chia nhóm 5 | B |
-| 24 | ⏳ | Giày Đi Đôi, Tất Đi Đôi |  |  | Đếm theo nhóm hai (hai, bốn, sáu) | B |
+| 24 | ✅ | Giày Đi Đôi, Tất Đi Đôi |  |  | Đếm theo nhóm hai (hai, bốn, sáu) | B |
 | 25 | ⏳ | Số Nào Biến Mất Trên Đường? |  |  | Tìm số còn thiếu trong dãy 1-5, dãy 1-10 | B |
 | 26 | ⏳ | Rổ Nào Nhiều Nhất? |  |  | So sánh ba nhóm, tìm nhóm nhiều nhất bằng đếm | B |
 | 27 | ⏳ | Đếm Bằng Tai: Tiếng Gõ Cửa |  |  | Đếm âm thanh: tiếng gõ, tiếng vỗ tay | B |
