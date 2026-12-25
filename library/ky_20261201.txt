@@ -14,7 +14,7 @@ mau: Vani hỏi tại sao Tôm trả lời
 V? Ví mẹ đầy tiền, sao mẹ có vậy?
 T? Ừ nhỉ, tiền từ đâu ra?
 # problem|phong_khach|💵 🍬 🧒|||0
-V. Em muốn lấy tiền mua kẹo.
+V! Em muốn lấy tiền mua kẹo, mua cả núi! [cười]
 T- Đừng nhé, đó là tiền của mẹ.
 # explore|cho_que|👩 🥬 💼|||0
 T. Mẹ đi làm mệt, rồi mới có tiền.
@@ -41,14 +41,14 @@ look: explorer,default|magnifier,flower
 tags: #ĐiChợ #LậpDanhSách #BéHọcKỹNăng
 mau: Nhà hàng gọi món
 # hook|bep|🥗 🍲 😟|||0
-T! Chết rồi, nồi canh thiếu cà rốt!
+T! Ôi, nồi canh thiếu cà rốt rồi!
 V? Anh đi chợ mà quên hả?
 # problem|cho_que|🥕 🍅 🧅 🛒|||0
 T- Anh nhớ cà chua với hành thôi.
 V. Mình mua nhiều đồ nên dễ quên lắm.
 # explore|phong_khach|📝 ✏️ 🥕|||0
 V. Lần sau mình viết danh sách nhé.
-T. Một cà rốt, hai cà chua, ba hành.
+T. Một cà rốt, hai cà chua, ba củ hành khóc nhè! [cười]
 # explore|cho_que|🛒 🥕 🍅 🧅|||0
 V! Mua món nào, mình gạch món đó.
 T. Gạch hết là đủ rồi, về thôi!
@@ -71,7 +71,7 @@ look: party,rain|balloon,umbrella
 tags: #CầnHayMuốn #MuaSắm #BéHọcKỹNăng
 mau: Đố vui ba vòng
 # hook|cho_que|🛍️ 🧸 🚗 🤩|||0
-V! Em muốn mua hết mọi thứ luôn!
+V! Oa, em muốn mua hết mọi thứ luôn!
 T? Khoan, cái nào em thật sự cần?
 # problem|troi_mua|☔ 🌧️ 😟|||0
 T. Vòng một: trời mưa, em chưa có áo mưa.
@@ -109,7 +109,7 @@ T- Anh đọc một hơi chắc mệt lắm.
 V~ Vậy mình chia nhỏ ra thử xem.
 # explore|phong_ngu|📖 1️⃣ ⭐|||0
 V. Mục tiêu nhỏ: mỗi ngày đọc một trang.
-T. Một trang thì anh làm được ngay.
+T! Oa, một trang thì anh làm được ngay!
 # explore|phong_khach|📅 ⭐ ⭐ ⭐|||0
 V! Mỗi ngày đọc xong, mình dán một ngôi sao.
 T! Nhiều ngôi sao, sách cũng gần hết.
@@ -135,7 +135,7 @@ mau: Tôm làm sai Vani sửa
 T! Chết rồi, trời tối mà bài vẽ chưa xong!
 V. Tại anh mải chơi xe đó.
 # problem|phong_khach|🚗 🧩 🎨|||0
-T- Anh chơi xe, chơi ghép hình, quên vẽ.
+T~ Anh chơi xe, ghép hình, quên luôn cả vẽ! [cười]
 V. Việc cần làm thì làm trước nhé.
 # explore|phong_khach|⏰ 🔔 🎨|||0
 V! Mình hẹn đồng hồ, vẽ cho đến khi chuông reo.
@@ -166,7 +166,7 @@ V! Cặp ai bỏ ngoài sân dưới mưa vậy?
 T? Ơ, cái cặp xanh kìa!
 # problem|san_choi|🎒 💧 👟|||0
 V. Có dép của anh nằm cạnh đó.
-T- Là cặp của anh, anh quên rồi.
+T! Ô, là cặp của anh, anh quên mất! [cười]
 # explore|san_choi|🎒 🔍 👦|||0
 V. Thám tử nói: đồ của ai, người đó giữ.
 T. Anh nên cất cặp vào nhà ngay.
@@ -193,7 +193,7 @@ tags: #TáiSửDụng #MôiTrường #BéHọcKỹNăng
 mau: Kể chuyện từng bước
 # hook|vuon|🍼 🥤 🗑️ 🤔|||0
 V? Anh định vứt chai nhựa này hả?
-T. Ừ, chai cũ rồi mà.
+T. Ừ, chai cũ rồi, anh định tiễn nó đi! [cười]
 # problem|vuon|🥤 🌍 😢|||0
 V- Vứt nhiều chai thì Trái Đất đầy rác.
 T~ Vậy chai cũ làm được gì nhỉ?
@@ -222,8 +222,8 @@ look: pajama,pajama|balloon,wand
 tags: #AnToànMạng #HỏiNgườiLớn #BéHọcKỹNăng
 mau: Hộp bí mật
 # hook|phong_khach|🎁 ✨ 📱|||0
-V! Hộp quà lấp lánh hiện lên kìa!
-T? Ơ, ai tặng em vậy?
+V! Oa, hộp quà lấp lánh hiện lên kìa!
+T? Ơ, ai tặng em vậy, ông già Noel hả? [cười]
 # problem|phong_khach|🎁 📱 😮|||0
 V. Em muốn bấm vào xem thử.
 T~ Khoan đã, đó có thể là quảng cáo lạ.
@@ -259,7 +259,7 @@ T. Anh nghĩ nói cũng được mà.
 V- Không được đâu, người khác có thể dùng.
 # explore|lop_hoc|🔒 🤫 🧒|||0
 V. Mật khẩu giống chìa khóa nhà mình.
-T. Ai cũng không đưa chìa khóa cho người ngoài.
+T. Ai lại đưa chìa khóa nhà cho người lạ!
 # explore|lop_hoc|🔑 👩 👨 ✅|||0
 V! Chỉ bố mẹ mới được biết mật khẩu.
 T. Anh nói với bạn: đây là bí mật.

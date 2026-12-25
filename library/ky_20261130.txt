@@ -322,7 +322,7 @@ tags: #BắtNạt #GiúpBạn #BéHọcKỹNăng
 mau: Tranh luận Tôm sai Vani sửa
 # hook|lop_hoc|😢 👦 🪑|||0
 V- Anh ơi, bạn bị đẩy ngã rồi!
-T? Anh cười cho vui nhé?
+T? Ô, hay anh cười cho vui nhé?
 # problem|lop_hoc|😢 🙅|||0
 V. Không đâu, cười làm bạn buồn hơn.
 T~ Vậy anh đẩy lại bạn kia nhé?
@@ -338,7 +338,7 @@ V! Đi bình thường thôi, kẻo cô giật mình! [cười]
 T? Bé chọn xem, thấy bạn bị đẩy thì nên làm gì?
 # end|lop_hoc|🤝 🧑 💛|||0
 V! Hỏi thăm bạn và kể với cô.
-T. Mình giúp bạn là mình tốt bụng.
+T! Mình giúp bạn, cô khen như khen ngôi sao! [cười chung]
 
 === ky 91
 title: Alô, Ông Ơi! Con Nhớ Ông
@@ -359,7 +359,7 @@ T. Alô, con chào ông ạ!
 V. Ông ơi, ông có khỏe không ạ?
 # explore|phong_khach|📞 😊 🌸|||0
 T! Ông ơi, hôm nay con tập vẽ hoa!
-V. Con nói chậm để ông nghe rõ nhé.
+V! Anh nói chậm thôi, ông nghe rõ nhé!
 T! Ôi, anh nói hăng quá, ông bảo nghe vang cả nhà! [cười]
 # problem|phong_khach|📞 👴 🤗|||0
 T. Ông khen con giỏi, ông vui lắm!
@@ -368,7 +368,7 @@ V. Mình còn phải chào ông trước khi tắt máy.
 T? Bé nói thử câu chào ông trước khi tắt máy nào!
 # end|phong_khach|📞 👴 💛|||0
 V. Con chào ông ạ, hẹn gặp ông nhé!
-T! Ông nghe giọng cháu là vui cả ngày! [cười chung]
+T! Ông nghe giọng cháu là cười cả ngày! [cười chung]
 
 === ky 92
 title: Bà Xách Nặng Quá, Giúp Nhé?
@@ -382,14 +382,14 @@ look: explorer,default|flag,flower
 tags: #GiúpĐỡ #NgườiGià #BéHọcKỹNăng
 mau: Đố vui ba vòng
 # hook|dong_que|👵 🧺 😓|||0
-V? Anh ơi, bà xách giỏ nặng quá!
+V? Ôi anh ơi, bà xách giỏ nặng quá!
 T! Mình giúp bà được không nhỉ?
 # explore|dong_que|👵 🚪 🙋|||0
 T. Vòng một: mở cửa giúp bà thật nhẹ.
 V. Con chào bà ạ, bà đi từ từ nhé!
 # explore|dong_que|👵 🪑 🌳|||0
 V. Vòng hai: mời bà ngồi nghỉ dưới cây.
-T. Mời bà ngồi nghỉ, bà mỏi chân rồi.
+T! Mời bà ngồi nghỉ, bà mỏi chân rồi!
 V! Anh trải khăn cho bà, như trải ngai vàng! [cười]
 # problem|dong_que|🧺 🍎 👵|||0
 T~ Vòng ba: giỏ nặng, mình xách giúp được không?
@@ -416,7 +416,7 @@ V! Anh ơi, em bé khóc òa kìa!
 T? Mẹ đang bận, mình làm sao đây?
 # explore|phong_ngu|👶 🧸|||0
 T. Anh đưa em chú gấu bông nhé.
-V. Em bé thích gấu bông lắm!
+V! Ô, em bé nín một chút, ngó gấu bông! [cười]
 # explore|phong_ngu|👶 🎵 🤗|||0
 V. Mình hát nhỏ cho em nghe đi anh.
 T! Ru em ngủ, em đừng khóc nữa nhé!
@@ -445,7 +445,7 @@ mau: Thám tử tìm manh mối
 V- Bút màu của lớp gãy hết rồi anh!
 T? Thám tử Tôm điều tra nhé!
 # explore|lop_hoc|🖍️ 🔍|||0
-T~ Manh mối một: nắp bút nằm trên sàn nhà.
+T~ Manh mối một: nắp bút nằm trên sàn, chắc nó đi dạo! [cười]
 V. Có bạn dùng xong không đậy nắp!
 # explore|lop_hoc|🖍️ 💥|||0
 T. Manh mối hai: bút bị bẻ mạnh tay.
@@ -482,7 +482,7 @@ T! Vòng một: hít thở sâu thật sâu.
 V. Vòng hai: lấy tờ giấy mới nhé.
 # explore|phong_khach|🖌️ 🌈 🌻|||0
 T. Vòng ba: vẽ lại, lần này đẹp hơn!
-V! Ơ, em vẽ được bông hoa rồi!
+V! Oa, em vẽ được bông hoa rồi!
 T! Ôi, bông hoa nhìn giống cái bánh xèo! [cười]
 # interact|phong_khach|🎨 🌻 🙋|||4
 T? Bé nói, vẽ hỏng thì mình làm gì?
@@ -509,10 +509,10 @@ T~ Ăn một miếng thôi mà, ngon lắm!
 V. Anh đừng ép bạn, bạn ăn vào sẽ khó chịu.
 # explore|bep|🥛 🍎|||0
 V. Có bạn bị dị ứng với một vài món ăn.
-T. Anh hiểu rồi, mình không ép bạn nữa.
+T! Ồ, anh hiểu rồi, không ép bạn nữa!
 # explore|bep|👩 🍪 ❓ 🍎|||0
 V! Trước khi chia đồ ăn, mình hỏi mẹ trước.
-T. Và mình mời bạn món khác bạn ăn được!
+T! Và mời bạn món khác, như quả táo tròn xoe! [cười]
 V! Anh gọi món như đầu bếp: một đĩa táo thơm phức! [cười]
 # interact|bep|🍪 🙅 👩 🍎|||4
 T? Bé nghĩ, bạn nói không ăn được thì mình có ép không?
@@ -532,10 +532,10 @@ look: pajama,default|balloon,flower
 tags: #NgủTrưa #SứcKhỏe #BéHọcKỹNăng
 mau: Tranh luận Tôm sai Vani sửa
 # hook|phong_khach|🥱 ☀️ 🧸|||0
-V? Anh Tôm ngáp hoài kìa!
+V? Ô, anh Tôm ngáp to như hà mã kìa! [cười]
 T- Anh buồn ngủ quá, chơi không nổi!
 # problem|phong_khach|🧸 🏃|||0
-T. Nhưng anh không muốn ngủ trưa đâu.
+T- Nhưng anh muốn chơi tiếp cơ!
 V. Anh chơi mãi nên chiều thấy mệt đó.
 # explore|phong_ngu|😴 🛏️ 🌙|||0
 V. Ngủ trưa một chút, cơ thể được nghỉ.
@@ -573,7 +573,7 @@ T! Bước ba: nhặt đủ vào hộp, không sót viên nào.
 V! Viên bi lăn tròn, chạy trốn dưới gầm ghế! [cười]
 # problem|san_choi|🔴 🔵 ✅|||0
 V. Bước bốn: nhớ cẩn thận lần sau.
-T. Anh sẽ đi chậm, không chạy gần bạn.
+T! Anh sẽ đi chậm như rùa nhé! [cười]
 # interact|san_choi|🔴 🔵 🧺 🤝|||5
 T? Bé nghĩ, ngoài lời xin lỗi, mình làm gì nữa?
 # end|san_choi|🔴 🔵 🤝|||0
@@ -599,7 +599,7 @@ T. Vòng một: dọn giường cho gọn.
 V. Kéo chăn phẳng, xếp gối ngay ngắn.
 # explore|phong_ngu|🪮 🪞|||0
 V. Vòng hai: chải tóc nhẹ nhàng.
-T! Soi gương xem, tóc gọn rồi!
+T! Soi gương xem, tóc gọn như hoàng tử! [cười]
 # explore|phong_khach|🎒 📚 ✏️ 🧸|||0
 T. Vòng ba: bỏ sách vở vào cặp.
 V~ Em kiểm tra lại, đủ rồi chưa nhỉ?
