@@ -1,5 +1,5 @@
 {
- "n": 127,
+ "n": 128,
  "episodes": [
   {
    "code": "TV001",
@@ -2124,11 +2124,31 @@
    "topic": "BÉ KHÁM PHÁ — Đèn Lồng Rước Trung Thu",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-25"
+  },
+  {
+   "code": "TV128",
+   "series": "ky",
+   "opening": "Có bạn mới đứng một mình kìa!",
+   "bg": "san_choi",
+   "emoji": [
+    "🧒",
+    "😶",
+    "🫥",
+    "👋",
+    "😊",
+    "⚽",
+    "😄",
+    "💛"
+   ],
+   "title": "Bạn Mới Đứng Một Mình Ở Góc Sân",
+   "topic": "BÉ HỌC KỸ NĂNG — Bạn Mới Đứng Một Mình Ở Góc Sân",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-25"
   }
  ],
  "series": {
   "kham": 27,
-  "ky": 42,
+  "ky": 43,
   "dem": 23,
   "chu": 19
  }
