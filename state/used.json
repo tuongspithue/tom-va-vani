@@ -1,5 +1,5 @@
 {
- "n": 126,
+ "n": 127,
  "episodes": [
   {
    "code": "TV001",
@@ -2106,10 +2106,28 @@
    "topic": "BÉ HỌC KỸ NĂNG — Lời Khen Làm Bạn Vui",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-24"
+  },
+  {
+   "code": "TV127",
+   "series": "kham",
+   "opening": "Anh ơi! Đèn của em tắt rồi!",
+   "bg": "dong_que",
+   "emoji": [
+    "🏮",
+    "🌕",
+    "🥮",
+    "🐇",
+    "👋",
+    "💛"
+   ],
+   "title": "Đèn Lồng Rước Trung Thu",
+   "topic": "BÉ KHÁM PHÁ — Đèn Lồng Rước Trung Thu",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-25"
   }
  ],
  "series": {
-  "kham": 26,
+  "kham": 27,
   "ky": 42,
   "dem": 23,
   "chu": 19
