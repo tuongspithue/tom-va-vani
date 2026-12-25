@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 110, còn 892.**
+**Tổng: 1002 bài, đã đăng 113, còn 889.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 23, còn 227
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 26, còn 215
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 27, còn 214
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -526,7 +526,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 24 | ✅ | Cái Bóng Theo Tôm Khắp Nơi | Khoa học vui | Thám tử tìm manh mối | Hiểu bóng xuất hiện khi vật cản ánh sáng, bóng thay đổi khi di chuyển nguồn sáng | B |
 | 25 | ✅ | Gió Ơi, Gió Ở Đâu? | Trái Đất & thời tiết | Thám tử tìm manh mối | Nhận biết gió qua tác động lên đồ vật, dù không nhìn thấy gió | B |
 | 26 | ✅ | Phép Màu Trộn Màu Nước | Màu sắc & hình |  | Trộn màu vàng với xanh dương thành xanh lá | B |
-| 27 | ⏳ | Đèn Lồng Rước Trung Thu | Văn hóa & quê hương |  | Hiểu nét văn hóa Trung thu: đèn lồng, bánh, mặt trăng | B |
+| 27 | ✅ | Đèn Lồng Rước Trung Thu | Văn hóa & quê hương |  | Hiểu nét văn hóa Trung thu: đèn lồng, bánh, mặt trăng | B |
 | 28 | ⏳ | Hàm Răng Nhỏ Làm Gì Đây? | Cơ thể | Bác sĩ nhập vai | Biết răng giúp cắn, nhai thức ăn, và cần giữ gìn sạch sẽ để răng khỏe | B |
 | 29 | ⏳ | Cục Đá Đang Khóc | Khoa học vui | Thí nghiệm dự đoán | Biết nước lạnh thành đá, đá gặp nóng tan thành nước | B |
 | 30 | ⏳ | Biển Có Những Gì? | Trái Đất & thời tiết | Chuyến đi nhập vai | Biết biển có nước mặn, sóng, cá, vỏ sò, cát; học cách giữ an toàn khi chơi biển | B |
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 42, còn 237
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 44, còn 235
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -788,8 +788,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 40 | ✅ | Bọt Xà Phòng Biến Mất Đâu Rồi? | Tự phục vụ |  | Biết tự tắm gội theo thứ tự: làm ướt, xà phòng, kỳ cọ, xả sạch, lau khô | B |
 | 41 | ✅ | Ai Quên Tắt Đèn Rồi? | Việc nhà & trách nhiệm |  | Biết tắt đèn khi không dùng, tiết kiệm điện | B |
 | 42 | ✅ | Lời Khen Làm Bạn Vui | Giao tiếp & lễ phép |  | Biết khen ngợi bạn một cách chân thành | B |
-| 43 | ⏳ | Bạn Mới Đứng Một Mình Ở Góc Sân | Bạn bè & xã hội |  | Biết làm quen bạn mới, chào hỏi, rủ bạn vào nhóm chơi | B |
-| 44 | ⏳ | Kẹo Ngon Mà Phải Chờ | Tự chủ & tư duy |  | Biết kiên nhẫn chờ đợi, hoãn thỏa mãn ngắn | B |
+| 43 | ✅ | Bạn Mới Đứng Một Mình Ở Góc Sân | Bạn bè & xã hội |  | Biết làm quen bạn mới, chào hỏi, rủ bạn vào nhóm chơi | B |
+| 44 | ✅ | Kẹo Ngon Mà Phải Chờ | Tự chủ & tư duy |  | Biết kiên nhẫn chờ đợi, hoãn thỏa mãn ngắn | B |
 | 45 | ⏳ | Viên Thuốc Không Phải Kẹo | An toàn bản thân |  | Không tự ý uống thuốc, chỉ uống khi người lớn đưa | B |
 | 46 | ⏳ | Trời Mưa Rồi, Mặc Gì Đây? | Tự phục vụ | Đố vui ba vòng | Biết chọn áo quần phù hợp thời tiết: áo mưa khi mưa, áo ấm khi lạnh, mũ nón khi nắng | B |
 | 47 | ⏳ | Quyển Sách Bị Nhăn | Việc nhà & trách nhiệm |  | Biết giữ gìn sách: lật nhẹ, cất đúng chỗ | B |

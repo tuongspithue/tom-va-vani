@@ -439,8 +439,8 @@ age: B
 look: pajama,pajama|flower,wand
 tags: #SốKhông
 # hook|phong_ngu|📦||||
-V? Hộp này trống không, chẳng có gì! Chỉ có gió thôi! [cười]
-T? Em thêm không cái nào, mà anh hỏi mấy cái!
+V? Hộp trống trơn! Chỉ có gió bay vèo vèo! [cười]
+T? Em bỏ vào hộp không món nào. Hộp có gì?
 # problem|phong_ngu|🧸 🧸 🧸 📦||||
 T~ Có ba gấu bông. Thêm không gấu bông nữa.
 V. Không thêm gì thì vẫn là ba!
@@ -448,14 +448,14 @@ V. Không thêm gì thì vẫn là ba!
 V! Một, hai, ba. Ba cộng không bằng ba.
 T! Ba trừ không cũng bằng ba.
 V. Không cộng thêm gì, không bớt đi gì.
-T! Oa, thêm không gì cả, gấu vẫn ngơ ngác! [cười]
+T! Ô, thêm không gấu, mà gấu ngó quanh tìm bạn! [cười]
 # answer|phong_ngu|📦 🧸|3-3||
 T. Còn nếu bớt cả ba gấu bông thì sao?
 V. Ba trừ ba bằng không. Hộp trống rỗng!
 # interact|phong_ngu|🧸 🧸 🧸 🧸|||5
 T? Bốn gấu bông, bớt đi không gấu bông. Còn mấy?
 # end|phong_ngu|🧸 🧸 🧸 🧸|4-0||
-V! Còn bốn! Trừ không thì không đổi! [cười chung]
+V! Còn bốn! Gấu bông chẳng mất con nào! [cười chung]
 === dem 48
 title: Cuộc Đua Ba Vòng Cộng Trừ
 cover: Ôn cộng trừ trong mười
@@ -494,7 +494,7 @@ look: explorer,rain|flag,umbrella
 tags: #BàiToánLờiVăn
 # hook|bien|🐟 🐟 🐟 🐟||||
 V? Hồ cá nhà bác Hải có bốn chú cá.
-T? Hôm nay bác thả thêm cá vào hồ! Cá nhảy tõm tõm! [cười]
+T! Bác thả cá vào hồ! Tõm tõm, nước bắn tung tóe! [cười]
 # problem|bien|🐟 🐟 🐟 🐟 🐠 🐠 🐠||||
 T~ Bác thả thêm ba chú cá vàng.
 V. Hỏi hồ cá có tất cả mấy chú?
@@ -502,14 +502,14 @@ V. Hỏi hồ cá có tất cả mấy chú?
 V! Bốn chú cá xanh, thêm ba chú cá vàng.
 T! Một, hai, ba, bốn, năm, sáu, bảy!
 V. Phép tính là bốn cộng ba bằng bảy.
-T! Cá vàng chào cá xanh: bơi chung nhé! [cười]
+T! Ôi, cá vàng chào cá xanh bằng bong bóng! [cười]
 # answer|bien|🐟 🐟 🐟 🐟 🐠 🐠 🐠|4+3||
 T. Đọc kỹ bài toán, thấy thêm vào thì làm phép cộng.
 V. Hồ có bảy chú cá.
 # interact|bien|🐟 🐟 🐟 🐠 🐠|||5
 T? Hồ có ba chú cá, bác thả thêm hai chú. Có mấy chú?
 # end|bien|🐟 🐟 🐟 🐠 🐠|3+2||
-V! Ba cộng hai bằng năm chú cá! [cười chung]
+V! Ba cộng hai bằng năm chú cá! Tõm tõm tõm! [cười chung]
 === dem 50
 title: Sau Mưa, Ốc Sên Bò Đi Bớt
 cover: Bài toán: bớt đi còn mấy?
@@ -521,7 +521,7 @@ look: rain,rain|umbrella,brush
 tags: #BàiToánBớtĐi
 # hook|troi_mua|🐌 🐌 🐌 🐌 🐌 🐌||||
 V? Mưa tạnh rồi! Có sáu bạn ốc sên!
-T? Ơ! Có bạn bò đi mất rồi! Chạy nhanh ghê, hai bước! [cười]
+T? Ơ! Hai bạn bò đi rồi! Nhanh như chớp luôn! [cười]
 # problem|troi_mua|🐌 🐌 🐌 🐌 🍃||||
 T~ Có hai bạn ốc sên bò đi tìm lá.
 V. Hỏi còn lại mấy bạn ốc sên?
@@ -529,7 +529,7 @@ V. Hỏi còn lại mấy bạn ốc sên?
 V! Mình đếm những bạn còn lại nhé.
 T! Một, hai, ba, bốn! Còn bốn bạn!
 V. Sáu trừ hai bằng bốn.
-T! Ốc sên bò đi mà chậm rì rì! [cười]
+T! Nhanh gì đâu! Hai bạn mới bò được một gang! [cười]
 # answer|troi_mua|🐌 🐌 🐌 🐌|6-2||
 T. Bài toán nói bớt đi, thì làm phép trừ.
 V. Còn lại bốn bạn ốc sên.
