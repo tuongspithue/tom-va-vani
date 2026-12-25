@@ -1,5 +1,5 @@
 {
- "n": 129,
+ "n": 130,
  "episodes": [
   {
    "code": "TV001",
@@ -2164,12 +2164,28 @@
    "topic": "BÉ HỌC KỸ NĂNG — Kẹo Ngon Mà Phải Chờ",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-25"
+  },
+  {
+   "code": "TV130",
+   "series": "dem",
+   "opening": "Ôi! Một chiếc giày của em trốn đi đâu rồi?",
+   "bg": "phong_khach",
+   "emoji": [
+    "👟",
+    "🧦",
+    "👋",
+    "💛"
+   ],
+   "title": "Giày Đi Đôi, Tất Đi Đôi",
+   "topic": "BÉ TẬP ĐẾM — Giày Đi Đôi, Tất Đi Đôi",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-25"
   }
  ],
  "series": {
   "kham": 27,
   "ky": 44,
-  "dem": 23,
+  "dem": 24,
   "chu": 19
  }
 }
