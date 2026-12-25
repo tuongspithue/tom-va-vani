@@ -1,5 +1,5 @@
 {
- "n": 128,
+ "n": 129,
  "episodes": [
   {
    "code": "TV001",
@@ -2144,11 +2144,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Bạn Mới Đứng Một Mình Ở Góc Sân",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-25"
+  },
+  {
+   "code": "TV129",
+   "series": "ky",
+   "opening": "Kẹo ơi! Em muốn ăn ngay bây giờ!",
+   "bg": "bep",
+   "emoji": [
+    "🍬",
+    "⏳",
+    "🎵",
+    "🧩",
+    "😋",
+    "🍚",
+    "👋",
+    "💛"
+   ],
+   "title": "Kẹo Ngon Mà Phải Chờ",
+   "topic": "BÉ HỌC KỸ NĂNG — Kẹo Ngon Mà Phải Chờ",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-25"
   }
  ],
  "series": {
   "kham": 27,
-  "ky": 43,
+  "ky": 44,
   "dem": 23,
   "chu": 19
  }
