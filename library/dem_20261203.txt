@@ -19,14 +19,14 @@ V. Ba que kẹo mút, hai thanh sô-cô-la nữa.
 # explore|phong_khach|🍬x4 🍭x3 🍫x2|4+3+2|r|
 V! Cộng từng bước nhé. Bốn cộng ba bằng bảy.
 T! Bảy cộng hai bằng chín!
-V! Tôm đếm kẹo mà nuốt nước miếng ừng ực! [cười]
+V! Ôi, Tôm đếm kẹo mà nuốt nước miếng ừng ực! [cười]
 # answer|phong_khach|🍬x4 🍭x3 🍫x2|9||
 V. Có ba nhóm thì cộng lần lượt từng nhóm.
 T. Tất cả là chín cái kẹo ngọt!
 # interact|phong_khach|🍬x1 🍭x2 🍫x3|||5
 V? Một kẹo, hai kẹo mút, ba sô-cô-la. Tất cả mấy cái?
 # end|phong_khach|🍬x1 🍭x2 🍫x3|6||
-T! Một cộng hai bằng ba, ba cộng ba bằng sáu! [cười chung]
+T! Một cộng hai bằng ba, ba cộng ba bằng sáu! Anh đếm xong, kẹo biến vào bụng rồi! [cười chung]
 
 === dem 112
 title: Nhà Số Bảy Mươi Tìm Hàng Xóm
@@ -48,14 +48,14 @@ V. Nhà bên phải là số liền sau.
 # explore|san_choi|🏠 🏡 🏘️|70|r|
 V! Liền trước của bảy mươi là sáu mươi chín.
 T! Liền sau của bảy mươi là bảy mươi mốt!
-V! Số bảy mươi gõ cửa: bác sáu mươi chín ơi, mở cửa! [cười]
+V! Số bảy mươi gõ cửa: "Bác sáu mươi chín ơi, cho cháu mượn chổi!" [cười]
 # answer|san_choi|🏠 🏡 🏘️|71||
 V. Nhà số bảy mươi có hai hàng xóm vui vẻ.
 T. Sáu mươi chín bên trái, bảy mươi mốt bên phải.
 # interact|san_choi|🏠 🏡 🏘️|80||5
 T? Nhà số tám mươi, số liền sau là số nào?
 # end|san_choi|🏠 🏡 🏘️|81||
-V! Liền sau của tám mươi là tám mươi mốt! [cười chung]
+V! Là tám mươi mốt! Hai nhà hàng xóm vẫy tay chào nhau! [cười chung]
 
 === dem 113
 title: Bàn Một Gọi Hai Mươi Ba Cái Bánh
@@ -77,14 +77,14 @@ V. Mình cộng chục trước, đơn vị sau.
 # explore|bep|📦x3 🍪x7|23+14|r|
 V! Hai chục cộng một chục bằng ba chục.
 T! Ba cộng bốn bằng bảy. Ba chục và bảy cái!
-V! Bánh thơm nức, Tôm hít một hơi thật dài! [cười]
+V! Bánh thơm quá, mũi Tôm dài ra như voi! [cười]
 # answer|bep|📦x3 🍪x7|37||
 V. Hai mươi ba cộng mười bốn bằng ba mươi bảy.
 T. Cộng chục với chục, đơn vị với đơn vị!
 # interact|bep|📦x3 🍪x2 📦x2 🍪x5|||5
 V? Ba mươi hai cộng hai mươi lăm bằng bao nhiêu?
 # end|bep|📦x5 🍪x7|57||
-T! Ba chục cộng hai chục là năm chục, hai cộng năm là bảy. Năm mươi bảy! [cười chung]
+T! Năm chục, thêm bảy. Năm mươi bảy! Anh ăn thử một cái nha! [cười chung]
 
 === dem 114
 title: Máy Trừ Bị Kẹt Ở Số Ba Mươi Tám
@@ -106,14 +106,14 @@ V. Mình sửa máy bằng cách trừ chục trước.
 # explore|lop_hoc|🍎x5 🔧|38-15|r|
 V! Ba chục trừ một chục còn hai chục.
 T! Tám trừ năm còn ba. Hai chục và ba!
-V! Máy trừ ợ một tiếng, nhả táo ra lộp bộp! [cười]
+V! Ôi! Máy trừ ợ một tiếng, nhả táo ra lộp bộp! [cười]
 # answer|lop_hoc|🤖 🍎x3 🔧|23||
 V. Ba mươi tám trừ mười lăm bằng hai mươi ba.
 T. Cạch! Máy trừ chạy lại rồi!
 # interact|lop_hoc|🤖 🍎x6 🔧|||5
 T? Năm mươi sáu trừ hai mươi hai bằng bao nhiêu?
 # end|lop_hoc|🤖 🍎x4 🔧|34||
-V! Năm chục trừ hai chục còn ba chục, sáu trừ hai còn bốn. Ba mươi tư! [cười chung]
+V! Ba chục và bốn. Ba mươi tư! Máy trừ rung rinh nhảy múa! [cười chung]
 
 === dem 115
 title: Tôm Cộng Mười Mà Chỉ Thêm Một?
@@ -135,14 +135,14 @@ V? Ơ, mười quả mà Tôm chỉ thêm một quả?
 # explore|vuon|🍓x10 🧺|25+10|r|
 V~ Cộng mười là thêm một chục.
 T! Hai chục thành ba chục, năm vẫn là năm!
-V! Tôm tiết kiệm ghê, thêm có một quả thôi! [cười]
+V! Tôm tiết kiệm ghê, mười quả mà thêm có một! [cười]
 # answer|vuon|🍓x10 🧺|35||
 V. Hai mươi lăm cộng mười bằng ba mươi lăm.
 T. Mình sai rồi, cảm ơn Vani!
 # interact|vuon|🍓x10 🧺|||5
 V? Bốn mươi bảy cộng mười bằng bao nhiêu?
 # end|vuon|🍓x10 🧺|57||
-T! Bốn chục thành năm chục, bảy giữ nguyên. Năm mươi bảy! [cười chung]
+T! Năm mươi bảy! Giỏ dâu nặng quá, anh khiêng không nổi! [cười chung]
 
 === dem 116
 title: Đố Vui Ba Vòng Dưới Đáy Biển
@@ -164,14 +164,14 @@ V~ Ba mươi cộng bốn mươi bằng bảy mươi!
 # explore|bien|🦀x9|90-30|r|
 T? Vòng hai: chín mươi con cua, ba mươi con bò đi.
 V! Chín mươi trừ ba mươi còn sáu mươi!
-T! Cua nghe đố, bò ngang đi lạc cả hướng! [cười]
+T! Cua nghe đố, bò ngang, đi nhầm sang nhà cá! [cười]
 # answer|bien|⭐ ⭐|10||
 V. Vòng ba, ngôi sao biển có năm cánh.
 T. Hai ngôi sao là năm cộng năm, mười cánh!
 # interact|bien|⭐ ⭐ ⭐|||5
 V? Ba ngôi sao biển, mỗi ngôi năm cánh. Tất cả mấy cánh?
 # end|bien|⭐ ⭐ ⭐|15||
-T! Năm, mười, mười lăm. Có mười lăm cánh! [cười chung]
+T! Năm, mười, mười lăm cánh! Sao biển xòe tay, vẫy chào bé! [cười chung]
 
 === dem 117
 title: Hộp Quà Giấu Mấy Viên Kẹo Bí Mật?
@@ -193,14 +193,14 @@ V. Sáu cộng mấy thì bằng chín?
 # explore|phong_ngu|🍬x9|6+?=9|r|
 V! Đếm tiếp từ sáu nhé.
 T! Bảy, tám, chín. Đếm thêm ba lần!
-V! Tôm ghé tai nghe hộp quà kêu lạch cạch! [cười]
+V! Tôm áp tai vào hộp, lắc lạch cạch, như nghe đồng hồ! [cười]
 # answer|phong_ngu|🎁 🍬x3|9||
 V. Trong hộp có ba viên kẹo.
 T. Sáu cộng ba bằng chín!
 # interact|phong_ngu|🎁 🍬x4|||5
 T? Bốn cộng mấy bằng chín? Trong hộp có mấy viên?
 # end|phong_ngu|🎁 🍬x5|4+5||
-V! Đếm tiếp từ bốn: năm, sáu, bảy, tám, chín. Là năm viên! [cười chung]
+V! Đếm tiếp từ bốn: năm, sáu, bảy, tám, chín. Năm viên! Tôm mở hộp, kẹo lăn khắp nhà! [cười chung]
 
 === dem 118
 title: Sao Chín Trừ Bốn Lại Ra Năm?
@@ -541,14 +541,14 @@ V? Ơ, bốn con bay đi thì còn nhiều lên sao?
 # explore|troi_mua|🐦x2 🌳|6-4|r|
 V! Bay đi nghĩa là bớt đi, phải trừ.
 T! Sáu trừ bốn bằng hai con chim. Mình viết sai!
-V! Ôi, chim bay đi mà Tôm bảo thêm chim! [cười]
+V! Ôi, chim bay đi mà Tôm bảo chim thêm! Chim cũng cười kìa! [cười]
 # answer|troi_mua|🐦x2 🌳|2||
 V. Bay đi thì trừ, bay đến thêm thì cộng.
 T. Nhớ rồi! Mình nghe kỹ lời bài toán.
 # interact|troi_mua|🐝x5 🐝x3|||5
 V? Có năm con ong, ba con ong bay đến thêm. Cộng hay trừ?
 # end|troi_mua|🐝x5 🐝x3|5+3||
-T! Bay đến thêm thì cộng. Năm cộng ba bằng tám! [cười chung]
+T! Bay đến thêm thì cộng. Năm cộng ba bằng tám! Ong vo ve đông như họp chợ! [cười chung]
 
 === dem 130
 title: Phi Hành Gia Nhí Vượt Ba Cửa Số

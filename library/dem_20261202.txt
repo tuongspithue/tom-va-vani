@@ -396,10 +396,10 @@ V. Sau đó so với mười nghìn đang có.
 # explore|phong_khach|✏️x6 📓x5|6+5||
 V! Sáu cộng năm. Sáu thêm bốn là mười, thêm một nữa.
 T! Là mười một!
-V! Bút với vở cãi nhau xem ai đắt hơn! [cười]
+V! Ôi, cái bút kêu: "Em đắt hơn!" Quyển vở cãi: "Em mới đắt!" [cười]
 # answer|phong_khach|✏️ 📓 💵x10|6+5||
 V. Mười một nghìn lớn hơn mười nghìn.
-T- Vậy là không đủ tiền. Mình chọn một món thôi!
+T- Ôi, thiếu một nghìn rồi! Ví Vani xẹp lép luôn! [cười] Mình chọn một món thôi!
 # interact|phong_khach|✏️ 📓 💵x10|||5
 T? Bút bốn nghìn, vở năm nghìn. Mua cả hai có đủ mười nghìn không?
 # end|phong_khach|✏️ 📓 💵x10|4+5||
@@ -483,10 +483,10 @@ T. Mỗi tuần có bảy ngày nhé.
 # explore|dong_que|📅x2|7+7||
 T! Một tuần bảy ngày, thêm một tuần nữa.
 V! Bảy cộng bảy. Bảy thêm ba là mười, thêm bốn nữa.
-T! Bảy cộng bảy, Tôm đếm bằng cả ngón tay ngón chân luôn! [cười]
+T! Ôi, anh đếm hết ngón tay rồi, đếm sang cả ngón chân! [cười]
 # answer|dong_que|📅x2 👵|14||
 T. Hai tuần là mười bốn ngày.
-V. Mười bốn ngày nữa ông bà về!
+V! Mười bốn ngày! Em gạch lịch, gạch hoài đau tay! [cười]
 # interact|dong_que|📅x3|||5
 V? Một tuần bảy ngày. Hai tuần là mười bốn ngày, vậy ba tuần là mấy ngày?
 # end|dong_que|📅x3|21||
@@ -512,10 +512,10 @@ V. Nhưng bảy bạn phải về ăn cơm rồi!
 # explore|san_choi|🧒x10 🏠||12+5-7||
 V! Bước một, thêm vào: mười hai cộng năm bằng mười bảy.
 T! Bước hai, bớt đi: mười bảy trừ bảy bằng mười!
-V! Nghe bạn về ăn cơm, bụng Tôm kêu ọt ọt! [cười]
+V! Bảy bạn chạy về, bụng ai cũng kêu ọt ọt! [cười]
 # answer|san_choi|🧒x10 🏠|10||
 V. Sân chơi còn lại mười bạn.
-T. Làm từng bước thì không bị rối!
+T. Làm từng bước, không thì anh đếm lộn tùng phèo! [cười]
 # interact|san_choi|🧒x8 🏠|||5
 T? Có tám bạn, thêm ba bạn, hai bạn về. Còn mấy bạn?
 # end|san_choi|🧒x9 🏠|8+3-2||
@@ -541,14 +541,14 @@ V. Hai mươi rồi mười tám. Số tiếp theo là gì?
 # explore|vuon|🐸 🌿x5|20|r|
 V! Hai mươi, mười tám, mười sáu.
 T! Mười bốn, mười hai, mười!
-V! Ếch nhảy lùi mà kêu ộp ộp, lạc cả đường! [cười]
+V! Ôi, ếch nhảy lùi, ộp ộp, suýt ngã ngửa xuống ao! [cười]
 # answer|vuon|🐸 🌿x5|-2||
 V. Mỗi lần nhảy, số giảm đi hai.
 T. Ếch nhảy được sáu lần rồi!
 # interact|vuon|🐸 🌿x4|||5
 T? Ếch đang ở số mười. Nhảy lùi hai thì đến số mấy?
 # end|vuon|🐸 🌿x4|8||
-V! Mười giảm hai là tám! [cười chung]
+V! Mười giảm hai là tám! Ếch lùi mãi, đụng lưng vào bờ! [cười chung]
 
 === dem 110
 title: Ổ Khóa Số Bí Mật Hỏi Ba Câu Đố
@@ -570,11 +570,11 @@ V. Gợi ý hai: nhỏ hơn mười. Còn gợi ý ba là số chẵn.
 # explore|lop_hoc|🔐 🔢||||
 V! Lớn hơn bảy và nhỏ hơn mười là tám hoặc chín.
 T! Số chẵn thì chỉ có tám!
-V! Tôm thử số bảy, ổ khóa lắc đầu nguầy nguậy! [cười]
+V! Tôm thử số bảy, ổ khóa lắc đầu: "Không phải đâu!" [cười]
 # answer|lop_hoc|🔓 🔢|8||
 V. Số bí mật là tám.
 T. Cạch! Ổ khóa mở rồi!
 # interact|lop_hoc|🔐 🔢|||5
 V? Số lớn hơn ba, nhỏ hơn sáu, là số lẻ. Số nào đây?
 # end|lop_hoc|🔓 🔢|5||
-T! Bốn hoặc năm, số lẻ là năm! [cười chung]
+T! Bốn hoặc năm, số lẻ là năm! Cạch! Ổ khóa cười toe luôn! [cười chung]

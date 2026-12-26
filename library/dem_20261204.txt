@@ -222,14 +222,14 @@ T~ Còn đến hai mươi thì bảy bước, xa hơn.
 # explore|vuon|🐸 🌸|13|r|
 V! Gần hơn là mười, ếch nhảy về sen mười.
 T! Số cuối nhỏ thì gần chục dưới!
-V! Oa! Ếch nhảy cái ùm, nước bắn tung tóe! [cười]
+V! Oa! Ếch nhảy cái ùm, nước bắn ướt cả đầu anh! [cười]
 # answer|vuon|🐸 🌸|10||
 V. Số cuối nhỏ thì gần chục dưới, số cuối lớn gần chục trên.
 T. Vậy mười tám gần hai mươi hơn!
 # interact|vuon|🐸 🌸|||5
 V? Ếch ở hai mươi bảy. Gần ba mươi hay hai mươi hơn?
 # end|vuon|🐸 🌸|30||
-T! Bảy là số cuối lớn, gần ba mươi hơn! [cười chung]
+T! Bảy là số cuối lớn, gần ba mươi hơn! Ếch nhảy ùm, bắn nước ướt Vani! [cười chung]
 
 === dem 139
 title: Hộp Quà Vuông Cần Mấy Tờ Giấy?
@@ -251,14 +251,14 @@ T~ Đoán xem, mình nghĩ là bốn mặt thôi!
 # explore|san_choi|📄x6 🎁|6|c|
 V! Mặt trên, mặt dưới, trước, sau, trái, phải.
 T! Đếm nào: một, hai, ba, bốn, năm, sáu mặt!
-V! Ôi, hộp quà bốn mặt thì hở hai lỗ, gió chui vào thổi bay quà mất! [cười]
+V! Hộp bốn mặt thì hở hai lỗ, quà chui ra ngoài chạy mất! [cười]
 # answer|san_choi|🎲 🎁|6||
 V. Khối vuông như xúc xắc có sáu mặt.
 T. Mỗi mặt là một hình vuông bằng nhau!
 # interact|san_choi|🎁 🎁 📄|||5
 T? Hai hộp quà như vậy cần mấy tờ giấy?
 # end|san_choi|📄x6 📄x6|12||
-V! Sáu cộng sáu bằng mười hai tờ giấy! [cười chung]
+V! Sáu cộng sáu bằng mười hai tờ giấy! Tôm dán xong, dính cả giấy lên tóc! [cười chung]
 
 === dem 140
 title: Ba Hộp Quà Bí Mật Chờ Câu Đố
@@ -280,14 +280,14 @@ T! Hai, bốn, sáu. Được ba túi!
 # explore|phong_khach|🎁 🎁|30+8|r|
 T? Hộp hai: ba mươi cộng tám.
 V! Ba chục và tám đơn vị, ba mươi tám!
-T! Oa, ba mươi tám! Anh tưởng hộp hai nặng như cả núi! [cười]
+T! Oa, ba mươi tám! Hộp hai lắc lư, nhảy tưng tưng! [cười]
 # answer|phong_khach|🎁 🎲|6||
 V. Hộp ba: xúc xắc có mấy mặt?
 T. Có sáu mặt, hình vuông hết!
 # interact|phong_khach|🎁 🌸|||5
 V? Mở hộp cuối: mười bảy gần mười hay hai mươi hơn?
 # end|phong_khach|🎁 🌸|20||
-T! Bảy là số cuối lớn, gần hai mươi hơn! [cười chung]
+T! Bảy là số cuối lớn, gần hai mươi hơn! Ba hộp mở tung, quà bay tứ tung! [cười chung]
 
 === dem 141
 title: Đá Bóng Từ Hai Giờ Đến Năm Giờ
@@ -309,14 +309,14 @@ T~ Từ hai giờ đến năm giờ là bao lâu nhỉ?
 # explore|san_choi|⏰ ⏰ ⏰||r|
 T! Đếm từng giờ nhé. Hai giờ đến ba giờ, một tiếng.
 V! Ba giờ đến bốn giờ, hai tiếng. Bốn giờ đến năm giờ, ba tiếng!
-T! Ôi, đá ba tiếng liền, chân cũng xẹp lép vì mệt! [cười]
+T! Ôi, đá ba tiếng liền, chân mỏi nhừ, đi lạch bạch như vịt! [cười]
 # answer|san_choi|⚽ ⏰|3||
 V. Từ hai giờ đến năm giờ là ba tiếng.
 T. Cũng là năm trừ hai bằng ba!
 # interact|san_choi|🏫 ⏰|||5
 V? Lớp học từ một giờ đến bốn giờ. Học mấy tiếng?
 # end|san_choi|🏫 ⏰|3||
-T! Bốn trừ một bằng ba. Học ba tiếng! [cười chung]
+T! Bốn trừ một bằng ba. Học ba tiếng! Anh ngủ gật mất một tiếng! [cười chung]
 
 === dem 142
 title: Ba Tờ Hai Nghìn Có Đủ Mua Bánh Mì?
@@ -345,7 +345,7 @@ T. Vừa đủ mua ổ bánh mì rồi!
 # interact|cho_que|🍬 💵x4|||5
 V? Gói kẹo tám nghìn đồng. Bốn tờ hai nghìn đủ không?
 # end|cho_que|💵x4 🍬|8||
-T! Hai, bốn, sáu, tám nghìn. Vừa đủ mua kẹo! [cười chung]
+T! Hai, bốn, sáu, tám nghìn. Vừa đủ mua kẹo! Vani cầm tiền chặt cứng, không buông! [cười chung]
 
 === dem 143
 title: Năm Chú Chó Có Mấy Cái Chân?
@@ -367,14 +367,14 @@ T~ Mỗi chú bốn chân. Đếm cách bốn nhé!
 # explore|vuon|🐕x5 🐾|4+4|r|
 V! Một chú bốn chân. Hai chú là bốn cộng bốn, tám!
 T! Ba chú mười hai. Bốn chú mười sáu. Năm chú hai mươi!
-V! Ôi, anh đừng đếm cả cái đuôi vẫy vẫy thành chân nhé! [cười]
+V! Ôi, anh đừng đếm cái đuôi vẫy vẫy thành chân nhé! [cười]
 # answer|vuon|🐕x5 🐾|20||
 V. Mỗi chú thêm bốn chân: bốn, tám, mười hai, mười sáu, hai mươi.
 T. Dãy số này tăng thêm bốn mỗi lần!
 # interact|vuon|🐕x6 🐾|||5
 T? Năm chú có hai mươi chân. Thêm một chú nữa, tất cả mấy chân?
 # end|vuon|🐕x6 🐾|24||
-V! Hai mươi cộng bốn bằng hai mươi bốn chân! [cười chung]
+V! Hai mươi bốn chân! Sáu chú chó chạy, bụi bay mù mịt! [cười chung]
 
 === dem 144
 title: Số Bí Mật Mở Tủ Sách Là Số Nào?
@@ -396,7 +396,7 @@ V. Gợi ý hai: lớn hơn bốn mươi hai.
 # explore|lop_hoc|🔒 🔑||r|
 T~ Gợi ý ba: bé hơn bốn mươi bốn.
 V! Số nào nằm giữa bốn mươi hai và bốn mươi bốn?
-T! Ối, anh thử bốn mươi hai, tủ sách lắc đầu: sai rồi! [cười]
+T! Ối, anh thử bốn mươi hai, tủ sách kêu cạch: "Sai rồi!" [cười]
 # answer|lop_hoc|🔓 📚|43||
 T! Là bốn mươi ba, liền sau bốn mươi hai!
 V. Tách! Khoá mở, tủ sách mở ra rồi!
@@ -404,7 +404,7 @@ V. Tách! Khoá mở, tủ sách mở ra rồi!
 V. Số có năm chục, lớn hơn năm mươi tám.
 V? Bé hơn sáu mươi nữa. Là số nào?
 # end|lop_hoc|🔓 📚|59||
-T! Năm mươi chín, nằm giữa năm mươi tám và sáu mươi! [cười chung]
+T! Năm mươi chín! Tủ mở, cả đống sách ào ra như thác! [cười chung]
 
 === dem 145
 title: Thi Đố Vui Ba Vòng Giành Cúp Vàng
