@@ -1,5 +1,5 @@
 {
- "n": 132,
+ "n": 133,
  "episodes": [
   {
    "code": "TV001",
@@ -2218,11 +2218,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Viên Thuốc Không Phải Kẹo",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-26"
+  },
+  {
+   "code": "TV133",
+   "series": "ky",
+   "opening": "Em mặc váy mỏng đi chơi đây!",
+   "bg": "troi_mua",
+   "emoji": [
+    "🌧️",
+    "👗",
+    "🩴",
+    "🧥",
+    "☂️",
+    "❄️",
+    "🧣",
+    "🧤"
+   ],
+   "title": "Trời Mưa Rồi, Mặc Gì Đây?",
+   "topic": "BÉ HỌC KỸ NĂNG — Trời Mưa Rồi, Mặc Gì Đây?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-26"
   }
  ],
  "series": {
   "kham": 27,
-  "ky": 45,
+  "ky": 46,
   "dem": 24,
   "chu": 20
  }
