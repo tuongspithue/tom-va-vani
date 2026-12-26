@@ -19,14 +19,14 @@ V. Mình đánh vần cùng nhau nhé.
 T! A, mờ, am. Đây là vần am.
 V! Cờ, am, cam. Cam vàng ngọt lắm!
 T. Bé đọc theo: am, am, cam!
-V! Đầu bếp gì mà quên tên món cam! [cười]
+V! Ô, đầu bếp gì lạ thế! Quên cả tên món cam tròn tròn! [cười]
 # answer|bep|🍊 🍽️|cam||
 V. Vần am ghép với cờ thành cam.
 T. Anh nhớ rồi, món cam ra ngay!
 # interact|bep|🍊||r|5
 V? Bé nghe nhé: cam. Có vần am không?
 # end|bep|🍊 🍽️|am||
-T! Có vần am! Cam ngọt quá, bé giỏi lắm! [cười chung]
+T! Có vần am! Cam ngọt đến nỗi anh quên luôn tên mình! [cười chung]
 
 === chu 54
 title: Cây Đàn Biến Mất Trong Phòng Khách
@@ -48,14 +48,14 @@ V. Đờ, an, đan. Thêm dấu huyền là đàn.
 T! A, nờ, an. Đây là vần an.
 V! Đờ, an, đan. Dấu huyền thành đàn!
 T. Bé đọc theo: an, an, đàn!
-V! Đàn gì mà trốn giỏi thế! [cười]
+V! Đàn gì mà trốn giỏi hơn cả em! [cười]
 # answer|phong_khach|🎸 🪑 🎵|đàn||
 V. Cây đàn nằm cạnh ghế kìa!
 T. Anh gảy thử nhé! Tưng tưng, ối sai nốt! [cười]
 # interact|phong_khach|🎸||r|5
 V? Bé nghe nhé: đàn. Có vần an không?
 # end|phong_khach|🎸 🎵|an||
-T! Có vần an! Tiếng đàn thật vui tai! [cười chung]
+T! Có vần an! Đàn tưng tưng, anh nhảy tưng tưng! [cười chung]
 
 === chu 55
 title: Chuyến Đi Biển: Xúc Cát Đầy Xô
@@ -69,7 +69,7 @@ tags: #VầnAt #TiếngCát
 mau: Chuyến đi nhập vai
 # hook|bien|🏖️ 🪣||||
 V! Tới biển rồi! Nhìn cát kìa!
-T? Anh xúc đầy xô, cát bay vào mũi! [cười]
+T? Ách xì! Anh xúc cát, cát bay vào mũi! [cười]
 # problem|bien|🏖️ 🪣||||
 T~ Cát có vần at đó.
 V. Cờ, at, cat. Dấu sắc thành cát.
@@ -77,14 +77,14 @@ V. Cờ, at, cat. Dấu sắc thành cát.
 T! A, tờ, at. Đây là vần at.
 V! Cờ, at, cat. Dấu sắc thành cát!
 T. Bé đọc theo: at, at, cát!
-V! Ôi, cát chui vào dép anh rồi! [cười]
+V! Ôi, cát chui vào cả áo anh rồi! Nhột nhột! [cười]
 # answer|bien|🏖️ 🪣 🏰|cát||
 V. Anh xúc cát đầy xô nè!
 T. Mình xây lâu đài cát nhé!
 # interact|bien|🏖️||r|5
 V? Bé nghe nhé: cát. Có vần at không?
 # end|bien|🏖️ 🏰|at||
-T! Có vần at! Lâu đài cát thật to! [cười chung]
+T! Có vần at! Lâu đài cát to, cát vào cả tóc anh! [cười chung]
 
 === chu 56
 title: Hộp Bí Mật Kêu Lạch Cạch
@@ -106,14 +106,14 @@ V. Em đoán là thứ để tô màu!
 T! A, pờ, ap. Đây là vần ap.
 V! Sờ, ap, sap. Dấu sắc thành sáp!
 T. Bé đọc theo: ap, ap, sáp!
-V! Anh lắc hộp kêu lạch cạch như trống! [cười]
+V! Ôi, anh lắc hộp kêu lạch cạch như trống! [cười]
 # answer|lop_hoc|🎁 🖍️|sáp||
 T. Tèn ten! Là sáp màu! Anh đoán là kẹo cơ! [cười]
 V. Mình tô một bức tranh nhé!
 # interact|lop_hoc|🖍️||r|5
 V? Bé nghe nhé: sáp. Có vần ap không?
 # end|lop_hoc|🖍️ 🎨|ap||
-T! Có vần ap! Sáp màu thật rực rỡ! [cười chung]
+T! Có vần ap! Anh tô mũi xanh, em tô tóc đỏ! [cười chung]
 
 === chu 57
 title: Đom Đóm Thắp Sáng Đêm Vườn
@@ -138,11 +138,11 @@ T. Bé đọc theo: om, om, đóm!
 V! Đom đóm đeo đèn ở đuôi, ngộ ghê! [cười]
 # answer|vuon|🪲 🌙 🌳|đóm||
 V. Đom đóm bay lượn quanh vườn.
-T. Oa! Một chú đậu ngay mũi anh! [cười]
+T. Oa! Một chú đậu ngay mũi anh! Nhột quá! [cười]
 # interact|vuon|🪲||r|5
 V? Bé nghe nhé: đóm. Có vần om không?
 # end|vuon|🪲 ✨|om||
-T! Có vần om! Đom đóm lấp lánh quá! [cười chung]
+T! Có vần om! Đom đóm bật sáng, đêm hết tối om! [cười chung]
 
 === chu 58
 title: Thám Tử Nhí Tìm Hòn Đá Biến Mất
@@ -167,11 +167,11 @@ T. Bé đọc theo: on, on, hòn!
 V! Thám tử Tôm lật cả bụi cỏ tìm đá! [cười]
 # answer|dong_que|🪨 🌾|hòn||
 V. Hòn đá lăn xuống ruộng kìa!
-T. Anh nhặt được rồi! Ôi, đá dính bùn! [cười]
+T. Anh nhặt được rồi! Ôi, đá dính bùn, tay anh đen thui! [cười]
 # interact|dong_que|🪨||r|5
 V? Bé nghe nhé: hòn. Có vần on không?
 # end|dong_que|🪨 🔍|on||
-T! Có vần on! Thám tử giỏi lắm! [cười chung]
+T! Có vần on! Hòn đá về nhà, thám tử đi tắm! [cười chung]
 
 === chu 59
 title: Bản Tin Nóng: Que Kem Đang Tan
@@ -193,14 +193,14 @@ V. Tên món này có vần em đó.
 T! E, mờ, em. Đây là vần em.
 V! Ca, em, kem. Kem lạnh và ngọt!
 T. Bé đọc theo: em, em, kem!
-V! Kem chảy xuống tay phóng viên Tôm kìa! [cười]
+V! Ô, kem chảy xuống tay phóng viên Tôm kìa! [cười]
 # answer|san_choi|🍦 🍨|kem||
 V. Mình ăn kem nhanh kẻo tan!
 T. Ngon quá! Ối, kem dính mũi anh! [cười]
 # interact|san_choi|🍦||r|5
 V? Bé nghe nhé: kem. Có vần em không?
 # end|san_choi|🍦 📺|em||
-T! Có vần em! Bản tin xin dừng ở đây! [cười chung]
+T! Có vần em! Bản tin xin dừng, vì kem hết rồi! [cười chung]
 
 === chu 60
 title: Đèn Pin Hỏng Giữa Đêm Tối
