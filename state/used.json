@@ -1,5 +1,5 @@
 {
- "n": 131,
+ "n": 132,
  "episodes": [
   {
    "code": "TV001",
@@ -2198,11 +2198,31 @@
    "topic": "BÉ HỌC CHỮ CÁI — Hoa Hổ Hộp Quà: Chữ H Có Gì?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-26"
+  },
+  {
+   "code": "TV132",
+   "series": "ky",
+   "opening": "Ơ! Có viên kẹo màu xanh kìa!",
+   "bg": "phong_khach",
+   "emoji": [
+    "💊",
+    "⚠️",
+    "🚫",
+    "👩",
+    "💖",
+    "🔒",
+    "👋",
+    "💛"
+   ],
+   "title": "Viên Thuốc Không Phải Kẹo",
+   "topic": "BÉ HỌC KỸ NĂNG — Viên Thuốc Không Phải Kẹo",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-26"
   }
  ],
  "series": {
   "kham": 27,
-  "ky": 44,
+  "ky": 45,
   "dem": 24,
   "chu": 20
  }
