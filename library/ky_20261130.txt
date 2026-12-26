@@ -28,7 +28,7 @@ T! Bóng chạy trốn rồi, đuổi theo nào! [cười]
 T? Bé nói thử câu xin vào chơi nào!
 # end|san_choi|⚽ 🤝 😊|||0
 V! Em xin được rồi, vui quá!
-T. Biết nói lời xin, em có thêm bạn. [cười chung]
+T! Biết nói lời xin, em có thêm bạn! Bóng cũng vui! [cười chung]
 
 === ky 81
 title: Tóc Rối Như Tổ Chim
@@ -43,7 +43,7 @@ tags: #TựChảiTóc #TựPhụcVụ #BéHọcKỹNăng
 mau: Tôm làm sai Vani sửa
 # hook|phong_ngu|🐦 💇|||0
 V? Anh Tôm ơi, tóc anh như tổ chim!
-T! Anh chải ngay đây!
+T! Ô! Để anh chải ngay!
 # problem|phong_ngu|💇 🪮|||0
 T. Anh chải mạnh một cái thật nhanh!
 V! Úi, anh kéo tóc đau rồi kìa!
@@ -57,9 +57,9 @@ T! Tóc gọn rồi, chim sẻ dọn nhà đi mất! [cười]
 V! Chim tiếc quá, tổ xinh thế mà! [cười]
 # interact|phong_ngu|🪮 🪞 💇|||4
 T? Bé chọn xem, đồ nào dùng để chải tóc?
-# end|phong_ngu|🪮 🪞 😊|||0
+# end|phong_ngu|🪮 🐦 😊|||0
 V. Cái lược dùng để chải tóc.
-T! Tóc gọn gàng, mình thật xinh! [cười chung]
+T! Tóc gọn rồi, chim sẻ nhớ anh lắm! [cười chung]
 
 === ky 82
 title: Giường Biến Hình Trong Bốn Bước
@@ -90,7 +90,7 @@ V. Anh nhớ lại theo thứ tự nhé.
 T? Bé đoán, bước một là gì nào?
 # end|phong_ngu|🛏️ 🧸 ✨|||0
 V! Giường gọn gàng, em thích quá!
-T. Bốn bước nhỏ, ngày mới vui hơn. [cười chung]
+T! Giường gọn, gấu bông làm vua! [cười chung]
 
 === ky 83
 title: Đi Chợ Cùng Mẹ Trả Tiền Làm Sao?
@@ -121,7 +121,7 @@ T. Cảm ơn bác ạ, bác bán rau ngon quá!
 T? Bé nói xem, mua xong mình nói gì với bác?
 # end|cho_que|🥬 🧺 🙏|||0
 V. Mua đồ phải trả tiền và nhận tiền thừa.
-T! Nhớ nói cảm ơn người bán nhé. [cười chung]
+T! Nhớ nói cảm ơn bác nhé, rau mới ngon! [cười chung]
 
 === ky 84
 title: Hắt Xì Bay Khắp Nơi
@@ -152,7 +152,7 @@ V! Khuỷu tay nói: em có làm gì đâu! [cười]
 T? Bé chỉ xem, hắt xì thì che bằng gì?
 # end|phong_khach|💪 🧻 🧼|||0
 V! Che miệng và rửa tay nhé!
-T. Mình khỏe, bạn bè cũng khỏe. [cười chung]
+T! Che miệng xong, hắt xì hết bay lung tung! [cười chung]
 
 === ky 85
 title: Môi Khô Rồi, Cơ Thể Cần Gì?
@@ -183,7 +183,7 @@ V! Phóng viên nghe thấy, ghi vào bản tin luôn! [cười]
 T? Bé đoán, khát thì mình nên uống gì?
 # end|san_choi|🥤 😊 💧|||0
 V. Khát thì uống nước lọc.
-T! Uống đủ nước, cơ thể khỏe ghê. [cười chung]
+T! Uống đủ nước, môi hết khô, bụng hết ùng ục! [cười chung]
 
 === ky 86
 title: Hai Thùng Rác Hai Màu
@@ -214,7 +214,7 @@ V! Vỏ chuối kêu: em muốn thùng xanh cơ! [cười]
 T? Bé chọn xem, vỏ chuối bỏ thùng màu gì?
 # end|vuon|🍌 🟢 🍼 🟡|||0
 V! Vỏ chuối bỏ thùng xanh.
-T. Chai nhựa bỏ thùng vàng, đúng rồi! [cười chung]
+T! Chai thùng vàng, chuối thùng xanh! Ai cũng vui! [cười chung]
 
 === ky 87
 title: Người Lạ Nhắn Tin Cho Con

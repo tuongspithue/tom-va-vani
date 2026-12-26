@@ -1799,7 +1799,7 @@ field: Bạn bè & xã hội
 look: explorer,explorer|magnifier,flag
 tags: #LàmViệcNhóm
 # hook|bien|🏰||||
-T? Ôi! Lâu đài cát sập cái ào! [cười]
+T? Ôi! Lâu đài cát sập cái ào, như bánh tan! [cười]
 V? Anh xây một mình mệt lắm!
 # problem|bien|🏖️ 😓||||
 T~ Anh vừa múc cát vừa đắp, chậm quá.
@@ -1808,14 +1808,14 @@ V. Mình chia việc nhé anh!
 V! Em lấy cát, anh đắp tháp.
 T! Rồi em mang nước ướt cát cho chắc.
 V. Cuối cùng cắm cờ lên đỉnh.
-T! Em múc cát, anh thành vua đắp tháp! [cười]
+T! Oa! Em múc cát nhanh như máy xúc! [cười]
 # answer|bien|🏰 🚩 🎉||||
-T. Lâu đài hoàn thành nhanh và đẹp.
+T! Oa! Lâu đài xong nhanh và đẹp quá!
 V. Cùng làm việc thì nhanh hơn nhiều.
 # interact|bien|🪣 🏰||r|4
 T? Muốn làm xong việc lớn, bé nên làm gì?
 # end|bien|🏰 🎉|||
-V! Cùng nhau chia việc! Chúng mình giỏi quá! [cười chung]
+V! Chia việc, lâu đài cao như núi! Cát cũng reo hò! [cười chung]
 
 === ky 64
 title: Thám Tử Tìm Chú Gấu Bông
@@ -1837,14 +1837,14 @@ T. Mình làm thám tử nhé!
 T! Bước một: nhớ lần cuối em thấy gấu ở đâu.
 V! Em ôm gấu ở giường. Mình tìm ở giường!
 T! Bước hai: tìm từng chỗ một, giường, giỏ đồ.
-V! Gấu trốn kỹ như chơi trốn tìm! [cười]
+V! Ô! Gấu trốn kỹ, chỉ lòi cái tai ra! [cười]
 # answer|phong_ngu|🧸 😊||||
-V. Gấu nằm dưới gối, em thấy rồi!
+V! Oa! Gấu ngủ dưới gối, ngáy khò khò! [cười]
 T. Bình tĩnh, nghĩ từng bước sẽ ra.
 # interact|phong_ngu|🔍 🧸||r|4
 T? Mất đồ chơi, bước đầu tiên bé làm gì?
 # end|phong_ngu|🧸 🔍|||
-V! Nhớ lại lần cuối thấy ở đâu! [cười chung]
+V! Nhớ lần cuối thấy ở đâu! Gấu hết trốn! [cười chung]
 
 === ky 65
 title: Vết Xước Nhỏ, Phải Làm Sao?
@@ -1922,12 +1922,12 @@ V! Hay mình cùng làm diều của riêng mình.
 T! Giấy màu, que tre, dây thật dài.
 V! Đuôi diều dài ngoằng như con rồng! [cười]
 # answer|dong_que|🪁 🌈 😊||||
-V. Diều của em có đuôi nhiều màu luôn!
+V! Oa! Diều em đuôi nhiều màu như cầu vồng! [cười]
 T. Mình vui vì mình cũng làm được nữa.
 # interact|dong_que|🪁 😒||r|5
 T? Thấy ghen tị, bé nên nói ra hay giấu đi?
 # end|dong_que|🪁 😊|||
-V! Nói ra! Rồi cùng làm điều mình thích! [cười chung]
+V! Nói ra! Diều hết ghen, bay vèo vèo! [cười chung]
 
 === ky 68
 title: Bạn Trêu Em Là Đồ Chậm Chạp
@@ -1948,7 +1948,7 @@ T. Em không có lỗi gì hết.
 # explore|lop_hoc|🛑 🗣️ 👩||r|
 T! Em nói rõ: dừng lại, mình không thích!
 V! Nếu bạn vẫn trêu, em đi tìm cô.
-T! Kể với cô, cô sẽ giúp em.
+T! Ồ! Kể với cô, cô sẽ giúp em.
 V! Em nói dừng, giọng to như sư tử con! [cười]
 # answer|lop_hoc|👩 🤗 😌||||
 V. Em kể với cô rồi, em nhẹ cả lòng.
@@ -1956,7 +1956,7 @@ T. Người lớn luôn muốn giúp em mà.
 # interact|lop_hoc|😢 👩||r|5
 T? Bị trêu mà buồn, bé kể với ai?
 # end|lop_hoc|🛑 👩|||
-V! Nói dừng lại, rồi kể với cô! [cười chung]
+V! Nói dừng lại, rồi kể với cô! Em là sư tử con dũng cảm! [cười chung]
 
 === ky 69
 title: Chọn Kẹo Hay Chọn Táo?
@@ -2037,7 +2037,7 @@ V! Mình cười một cái, rồi chạy tiếp thôi.
 T! Lúc ngã, anh xòe tay chân như sao biển! [cười]
 V! Rồi anh bật dậy như lò xo luôn! [cười]
 # answer|san_choi|🏃 😄||||
-T. Anh chạy tiếp rồi, thấy nhẹ hẳn!
+T! Ô! Anh chạy tiếp rồi, mặt hết nóng!
 V. Ngã rồi đứng dậy là người dũng cảm.
 # interact|san_choi|🧒 🙈||r|5
 V? Vấp ngã rồi xấu hổ, bé nên làm gì?
@@ -2067,12 +2067,12 @@ V! Rồi mình chơi lại một ván nữa nhé.
 T! Quân cờ của anh đang nằm trong túi áo nè! [cười]
 V! Ối, anh giấu cờ trong túi áo à! [cười]
 # answer|phong_khach|🏆 🤝 😊||||
-T. Anh thua mà vẫn thấy vui lắm.
+T! Ô! Thua mà vui, quân cờ về lại bàn rồi!
 V. Chơi trung thực thì ai cũng quý.
 # interact|phong_khach|♟️ 🤝||r|5
 T? Thua rồi, bé nên chúc mừng hay giận bạn?
 # end|phong_khach|🏆 🤝|||
-V! Chúc mừng bạn! Chơi đẹp nhé! [cười chung]
+V! Chúc mừng bạn! Cờ về bàn, anh hết gian! [cười chung]
 
 === ky 73
 title: Hứa Rồi Mà Quên, Phải Làm Sao?
@@ -2102,7 +2102,7 @@ T. Giữ lời hứa thì bạn tin mình.
 # interact|vuon|🌱 🤝||r|5
 V? Đã hứa với bạn, bé nên giữ lời hay quên?
 # end|vuon|🌱 🤝|||
-T! Giữ lời hứa! Bạn sẽ tin bé! [cười chung]
+T! Giữ lời hứa! Cây xanh, bạn cũng tin bé! [cười chung]
 
 === ky 74
 title: Trong Bụng Có Quả Bóng Nặng Trĩu
@@ -2132,7 +2132,7 @@ T. Mẹ lúc nào cũng muốn nghe em kể.
 # interact|phong_ngu|👩 💬||r|5
 T? Bé buồn trong lòng, nên kể cho ai nghe?
 # end|phong_ngu|👩 🤗|||
-V! Kể cho mẹ nghe! Mẹ thương bé lắm! [cười chung]
+V! Kể cho mẹ nghe! Bóng trong bụng bay mất, nhẹ tênh! [cười chung]
 
 === ky 75
 title: Thắng Rồi Có Nên Khoe Mãi?
@@ -2146,7 +2146,7 @@ look: sport,sport|flag,balloon
 tags: #ThắngThua #TinhThầnThểThao
 # hook|san_choi|🏆 🎯||||
 V? Em thắng rồi! Em là nhất nhé!
-T? Em nói câu đó ba lần rồi đó!
+T? Ô! Em nói câu đó ba lần rồi đó! [cười]
 # problem|san_choi|🏆 😔||||
 T~ Anh thua nên hơi buồn một chút.
 V. Ơ, em chỉ muốn vui thôi mà.
@@ -2162,7 +2162,7 @@ V. Chơi cùng nhau mới là niềm vui nhất.
 # interact|san_choi|🏆 🤝||r|5
 V? Bé thắng rồi, nên khoe mãi hay khen bạn?
 # end|san_choi|🏆 👏|||
-T! Khen bạn nữa! Bé thắng mà biết khiêm tốn! [cười chung]
+T! Khen bạn nữa! Cúp hết đỏ mặt rồi! [cười chung]
 
 === ky 76
 title: Chú Heo Đất Đói Bụng
@@ -2177,7 +2177,7 @@ tags: #TiếtKiệm #KỹNăngSống #BéHọcKỹNăng
 mau: Câu chuyện có vần
 # hook|cho_que|🧸 💰|||0
 V- Món đồ chơi đẹp quá, mà con hết tiền rồi!
-T? Tiền ở đâu đây nhỉ?
+T? Ô! Tiền chạy đi đâu mất rồi? [cười]
 # problem|phong_khach|🐷 🪙 🪙|||0
 T. Mình có chú heo đất nè em.
 V. Mỗi ngày cho heo ăn một đồng xu nhé!
@@ -2190,7 +2190,7 @@ V! Heo kêu ụt ịt: cho em thêm đồng nữa! [cười]
 V? Bé nghĩ cần để dành bao lâu để mua gấu bông?
 # end|cho_que|🐷 🪙 🧸|||0
 T. Để dành từng chút, đủ rồi mua.
-V! Kiên nhẫn là có tất cả. [cười chung]
+V! Heo no tròn, gấu bông về nhà! [cười chung]
 
 === ky 77
 title: Bạn Đeo Kính Có Gì Lạ Đâu
@@ -2218,7 +2218,7 @@ V! Kính đeo lên mũi anh ơi! [cười]
 T? Bé nghĩ nên cười bạn hay làm bạn?
 # end|san_choi|👫 🤝 💛|||0
 V. Khác nhau cũng đáng quý.
-T! Chúng mình cùng chơi vui nhé. [cười chung]
+T! Kính đeo mũi, bạn bè đeo vào tim! [cười chung]
 
 === ky 78
 title: Kim Ngắn, Kim Dài Chỉ Gì Đây?
@@ -2240,13 +2240,13 @@ V. Kim dài chỉ số mười hai là giờ đúng!
 # explore|phong_khach|🕗 🍽️|||0
 T~ Kim ngắn chỉ số tám, kim dài số mười hai.
 V! Tám giờ đúng rồi, ăn sáng thôi!
-T! Kim dài chạy vòng vòng, em chóng mặt luôn! [cười]
+T! Kim dài chạy vòng vòng, anh chóng mặt luôn! [cười]
 V! Kim ngắn đủng đỉnh như con sên! [cười]
 # interact|phong_khach|🕐 🕗 🕘|||4
 T? Bé thử chỉ kim ngắn trên đồng hồ nào!
 # end|phong_khach|🕐 🕗|||0
 V. Kim ngắn chỉ giờ, kim dài chỉ phút.
-T. Học xem đồng hồ vui ghê! [cười chung]
+T! Kim ngắn đi như sên, kim dài chạy đua! [cười chung]
 
 === ky 79
 title: Tập Đi Xe Đạp Từng Bước
@@ -2274,5 +2274,5 @@ T! Cạc cạc, vịt con đạp xe nè! [cười]
 T? Bé đoán Vani đang ở bước thứ mấy nào?
 # end|san_choi|🚲 ⭐ 🎉|||0
 V! Từng bước nhỏ, em đạp được rồi!
-T. Làm mỗi ngày một chút là giỏi. [cười chung]
+T! Mỗi ngày một chút, vịt con thành tay đua! [cười chung]
 
