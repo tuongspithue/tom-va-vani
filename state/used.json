@@ -1,5 +1,5 @@
 {
- "n": 133,
+ "n": 134,
  "episodes": [
   {
    "code": "TV001",
@@ -2238,10 +2238,29 @@
    "topic": "BÉ HỌC KỸ NĂNG — Trời Mưa Rồi, Mặc Gì Đây?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-26"
+  },
+  {
+   "code": "TV134",
+   "series": "kham",
+   "opening": "Anh ơi, răng để làm gì vậy?",
+   "bg": "bep",
+   "emoji": [
+    "🍎",
+    "🦷",
+    "🪥",
+    "✨",
+    "🥕",
+    "👋",
+    "💛"
+   ],
+   "title": "Hàm Răng Nhỏ Làm Gì Đây?",
+   "topic": "BÉ KHÁM PHÁ — Hàm Răng Nhỏ Làm Gì Đây?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-26"
   }
  ],
  "series": {
-  "kham": 27,
+  "kham": 28,
   "ky": 46,
   "dem": 24,
   "chu": 20
