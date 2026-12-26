@@ -1,5 +1,5 @@
 {
- "n": 130,
+ "n": 131,
  "episodes": [
   {
    "code": "TV001",
@@ -2180,12 +2180,30 @@
    "topic": "BÉ TẬP ĐẾM — Giày Đi Đôi, Tất Đi Đôi",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-25"
+  },
+  {
+   "code": "TV131",
+   "series": "chu",
+   "opening": "Ôi! Hộp quà bị khoá rồi!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🎁",
+    "🌸",
+    "🐯",
+    "🍎",
+    "👋",
+    "💛"
+   ],
+   "title": "Hoa Hổ Hộp Quà: Chữ H Có Gì?",
+   "topic": "BÉ HỌC CHỮ CÁI — Hoa Hổ Hộp Quà: Chữ H Có Gì?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-26"
   }
  ],
  "series": {
   "kham": 27,
   "ky": 44,
   "dem": 24,
-  "chu": 19
+  "chu": 20
  }
 }
