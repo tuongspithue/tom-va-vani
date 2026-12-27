@@ -1,5 +1,5 @@
 {
- "n": 137,
+ "n": 138,
  "episodes": [
   {
    "code": "TV001",
@@ -2315,10 +2315,29 @@
    "topic": "BÉ HỌC KỸ NĂNG — Cảm Ơn Mẹ Vì Điều Gì?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-27"
+  },
+  {
+   "code": "TV138",
+   "series": "kham",
+   "opening": "Ơ, cục đá bé lại rồi anh ơi!",
+   "bg": "bep",
+   "emoji": [
+    "🧊",
+    "🥣",
+    "☀️",
+    "💧",
+    "❄️",
+    "👋",
+    "💛"
+   ],
+   "title": "Cục Đá Đang Khóc",
+   "topic": "BÉ KHÁM PHÁ — Cục Đá Đang Khóc",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-27"
   }
  ],
  "series": {
-  "kham": 28,
+  "kham": 29,
   "ky": 48,
   "dem": 24,
   "chu": 21
