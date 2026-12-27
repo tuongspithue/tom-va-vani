@@ -1,7 +1,7 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 118, còn 884.**
+**Tổng: 1002 bài, đã đăng 122, còn 880.**
 
 
 ## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 24, còn 226
@@ -259,7 +259,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 249 | ⏳ | Đi Một Vòng Quanh Hồ Tam Giác |  | Trò chơi nhập vai | Chu vi hình tam giác: ba cạnh ba, bốn, năm mét cộng lại bằng mười hai mét | C |
 | 250 | ⏳ | Bốn Ổ Khoá Cổng Lâu Đài |  | Kể chuyện cổ tích ngắn | Ôn tập: tính từ trái sang phải, tìm số bị trừ, đọc giờ kém, chu vi tam giác qua bốn ổ khoá lâu đài | C |
 
-## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 20, còn 212
+## BÉ HỌC CHỮ CÁI (`chu`): 232 bài, đã đăng 21, còn 211
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -283,7 +283,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 18 | ✅ | Tôm Táo Tàu Và Chữ T |  |  | Nhận biết chữ t, âm tờ | B |
 | 19 | ✅ | Lá Lê Lợn Con Và Chữ L |  |  | Nhận biết chữ l, âm lờ | B |
 | 20 | ✅ | Hoa Hổ Hộp Quà: Chữ H Có Gì? |  |  | Nhận biết chữ h, âm hờ | B |
-| 21 | ⏳ | Kẹo Kem Kéo Và Chữ K Nghịch Ngợm |  |  | Nhận biết chữ k, âm ca (đọc ca) | B |
+| 21 | ✅ | Kẹo Kem Kéo Và Chữ K Nghịch Ngợm |  |  | Nhận biết chữ k, âm ca (đọc ca) | B |
 | 22 | ⏳ | Mèo Mưa Mũ Và Chữ M |  |  | Nhận biết chữ m, âm mờ | B |
 | 23 | ⏳ | Nho Nón Nến: Chữ N Bay Đến |  |  | Nhận biết chữ n, âm nờ, phân biệt với m | B |
 | 24 | ⏳ | Gà Gấu Gạo Và Chữ G |  |  | Nhận biết chữ g, âm gờ | B |
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 28, còn 213
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 29, còn 212
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -528,7 +528,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 26 | ✅ | Phép Màu Trộn Màu Nước | Màu sắc & hình |  | Trộn màu vàng với xanh dương thành xanh lá | B |
 | 27 | ✅ | Đèn Lồng Rước Trung Thu | Văn hóa & quê hương |  | Hiểu nét văn hóa Trung thu: đèn lồng, bánh, mặt trăng | B |
 | 28 | ✅ | Hàm Răng Nhỏ Làm Gì Đây? | Cơ thể | Bác sĩ nhập vai | Biết răng giúp cắn, nhai thức ăn, và cần giữ gìn sạch sẽ để răng khỏe | B |
-| 29 | ⏳ | Cục Đá Đang Khóc | Khoa học vui | Thí nghiệm dự đoán | Biết nước lạnh thành đá, đá gặp nóng tan thành nước | B |
+| 29 | ✅ | Cục Đá Đang Khóc | Khoa học vui | Thí nghiệm dự đoán | Biết nước lạnh thành đá, đá gặp nóng tan thành nước | B |
 | 30 | ⏳ | Biển Có Những Gì? | Trái Đất & thời tiết | Chuyến đi nhập vai | Biết biển có nước mặn, sóng, cá, vỏ sò, cát; học cách giữ an toàn khi chơi biển | B |
 | 31 | ⏳ | Lá Cờ Đỏ Sao Vàng | Văn hóa & quê hương | Bản tin phóng viên | Nhận biết quốc kỳ Việt Nam: nền đỏ, ngôi sao vàng năm cánh, biết cờ tượng trưng cho đất nước | B |
 | 32 | ⏳ | Hạt Đậu Biết Làm Phép | Thực vật |  | Hiểu hạt nảy mầm thành cây khi có nước, đất và nắng | B |
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 46, còn 233
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 48, còn 231
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -792,8 +792,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 44 | ✅ | Kẹo Ngon Mà Phải Chờ | Tự chủ & tư duy |  | Biết kiên nhẫn chờ đợi, hoãn thỏa mãn ngắn | B |
 | 45 | ✅ | Viên Thuốc Không Phải Kẹo | An toàn bản thân |  | Không tự ý uống thuốc, chỉ uống khi người lớn đưa | B |
 | 46 | ✅ | Trời Mưa Rồi, Mặc Gì Đây? | Tự phục vụ | Đố vui ba vòng | Biết chọn áo quần phù hợp thời tiết: áo mưa khi mưa, áo ấm khi lạnh, mũ nón khi nắng | B |
-| 47 | ⏳ | Quyển Sách Bị Nhăn | Việc nhà & trách nhiệm |  | Biết giữ gìn sách: lật nhẹ, cất đúng chỗ | B |
-| 48 | ⏳ | Cảm Ơn Mẹ Vì Điều Gì? | Giao tiếp & lễ phép |  | Biết ơn và nói lời cảm ơn mẹ, người thân | B |
+| 47 | ✅ | Quyển Sách Bị Nhăn | Việc nhà & trách nhiệm |  | Biết giữ gìn sách: lật nhẹ, cất đúng chỗ | B |
+| 48 | ✅ | Cảm Ơn Mẹ Vì Điều Gì? | Giao tiếp & lễ phép |  | Biết ơn và nói lời cảm ơn mẹ, người thân | B |
 | 49 | ⏳ | Nhường Em Chiếc Ghế Mát | Bạn bè & xã hội |  | Biết nhường nhịn em nhỏ và bạn bè | B |
 | 50 | ⏳ | Tháp Đổ Rồi, Xây Lại Nào! | Tự chủ & tư duy |  | Kiên trì thử lại khi thất bại, không bỏ cuộc | B |
 | 51 | ⏳ | Em Thấy Mệt Rồi, Mẹ Ơi | An toàn bản thân |  | Biết nói với người lớn khi thấy không khỏe và nghỉ ngơi | B |
