@@ -1,5 +1,5 @@
 {
- "n": 136,
+ "n": 137,
  "episodes": [
   {
    "code": "TV001",
@@ -2295,11 +2295,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Quyển Sách Bị Nhăn",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-27"
+  },
+  {
+   "code": "TV137",
+   "series": "ky",
+   "opening": "Anh ơi, có thư trên bàn nè!",
+   "bg": "phong_khach",
+   "emoji": [
+    "💌",
+    "🍚",
+    "👕",
+    "🛁",
+    "📖",
+    "👩",
+    "💖",
+    "🌸"
+   ],
+   "title": "Cảm Ơn Mẹ Vì Điều Gì?",
+   "topic": "BÉ HỌC KỸ NĂNG — Cảm Ơn Mẹ Vì Điều Gì?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-27"
   }
  ],
  "series": {
   "kham": 28,
-  "ky": 47,
+  "ky": 48,
   "dem": 24,
   "chu": 21
  }
