@@ -11,7 +11,7 @@ look: pajama,default|umbrella,flower
 tags: #TựMặcÁo #ThờiTiết #BéHọcKỹNăng
 mau: Tôm làm sai Vani sửa
 # hook|phong_ngu|🥶 👕|||0
-T! Brừ brừ, lạnh quá! Răng anh gõ lách cách! [cười]
+T! Brừ brừ! Lạnh quá! Răng anh gõ lách cách như đàn xylophone! [cười]
 V? Sao anh mặc áo cộc vậy?
 # problem|phong_ngu|🌬️ 🥶 👕|||0
 T. Anh thấy áo này đẹp nên mặc.

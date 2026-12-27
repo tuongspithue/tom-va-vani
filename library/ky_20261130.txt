@@ -228,7 +228,7 @@ look: default,default|book,flower
 tags: #AnToànMạng #NgườiLạ #BéHọcKỹNăng
 mau: Câu chuyện nhập vai
 # hook|phong_khach|📱 💬 ❓|||0
-V? Anh ơi, có người lạ nhắn tin cho em!
+V? Ô! Anh ơi, có người lạ nhắn tin cho em!
 T! Em đừng trả lời vội nhé!
 # problem|phong_khach|📱 🧑|||0
 V~ Người lạ hỏi tên và nhà em ở đâu.
@@ -240,7 +240,7 @@ T! Đúng rồi, việc đó cần đợi mẹ biết.
 V. Em đưa điện thoại cho mẹ xem nhé.
 T. Mẹ sẽ giúp mình xử lý an toàn.
 T! Anh đưa nhầm cái dép cho mẹ! [cười]
-V! Mẹ bảo: điện thoại cơ mà! [cười]
+V! Mẹ bảo: dép đâu mà nghe máy! Điện thoại cơ! [cười]
 # interact|phong_khach|📱 👩 🙅|||4
 T? Bé nghĩ, người lạ nhắn tin thì kể với ai?
 # end|phong_khach|📱 👩 💛|||0
@@ -259,7 +259,7 @@ look: default,sport|book,flag
 tags: #KếHoạchNgày #QuảnLýThờiGian #BéHọcKỹNăng
 mau: Thư từ điện thoại
 # hook|lop_hoc|✉️ 📋|||0
-V! Anh ơi, mẹ gửi thư cho anh này!
+V! Oa! Anh ơi, thư mẹ gửi cho anh nè!
 T? Thư viết gì thế em?
 # explore|lop_hoc|🌅 🪥 🍳|||0
 V. Buổi sáng: đánh răng, ăn sáng.
@@ -271,7 +271,7 @@ T! Buổi chiều đọc sách nữa nhé!
 V. Buổi tối: tắm, đọc truyện, đi ngủ.
 T. Có kế hoạch, mình không quên việc nào.
 T! Kế hoạch của anh dài như đuôi diều! [cười]
-V! Anh nhớ thêm việc ăn bánh nữa nhé! [cười]
+V! Anh nhớ chen việc ăn bánh vào giữa nữa nhé! [cười]
 # interact|lop_hoc|📋 🌅 🌙|||4
 T? Bé nói xem, đánh răng buổi sáng hay buổi tối?
 # end|lop_hoc|📋 ✅ 😊|||0
@@ -290,7 +290,7 @@ look: rain,default|umbrella,flower
 tags: #ChóLạ #AnToàn #BéHọcKỹNăng
 mau: Kể chuyện từng bước
 # hook|dong_que|🐕 🚪|||0
-V! Anh ơi, có chú chó lạ ngoài cổng!
+V! Ôi! Anh ơi, có chú chó lạ ngoài cổng!
 T? Mình làm gì bây giờ nhỉ?
 # explore|dong_que|🐕 🧍|||0
 T. Bước một: mình đứng yên, không chạy.
@@ -302,7 +302,7 @@ T! Chó lạ chưa quen mình, có thể sợ.
 T. Bước ba: gọi mẹ hoặc người lớn.
 V. Rồi mình đi vào nhà thật nhẹ.
 T! Anh đứng yên như tượng, gió thổi cũng không nhúc nhích! [cười]
-V! Anh giống tượng ở công viên ghê! [cười]
+V! Chú chó còn nghiêng đầu ngắm anh như ngắm tượng! [cười]
 # interact|dong_que|🐕 🧍 👩|||4
 T? Bé chọn xem, thấy chó lạ thì chạy hay đứng yên?
 # end|dong_que|🐕 🧍 👩|||0
