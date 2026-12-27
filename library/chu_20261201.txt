@@ -26,7 +26,7 @@ T. Giờ mình ngồi ăn cơm thôi. Ghế kêu cọt kẹt! [cười]
 # interact|bep|🪑 🍽️||r|5
 V? Bé nghe nhé: ghế. Bắt đầu bằng gờ ghép hay cờ?
 # end|bep|🪑 🎉|gh||
-T! Là gờ ghép! Ghế, ghế, ghế! [cười chung]
+T! Là gờ ghép! Thám tử Tôm ngồi ghế kêu cọt kẹt! [cười chung]
 === chu 74
 title: Chú Nghé Con Đi Lạc Giữa Đồng
 cover: Chữ ngh
@@ -47,14 +47,14 @@ T~ Tên chú là nghé. Bắt đầu bằng ngh, đọc là ngờ.
 V! Ngờ, ê, nghê. Dấu sắc thành nghé!
 T! Mẹ trâu nghe tiếng, chạy tới ngay.
 V. Bé đọc theo: ngờ, nghé, nghé!
-T! Nghé ọ! Anh kêu thử, giống nghé chưa? [cười]
+T! Nghé ọ! Anh kêu thử, giống nghé chưa? Giống trâu hơn! [cười]
 # answer|phong_ngu|🐃 🌾 🏠|nghé||
 T. Nghé gặp mẹ rồi, vui quá!
 V. Hai mẹ con cùng về nhà, nghé nhảy tưng tưng! [cười]
 # interact|phong_ngu|🐃 🌾||r|5
 V? Chú nghé con bắt đầu bằng ngh hay gh?
 # end|phong_ngu|🐃 🎉|ngh||
-T! Là ngh! Nghé con ngoan lắm! [cười chung]
+T! Là ngh! Nghé nhảy tưng tưng ngoài đồng! [cười chung]
 === chu 75
 title: Vani Đi Chợ, Giỏ Đâu Mà Đựng Rau?
 cover: Chữ gi
@@ -82,7 +82,7 @@ T. Giỏ đầy rồi! Giỏ nặng, anh xách ối ối! [cười]
 # interact|cho_que|🧺 🥬||r|5
 V? Bé nghe nhé: giỏ. Chữ đầu là gi hay gh?
 # end|cho_que|🧺 🎉|gi||
-T! Là gi! Giỏ đầy rau ngon! [cười chung]
+T! Là gi! Giỏ đầy rau, anh đội giỏ lên đầu! [cười chung]
 === chu 76
 title: Hộp Quà Bí Mật Kêu Lăn Lốc
 cover: Chữ qu
@@ -110,7 +110,7 @@ V. Quả nào cũng thơm ngon! Anh Tôm ăn chuối luôn rồi! [cười]
 # interact|phong_khach|🍎 🍊||r|5
 V? Bé nghe nhé: quả. Chữ đầu là qu hay cờ?
 # end|phong_khach|🍎 🎉|qu||
-T! Là qu! Quả táo ngọt lắm! [cười chung]
+T! Là qu! Quả táo ngọt, anh cắn một miếng! [cười chung]
 === chu 77
 title: Tôm Viết Bảng Mà Chữ Bị Nhòe
 cover: Vần ang
@@ -131,14 +131,14 @@ T~ Ang là a với ngờ ghép lại.
 V! Bờ, ang, bang. Dấu hỏi thành bảng!
 T! Anh sửa lại: bảng đen rồi.
 V. Bé đọc theo: ang, bang, bảng!
-V! Chữ bản của anh nhòe như đám mây! [cười]
+V! Ô, chữ bản của anh nhòe như đám mây! [cười]
 # answer|lop_hoc|📝 🖍️|bảng||
 T. Chữ bảng đẹp rồi nhé. Phấn dính đầy mũi anh! [cười]
 V. Em cảm ơn anh nhiều!
 # interact|lop_hoc|📝||r|5
 V? Bé nghe nhé: bảng. Vần là ang hay an?
 # end|lop_hoc|📝 🎉|ang||
-T! Là ang! Bảng, bảng, bảng! [cười chung]
+T! Là ang! Bảng đen, mũi anh trắng phấn! [cười chung]
 === chu 78
 title: Bản Tin Nóng: Quả Chanh Rơi Khỏi Cây
 cover: Vần anh
@@ -159,14 +159,14 @@ T~ Anh là a với nhờ hợp lại, đọc là anh.
 T! Chờ, anh, chanh. Là quả chanh!
 V! Chanh vàng rơi xuống cỏ xanh.
 T. Bé đọc theo: anh, chanh, chanh!
-T! Anh nếm chanh, chua nhăn cả mặt! [cười]
+T! Anh nếm chanh. Ối, chua nhăn cả mặt! [cười]
 # answer|vuon|🍋 🌳 🥤|chanh||
 V. Mẹ vắt chanh pha nước mát.
 T. Phóng viên Tôm xin đi uống nước đã! [cười]
 # interact|vuon|🍋 🍊||r|5
 V? Bé nghe nhé: chanh. Vần là anh hay an?
 # end|vuon|🍋 🎉|anh||
-T! Là anh! Chanh chua mà thơm! [cười chung]
+T! Là anh! Chanh chua nhăn mặt luôn! [cười chung]
 === chu 79
 title: Mưa Xong Rồi, Măng Mọc Đâu Cũng Có?
 cover: Vần ăng
@@ -187,14 +187,14 @@ T. À, anh đùa thôi! Tiếng măng có vần ăng.
 V! Mờ, ăng, măng. Ă ngắn, rồi ngờ!
 T! Măng non nhú lên từ gốc tre.
 V. Bé đọc theo: ăng, măng, măng!
-T! Anh tưởng măng mọc trên mây, mây ơi! [cười]
+T! Anh đùa thôi! Măng mà mọc trên mây, tre chết ngượng! [cười]
 # answer|dong_que|🎋 🌱 🍲|măng||
 T. Mẹ nấu canh măng thơm lắm.
 V. Măng giòn giòn, anh nhai rau ráu! [cười]
 # interact|dong_que|🎋 ☁️||r|5
 V? Bé nghe nhé: măng. Vần là ăng hay ang?
 # end|dong_que|🎋 🎉|ăng||
-T! Là ăng! Măng mọc dưới đất nhé! [cười chung]
+T! Là ăng! Măng mọc dưới đất, không phải trên mây! [cười chung]
 === chu 80
 title: Đố Vui Ba Vòng: Ghế, Giỏ, Quả
 cover: Ôn gh, gi, qu

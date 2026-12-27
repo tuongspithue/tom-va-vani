@@ -222,14 +222,14 @@ T. Đờ, en, đen. Thêm dấu huyền là đèn.
 T! E, nờ, en. Đây là vần en.
 V! Đờ, en, đen. Dấu huyền thành đèn!
 T. Bé đọc theo: en, en, đèn!
-V! Anh gõ đầu đèn pin, đèn vẫn tối thui! [cười]
+V! Anh gõ đầu đèn pin. Cốc cốc! Đèn vẫn tối thui! [cười]
 # answer|phong_ngu|🔦 🔋 💡|đèn||
 V. Thay pin mới là đèn sáng thôi!
-T. Sáng rồi! Ôi, chói mắt anh quá! [cười]
+T. Tèn ten, sáng rồi! Ối, chói mắt anh quá! [cười]
 # interact|phong_ngu|💡||r|5
 V? Bé nghe nhé: đèn. Có vần en không?
 # end|phong_ngu|🔦 💡|en||
-T! Có vần en! Đèn pin sáng trưng rồi! [cười chung]
+T! Có vần en! Đèn pin sáng trưng, soi cả mũi anh! [cười chung]
 
 === chu 61
 title: Chú Vẹt Nói Lại Lời Tôm
@@ -251,14 +251,14 @@ V. Tên vẹt có vần et nè.
 T! E, tờ, et. Đây là vần et.
 V! Vờ, et, vet. Dấu nặng thành vẹt!
 T. Bé đọc theo: et, et, vẹt!
-V! Vẹt ơi, đừng nhại anh Tôm nữa! [cười]
+V! Vẹt ơi, đừng nhại anh Tôm nữa! Anh đỏ mặt rồi! [cười]
 # answer|cho_que|🦜 👋|vẹt||
 V. Vẹt ơi, chào bạn nhé!
-T. Oa! Vẹt chào lại, còn nháy mắt nữa! [cười]
+T. Oa! Vẹt chào lại, còn kêu: anh Tôm ngốc! [cười]
 # interact|cho_que|🦜||r|5
 V? Bé nghe nhé: vẹt. Có vần et không?
 # end|cho_que|🦜 🎉|et||
-T! Có vần et! Chú vẹt thật thông minh! [cười chung]
+T! Có vần et! Vẹt nhại lại: et, et! [cười chung]
 
 === chu 62
 title: Đố Vui Ba Vòng: Cam, Đèn, Vẹt
@@ -272,7 +272,7 @@ tags: #ÔnVần #ĐốVui
 mau: Đố vui ba vòng
 # hook|lop_hoc|🏆||||
 V? Thi đố vui ba vòng nào!
-T? Anh sẽ thắng em! Anh khoe cơ bắp luôn! [cười]
+T! Anh sẽ thắng em! Nhìn cơ bắp anh nè! [cười]
 # problem|lop_hoc|🏆 ❓||||
 T~ Mỗi vòng có một vần.
 V. Nghe thật kỹ rồi trả lời nhé!
@@ -280,14 +280,14 @@ V. Nghe thật kỹ rồi trả lời nhé!
 V! Vòng một: cờ, am, cam. Vần am!
 T! Vòng hai: đờ, en, đen, đèn. Vần en!
 V. Vòng ba: vờ, et, vet, vẹt. Vần et!
-T! Anh đoán bừa mà vẫn đúng! [cười]
+T! Ồ, anh đoán bừa mà vẫn đúng! [cười]
 # answer|lop_hoc|🍊 💡 🦜|||
 T. Anh nhớ cả ba vần rồi!
 V. Cam, đèn, vẹt. Ba vần khác nhau!
 # interact|lop_hoc|🦜||r|5
 V? Bé nghe nhé: vẹt. Vần am, en hay et?
 # end|lop_hoc|🦜 🏆|et||
-T! Là vần et! Bé thắng cả ba vòng! [cười chung]
+T! Là vần et! Cả hai anh em đều thắng! [cười chung]
 
 === chu 63
 title: Lá Cờ Bay, Cá Cờ Bơi
@@ -309,14 +309,14 @@ V. Mỗi từ gồm hai tiếng ghép lại.
 T! Lá, cờ. Ghép lại là lá cờ!
 V! Cá, cờ. Ghép lại là cá cờ!
 T. Hai tiếng ghép thành một từ.
-V! Cá cờ mà bay, lá cờ mà bơi à? [cười]
+V! Ô, cá cờ bay, lá cờ bơi à? Ngược đời quá! [cười]
 # answer|phong_khach|🚩 🐠|cá cờ||
 V. Lá cờ bay phấp phới, cá cờ bơi thảnh thơi.
 T. Hai anh em cùng vui chơi!
 # interact|phong_khach|🐠 🚩||r|5
 V? Bé nghe nhé: cá cờ. Có mấy tiếng?
 # end|phong_khach|🐠 🚩|cá cờ||
-T! Hai tiếng: cá và cờ! Bé giỏi quá! [cười chung]
+T! Hai tiếng: cá và cờ! Cá cờ bơi vẫy đuôi chào! [cười chung]
 
 === chu 64
 title: Sáng Mai Đi Học, Ba Lô Ở Đâu?
@@ -341,11 +341,11 @@ T. Bé đọc theo: ba, lô, ba lô!
 V! Ba lô trốn giỏi hơn cả anh Tôm! [cười]
 # answer|phong_ngu|🎒 🚪 📚|ba lô||
 V. Ba lô nằm sau cánh cửa kìa!
-T. Oa! Anh nhét sách vào, ba lô phồng lên! [cười]
+T. Oa! Anh nhét sách vào, ba lô phồng như bụng ếch! [cười]
 # interact|phong_ngu|🎒||r|5
 V? Bé cùng đọc nhé: ba, lô, ba lô!
 # end|phong_ngu|🎒 🏫|ba lô||
-T! Bé đọc đúng rồi! Mình đến lớp kịp giờ! [cười chung]
+T! Ba lô trên vai, mình chạy thôi! Anh quên mang giày! [cười chung]
 
 === chu 65
 title: Ai Cùng Vần An? Anh Em Tranh Luận
@@ -367,14 +367,14 @@ T. Thấy chưa? Đều có vần an!
 T! Đàn, màn, san. Nghe cuối giống nhau.
 V! Ba tiếng này đều có vần an!
 T. Tiếng chung vần nghe cuối giống nhau.
-V! Ba tiếng cùng vần như ba anh em! [cười]
+V! Ba tiếng cùng vần, như anh em nhà đàn! [cười]
 # answer|vuon|🎸 🖥️ 🪸|an||
 V. Anh nói đúng rồi, em xin lỗi!
 T. Không sao, mình thử thêm nhé!
 # interact|vuon|🎸 🖥️ 🍊||r|5
 V? Tiếng nào chung vần với đàn: màn hay cam?
-# end|vuon|🖥️ 🎸|an||
-T! Màn chung vần an với đàn! Bé giỏi lắm! [cười chung]
+# end|vuon|🖥️ 🎸 🍊|an||
+T! Màn chung vần an với đàn! Còn cam thì khác! [cười chung]
 
 === chu 66
 title: Chó Kêu Meo Meo? Tôm Nói Sai Rồi!
@@ -396,14 +396,14 @@ T. Ừ nhỉ! Anh nhầm rồi.
 V! Chờ do cờ và hờ ghép lại.
 T! Chờ, o, cho. Dấu sắc thành chó!
 V. Bé đọc theo: chờ, chó, chó!
-T! Chó mà kêu meo meo, mèo ngơ ngác luôn! [cười]
+T! Chó kêu meo meo, mèo ngơ ngác luôn! [cười]
 # answer|dong_que|🐕 🏠|chó||
 T. Gâu gâu! Anh kêu giống chó chưa? [cười]
 V. Chó giữ nhà giỏi lắm!
 # interact|dong_que|🐕 🐱||r|5
 V? Chó hay mèo bắt đầu bằng chờ?
 # end|dong_que|🐕 🎉|ch||
-T! Là chó! Chờ, chó, chó! [cười chung]
+T! Là chó! Chờ, chó, gâu gâu! [cười chung]
 
 === chu 67
 title: Tiệc Trà Của Bà: Trà Bắt Đầu Bằng Gì?
@@ -425,14 +425,14 @@ V. Là trờ, do tờ và rờ ghép lại.
 V! Trờ, a, tra. Dấu huyền là trà!
 T! Trà nóng bốc khói thơm lừng.
 V. Bé đọc theo: trờ, trà, trà!
-T! Anh thổi trà phù phù, ôi nóng lưỡi! [cười]
+T! Anh thổi trà phù phù, bay cả râu bà! [cười]
 # answer|phong_khach|🍵 👵|trà||
 T. Bà rót trà ra chén rồi.
 V. Mình cảm ơn bà nhé!
 # interact|phong_khach|🍵||r|5
 V? Bé nghe nhé: trà. Bắt đầu bằng trờ hay chờ?
 # end|phong_khach|🍵 👵|tr||
-T! Là trờ! Bà cười vui lắm! [cười chung]
+T! Là trờ! Bà cười, chén trà rung rung! [cười chung]
 
 === chu 68
 title: Alo, Chú Khỉ Gọi Điện Cho Tôm
@@ -454,14 +454,14 @@ T. Khờ do cờ và hờ ghép lại.
 V! Khờ, i, khi. Dấu hỏi là khỉ!
 T! Khỉ thích ăn chuối lắm.
 V. Bé đọc theo: khờ, khỉ, khỉ!
-T! Alo alo! Khỉ cười khúc khích trong máy! [cười]
+T! Alo alo! Khỉ ăn chuối, nói ú ớ trong máy! [cười]
 # answer|san_choi|🐒 🍌|khỉ||
 T. Khỉ mời hai bạn tới chơi.
 V. Mình mang chuối tặng khỉ nhé!
 # interact|san_choi|🐒||r|5
 T? Bé nghe nhé: khỉ. Bắt đầu bằng khờ hay chờ?
 # end|san_choi|🐒 🍌|kh||
-V! Là khờ! Khỉ cảm ơn bé nhiều! [cười chung]
+V! Là khờ! Khỉ nói: chuối ngon quá! [cười chung]
 
 === chu 69
 title: Chim Non Lạc Đường Đi Tìm Nhà
@@ -483,14 +483,14 @@ V. Nhờ do nờ và hờ ghép lại.
 V! Nhờ, a, nha. Dấu huyền là nhà!
 T! Mình đi qua ruộng, qua cầu, tới nhà!
 V. Bé đọc theo: nhờ, nhà, nhà!
-T! Anh dẫn đường mà tự đi nhầm trước! [cười]
+T! Ối, anh dẫn đường mà đi nhầm trước! [cười]
 # answer|dong_que|🐥 🏠|nhà||
 V. Mẹ chim đang đợi trong nhà.
 T. Chim non về nhà rồi, vui quá!
 # interact|dong_que|🏠||r|5
 V? Bé nghe nhé: nhà. Bắt đầu bằng nhờ hay chờ?
 # end|dong_que|🐥 🏠|nh||
-T! Là nhờ! Chim non về nhà an toàn! [cười chung]
+T! Là nhờ! Chim non về nhà, anh Tôm lạc luôn! [cười chung]
 
 === chu 70
 title: Chú Thỏ Khóc Vì Mất Cà Rốt
@@ -512,14 +512,14 @@ V. Thờ do tờ và hờ ghép lại.
 V! Thờ, o, tho. Dấu hỏi là thỏ!
 T! Thỏ ăn cà rốt, nhảy tưng tưng.
 V. Bé đọc theo: thờ, thỏ, thỏ!
-T! Anh nhảy tưng tưng như thỏ nè! [cười]
+T! Anh nhảy tưng tưng như thỏ nè! Ối, ngã rồi! [cười]
 # answer|vuon|🐰 🥕 🕳️|thỏ||
 T. Cà rốt rơi xuống hang rồi!
 V. Anh nhặt lên trả thỏ nhé!
 # interact|vuon|🐰||r|5
 V? Bé nghe nhé: thỏ. Bắt đầu bằng thờ hay trờ?
 # end|vuon|🐰 🥕|th||
-T! Là thờ! Thỏ vui vì có cà rốt! [cười chung]
+T! Là thờ! Thỏ ôm cà rốt, cười toe toét! [cười chung]
 
 === chu 71
 title: Nhà Hàng Của Tôm: Một Bát Phở Nóng
@@ -541,14 +541,14 @@ T. Phờ do pờ và hờ ghép lại.
 V! Phờ, ơ, phơ. Dấu hỏi là phở!
 T! Phở nóng thơm mùi hành.
 V. Bé đọc theo: phờ, phở, phở!
-T! Anh húp phở, hành dính đầy mũi! [cười]
+T! Anh húp phở, hành dính đầy mũi! Hắt xì! [cười]
 # answer|bep|🍜 🥢|phở||
 T. Một bát phở ra ngay đây! Ối, nóng lưỡi anh! [cười]
 V. Em cảm ơn đầu bếp Tôm!
 # interact|bep|🍜||r|5
 T? Bé nghe nhé: phở. Bắt đầu bằng phờ hay pờ?
 # end|bep|🍜 🥢|ph||
-V! Là phờ! Phở ngon quá! [cười chung]
+V! Là phờ! Anh bếp ơi, thêm một bát nữa! [cười chung]
 
 === chu 72
 title: Mua Bắp Ngô Ở Chợ Quê, Tôm Đọc Sai
@@ -570,11 +570,11 @@ T~ Chữ đầu là ngờ, do nờ và gờ ghép lại.
 V! Ngờ, ô, ngô. Bắp ngô vàng ươm!
 T! Ngô luộc nóng hổi, thơm lắm.
 V. Bé đọc theo: ngờ, ngô, ngô!
-T! Anh gặm bắp ngô, hạt bay tứ tung! [cười]
+T! Anh gặm bắp ngô, hạt bay tứ tung! Cốc cốc! [cười]
 # answer|cho_que|🌽x2|ngô||
 T. Anh hiểu rồi, mua hai bắp ngô!
 V. Em cảm ơn bác nhé!
 # interact|cho_que|🌽||r|5
 V? Bé nghe nhé: ngô. Bắt đầu bằng ngờ hay nờ?
 # end|cho_que|🌽|ng||
-T! Là ngờ! Ngô luộc ngon lắm! [cười chung]
+T! Là ngờ! Ngô luộc ngon, không phải gô! [cười chung]
