@@ -1,5 +1,5 @@
 {
- "n": 134,
+ "n": 135,
  "episodes": [
   {
    "code": "TV001",
@@ -2257,12 +2257,30 @@
    "topic": "BÉ KHÁM PHÁ — Hàm Răng Nhỏ Làm Gì Đây?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-26"
+  },
+  {
+   "code": "TV135",
+   "series": "chu",
+   "opening": "Kẹo và kem đâu rồi anh ơi?",
+   "bg": "bep",
+   "emoji": [
+    "🍬",
+    "🍦",
+    "✂️",
+    "🍎",
+    "👋",
+    "💛"
+   ],
+   "title": "Kẹo Kem Kéo Và Chữ K Nghịch Ngợm",
+   "topic": "BÉ HỌC CHỮ CÁI — Kẹo Kem Kéo Và Chữ K Nghịch Ngợm",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-27"
   }
  ],
  "series": {
   "kham": 28,
   "ky": 46,
   "dem": 24,
-  "chu": 20
+  "chu": 21
  }
 }
