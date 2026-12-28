@@ -1,5 +1,5 @@
 {
- "n": 138,
+ "n": 139,
  "episodes": [
   {
    "code": "TV001",
@@ -2334,10 +2334,30 @@
    "topic": "BÉ KHÁM PHÁ — Cục Đá Đang Khóc",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-27"
+  },
+  {
+   "code": "TV139",
+   "series": "kham",
+   "opening": "Ôi, sóng chạy đến chân Vani rồi!",
+   "bg": "bien",
+   "emoji": [
+    "🌊",
+    "🏖️",
+    "🧂",
+    "🐚",
+    "🦀",
+    "🐟",
+    "👪",
+    "👋"
+   ],
+   "title": "Biển Có Những Gì?",
+   "topic": "BÉ KHÁM PHÁ — Biển Có Những Gì?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-28"
   }
  ],
  "series": {
-  "kham": 29,
+  "kham": 30,
   "ky": 48,
   "dem": 24,
   "chu": 21
