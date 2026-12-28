@@ -401,7 +401,7 @@ look: sport,party|umbrella,flag
 tags: #NắngNóng #ĐộiMũ #BéHọcKỹNăng
 mau: Đố vui ba vòng
 # hook|dong_que|☀️ 🥵 😓|||0
-V! Nắng gắt quá, em nóng rồi!
+V! Ôi, nắng gắt quá, em nóng như cái bánh nướng!
 T? Mình ra ngoài cần nhớ gì nhỉ?
 # problem|dong_que|☀️ 🥵 🌳|||0
 T. Đố vui ba vòng cho em nè!
@@ -412,7 +412,7 @@ V. Vòng hai: nóng thì uống gì?
 # explore|dong_que|🥤 💧 🌳|||0
 T! Uống nước lọc, đừng uống nước ngọt.
 V. Vòng ba: đứng chỗ nào mát?
-T! Ô, đứng dưới bóng cây, mũ anh cũng thở phào! [cười]
+T! Ô, bóng cây mát quá, đến mũ anh cũng thở phào! [cười]
 # interact|dong_que|☀️ 🌳 🏠 🙋|||5
 T? Nắng gắt, bé nên đứng ở đâu?
 # end|dong_que|👒 💧 🌳 😊|||0
@@ -441,7 +441,7 @@ V! Mình vẽ thiệp tặng bạn nhé.
 T. Anh vẽ hoa, nhìn như bông cải! Em viết: Chúc bạn mau khỏe. [cười]
 # explore|phong_khach|💌 👩 📮|||0
 T. Anh nhờ mẹ gửi thiệp đến bạn.
-V! Bạn Minh nhận thiệp, hết ốm một nửa luôn!
+V! Oa! Bạn Minh nhận thiệp, hết buồn một nửa luôn!
 T! Bạn Minh cười tít mắt, ốm mà vẫn khen thiệp đẹp! [cười]
 # interact|lop_hoc|🤒 💌 🙋|||5
 T? Bạn ốm, bé làm gì để giúp bạn vui?
@@ -467,12 +467,12 @@ T? Trong hộp có gì vậy?
 V. Có ba thẻ trống, ghi điều biết ơn.
 T~ Hôm nay có điều gì tốt nhỉ?
 # explore|phong_ngu|👩 🍲 💛|||0
-T. Thẻ một: mẹ nấu cơm, thơm nức mũi anh! [cười]
+T! Thẻ một: mẹ nấu cơm, thơm nức cả mũi anh! [cười]
 V. Thẻ hai: bạn cho em mượn bút màu.
 # explore|phong_ngu|✏️ 🌳 🧸|||0
 V! Thẻ ba: hôm nay trời đẹp, em vui.
 T. Mình cảm ơn mẹ, cảm ơn bạn nữa.
-V! Em biết ơn cả cái bụng no tròn nữa! [cười]
+V! Em cảm ơn cả cái bụng, no tròn như quả bóng! [cười]
 # interact|phong_ngu|🎁 📝 💛 🙋|||5
 T? Hôm nay bé biết ơn điều gì?
 # end|phong_ngu|🎁 💛 😊|||0
@@ -491,7 +491,7 @@ look: explorer,default|book,flower
 tags: #XấuHổ #CảmXúc #BéHọcKỹNăng
 mau: Truyện cổ tích ngắn
 # hook|vuon|🐢 😳 🙈|||0
-V! Chú rùa chui tuột vào mai rồi!
+V! Ơ kìa! Chú rùa chui tuột vào mai rồi!
 T? Sao rùa không chịu ra vậy?
 # problem|vuon|🐢 😳 🏫|||0
 T. Rùa nói sai trước cả lớp, rùa xấu hổ.
@@ -502,7 +502,7 @@ T. Bạn nhỏ kể mình từng gọi cà rốt là cà phê! [cười]
 # explore|vuon|🐢 😊 🌳|||0
 T! Rùa thò đầu ra, cười một cái.
 V. Rùa nói lại thật to, và đúng rồi!
-T! Pốp! Đầu rùa thò ra như quả bóng bay! [cười]
+T! Pốp! Đầu rùa thò ra như chú ốc sên! [cười]
 # interact|vuon|🐢 😳 🙋|||5
 T? Nói sai rồi xấu hổ, bé nên làm gì?
 # end|vuon|🐢 😊 💪|||0
@@ -532,7 +532,7 @@ T. Anh hỏi lại: bạn muốn chơi gì?
 # explore|san_choi|🧩 ⚽ 😊|||0
 V! Bạn chọn chơi xếp hình, anh đồng ý.
 T. Anh chơi bóng sau, vui cả hai.
-V! Anh xếp hình mà cứ nhìn quả bóng, tháp ngã lăn! [cười]
+V! Ôi! Anh xếp hình mà cứ liếc quả bóng, tháp ngã lăn! [cười]
 # interact|san_choi|⚽ 🧒 🙅 🙋|||5
 T? Bạn nói không, bé làm gì?
 # end|san_choi|🧒 🤝 😊|||0
@@ -558,11 +558,11 @@ T. Bố lau nhà, mẹ nấu cơm cho nhanh.
 V? Còn em và anh làm gì đây?
 # explore|phong_khach|🧹 🧽 🪴|||0
 V. Em tưới cây, cây xanh lá mướt.
-T. Anh quét nhà, chổi bay vù vù! [cười]
+T! Anh quét nhà, chổi bay vù vù như phù thủy! [cười]
 # explore|phong_khach|🧺 👕 🧸|||0
 T! Em xếp áo gọn, anh xếp đồ chơi.
 V. Làm xong cả nhà ngồi ăn cơm vui.
-T! Xếp xong, gấu bông ngồi ngay hàng thẳng lối! [cười]
+T! Xếp xong, gấu bông ngồi ngay hàng như đi duyệt binh! [cười]
 # interact|phong_khach|🧹 🪴 🧺 🙋|||5
 T? Cuối tuần bé giúp nhà việc gì?
 # end|phong_khach|🏠 👨 👩 😊|||0

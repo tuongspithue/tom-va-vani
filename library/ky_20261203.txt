@@ -42,7 +42,7 @@ tags: #DọnBàn #GọnGàng #BéHọcKỹNăng
 mau: Thám tử tìm manh mối
 # hook|lop_hoc|✏️ 📚 📒 🖍️|||0
 T? Cây bút của anh đâu rồi?
-V! Bàn học bừa như bão qua! Bút trốn mất tiêu! [cười]
+V! Ôi! Bàn học bừa như bão qua, bút trốn mất tiêu! [cười]
 # problem|lop_hoc|📚 📒 ✏️ 🖍️ ❓|||0
 V~ Sách, vở, bút nằm lẫn lộn hết.
 T. Nên anh tìm mãi không thấy.
@@ -53,7 +53,7 @@ V. Ngăn sách nhìn đẹp quá.
 # explore|lop_hoc|✏️ 🖍️ 🖇️||r|0
 T. Bút nằm gọn trong hộp bút.
 V! Thấy chưa, bút đây rồi!
-T! Ô, cây bút cũ kẹp sau tai anh nãy giờ! [cười]
+T! Ô, cây bút kẹp sau tai anh nãy giờ! [cười]
 # interact|lop_hoc|📚 ✏️ 🧺 🙋|||5
 V? Học xong, bé cất bút ở đâu?
 # end|lop_hoc|✏️ 📚 😊|||0
@@ -76,14 +76,14 @@ V! Reng reng! Chuông kêu rồi anh!
 T- Cho anh ngủ thêm một chút nữa.
 # problem|phong_ngu|⏰ 🛏️ 🏫|||0
 V~ Ngủ nướng là muộn học đó.
-T? Nhưng gối anh bảo đừng dậy mà! [cười]
+T? Nhưng gối bảo anh đừng dậy mà! [cười]
 # explore|phong_ngu|⏰ 👀 🙆||r|0
 V. Nghe chuông thì mở mắt ra.
 T. Rồi anh vươn vai thật to.
 # explore|phong_ngu|🛏️ 🪥 🌞||r|0
 V! Gấp chăn, đánh răng, chào ngày mới.
 T. Anh tỉnh như sáo luôn rồi.
-V! Mắt anh mở tròn như cái đồng hồ! [cười]
+V! Oa! Mắt anh mở tròn như cái đồng hồ! [cười]
 # interact|phong_ngu|⏰ 🛏️ 🌞 🙋|||5
 T? Chuông reo, bé làm gì đầu tiên?
 # end|phong_ngu|⏰ 🌞 😊|||0
@@ -102,7 +102,7 @@ look: chef,default|flower,book
 tags: #ĂnĐủChất #SứcKhỏe #BéHọcKỹNăng
 mau: Nhà hàng gọi món
 # hook|bep|🍽️ 🍟 🍟 🍟|||0
-V? Khách gọi toàn khoai chiên, ba lần luôn! [cười]
+V? Ôi, khách gọi khoai chiên ba lần luôn! [cười]
 T! Đầu bếp Tôm xin tư vấn ngay!
 # problem|bep|🍟 🤒 😩|||0
 T~ Ăn một món mãi thì thiếu chất.
@@ -113,7 +113,7 @@ T. Anh bưng ra hai món liền.
 # explore|bep|🥦 🥕 🍊 🍌||r|0
 T! Thêm rau xanh và trái cây ngọt mát.
 V. Bữa ăn đủ màu, bé mau lớn.
-T! Khách ăn đủ màu, đĩa cơm thành cầu vồng! [cười]
+T! Oa! Đủ màu thế này, đĩa cơm thành cầu vồng! [cười]
 # interact|bep|🍚 🍗 🥦 🍊 🙋|||5
 V? Bé muốn thêm món nào cho đủ?
 # end|bep|🍚 🍗 🥦 🍊 😊|||0
@@ -139,11 +139,11 @@ T. Nước chảy ra khắp sàn nhà.
 V~ Chạy nhảy sẽ dễ té đau lắm.
 # explore|bep|🐢 🦶 💦||r|0
 V. Sàn ướt thì đi thật chậm.
-T. Anh bước từng bước như rùa con, ngộ ghê! [cười]
+T. Anh bước từng bước như rùa con, chậm mà chắc! [cười]
 # explore|bep|👩 🧽 🧹|||0
 T. Gọi mẹ ra lau sàn cho khô.
 V! Sàn khô rồi mình đi thoải mái.
-T! Mẹ lau xong, sàn bóng như gương, anh thấy mặt mình! [cười]
+T! Ồ! Sàn bóng như gương, anh thấy cả mặt mình! [cười]
 # interact|bep|💦 🦶 🐢 🙋|||5
 V? Thấy sàn ướt, bé đi thế nào?
 # end|bep|💦 🐢 😊|||0
@@ -163,7 +163,7 @@ tags: #KhẩuTrang #SứcKhỏe #BéHọcKỹNăng
 mau: Bản tin phóng viên
 # hook|phong_khach|📺 🎤 😷|||0
 V? Anh Tôm ơi, ho hắt hơi có sao không?
-T! Khẩu trang sẽ giúp được đó. Hắt xì! [cười]
+T! Khẩu trang giúp được đó. Hắt xì! Ối, vừa hắt xì! [cười]
 # problem|phong_khach|🤧 😷 🧒|||0
 V? Khi nào mình phải đeo khẩu trang?
 T~ Khi anh bị ho hay sổ mũi.
@@ -173,7 +173,7 @@ V. Vì bạn khỏe sẽ không bị ốm theo.
 # explore|phong_khach|🌫️ 😷 🧼||r|0
 V! Nơi nhiều bụi cũng nên đeo.
 T. Tháo ra xong nhớ rửa tay sạch.
-V! Đeo khẩu trang xong, em giống siêu nhân bịt mặt! [cười]
+V! Oa! Đeo khẩu trang, em giống siêu nhân bịt mặt! [cười]
 # interact|phong_khach|🤧 😷 🧼 🙋|||5
 T? Bị ho, bé nên làm gì?
 # end|phong_khach|😷 🧼 😊|||0
@@ -193,7 +193,7 @@ tags: #TúiVải #BảoVệMôiTrường #BéHọcKỹNăng
 mau: Hành trình bốn bước
 # hook|cho_que|🛍️ 🛍️ 🛍️ 🛍️ 🛍️|||0
 V! Mẹ ơi, sao nhiều túi nilon thế này?
-T? Mỗi cọng hành một túi sao? [cười]
+T? Ô, mỗi cọng hành một túi sao? [cười]
 # problem|cho_que|🛍️ 🗑️ 🐢 🌊|||0
 T~ Túi nilon vứt đi thành rác nhựa.
 V. Rác nhựa làm hại cá và rùa.
@@ -203,7 +203,7 @@ T. Một túi vải dùng được nhiều lần.
 # explore|cho_que|👜 🌍 💚||r|0
 T. Mình xách túi vải đi chợ cùng mẹ.
 V. Trái Đất sẽ xanh và sạch hơn.
-T! Túi vải đầy rau củ, thành chú ếch bụng tròn! [cười]
+T! Woa! Túi vải đầy rau củ, bụng tròn như chú ếch! [cười]
 # interact|cho_que|👜 🛍️ 🌍 🙋|||5
 V? Đi chợ, bé mang túi gì?
 # end|cho_que|👜 🌍 😊|||0
@@ -225,7 +225,7 @@ mau: Thám tử tìm manh mối
 V? Quạt quay mà phòng trống không!
 T! Thám tử Vani vào cuộc ngay!
 # problem|phong_khach|🌀 💡 📺 💸|||0
-T. Đèn, quạt, ti vi mở hết, như mở hội cho ghế xem! [cười]
+T! Ôi! Đèn, quạt, ti vi mở hết, như mở hội cho ghế xem! [cười]
 V~ Điện chạy hoài mà không ai dùng.
 # explore|phong_khach|🔌 💰 🌍||r|0
 V. Dùng điện nhiều thì tốn tiền nhà.
@@ -233,7 +233,7 @@ T. Và tốn cả năng lượng của Trái Đất.
 # explore|phong_khach|🚪 💡 🌀||r|0
 T! Ra khỏi phòng nhớ tắt đèn quạt.
 V. Bé bấm công tắc, nhẹ như không.
-T! Tách! Quạt dừng, phòng thở phào nhẹ nhõm! [cười]
+T! Tách! Quạt dừng, cả phòng thở phào! [cười]
 # interact|phong_khach|💡 🌀 🚪 🙋|||5
 V? Ra khỏi phòng, bé tắt gì?
 # end|phong_khach|💡 🌀 😊|||0
@@ -262,8 +262,8 @@ V! Mình nói là chưa làm được thôi.
 T. Chưa thì mình tập cho tới khi được.
 # explore|san_choi|👟 🎀 🏆||r|0
 V. Anh thử một lần, sai thì thử nữa.
-T! Lần đầu dây thành cục rối, lần sau khéo hơn! [cười]
-V! Tèn ten! Giày anh đeo nơ như tai thỏ! [cười]
+T! Lần đầu dây rối như búi mì, lần sau khéo hơn! [cười]
+V! Tèn ten! Oa, giày anh có nơ như tai thỏ! [cười]
 # interact|san_choi|👟 🎀 💪 🙋|||5
 V? Chưa làm được, bé nói gì nhỉ?
 # end|san_choi|👟 🎀 😊|||0
@@ -313,7 +313,7 @@ tags: #NóiCảmXúc #GiaoTiếp #BéHọcKỹNăng
 mau: Tranh luận Tôm sai Vani sửa
 # hook|lop_hoc|🧸 🧒 😠|||0
 V! Bạn giật gấu bông của em!
-T? Em định hét như còi xe cứu hỏa hả? [cười]
+T? Ô, em định hét như còi xe cứu hỏa hả? [cười]
 # problem|lop_hoc|🧸 🗣️ 😠|||0
 V~ Em giận lắm, em muốn hét to.
 T. Hét lên thì bạn cũng sợ đó.
@@ -323,7 +323,7 @@ V. Vì đó là gấu bông của mình.
 # explore|lop_hoc|🧒 🤝 🧸||r|0
 V! Bạn nghe xong, bạn xin lỗi em.
 T. Hai bạn chơi chung vui vẻ rồi.
-V! Gấu bông chắc chóng mặt vì bị giật qua giật lại! [cười]
+V! Ôi, gấu bông chắc chóng mặt vì bị giật qua giật lại! [cười]
 # interact|lop_hoc|🧸 😢 💬 🙋|||5
 T? Bạn làm bé buồn, bé nói gì?
 # end|lop_hoc|💬 🧸 😊|||0
@@ -383,7 +383,7 @@ T. Cô ơi, con chưa hiểu, cô giảng lại ạ.
 # explore|lop_hoc|👩 📖 💡||r|0
 V. Cô giảng lại thật chậm rãi.
 T! Ồ, hiểu rồi! Dễ như ăn kẹo! [cười]
-V! Ô, cả lớp giơ tay theo anh luôn! [cười]
+V! Ô, cả lớp giơ tay theo anh như rừng cây! [cười]
 # interact|lop_hoc|👩 📖 🙋 ❓|||5
 V? Chưa hiểu bài, bé nói gì với cô?
 # end|lop_hoc|🙋 👩 💡|||0
@@ -432,7 +432,7 @@ look: party,default|balloon,flower
 tags: #TiềnLìXì #TiếtKiệm #BéHọcKỹNăng
 mau: Hộp bí mật
 # hook|phong_khach|🧧 💰 🎁|||0
-T! Anh có bao lì xì! Mua mười cây kem luôn! [cười]
+T! Oa! Anh có bao lì xì, mua mười cây kem luôn! [cười]
 V? Anh tiêu hết một lần sao?
 # problem|phong_khach|🧧 💰 😢|||0
 V~ Tiêu hết rồi, tiền sẽ không còn.
@@ -443,7 +443,7 @@ T. Hộp thứ nhất để dành cho sau này.
 # explore|phong_khach|📦 🛒 ❤️||r|0
 V. Hộp hai để tiêu, hộp ba để cho.
 T! Cho người cần giúp là vui lắm.
-V! Heo đất ăn tiền xong, bụng tròn vo! [cười]
+V! Ôi! Heo đất ăn tiền xong, bụng tròn vo! [cười]
 # interact|phong_khach|📦 💰 🐷 🙋|||5
 V? Bé muốn bỏ tiền vào hộp nào trước?
 # end|phong_khach|📦 💰 😊|||0
@@ -463,7 +463,7 @@ tags: #MuaSắm #KếHoạch #BéHọcKỹNăng
 mau: Nhà hàng gọi món
 # hook|cho_que|💵 🛒 🍎 🍞 🧸|||0
 T? Anh có hai mươi nghìn mua gì đây?
-V! Anh muốn mua cả ba thứ luôn! Ví sắp xẹp rồi! [cười]
+V! Ôi, anh muốn mua cả ba thứ! Ví sắp xẹp lép rồi! [cười]
 # problem|cho_que|💵 🍎 🍞 🧸 ❌|||0
 V~ Cả ba cộng lại hơn tiền anh có.
 T. Anh phải chọn món cần nhất.
@@ -473,7 +473,7 @@ T. Rồi mua thêm một quả táo.
 # explore|cho_que|🧸 💵 🏠||r|0
 T. Gấu bông muốn mua, để dành sau.
 V! Mình mua đủ cần trước, thích sau.
-T! Anh tưởng ví anh to lắm, hóa ra ví kêu ái ái! [cười]
+T! Anh tưởng ví to lắm, hóa ra ví kêu ái ái! [cười]
 # interact|cho_que|💵 🍎 🍞 🧸 🙋|||5
 V? Tiền có ít, bé mua món nào trước?
 # end|cho_que|💵 🍞 🍎 😊|||0
@@ -495,7 +495,7 @@ mau: Thí nghiệm dự đoán
 V? Dọn đồ chơi mất bao lâu nhỉ?
 T! Mình thử đoán rồi đo nhé!
 # problem|phong_khach|⏱️ 🧸 ❓|||0
-T~ Anh đoán hai phút thôi, nhanh như chớp! [cười]
+T! Anh đoán hai phút thôi, nhanh như chớp! [cười]
 V. Em đoán lâu hơn, để thử xem.
 # explore|phong_khach|⏱️ 🪥 🦷||r|0
 V. Đánh răng mất khoảng hai phút.
@@ -503,7 +503,7 @@ T. Hết một đoạn nhạc ngắn là xong.
 # explore|phong_khach|⏱️ 🧸 🧺||r|0
 T! Dọn đồ chơi mất năm phút đó.
 V. Biết thời gian, mình không bị muộn.
-T! Anh tưởng nhanh như chớp, đồng hồ cười anh rồi! [cười]
+T! Ôi, anh tưởng nhanh như chớp, đồng hồ cười anh rồi! [cười]
 # interact|phong_khach|⏱️ 🪥 🧸 🙋|||5
 V? Việc nào mất ít thời gian hơn?
 # end|phong_khach|⏱️ 🪥 😊|||0
