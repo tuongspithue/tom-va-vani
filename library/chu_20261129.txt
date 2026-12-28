@@ -10,7 +10,7 @@ look: chef,chef|book,flower
 tags: #ChữB #ChữD
 # hook|bep|🥣||||
 V? Anh Tôm ơi! Nhãn cái bát sai rồi!
-T? Ối! Anh dán chữ dờ, mà bát là chữ bờ!
+T? Ối! Anh dán chữ dờ lên bát, bát đòi đổi tên!
 # problem|bep|🥣||||
 T~ Hai chữ giống anh em sinh đôi! Anh nhầm mất! [cười]
 V! Tèn ten! Em chỉ cách cho anh nhé!
@@ -46,9 +46,9 @@ T! Chữ pờ: bụng quay sang phải. Pin, pi-a-nô.
 V! Chữ cu: bụng quay sang trái. Quần, quà.
 T. Chữ q luôn đi với chữ u nhé.
 V! Quần mà dán chữ pờ, quần kêu: ơ kìa! [cười]
-# answer|phong_khach|🔋 👖|q||
+# answer|phong_khach|🔋 👖^1.8|q||
 V. Tem bên phải là pờ, tem bên trái là cu.
-T! Mở hộp nào! Ôi, quần mới rộng thùng thình! [cười]
+T! Mở hộp nào! Ôi, quần to thùng thình, anh chui vào chỉ thấy cái đầu! [cười]
 # interact|phong_khach|🔋 👖||r|5
 T? Bé nhìn nhé: pin. Là chữ pờ hay chữ cu?
 # end|phong_khach|🔋 🎹|p||
@@ -76,7 +76,7 @@ T. Hai cầu là mờ, một cầu là nờ.
 V! Ối, anh đội nón mà gọi là mũ, nón giận luôn! [cười]
 # answer|cho_que|🧢 👒|m||
 V. Mũ bắt đầu bằng mờ, nón bắt đầu bằng nờ.
-T. Mình mua đủ cả hai, đội cả hai luôn! [cười]
+T. Mình mua cả hai! Anh đội chồng hai cái, cao như tháp! [cười]
 # interact|cho_que|🎀||r|5
 V? Bé nghe nhé: nơ. Có hai cầu hay một cầu?
 # end|cho_que|🎀 👒|n||
@@ -108,7 +108,7 @@ V! Cưa của chú thợ mộc, đâu phải của cua! [cười]
 # interact|bien|🦀||r|5
 V? Bé nhìn nhé: con cua. Có râu hay không râu?
 # end|bien|🦀 🪚|u||
-T! Không râu, là chữ u! Cua cười, kẹp kẹp càng! [cười chung]
+T! Không râu, là chữ u! Cua giơ càng kẹp kẹp, kẹp luôn mũ anh! [cười chung]
 
 === chu 37
 title: Ếch Bắt Đầu Bằng Chữ E? Sai Rồi!
@@ -129,7 +129,7 @@ T. Thế thì mình xem lại từng chữ nhé.
 V! Chữ e trơn, không mũ. Xe, e dè.
 T! Chữ ê có mũ trên đầu. Ếch, bê, ghế.
 V. Con ếch đội mũ, nên là chữ ê.
-T! Ếch đội mũ nhỏ, ếch cười anh nói sai! [cười]
+T! Ếch đội mũ nhỏ, ếch ộp ộp cười anh nói sai! [cười]
 # answer|phong_ngu|🐸|ê||
 T. Ối, anh nói sai rồi. Ếch bắt đầu bằng ê! [cười]
 V. Chữ ê có mũ, đọc là ê.
@@ -159,7 +159,7 @@ V! Chữ thường ở giữa: ô, ng. Bờ hoa, bờ thường.
 T. Tên bạn nào cũng bắt đầu bằng chữ hoa.
 V! Chữ B to như ông vua, chữ nhỏ xếp hàng sau! [cười]
 # answer|phong_khach|✉️|B||
-V! Tèn ten! Thư đúng rồi, bỏ vào hòm thư nhé!
+V! Tèn ten! Thư đúng rồi! Anh Tôm suýt bỏ cả mũ vào hòm thư! [cười]
 T. Bạn Bông nhận thư sẽ vui lắm.
 # interact|phong_khach|✉️||r|5
 T? Bé nghĩ xem, chữ đầu tên người to hay nhỏ?
@@ -185,7 +185,7 @@ T. Anh nghe: tờ, tờ, Tôm. Là chữ tờ!
 V! Tôm bắt đầu bằng chữ tờ, hoa là T.
 T! Vani bắt đầu bằng chữ vờ, hoa là V.
 V. Tên mình luôn bắt đầu bằng chữ hoa.
-T! Anh điểm danh mãi, quên luôn gọi tên anh! [cười]
+T! Tôm là tờ! Anh giơ tay hô: có em! Cô chưa gọi mà! [cười]
 # answer|lop_hoc|📋 👩|T||
 T. Cô điểm danh được rồi. Có Tôm, có Vani!
 V. Mỗi bạn có một chữ cái đầu tên riêng.
@@ -212,7 +212,7 @@ V. Táo, tờ. Sữa, sờ. Sữa bắt đầu bằng sờ!
 # explore|cho_que|🥛 📚 🍫 🍎|s|r|
 T! Sữa, sách, sô-cô-la. Cùng bắt đầu bằng sờ!
 V! Còn táo thì bắt đầu bằng tờ. Không mua nhé.
-T. Mình bỏ vào giỏ đủ ba món rồi.
+T! Bỏ vào giỏ nào! Sữa, sách, sô-cô-la, và... táo!
 V! Ối, anh bỏ táo vào giỏ! Táo kêu: em là tờ, đâu phải sờ! [cười]
 # answer|cho_que|🛒 🥛 📚 🍫|s||
 V. Giỏ có sữa, sách, sô-cô-la. Đủ rồi!
@@ -249,7 +249,7 @@ T. Oa! Ba chạy ào đến ôm hai anh em! Nhanh như gió! [cười]
 # interact|phong_khach|👨||r|5
 V? Bé đọc theo nhé: bờ a ba. Ba!
 # end|phong_khach|👨 ❤️|ba||
-T! Ba, ba, ba! Cả nhà gọi nhau vang rộn! [cười chung]
+T! Ba, ba, ba! Ba chạy đến hỏi: ai gọi ba rộn thế? [cười chung]
 
 === chu 42
 title: Máy Ghép Tiếng Kêu Cờ A Mà Không Ra Tiếng
