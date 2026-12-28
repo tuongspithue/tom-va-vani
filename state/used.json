@@ -1,5 +1,5 @@
 {
- "n": 139,
+ "n": 140,
  "episodes": [
   {
    "code": "TV001",
@@ -2354,11 +2354,30 @@
    "topic": "BÉ KHÁM PHÁ — Biển Có Những Gì?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-28"
+  },
+  {
+   "code": "TV140",
+   "series": "ky",
+   "opening": "Em muốn ngồi ghế này cơ!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🪑",
+    "😠",
+    "🌬️",
+    "💖",
+    "😊",
+    "👋",
+    "💛"
+   ],
+   "title": "Nhường Em Chiếc Ghế Mát",
+   "topic": "BÉ HỌC KỸ NĂNG — Nhường Em Chiếc Ghế Mát",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-28"
   }
  ],
  "series": {
   "kham": 30,
-  "ky": 48,
+  "ky": 49,
   "dem": 24,
   "chu": 21
  }
