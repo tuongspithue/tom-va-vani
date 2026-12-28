@@ -19,7 +19,7 @@ V. Còn hai cây bút nằm lẻ ngoài hộp.
 # explore|lop_hoc|📦x7 ✏️x2|72||
 V! Bảy hộp là bảy chục, bảy chục là bảy mươi.
 T! Thêm hai cây lẻ nữa là bảy mươi hai!
-V! Ô, bút chì lăn lông lốc, Tôm bò dưới bàn nhặt! [cười]
+V! Ôi, bút chì lăn tứ tung, Tôm bò dưới bàn như thám tử chui hang! [cười]
 # answer|lop_hoc|📦x7 ✏️x2|72||
 V. Bảy chục và hai đơn vị. Đọc là bảy mươi hai.
 T. Chữ số đầu cho biết có mấy chục!
@@ -40,7 +40,7 @@ tags: #SoSánhSố #SốLớnHơn
 field: 
 mau: Đố vui ba vòng
 # hook|san_choi|🏁 🎤||||
-T! Vòng đấu số lớn bắt đầu! Tôm đeo cả băng đô! [cười]
+T! Vòng đấu số lớn bắt đầu! Tôm đeo băng đô lên cả tai! [cười]
 V? Bốn mươi bảy hay năm mươi hai lớn hơn?
 # problem|san_choi|📦x4 🔵x7 📦x5 🟢x2||||
 T~ Bốn mươi bảy có bảy viên lẻ, nhiều hơn.
@@ -80,7 +80,7 @@ T! Năm mươi, bốn mươi, ba mươi, hai mươi, mười, không!
 V! Ôi, Tôm đếm nhanh quá, líu cả lưỡi! [cười]
 # answer|vuon|🚀 ⭐|0||
 V. Mười lần giảm mười thì về không.
-T. Tên lửa bay lên trời cao! Vù một cái, mất tiêu! [cười]
+T. Vù! Tên lửa bay mất, bỏ lại cái mũ của Tôm! [cười]
 # interact|vuon|🚀 ⏰|||5
 V? Từ năm mươi, giảm mười thì được số nào?
 # end|vuon|🚀 ⏰|40||
@@ -109,7 +109,7 @@ T! Ba cộng hai bằng năm. Là năm chục!
 V! Ô, đầu bếp Tôm đếm một quả, nếm thử một quả! [cười]
 # answer|bep|🍊x3 🍎x2|30+20||
 V. Ba mươi cộng hai mươi bằng năm mươi.
-T. Có năm mươi quả mang ra bàn! Đầu bếp Tôm mệt bở hơi tai! [cười]
+T. Có năm mươi quả mang ra bàn! Cam thơm quá, mũi Tôm đòi ăn! [cười]
 # interact|bep|🍊x4 🍎x3|||5
 V? Bốn chục cam và ba chục táo. Tất cả bao nhiêu quả?
 # end|bep|🍊x4 🍎x3|40+30||
@@ -127,7 +127,7 @@ tags: #TrừChục #BảnTin
 field: 
 mau: Bản tin phóng viên
 # hook|cho_que|📺 🎤 🍉x8||||
-T? Tám chục quả dưa hấu ế sao?
+T! Oa! Tám chục quả dưa hấu xếp đầy sạp!
 T. Đây là bản tin chợ quê hôm nay! Micro của Tôm là cái muỗng! [cười]
 # problem|cho_que|🍉x8 🛒||||
 V? Sáng nay bán đi ba chục quả. Còn lại bao nhiêu?
