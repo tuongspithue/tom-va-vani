@@ -1,5 +1,5 @@
 {
- "n": 141,
+ "n": 142,
  "episodes": [
   {
    "code": "TV001",
@@ -2389,12 +2389,29 @@
    "topic": "BÉ TẬP ĐẾM — Số Nào Biến Mất Trên Đường?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-28"
+  },
+  {
+   "code": "TV142",
+   "series": "dem",
+   "opening": "Rổ nào có nhiều trái cây nhất?",
+   "bg": "cho_que",
+   "emoji": [
+    "🍓",
+    "🍇",
+    "🍌",
+    "👋",
+    "💛"
+   ],
+   "title": "Rổ Nào Nhiều Nhất?",
+   "topic": "BÉ TẬP ĐẾM — Rổ Nào Nhiều Nhất?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-28"
   }
  ],
  "series": {
   "kham": 30,
   "ky": 49,
-  "dem": 25,
+  "dem": 26,
   "chu": 21
  }
 }
