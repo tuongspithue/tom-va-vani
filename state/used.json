@@ -1,5 +1,5 @@
 {
- "n": 140,
+ "n": 141,
  "episodes": [
   {
    "code": "TV001",
@@ -2373,12 +2373,28 @@
    "topic": "BÉ HỌC KỸ NĂNG — Nhường Em Chiếc Ghế Mát",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-28"
+  },
+  {
+   "code": "TV141",
+   "series": "dem",
+   "opening": "Ơ! Con đường bị đứt một khúc!",
+   "bg": "san_choi",
+   "emoji": [
+    "🛣️",
+    "🔢",
+    "👋",
+    "💛"
+   ],
+   "title": "Số Nào Biến Mất Trên Đường?",
+   "topic": "BÉ TẬP ĐẾM — Số Nào Biến Mất Trên Đường?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-28"
   }
  ],
  "series": {
   "kham": 30,
   "ky": 49,
-  "dem": 24,
+  "dem": 25,
   "chu": 21
  }
 }
