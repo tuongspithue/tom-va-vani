@@ -180,7 +180,7 @@ T. Một bàn tay có năm ngón!
 # explore|lop_hoc|✋x4|4x5|r|
 V! Đếm theo bàn tay nhé. Năm, mười, mười lăm, hai mươi!
 T! Bốn bàn tay có hai mươi ngón!
-V! Ngón út nhỏ xíu cũng giơ lên đòi được đếm! [cười]
+V! Ngón út cũng giơ lên đòi được đếm! [cười]
 # answer|lop_hoc|✋x4|20||
 V. Mỗi tay năm ngón, bốn tay là hai mươi ngón.
 T. Đếm cách năm nhanh ghê!
@@ -207,7 +207,7 @@ T. Ba túi như vậy. Tất cả mấy viên?
 # explore|dong_que|🛍️x3|3x10|r|
 V! Túi một mười viên. Túi hai là hai mươi.
 T! Túi ba là ba mươi viên!
-V! Ô, Tôm lén ngửi túi kẹo, mũi thám tử dính đầy đường! [cười]
+V! Ô, Tôm lén ngửi túi, mũi thám tử dính đầy đường! [cười]
 # answer|dong_que|🛍️x3 🍬x10|30||
 V. Ba túi, mỗi túi mười viên, là ba mươi viên kẹo.
 T. Đủ cả, không mất viên nào! Thám tử Tôm phá án xong, đòi một viên làm phần thưởng! [cười]
@@ -289,7 +289,7 @@ V. Hai phần phải bằng nhau mới đúng. Tôm đừng chia phần to cho m
 # explore|bep|🍬x5 🍭x5|1/2|r|
 V! Một cho Tôm, một cho Vani. Cứ chia như vậy.
 T! Mỗi bên được năm viên, vừa hết!
-V! Ơ, Tôm nheo mắt ngó xem phần nào to hơn kìa! [cười]
+V! Ơ, Tôm nheo mắt ngó xem phần của Vani kìa! [cười]
 # answer|bep|🍬x5 🍭x5|1/2||
 V. Một nửa của mười là năm.
 T. Hai phần bằng nhau, không ai thiệt.
