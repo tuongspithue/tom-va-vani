@@ -1,5 +1,5 @@
 {
- "n": 143,
+ "n": 144,
  "episodes": [
   {
    "code": "TV001",
@@ -2424,11 +2424,31 @@
    "topic": "BÉ KHÁM PHÁ — Lá Cờ Đỏ Sao Vàng",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-29"
+  },
+  {
+   "code": "TV144",
+   "series": "ky",
+   "opening": "Ôi không! Tháp đổ lần ba rồi!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🧱",
+    "💥",
+    "🧱^1.8",
+    "🧱^0.7",
+    "🔍",
+    "💡",
+    "🏗️",
+    "🎉"
+   ],
+   "title": "Tháp Đổ Rồi, Xây Lại Nào!",
+   "topic": "BÉ HỌC KỸ NĂNG — Tháp Đổ Rồi, Xây Lại Nào!",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-29"
   }
  ],
  "series": {
   "kham": 31,
-  "ky": 49,
+  "ky": 50,
   "dem": 26,
   "chu": 21
  }
