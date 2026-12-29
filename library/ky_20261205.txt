@@ -226,7 +226,7 @@ tags: #DùngKéo #ThủCông #BéHọcKỹNăng
 mau: Câu chuyện nhập vai
 # hook|lop_hoc|✂️ 😬 📄|||0
 V! Anh Tôm đừng vung kéo thế!
-T. Anh cắt giấy cho nhanh mà.
+T. Anh cắt giấy cho nhanh, xoẹt xoẹt! [cười]
 # problem|lop_hoc|✂️ ⚠️ 🧒|||0
 V~ Vung kéo thì dễ làm đau bạn.
 T? Vậy cô giáo Vani dạy anh nhé.
@@ -236,7 +236,7 @@ T! Mắt nhìn giấy, tay giữ giấy chắc.
 # explore|lop_hoc|✂️ 🤝 📦||r|0
 V! Đưa kéo cho bạn thì khép lưỡi lại.
 T. Dùng xong cất vào hộp bút nhé.
-V! Hộp bút là giường của chiếc kéo! [cười]
+V! Hộp bút là giường của chiếc kéo! Kéo ngủ ngon nhé! [cười]
 # interact|lop_hoc|✂️ 🪑 📄 🙋|||5
 V? Cắt giấy, bé ngồi yên hay chạy nhảy?
 # end|lop_hoc|✂️ 🪑 📄 😊|||0
@@ -296,7 +296,8 @@ T. Anh thất vọng, nhưng anh ổn.
 # explore|troi_mua|🏠 🧩 🎨||r|0
 V. Bước hai, tìm trò vui ở nhà.
 T! Mình xếp hình rồi vẽ công viên nhé.
-V! Công viên của anh có cả vịt bay! [cười]
+V! Ồ, công viên giấy có cả vịt bay! [cười]
+T! Vịt bay thì phải mang ô, kẻo ướt cánh! [cười]
 # interact|troi_mua|🧩 🎨 🎈 🙋|||5
 V? Bé chọn trò gì chơi ở nhà?
 # end|troi_mua|🏠 🧩 🎨 😊|||0
@@ -405,7 +406,7 @@ look: chef,chef|book,flower
 tags: #XinPhép #BữaCơm #BéHọcKỹNăng
 mau: Ngược đời cố tình sai
 # hook|phong_khach|🍚 🏃 🧸|||0
-T. Anh ăn xong, anh đi chơi đây!
+T! Anh ăn xong, chạy vèo đi chơi đây! [cười]
 V? Khoan! Anh quên gì không?
 # problem|phong_khach|🍽️ 👨 👩 ❓|||0
 T~ Quên rồi, anh quên nói gì nhỉ?
@@ -443,10 +444,11 @@ T. Mà anh cũng không muốn bạn buồn.
 # explore|lop_hoc|🙅 📓 😊||r|0
 V. Anh nói, mình không cho chép được.
 T! Nhưng mình chỉ bạn cách làm nhé.
+T! Bài anh dính mực loang, chép sao nổi! [cười]
 # explore|lop_hoc|🧒 ✏️ 💡||r|0
 T. Anh giảng từng bước cho bạn nghe.
 V! Bạn tự viết, bạn nhớ bài lâu hơn.
-T! Chép luôn cả tên bạn thì ngộ lắm! [cười]
+T! Chép bài là chép luôn cả lỗi sai nữa! [cười]
 # interact|lop_hoc|📓 🙅 🤝 🙋|||5
 V? Bạn nhờ chép bài, bé chỉ bạn hay cho chép?
 # end|lop_hoc|📓 🧒 🤝 😊|||0
@@ -468,7 +470,7 @@ mau: Tranh luận Tôm sai Vani sửa
 T! Quả bóng này của anh!
 V! Không, em cầm trước mà!
 # problem|san_choi|⚽ 😤 🤝|||0
-T~ Giành nhau thì bóng chẳng ai chơi.
+T~ Kéo qua kéo lại, bóng méo luôn! [cười]
 V? Mình có cách nào hay hơn không?
 # explore|san_choi|🗣️ 👂 ⚽||r|0
 T. Anh nói điều anh muốn, em nghe.
@@ -498,7 +500,7 @@ mau: Vani hỏi tại sao Tôm trả lời
 T! Em ơi, anh tự buộc được dây giày!
 V? Sao anh cười tươi vậy?
 # problem|vuon|😊 💖 ❓|||0
-T. Trong bụng anh ấm ấm, vui vui.
+T. Trong bụng anh ấm ấm như uống sữa nóng! [cười]
 V~ Cảm giác đó tên là gì nhỉ?
 # explore|vuon|😊 💪 🌟||r|0
 T! Đó là tự hào, vì anh đã cố gắng.
@@ -525,7 +527,7 @@ look: pajama,default|flower,book
 tags: #LờiCảmƠn #QuàTặng #BéHọcKỹNăng
 mau: Thư từ điện thoại
 # hook|phong_khach|🎁 🧶 😕|||0
-T. Quà của bà là chiếc mũ len này.
+T. Mũ len bà tặng, đội như quả bóng! [cười]
 V? Anh Tôm không thích hả?
 # problem|phong_khach|📞 👵 💝|||0
 T~ Mũ hơi chật, mà bà lại đang nhớ anh.
@@ -558,7 +560,7 @@ mau: Leo thang thử thách ba vòng
 T. Anh muốn mua hộp bút màu mới!
 V? Heo đất của anh đủ tiền chưa?
 # problem|phong_ngu|🐷 💰 ❓|||0
-T- Chưa đủ, mới có một nửa thôi.
+T- Heo đất mới ăn nửa bụng thôi! [cười]
 V~ Mình lập bảng tiết kiệm nhé.
 # explore|phong_ngu|📅 ⭐ 💰||r|0
 V! Bốn tuần, bốn ô, mỗi tuần một ô.

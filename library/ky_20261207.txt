@@ -16,7 +16,7 @@ T? Ơ! Áo khoác của anh đâu rồi?
 V! Thám tử Vani đi tìm ngay!
 # problem|lop_hoc|🧥 👣 🔍|||0
 V? Ồ, áo khoác nằm dưới sàn lớp kìa.
-T- Anh quăng áo xuống đất rồi.
+T- Anh quăng áo, áo bay như chim! [cười]
 # explore|lop_hoc|🪝 🧥||r|0
 V. Tường lớp mình có móc treo áo.
 T. Anh treo áo khoác lên móc cho gọn.

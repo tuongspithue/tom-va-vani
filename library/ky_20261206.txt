@@ -15,7 +15,7 @@ mau: Tôm làm sai Vani sửa
 T! Ơ, áo của anh đâu rồi?
 V? Áo bẩn nằm dưới giường kìa!
 # problem|phong_ngu|👕 🧦 🤢|||0
-T- Ôi, sao áo lại ở đó?
+T- Ôi, áo đi trốn tìm dưới gầm giường! [cười]
 V. Vì anh vứt áo xuống sàn.
 # explore|phong_ngu|🧺 👕 🧦||r|0
 V. Áo bẩn phải bỏ vào giỏ giặt.
@@ -43,7 +43,7 @@ tags: #ViệcNhà #BữaCơm #BéHọcKỹNăng
 mau: Nhà hàng gọi món
 # hook|bep|🍚 🍲 🍽️|||0
 V! Cơm chín rồi mà bàn trống trơn!
-T? Nhà hàng chưa có bát đũa à?
+T? Ôi, bàn trống như sân bóng! [cười]
 # problem|bep|👨 👩 🧒 ❓|||0
 V~ Cả nhà có ba người ăn cơm.
 T. Mỗi người một bát, một đôi đũa.
@@ -75,7 +75,7 @@ mau: Kể chuyện từng bước
 T? Ơ, áo sao dính chặt vào người?
 V? Anh vừa tắm xong đúng không?
 # problem|phong_khach|💦 👕 😣|||0
-T- Ừ, áo ướt, anh khó chịu quá.
+T- Ừ, áo ướt nhẹp, nhỏ tong tong! [cười]
 V. Vì anh mặc khi người còn ướt.
 # explore|phong_khach|🛁 🤚 🦶||r|0
 V. Lấy khăn lau tóc, lau mặt trước.
@@ -133,7 +133,7 @@ tags: #RửaRau #AnToànThựcPhẩm #BéHọcKỹNăng
 mau: Hành trình bốn bước
 # hook|bep|🍅 🥬 🍇|||0
 V! Rau quả mẹ mua đẹp quá!
-T? Anh ăn luôn được không?
+T? Anh ăn luôn được không? Ực! [cười]
 # problem|bep|🍇 🔍 🦠|||0
 V~ Rau quả có bụi bẩn li ti.
 T- Nhìn bằng mắt thì chẳng thấy.
@@ -143,7 +143,7 @@ T. Bước hai, rửa từng lá, từng quả.
 # explore|bep|🍇 💦 ✅||r|0
 V! Bước ba, rửa kỹ cả vỏ quả.
 T. Bước bốn, để ráo rồi mới ăn.
-V! Ôi, quả cà chua tắm xong sạch bong! [cười]
+V! Ôi, cà chua tắm xong đỏ bóng! [cười]
 # interact|bep|🍎 🚰 🙋|||5
 V? Trước khi ăn quả, bé phải làm gì?
 # end|bep|🥬 🚰 😋|||0
@@ -285,7 +285,7 @@ mau: Câu chuyện có vần
 T! Sinh nhật bạn Na là hôm nào nhỉ?
 V? Hôm qua, hôm nay hay ngày mai?
 # problem|lop_hoc|📅 🤔 🎂|||0
-T~ Anh nhớ mãi mà không ra.
+T~ Đầu anh như cá vàng, quên hết! [cười]
 V. Mình cùng xếp ba ngày nhé.
 # explore|lop_hoc|⏪ ☀️ ⏩||r|0
 V. Hôm qua đã qua, hôm nay đang chơi.
@@ -323,7 +323,7 @@ T. Không đâu, mẹ thương cả hai.
 # explore|phong_khach|🗣️ 🤗 👩||r|0
 V! Bạn nên nói con muốn mẹ ôm.
 T. Mẹ sẽ ôm bạn thật chặt.
-V! Mẹ có hai tay mà! Một tay bế em, một tay ôm Na! [cười]
+V! Mẹ có hai tay: một ôm em, một ôm Na! [cười]
 # interact|phong_khach|👧 😢 👩 🙋|||5
 V? Bạn Na buồn thì nên nói với ai?
 # end|phong_khach|👩 🤗 👧 😊|||0
@@ -342,7 +342,7 @@ look: chef,default|book,flower
 tags: #LịchSự #BiếtChờ #BéHọcKỹNăng
 mau: Câu chuyện nhập vai
 # hook|bep|📞 👩 🗣️|||0
-T! Mẹ ơi, cho anh cốc nước!
+T! Mẹ ơi, anh khát như lạc đà! [cười]
 V? Mẹ đang gọi điện mà!
 # problem|bep|📞 👩 😕|||0
 V. Anh hét to nên mẹ chưa nghe được.
@@ -383,7 +383,7 @@ T. Anh vẽ hai đứa chơi cùng nhau.
 # explore|dong_que|📞 👩 😊||r|0
 V. Rồi nhờ mẹ gọi điện cho bạn nữa.
 T! Xa nhà mà tình bạn vẫn còn.
-V! Nhớ vẽ quả bóng to bằng cả ngôi nhà nha! [cười]
+V! Vẽ thêm chú khủng long gác nhà nha! [cười]
 # interact|dong_que|📞 ✉️ 🙋|||5
 V? Nhớ bạn ở xa, bé có thể làm gì?
 # end|dong_que|✉️ 📞 💛|||0
@@ -405,7 +405,7 @@ mau: Tranh luận Tôm sai Vani sửa
 T! Anh muốn đá bóng, không chơi gì khác!
 V? Còn các bạn muốn thả diều thì sao?
 # problem|san_choi|⚽ 🪁 😠|||0
-T- Nhưng anh thích bóng nhất.
+T- Anh yêu bóng, ngủ cũng ôm bóng! [cười]
 V. Chơi theo ý một người, bạn khác buồn đấy.
 # explore|san_choi|✋ ⚽ 🪁||r|0
 V. Mình giơ tay chọn trò chơi nhé.
@@ -435,7 +435,7 @@ mau: Bản tin phóng viên
 V! Tin nóng, bức tường trường bị vẽ bậy!
 T? Ai vẽ lên tường vậy?
 # problem|lop_hoc|🧱 🖍️ 🧹|||0
-T- Tường trắng giờ lem nhem hết.
+T- Tường trắng thành tường bò sữa! [cười]
 V. Các bác lao công phải lau rất lâu.
 # explore|lop_hoc|📄 🖍️ 🎨||r|0
 V. Muốn vẽ thì vẽ lên giấy nhé.
@@ -443,7 +443,7 @@ T. Giấy trắng cho bé thoải mái sáng tạo.
 # explore|lop_hoc|🧽 🧱 ✨||r|0
 V! Tường sạch thì ai cũng thấy vui.
 T. Nơi chung phải giữ gìn cùng nhau.
-V! Bức tường mà biết nói, chắc kêu: Nhột quá, nhột quá! [cười]
+V! Tường biết nói, chắc kêu: Nhột quá! [cười]
 # interact|lop_hoc|🖍️ 🧱 📄 🙋|||5
 V? Bé muốn vẽ thì vẽ lên tường hay giấy?
 # end|lop_hoc|🎨 📄 😊|||0
@@ -522,7 +522,7 @@ look: sport,default|flag,flower
 tags: #TiềnBạc #SuyNghĩTrước #BéHọcKỹNăng
 mau: Thí nghiệm dự đoán
 # hook|cho_que|🤖 😕 💸|||0
-T! Con rô bốt này chán rồi!
+T! Rô bốt này chán rồi, nó ngáp kìa! [cười]
 V? Anh mới mua hôm qua mà!
 # problem|cho_que|🤖 💰 😞|||0
 T- Mua xong anh không còn tiền nữa.
