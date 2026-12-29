@@ -12,7 +12,7 @@ tags: #ChữB #ChữD
 V? Anh Tôm ơi! Nhãn cái bát sai rồi!
 T? Ối! Anh dán chữ dờ lên bát, bát đòi đổi tên!
 # problem|bep|🥣||||
-T~ Hai chữ giống anh em sinh đôi! Anh nhầm mất! [cười]
+T~ Hai chữ giống anh em sinh đôi! Bát thành bát dờ luôn rồi! [cười]
 V! Tèn ten! Em chỉ cách cho anh nhé!
 # explore|bep|🥣 ⚽ 🩴 🍉|b|r|
 T! Chữ bờ: gậy bên trái, bụng bên phải. Bát, bóng.
@@ -37,7 +37,7 @@ look: explorer,default|magnifier,book
 tags: #ChữP #ChữQ
 # hook|phong_khach|📦||||
 V? Hộp quà này có hai chiếc tem lạ!
-T? Tem nào cũng là một vòng tròn với cái gậy!
+T? Ô! Hai tem giống nhau như hai giọt nước!
 # problem|phong_khach|📦 🔍||||
 T~ Thám tử phải soi thật kỹ! Kính lúp đâu?
 V. Gậy chui xuống dưới, bụng quay đi đâu?
@@ -68,7 +68,7 @@ V? Bác bán hàng bảo chữ trên bảng bị nhòe!
 T? Em đọc là nón, mà bác nói là mũ!
 # problem|cho_que|🧢 👒||||
 T~ Một cái là mũ, một cái là nón.
-V. Mình nhìn chữ đầu của từng cái.
+V! Mình soi chữ đầu của từng cái, như thám tử!
 # explore|cho_que|🧢 👒 🐱 🎀|m|r|
 T! Chữ mờ có hai cái cầu. Mũ, mèo.
 V! Chữ nờ chỉ có một cái cầu. Nón, nơ.
@@ -103,7 +103,7 @@ T! Chữ ư có thêm cái râu. Cưa, sư tử.
 V. Cua bò ngang, cưa dùng để cắt gỗ.
 T! Ối, cua mà cầm cưa là thành thợ mộc! [cười]
 # answer|bien|🦀 🪚|ư||
-T. Cua không râu, cưa có râu. Anh nhớ rồi!
+T! Cua không râu, cưa có râu. Anh nhớ rồi, cua đừng cười anh nữa!
 V! Cưa của chú thợ mộc, đâu phải của cua! [cười]
 # interact|bien|🦀||r|5
 V? Bé nhìn nhé: con cua. Có râu hay không râu?
@@ -121,7 +121,7 @@ look: pajama,pajama|book,balloon
 tags: #ChữE #ChữÊ
 # hook|phong_ngu|🐸||||
 T! Anh biết rồi! Ếch bắt đầu bằng chữ e!
-V? Ơ? Anh nói đúng chưa nhỉ?
+V? Ơ! Ếch nghe thấy kìa! Anh nói đúng chưa nhỉ?
 # problem|phong_ngu|🐸 🚗||||
 V~ Em thấy con ếch đội mũ nhỏ.
 T. Thế thì mình xem lại từng chữ nhé.
@@ -152,7 +152,7 @@ V? Thư gửi bạn Bông nè! Sao chữ đầu to thế?
 T? Các chữ khác lại nhỏ xíu! [cười]
 # problem|phong_khach|✉️ 📮||||
 T~ Chữ to là chữ hoa, chữ nhỏ là chữ thường.
-V. Chữ hoa dùng khi nào hả anh?
+V? Ồ! Chữ hoa dùng khi nào hả anh?
 # explore|phong_khach|✉️ 📮 🌸|B|r|
 T! Chữ hoa đứng đầu tên người, như Bông.
 V! Chữ thường ở giữa: ô, ng. Bờ hoa, bờ thường.
@@ -187,7 +187,7 @@ T! Vani bắt đầu bằng chữ vờ, hoa là V.
 V. Tên mình luôn bắt đầu bằng chữ hoa.
 T! Tôm là tờ! Anh giơ tay hô: có em! Cô chưa gọi mà! [cười]
 # answer|lop_hoc|📋 👩|T||
-T. Cô điểm danh được rồi. Có Tôm, có Vani!
+T! Tèn ten! Có Tôm, có Vani! Cô điểm danh xong rồi!
 V. Mỗi bạn có một chữ cái đầu tên riêng.
 # interact|lop_hoc|📋||r|5
 V? Bé ơi, tên bé bắt đầu bằng chữ gì? Nói to nhé!
@@ -216,7 +216,7 @@ T! Bỏ vào giỏ nào! Sữa, sách, sô-cô-la, và... táo!
 V! Ối, anh bỏ táo vào giỏ! Táo kêu: em là tờ, đâu phải sờ! [cười]
 # answer|cho_que|🛒 🥛 📚 🍫|s||
 V. Giỏ có sữa, sách, sô-cô-la. Đủ rồi!
-T. Chúng mình về nhà thôi.
+T! Đủ rồi, mình về khoe mẹ thôi!
 # interact|cho_que|🥛 🍎 🍫||r|5
 V? Bé chọn món nào bắt đầu bằng sờ nhé!
 # end|cho_que|🥛 🍫|s||
@@ -233,7 +233,7 @@ look: default,default|book,wand
 tags: #GhépChữ #Ba
 # hook|phong_khach|👨||||
 V? Em gọi ba hoài mà ba không nghe!
-T? Em gọi bằng tiếng gì thế?
+T? Ơ! Em gọi bằng tiếng gì thế? Ba nghe không rõ à?
 # problem|phong_khach|👨||||
 V. Em gọi: bờ... a... Mà ba không đến.
 T~ Phải ghép hai chữ lại thành một tiếng.

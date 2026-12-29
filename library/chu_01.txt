@@ -602,7 +602,8 @@ V? Mèo ơi, sao con ướt hết thế?
 T? Ôi! Mèo ướt như chuột lột, meo meo! [cười]
 # problem|troi_mua|🌧️||||
 T~ Mèo kêu: mờ meo. Mờ, mèo.
-V. Mờ, mưa! Mờ, mũ!
+V! Mờ, mưa! Mờ, mũ!
+T! Mèo kêu mờ mờ, nghe như bò con! [cười]
 # explore|troi_mua|🐱 🌧️ 🧢|m|r|
 T! Mèo, mưa, mũ. Cùng bắt đầu bằng mờ!
 V! Chữ m có hai cái vòm, như hai ngọn núi nhỏ.
@@ -639,6 +640,7 @@ T! Chữ n một vòm, nhẹ tênh. Chữ m hai vòm, đội nặng quá! [cư�
 # answer|cho_que|🍇|n||
 T. Chữ n, đọc là nờ. Nờ, nờ, nờ!
 V. Một vòm là n, hai vòm là m.
+T! Từ nay anh bán nho, hết bán mho! [cười]
 # interact|cho_que|👒 🍎 🍇||r|4
 T? Bé thử: nón. Bắt đầu bằng nờ hay mờ?
 # end|cho_que|👒|n||
@@ -655,7 +657,7 @@ look: explorer,explorer|magnifier,flower
 tags: #ChữG
 # hook|dong_que|🐔||||
 V? Ò ó o! Oa, gà gáy to quá!
-T? Gà đang nhờ mình tìm một chữ!
+T? Ô! Gà quên tên mình, nhờ mình tìm chữ! [cười]
 # problem|dong_que|🐔||||
 T~ Gà nói: gờ, gà. Gờ, gà.
 V. Chữ đầu tên gà là chữ gì ạ?
@@ -694,7 +696,7 @@ V. Móc nhỏ nằm ở trên cao.
 T! Rồng ngủ khò khò, rùa bò ngang qua! [cười]
 # answer|dong_que|🐢|r||
 T. Chữ r, đọc là rờ. Rờ, rờ, rờ!
-V! Oa! Rùa chậm mà đến đích trước rồng! [cười]
+V! Oa! Rùa chậm rì mà tới đích trước, rồng còn ngáy khò khò! [cười]
 # interact|dong_que|🐢 🥬 🍎 🐉||r|4
 T? Bé tìm giúp rùa: cái nào bắt đầu bằng rờ?
 # end|dong_que|🥬 🐉|r||
@@ -711,7 +713,7 @@ look: pajama,pajama|wand,book
 tags: #ChữS
 # hook|phong_ngu|⭐||||
 V? Ô! Ngôi sao rơi xuống vườn rồi!
-T? Nó đang kêu: sờ, sờ!
+T? Ô! Nó kêu sờ sờ như tiếng rắn!
 # problem|phong_ngu|⭐ 🐛||||
 T~ Sâu và sao cãi nhau chí chóe! [cười]
 V. Cãi chuyện chữ cái đầu tiên.
@@ -742,7 +744,7 @@ V? Vịt và voi đòi đi du lịch!
 T? Voi nhét cả vòi vào va li! [cười]
 # problem|dong_que|🧳||||
 T~ Chỉ chọn đồ bắt đầu bằng vờ.
-V. Vờ, vịt! Vờ, voi!
+V! Vờ, vịt! Vờ, voi! Hai bạn chen nhau, va li kêu ái ái!
 # explore|dong_que|🦆 🐘 🧳|v|r|
 T! Vịt, voi, va li. Cùng bắt đầu bằng vờ!
 V! Chữ v như cái ly, hay hai nét chạm nhau.
@@ -778,7 +780,7 @@ V! Em khoanh tay làm chữ x nè!
 T! Anh khoanh tay làm chữ x, ối, xô rơi, xoài lăn bịch bịch! [cười]
 # answer|cho_que|🚗|x||
 T. Chữ x, đọc là xờ. Xờ, xờ, xờ!
-V! Oa, xô đầy xoài, thơm phức! Xe cũng thèm ngửi! Đi thôi!
+V! Oa, xô đầy xoài, thơm phức! Xe cũng thèm ngửi, bấm còi tít tít! [cười]
 # interact|cho_que|🥭 🍎 🪣||r|4
 T? Bé khoanh tay làm chữ x nhé. Xờ, xoài!
 # end|cho_que|🥭 🪣|x||
@@ -797,7 +799,7 @@ tags: #ChữP
 V? Đèn pin tắt rồi, tối quá!
 T? Hết pin rồi! Đèn ngủ gật luôn! [cười]
 # problem|phong_ngu|🔋||||
-T~ Pin bắt đầu bằng chữ gì nhỉ?
+T~ Ủa, pin bắt đầu bằng chữ gì nhỉ? Anh quên mất!
 V. Em đọc: pờ, pin. Pờ, pin.
 # explore|phong_ngu|🔋 🍕 🎹|p|r|
 T! Pin, pizza, pi-a-nô. Cùng bắt đầu bằng pờ!
@@ -834,7 +836,7 @@ T. Q và u luôn đi cùng nhau. Q đọc là cu.
 V! Chữ q có đuôi, như con nòng nọc! [cười]
 # answer|phong_khach|🎁 🍊|q||
 V. Chữ q, đọc là cu. Cu, cu, cu!
-T! Tèn ten! Quà mở ra, quả cam lăn tròn ra ngoài!
+T! Tèn ten! Quà mở ra, quả cam lăn lông lốc, anh chạy theo! [cười]
 # interact|phong_khach|🍊 🍎 👖||r|4
 V? Bé nghe nhé: quả cam. Bắt đầu bằng qu không?
 # end|phong_khach|🍊|q||
@@ -851,7 +853,7 @@ look: doctor,doctor|magnifier,book
 tags: #ChữY
 # hook|phong_khach|🐦||||
 V? Ôi! Chim yến bị đau chân rồi!
-T? Mình mời y tá nhỏ đến khám!
+T? Đừng sợ nhé! Anh mời y tá nhỏ đến khám!
 # problem|phong_khach|💉||||
 T~ Y tá bắt đầu bằng chữ y.
 V. Có phải chữ i không anh?
@@ -879,7 +881,7 @@ look: party,party|book,flag
 tags: #BảngChữCái
 # hook|lop_hoc|💨||||
 V? Ôi! Gió thổi tung bảng chữ cái rồi!
-T? Ối! Chữ nào cũng bay vòng vòng như bầy chim!
+T? Ối! Chữ bay vòng vòng như bầy chim, anh bắt không kịp!
 # problem|lop_hoc|🔤||||
 T~ Bảng có hai mươi chín chữ cái.
 V. Mình xếp lại từng nhóm nhé!
