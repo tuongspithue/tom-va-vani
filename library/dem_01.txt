@@ -752,9 +752,10 @@ T! Cốc, cốc, cốc.
 V! Một, hai, ba tiếng!
 T. Đúng rồi! Em đếm giỏi lắm.
 V! Ôi, em tưởng gà con mổ cửa! Cốc cốc cốc, đói bụng hả gà? [cười]
+T! Ha, gà con xin thóc, anh mở cửa phát thóc luôn! [cười]
 # answer|phong_khach|🔔 🔔 🔔|3||
 V. Không nhìn cũng đếm được, bằng tai.
-T. Có thể đếm cả tiếng trống, tiếng chuông.
+T. Đếm được cả tiếng trống, tiếng chuông. Còn tiếng ngáy của anh thì thôi! [cười]
 # interact|phong_khach|🥁|||5
 T? Bé nhắm mắt nhé. Cốc, cốc, cốc, cốc. Mấy tiếng?
 # end|phong_khach|🥁 🥁 🥁 🥁|4||
@@ -771,14 +772,14 @@ look: party,party|balloon,flag
 tags: #ChiaĐều
 # hook|phong_khach|🧸 🧸||||
 V? Hai bạn gấu đang giành kẹo kìa!
-T? Ô, gấu nào cũng há miệng, ú ớ đòi kẹo! [cười]
+T? Ô, gấu nào cũng há miệng, ú ớ đòi kẹo! Hai cái miệng tròn như hai cái giếng! [cười]
 # problem|phong_khach|🍬 🍬 🍬 🍬 🍬 🍬||||
 T~ Có sáu viên kẹo thôi.
 V. Làm sao chia cho công bằng?
 # explore|phong_khach|🍬 🍬 🍬 🍬 🍬 🍬||c|
 T! Một viên cho gấu nâu, một cho gấu trắng.
 V! Cứ thế, mỗi lần mỗi bạn một viên.
-T. Hết kẹo, mỗi bạn được ba viên.
+T. Hết kẹo, mỗi bạn được ba viên. Gấu nào cũng cười toe! [cười]
 V! Oa, hai gấu nhìn kẹo, nước miếng chảy ròng ròng, ướt cả yếm! [cười]
 # answer|phong_khach|🍬 🍬 🍬|3||
 V. Chia đều là hai bạn bằng nhau.
@@ -799,7 +800,7 @@ look: sport,sport|flag,balloon
 tags: #ÔnTậpĐếm
 # hook|san_choi|🏆||||
 V? Ôi! Cúp vô địch bị khoá rồi!
-T? Anh ôm cúp mãi, cúp lì ra không chịu mở! [cười]
+T? Anh ôm cúp mãi, cúp lì ra không chịu mở! Cúp nặng như con voi! [cười]
 V. Phải trả lời ba câu hỏi mới mở!
 # problem|san_choi|🔒||||
 T~ Câu một: đếm sao.
@@ -810,7 +811,7 @@ T! Bảy ngôi sao! Câu hai: bảy bớt hai?
 V. Em bớt hai ngôi sao, còn năm!
 T! Ơ, hai ngôi sao chui tọt vào túi anh! Anh có xin đâu nha! [cười]
 # answer|san_choi|⭐ ⭐ ⭐ ⭐ ⭐|5||
-T. Đúng! Câu ba: đếm ngược từ năm.
+T. Đúng! Giờ tới câu ba: đếm ngược từ năm. Anh nghe tim đập thình thịch! [cười]
 V! Năm, bốn, ba, hai, một!
 # interact|san_choi|🏆|||5
 T? Còn thử thách cho bé: năm cộng hai là mấy?
@@ -828,7 +829,7 @@ look: explorer,explorer|magnifier,flag
 tags: #KhoBáuĐếmSố
 # hook|bien|🗺️||||
 V? Bản đồ kho báu bị rách rồi!
-T? Oa, chuột gặm mất nửa bản đồ! Chỉ còn đọc được: mười viên ngọc! [cười]
+T? Oa, chuột gặm mất nửa bản đồ! Chỉ còn đọc được: mười viên ngọc! Chuột ơi, chê bản đồ dở hả? [cười]
 # problem|bien|💎 💎 💎||||
 T~ Anh tìm được ba viên rồi.
 V. Còn thiếu mấy viên nữa nhỉ?
@@ -843,5 +844,5 @@ V! Đếm lại một lần: một đến mười!
 # interact|bien|💎 💎 💎 💎 💎|||4
 T? Nếu còn năm viên, thì thiếu mấy viên mới đủ mười?
 # end|bien|💎 💎 💎 💎 💎 💎 💎 💎 💎 💎|10||
-V! Thiếu năm viên! Cua cũng đi tìm giúp nè! [cười chung]
+V! Thiếu năm viên! Cua cũng đi tìm giúp nè, kẹp nhầm dép anh luôn! [cười chung]
 

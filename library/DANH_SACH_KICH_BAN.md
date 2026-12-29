@@ -1,10 +1,10 @@
 # Danh sách kịch bản
 
 Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ = đã đăng, ⏳ = chưa đăng (đăng theo thứ tự số).
-**Tổng: 1002 bài, đã đăng 124, còn 878.**
+**Tổng: 1002 bài, đã đăng 128, còn 874.**
 
 
-## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 24, còn 226
+## BÉ TẬP ĐẾM (`dem`): 250 bài, đã đăng 26, còn 224
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -32,8 +32,8 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 22 | ✅ | Đếm Sao Trên Trời Đến Hai Mươi |  |  | Số 16 đến 20, đếm tiếp qua mười lăm | B |
 | 23 | ✅ | Đếm Nhanh Bằng Nhóm Năm |  |  | Đếm nhanh bằng cách chia nhóm 5 | B |
 | 24 | ✅ | Giày Đi Đôi, Tất Đi Đôi |  |  | Đếm theo nhóm hai (hai, bốn, sáu) | B |
-| 25 | ⏳ | Số Nào Biến Mất Trên Đường? |  |  | Tìm số còn thiếu trong dãy 1-5, dãy 1-10 | B |
-| 26 | ⏳ | Rổ Nào Nhiều Nhất? |  |  | So sánh ba nhóm, tìm nhóm nhiều nhất bằng đếm | B |
+| 25 | ✅ | Số Nào Biến Mất Trên Đường? |  |  | Tìm số còn thiếu trong dãy 1-5, dãy 1-10 | B |
+| 26 | ✅ | Rổ Nào Nhiều Nhất? |  |  | So sánh ba nhóm, tìm nhóm nhiều nhất bằng đếm | B |
 | 27 | ⏳ | Đếm Bằng Tai: Tiếng Gõ Cửa |  |  | Đếm âm thanh: tiếng gõ, tiếng vỗ tay | B |
 | 28 | ⏳ | Chia Kẹo Cho Hai Bạn Gấu |  |  | Chia đều một nhóm đồ vật cho hai bạn | B |
 | 29 | ⏳ | Thử Thách Đếm Giỏi Nhất |  |  | Ôn tập số 1-10, đếm, so sánh, thêm bớt | B |
@@ -496,7 +496,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 231 | ⏳ | Đọc Đoạn Ba Câu: Mùa Xuân Về Rồi |  | Kể chuyện từng bước | Đọc đoạn ba câu Xuân đến. Hoa mai nở. Cả nhà vui Tết. và trả lời hoa gì nở | C |
 | 232 | ⏳ | Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng |  | Hành trình bốn bước | Ôn tổng hợp bốn bài: vần up qua tiếng cúp, vần uôt qua tiếng chuột, từ trái nghĩa nóng lạnh, vần ưng qua tiếng mừng | C |
 
-## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 30, còn 211
+## BÉ KHÁM PHÁ (`kham`): 241 bài, đã đăng 31, còn 210
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -530,7 +530,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 28 | ✅ | Hàm Răng Nhỏ Làm Gì Đây? | Cơ thể | Bác sĩ nhập vai | Biết răng giúp cắn, nhai thức ăn, và cần giữ gìn sạch sẽ để răng khỏe | B |
 | 29 | ✅ | Cục Đá Đang Khóc | Khoa học vui | Thí nghiệm dự đoán | Biết nước lạnh thành đá, đá gặp nóng tan thành nước | B |
 | 30 | ✅ | Biển Có Những Gì? | Trái Đất & thời tiết | Chuyến đi nhập vai | Biết biển có nước mặn, sóng, cá, vỏ sò, cát; học cách giữ an toàn khi chơi biển | B |
-| 31 | ⏳ | Lá Cờ Đỏ Sao Vàng | Văn hóa & quê hương | Bản tin phóng viên | Nhận biết quốc kỳ Việt Nam: nền đỏ, ngôi sao vàng năm cánh, biết cờ tượng trưng cho đất nước | B |
+| 31 | ✅ | Lá Cờ Đỏ Sao Vàng | Văn hóa & quê hương | Bản tin phóng viên | Nhận biết quốc kỳ Việt Nam: nền đỏ, ngôi sao vàng năm cánh, biết cờ tượng trưng cho đất nước | B |
 | 32 | ⏳ | Hạt Đậu Biết Làm Phép | Thực vật |  | Hiểu hạt nảy mầm thành cây khi có nước, đất và nắng | B |
 | 33 | ⏳ | Quả Trứng Biến Thành Bướm Thế Nào? | Động vật | Kể chuyện từng bước | Biết bướm lớn lên qua bốn bước: trứng, sâu, nhộng, bướm | B |
 | 34 | ⏳ | Thình Thịch, Tim Đang Đập | Cơ thể | Bác sĩ nhập vai | Biết tim nằm trong ngực đập suốt ngày, chạy nhảy thì tim đập nhanh hơn | B |
@@ -742,7 +742,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 240 | ⏳ | Khinh Khí Cầu Bay Lên Nhờ Gì? | Thế giới quanh bé | Trò chơi nhập vai | Biết khí nóng nhẹ hơn khí lạnh nên làm khinh khí cầu bay lên cao | C |
 | 241 | ⏳ | Thử Thách Ôn Tập: Bóng, Nam Châm, Cam | Khoa học vui | Leo thang thử thách | Ôn lại ba điều đã khám phá: bóng ngắn vào buổi trưa, nam châm hút đồ có sắt, cam bóc vỏ thì chìm | C |
 
-## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 49, còn 230
+## BÉ HỌC KỸ NĂNG (`ky`): 279 bài, đã đăng 50, còn 229
 
 | Tập | Trạng thái | Tiêu đề | Lĩnh vực | Mẫu kịch bản | Mục tiêu | Tuổi |
 |---|---|---|---|---|---|---|
@@ -795,7 +795,7 @@ Tạo tự động bằng `python3 library/catalog.py` (đừng sửa tay). ✅ 
 | 47 | ✅ | Quyển Sách Bị Nhăn | Việc nhà & trách nhiệm |  | Biết giữ gìn sách: lật nhẹ, cất đúng chỗ | B |
 | 48 | ✅ | Cảm Ơn Mẹ Vì Điều Gì? | Giao tiếp & lễ phép |  | Biết ơn và nói lời cảm ơn mẹ, người thân | B |
 | 49 | ✅ | Nhường Em Chiếc Ghế Mát | Bạn bè & xã hội |  | Biết nhường nhịn em nhỏ và bạn bè | B |
-| 50 | ⏳ | Tháp Đổ Rồi, Xây Lại Nào! | Tự chủ & tư duy |  | Kiên trì thử lại khi thất bại, không bỏ cuộc | B |
+| 50 | ✅ | Tháp Đổ Rồi, Xây Lại Nào! | Tự chủ & tư duy |  | Kiên trì thử lại khi thất bại, không bỏ cuộc | B |
 | 51 | ⏳ | Em Thấy Mệt Rồi, Mẹ Ơi | An toàn bản thân |  | Biết nói với người lớn khi thấy không khỏe và nghỉ ngơi | B |
 | 52 | ⏳ | Vòi Nước Quên Khóa Rồi | Việc nhà & trách nhiệm | Thám tử tìm manh mối | Biết khóa vòi nước khi không dùng và dùng nước vừa đủ khi rửa tay, đánh răng | B |
 | 53 | ⏳ | Nói Nhỏ Thôi, Đây Là Thư Viện | Giao tiếp & lễ phép | Tranh luận Tôm sai Vani sửa | Biết giữ yên lặng ở thư viện, đi nhẹ, nói nhỏ và không làm phiền người khác ở nơi công cộng | B |
