@@ -1,5 +1,5 @@
 {
- "n": 142,
+ "n": 143,
  "episodes": [
   {
    "code": "TV001",
@@ -2406,10 +2406,28 @@
    "topic": "BÉ TẬP ĐẾM — Rổ Nào Nhiều Nhất?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-28"
+  },
+  {
+   "code": "TV143",
+   "series": "kham",
+   "opening": "Anh ơi, lá cờ này là cờ gì vậy?",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🚩",
+    "⭐",
+    "🟥",
+    "🏫",
+    "👋",
+    "💛"
+   ],
+   "title": "Lá Cờ Đỏ Sao Vàng",
+   "topic": "BÉ KHÁM PHÁ — Lá Cờ Đỏ Sao Vàng",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-29"
   }
  ],
  "series": {
-  "kham": 30,
+  "kham": 31,
   "ky": 49,
   "dem": 26,
   "chu": 21
