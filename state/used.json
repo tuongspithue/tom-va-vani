@@ -1,5 +1,5 @@
 {
- "n": 144,
+ "n": 145,
  "episodes": [
   {
    "code": "TV001",
@@ -2444,11 +2444,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Tháp Đổ Rồi, Xây Lại Nào!",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-29"
+  },
+  {
+   "code": "TV145",
+   "series": "ky",
+   "opening": "Em thấy nóng và mệt quá...",
+   "bg": "phong_ngu",
+   "emoji": [
+    "🤒",
+    "🌡️",
+    "🛏️",
+    "💧",
+    "👩",
+    "💖",
+    "😌",
+    "🤗"
+   ],
+   "title": "Em Thấy Mệt Rồi, Mẹ Ơi",
+   "topic": "BÉ HỌC KỸ NĂNG — Em Thấy Mệt Rồi, Mẹ Ơi",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-29"
   }
  ],
  "series": {
   "kham": 31,
-  "ky": 50,
+  "ky": 51,
   "dem": 26,
   "chu": 21
  }
