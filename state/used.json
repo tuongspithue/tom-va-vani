@@ -1,5 +1,5 @@
 {
- "n": 146,
+ "n": 147,
  "episodes": [
   {
    "code": "TV001",
@@ -2484,11 +2484,31 @@
    "topic": "BÉ KHÁM PHÁ — Hạt Đậu Biết Làm Phép",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-30"
+  },
+  {
+   "code": "TV147",
+   "series": "ky",
+   "opening": "Ơ, nước chảy hoài kìa anh!",
+   "bg": "bep",
+   "emoji": [
+    "🚰",
+    "💧",
+    "🪣",
+    "💦",
+    "🤲",
+    "🪥",
+    "🌍",
+    "💙"
+   ],
+   "title": "Vòi Nước Quên Khóa Rồi",
+   "topic": "BÉ HỌC KỸ NĂNG — Vòi Nước Quên Khóa Rồi",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-30"
   }
  ],
  "series": {
   "kham": 32,
-  "ky": 51,
+  "ky": 52,
   "dem": 26,
   "chu": 21
  }
