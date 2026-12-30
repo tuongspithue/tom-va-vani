@@ -1,5 +1,5 @@
 {
- "n": 147,
+ "n": 148,
  "episodes": [
   {
    "code": "TV001",
@@ -2504,10 +2504,30 @@
    "topic": "BÉ HỌC KỸ NĂNG — Vòi Nước Quên Khóa Rồi",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-30"
+  },
+  {
+   "code": "TV148",
+   "series": "kham",
+   "opening": "Ơ, con sâu đâu rồi anh ơi?",
+   "bg": "vuon",
+   "emoji": [
+    "🐛",
+    "🍃",
+    "🥚^0.5",
+    "🛌",
+    "🦋",
+    "🌸",
+    "🥚",
+    "👋"
+   ],
+   "title": "Quả Trứng Biến Thành Bướm Thế Nào?",
+   "topic": "BÉ KHÁM PHÁ — Quả Trứng Biến Thành Bướm Thế Nào?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-30"
   }
  ],
  "series": {
-  "kham": 32,
+  "kham": 33,
   "ky": 52,
   "dem": 26,
   "chu": 21
