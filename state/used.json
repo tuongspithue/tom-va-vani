@@ -1,5 +1,5 @@
 {
- "n": 148,
+ "n": 149,
  "episodes": [
   {
    "code": "TV001",
@@ -2524,10 +2524,28 @@
    "topic": "BÉ KHÁM PHÁ — Quả Trứng Biến Thành Bướm Thế Nào?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-30"
+  },
+  {
+   "code": "TV149",
+   "series": "kham",
+   "opening": "Ơ, ngực Vani cứ thình thịch, như trống! [cười]",
+   "bg": "phong_khach",
+   "emoji": [
+    "🩺",
+    "❤️",
+    "🏃",
+    "😴",
+    "👋",
+    "💛"
+   ],
+   "title": "Thình Thịch, Tim Đang Đập",
+   "topic": "BÉ KHÁM PHÁ — Thình Thịch, Tim Đang Đập",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-30"
   }
  ],
  "series": {
-  "kham": 33,
+  "kham": 34,
   "ky": 52,
   "dem": 26,
   "chu": 21
