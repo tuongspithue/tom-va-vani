@@ -9,7 +9,7 @@ age: B
 look: chef,default|flower,book
 tags: #BàiToánGộpLại
 # hook|cho_que|🧺 🥚 🥚 🥚 🧺 🥚 🥚||||
-V? Ôi! Hai giỏ trứng của bà! Trứng lăn lốc cốc! [cười]
+V? Ôi! Hai giỏ trứng của bà! Trứng lăn lốc cốc như đi thi chạy! [cười]
 T? Giỏ này ba quả, giỏ kia hai quả!
 # problem|cho_que|🧺 🥚 🥚 🥚 🥚 🥚||||
 T~ Giỏ nhỏ quá, bà muốn gộp vào một giỏ.
@@ -44,7 +44,7 @@ V. Em có bốn viên bi vàng. Anh nhiều hơn mấy viên?
 # explore|phong_khach|🔵x6 🟡x4|||
 V! Mình ghép mỗi viên xanh với một viên vàng.
 T. Ghép được bốn cặp, anh còn thừa hai viên xanh.
-V! Hai viên xanh thừa ra, lẻ loi chờ bạn! [cười]
+V! Ô, hai viên xanh thừa ra, đứng một mình ngơ ngác! [cười]
 # answer|phong_khach|🔵x6 🟡x4|6-4||
 V. Nhiều hơn bao nhiêu thì làm phép trừ.
 T. Sáu trừ bốn bằng hai. Anh nhiều hơn hai viên.
@@ -63,7 +63,7 @@ age: B
 look: explorer,party|flag,wand
 tags: #ÍtHơnBaoNhiêu
 # hook|san_choi|📺 🎤||||
-V? Alô alô! Phóng viên Vani đưa tin đây! Nghe rõ chưa? [cười]
+V? Alô alô! Phóng viên Vani đưa tin đây! Em cầm micro như cầm kem! [cười]
 T! Anh nghe rõ rồi! Mời em đưa tin!
 # problem|san_choi|🍦x8 🍭x5||||
 V. Gian hàng kem bán được tám cây kem.
@@ -98,7 +98,7 @@ V? Hình có ba cạnh là hình gì nhỉ?
 # explore|lop_hoc|🔺|3||
 T! Đây là hình tam giác. Ba cạnh, ba góc.
 V. Hộp nữa có bốn cạnh bằng nhau.
-T! Ối, mấy cái góc chọc nhột tay anh! [cười]
+T! Ối, góc nhọn chọc nhột tay anh quá! [cười]
 # answer|lop_hoc|🟦|4||
 T. Đó là hình vuông. Một, hai, ba, bốn cạnh.
 V! Tam giác ba cạnh, hình vuông bốn cạnh.
@@ -118,7 +118,7 @@ look: pajama,default|book,flower
 tags: #ĐếmGóc #HìnhHọc
 # hook|phong_ngu|🪟||||
 T! Cửa sổ có ba góc! Anh đếm chắc luôn!
-V? Ơ! Vậy một góc đi chơi đâu rồi? [cười]
+V? Ơ! Vậy góc còn lại đi chơi đâu rồi? [cười]
 # problem|phong_ngu|🪟||||
 V~ Góc là chỗ hai cạnh gặp nhau.
 T? Vậy mình đếm từng góc nhé!
@@ -144,7 +144,7 @@ age: B
 look: party,default|balloon,flower
 tags: #QuyLuật #XếpHình
 # hook|phong_khach|🔴 🔵 🔴 🔵||||
-V? Ôi! Chuỗi hạt của em bị đứt rồi! Hạt lăn lốc cốc chui xuống gầm bàn! [cười]
+V? Ôi! Chuỗi hạt đứt rồi! Hạt lăn lốc cốc, chui tọt xuống gầm bàn! [cười]
 T? Mấy hạt này xâu theo thứ tự nào nhỉ?
 # problem|phong_khach|🔴 🔵 🔴 🔵 🔴||||
 T~ Đỏ, xanh, đỏ, xanh, đỏ, và tiếp theo là gì?
@@ -172,7 +172,7 @@ look: explorer,explorer|magnifier,flower
 tags: #QuyLuật #ThámTử
 # hook|vuon|🌹 🌹 🌼 🌹 🌹 🌼||||
 T? Hàng rào hoa có bí ẩn gì đây?
-V! Thám tử Vani ra quân! Ơ, chú ong cũng muốn làm thám tử! [cười]
+V! Thám tử Vani ra quân! Ô, chú ong cũng đeo kính làm thám tử! [cười]
 # problem|vuon|🌹 🌹 🌼 🌹 🌹 🌼 🌹||||
 V~ Hồng, hồng, cúc, hồng, hồng, cúc, hồng.
 T? Còn thiếu chỗ trống, trồng hoa gì tiếp?
@@ -201,7 +201,7 @@ tags: #Số21Đến30
 V? Xe buýt qua trạm hai mươi rồi!
 T? Bác tài hỏi: trạm sau tên gì nhỉ?
 # problem|dong_que|🚌 🚏|20||
-T~ Sau hai mươi, anh quên mất tiêu rồi! [cười]
+T~ Sau hai mươi... anh quên mất tiêu rồi! Đầu anh chạy chậm hơn xe! [cười]
 V. Mình đọc là hai mươi mốt, hai mươi hai.
 # explore|dong_que|🚌 🚏 🚏|22||
 T! Hai mươi mốt, hai mươi hai, hai mươi ba.
@@ -226,7 +226,7 @@ look: explorer,rain|flower,umbrella
 tags: #ĐếmTheoChục
 # hook|dong_que|🥕x10||||
 V? Ôi! Cà rốt ông nhổ nhiều quá!
-T? Đếm từng củ thì tới mai chưa xong! Em buồn ngủ rồi! [cười]
+T? Đếm từng củ thì tới mai chưa xong! Anh ngáp rồi nè! [cười]
 # problem|dong_que|🥕x10||||
 T~ Ông buộc mỗi bó mười củ cà rốt.
 V. Mười củ là một chục, mình đếm theo bó nhé.
@@ -256,7 +256,7 @@ V? Oa! Cô giáo có nhiều kẹo quá!
 T? Có ba hộp đầy và mấy viên lẻ!
 # problem|lop_hoc|📦 📦 📦 🍬 🍬 🍬 🍬 🍬||||
 T~ Mỗi hộp mười viên, ba hộp là ba chục.
-V. Còn năm viên lẻ, nhảy ra khỏi hộp trốn! [cười]
+V. Ô, còn năm viên lẻ nhảy ra khỏi hộp, trốn cô giáo! [cười]
 # explore|lop_hoc|📦 📦 📦 🍬 🍬 🍬 🍬 🍬|35||
 V! Ba chục là ba mươi.
 T! Ba mươi, thêm một, hai, ba, bốn, năm!
@@ -287,7 +287,7 @@ V. Mười cái cộng năm cái, tất cả bao nhiêu?
 # explore|bep|🥟x10 🍩x5|10+5|c|
 V! Không cần đếm lại từ đầu.
 T! Mười, rồi đếm tiếp: mười một, mười hai, mười ba, mười bốn, mười lăm!
-V! Bánh bao nóng hổi, thổi phù phù! [cười]
+V! Bánh bao nóng hổi! Anh Tôm thổi phù phù cái mũi luôn! [cười]
 # answer|bep|🥟x10 🍩x5|10+5||
 V. Mười cộng năm bằng mười lăm.
 T. Mười cộng một số, dễ như ăn bánh! Mà anh ăn thật luôn! [cười]
@@ -314,7 +314,7 @@ V. Bà gửi thêm ba quả chanh. Tất cả bao nhiêu?
 # explore|phong_ngu|🍊x12 🍋x3|12+3|c|
 V! Mình cộng mười hai với ba.
 T! Mười hai, mười ba, mười bốn, mười lăm!
-V! Cam lăn lóc cóc ra khỏi thư kìa! [cười]
+V! Oa, cam lăn lóc cóc ra khỏi thư kìa! [cười]
 # answer|phong_ngu|🍊x12 🍋x3|12+3||
 V. Mười hai cộng ba bằng mười lăm.
 T. Đếm tiếp từ số lớn cho nhanh nhé.
@@ -336,7 +336,7 @@ tags: #TrừKhôngNhớ
 T! Máy thổi được mười lăm quả bóng bay!
 V? Ô! Có quả bay lên trời đi chơi mất rồi!
 # problem|san_choi|🎈x12 ☁️||||
-V~ Ba quả bay mất, chắc đi tìm mây chơi! [cười]
+V~ Ba quả bay mất, chắc đi tìm mây chơi trốn tìm! [cười]
 T? Mười lăm trừ ba, còn lại mấy quả?
 # explore|san_choi|🎈x12|15-3|c|
 T! Mình đếm những quả còn lại nhé.
@@ -368,10 +368,10 @@ V. Mười bốn trừ bốn còn bao nhiêu chú?
 # explore|bien|🐟x10|14-4|c|
 V! Mười bốn gồm một chục và bốn.
 T! Bớt bốn đi, còn lại một chục. Đếm xem nhé!
-V! Mấy chú cá nhảy múa, bắn nước ướt cả mũi Tôm! [cười]
+V! Cá nhảy múa, bắn nước ướt cả mũi anh Tôm! [cười]
 # answer|bien|🐟x10|14-4||
 V. Mười bốn trừ bốn bằng mười.
-T. Mẹo: bớt số lẻ trước, còn tròn một chục, gọn như cái rổ!
+T. Mẹo: bớt số lẻ trước, còn tròn một chục, gọn ghẽ!
 # interact|bien|🐟x13|||5
 T? Có mười ba chú cá, bớt ba chú. Còn bao nhiêu chú?
 # end|bien|🐟x10|13-3||
@@ -388,7 +388,7 @@ look: explorer,explorer|flag,magnifier
 tags: #ÔnTậpTrongHaiMươi
 # hook|phong_ngu|🚀 ⭐ ⭐||||
 T! Tên lửa cất cánh, có ba trạm vũ trụ!
-V? Giải sai là tên lửa kêu pịt pịt đó! [cười]
+V? Giải sai là tên lửa kêu pịt pịt, rồi đứng im đó! [cười]
 # problem|phong_ngu|🚀 ⭐x12 ⭐x4||||
 V~ Trạm một: mười hai cộng bốn bằng mấy?
 T. Mười sáu! Tên lửa bay vèo vèo!
@@ -414,7 +414,7 @@ age: C
 look: party,sport|balloon,flag
 tags: #SốChẵnSốLẻ
 # hook|san_choi|🧒x6||||
-V? Có sáu bạn muốn nhảy cặp đôi!
+V? Oa! Có sáu bạn muốn nhảy cặp đôi!
 T? Mỗi cặp hai bạn, ai cũng có đôi chứ?
 # problem|san_choi|🧒x6||||
 T~ Mình ghép từng cặp xem sao.

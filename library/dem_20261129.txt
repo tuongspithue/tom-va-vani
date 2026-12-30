@@ -439,7 +439,7 @@ age: B
 look: pajama,pajama|flower,wand
 tags: #SốKhông
 # hook|phong_ngu|📦||||
-V? Hộp trống trơn! Chỉ có gió bay vèo vèo! [cười]
+V? Ô! Hộp trống trơn! Chỉ có gió vào ở thôi! [cười]
 T? Em bỏ vào hộp không món nào. Hộp có gì?
 # problem|phong_ngu|🧸 🧸 🧸 📦||||
 T~ Có ba gấu bông. Thêm không gấu bông nữa.
@@ -448,7 +448,7 @@ V. Không thêm gì thì vẫn là ba!
 V! Một, hai, ba. Ba cộng không bằng ba.
 T! Ba trừ không cũng bằng ba.
 V. Không cộng thêm gì, không bớt đi gì.
-T! Ô, thêm không gấu, mà gấu ngó quanh tìm bạn! [cười]
+T! Ô, thêm không gấu mà gấu bông ngó quanh tìm bạn mới! [cười]
 # answer|phong_ngu|📦 🧸|3-3||
 T. Còn nếu bớt cả ba gấu bông thì sao?
 V. Ba trừ ba bằng không. Hộp trống rỗng!
@@ -466,7 +466,7 @@ age: B
 look: sport,sport|flag,balloon
 tags: #ÔnTậpCộngTrừ
 # hook|san_choi|🏎️ 🏁||||
-T! Cuộc đua bắt đầu! Anh kêu vroom vroom thật vang! [cười]
+T! Cuộc đua bắt đầu! Vroom vroom! Anh kêu vang cả sân đua! [cười]
 V? Trả lời sai là xe không chạy được!
 # problem|san_choi|🏎️ 🏁||||
 V~ Vòng một: sáu cộng ba bằng mấy?
@@ -475,7 +475,7 @@ T. Chín! Xe chạy vèo vèo!
 T! Vòng hai: có tám xe, ba xe vào trạm.
 V! Tám trừ ba bằng năm xe còn đua.
 T. Vòng ba sắp tới rồi!
-V! Ôi, xe vào trạm ăn kem luôn rồi! [cười]
+V! Ôi, một chú xe dừng lại ngắm hoa luôn rồi! [cười]
 # answer|san_choi|🏎️ 🏁|||
 V. Vòng ba: mười gồm bốn và mấy?
 T. Mười tách thành bốn và sáu.
@@ -494,7 +494,7 @@ look: explorer,rain|flag,umbrella
 tags: #BàiToánLờiVăn
 # hook|bien|🐟 🐟 🐟 🐟||||
 V? Hồ cá nhà bác Hải có bốn chú cá.
-T! Bác thả cá vào hồ! Tõm tõm, nước bắn tung tóe! [cười]
+T! Bác thả cá vào hồ! Tõm tõm! Nước bắn ướt cả áo bác! [cười]
 # problem|bien|🐟 🐟 🐟 🐟 🐠 🐠 🐠||||
 T~ Bác thả thêm ba chú cá vàng.
 V. Hỏi hồ cá có tất cả mấy chú?
@@ -502,7 +502,7 @@ V. Hỏi hồ cá có tất cả mấy chú?
 V! Bốn chú cá xanh, thêm ba chú cá vàng.
 T! Một, hai, ba, bốn, năm, sáu, bảy!
 V. Phép tính là bốn cộng ba bằng bảy.
-T! Ôi, cá vàng chào cá xanh bằng bong bóng! [cười]
+T! Oa, cá vàng chào cá xanh bằng bong bóng bùm bùm! [cười]
 # answer|bien|🐟 🐟 🐟 🐟 🐠 🐠 🐠|4+3||
 T. Đọc kỹ bài toán, thấy thêm vào thì làm phép cộng.
 V. Hồ có bảy chú cá.
@@ -521,7 +521,7 @@ look: rain,rain|umbrella,brush
 tags: #BàiToánBớtĐi
 # hook|troi_mua|🐌 🐌 🐌 🐌 🐌 🐌||||
 V? Mưa tạnh rồi! Có sáu bạn ốc sên!
-T? Ơ! Hai bạn bò đi rồi! Nhanh như chớp luôn! [cười]
+T? Ơ! Hai bạn bò đi rồi! Nhanh như chớp, nhanh hơn cả anh! [cười]
 # problem|troi_mua|🐌 🐌 🐌 🐌 🍃||||
 T~ Có hai bạn ốc sên bò đi tìm lá.
 V. Hỏi còn lại mấy bạn ốc sên?
