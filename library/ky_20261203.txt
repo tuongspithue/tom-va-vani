@@ -531,14 +531,14 @@ T~ Nhưng anh thèm lắm rồi.
 V. Khi chờ, mình hát một bài.
 T. Hoặc nhìn đi chỗ khác cho đỡ thèm.
 # explore|bep|🍬 🍬 😊||r|0
-T! Chờ xong, anh có hai viên kẹo.
+T! Oa! Chờ xong, anh có hai viên kẹo!
 V. Biết chờ là biết kiên nhẫn đó.
 T! Anh hát ba bài mà tưởng chờ cả năm! [cười]
 # interact|bep|🍬 ⏳ 🍬 🙋|||5
 T? Bé chọn một viên ngay hay hai viên sau?
 # end|bep|⏳ 🍬 🍬 😊|||0
 V. Biết chờ thì được phần lớn hơn.
-T! Chờ đợi cũng là một sức mạnh. [cười chung]
+T! Chờ xong, kẹo ngọt gấp đôi, vui gấp ba! [cười chung]
 
 === ky 158
 title: Chuẩn Bị Đi Biển, Tôm Quên Gì Rồi?
@@ -556,7 +556,7 @@ V? Mai đi biển, anh chuẩn bị gì chưa?
 T! Anh mang mỗi cái xẻng, đào cả biển luôn! [cười]
 # problem|bien|🏖️ ☀️ 🥵 🥤|||0
 V~ Nắng to, không có mũ và nước thì sao?
-T. Ôi, anh quên nhiều thứ quá.
+T? Ôi! Anh quên mũ, quên nước, quên hết!
 # explore|bien|📝 ✏️ ✅||r|0
 V. Bước một, mình viết danh sách đồ.
 T. Bước hai, mình bỏ từng món vào ba lô.
@@ -568,7 +568,7 @@ T! Còn vịt cao su, bỏ vào cuối cùng. Cạc cạc! [cười]
 V? Trước khi đi, bé làm gì với danh sách?
 # end|bien|📝 🎒 ✅ 😊|||0
 T. Viết danh sách rồi kiểm từng món.
-V! Chuẩn bị kỹ, chuyến đi thật vui. [cười chung]
+V! Có danh sách rồi, anh khỏi đội xẻng thay mũ! [cười chung]
 
 === ky 159
 title: Thử Thách Ba Vòng Tiền, Giờ Và Giúp Bạn
@@ -598,4 +598,4 @@ V! Tôm vỗ tay mạnh quá, cúp vàng nhảy lên! [cười]
 T? Bé thích chọn vòng nào nhất?
 # end|lop_hoc|🏆 💰 ⏱️ 👏|||0
 V. Chia tiền khôn, biết giờ, biết cổ vũ.
-T! Bé thắng cả ba vòng rồi. [cười chung]
+T! Cúp vàng là của bé rồi! Anh xin chạm thử nhé! [cười chung]

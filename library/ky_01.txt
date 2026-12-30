@@ -1713,7 +1713,7 @@ tags: #MànHình #KỹNăngSống #BéHọcKỹNăng
 mau: Tranh luận Tôm sai Vani sửa
 # hook|phong_khach|📺 📱 😵|||0
 V! Anh Tôm xem ti vi hoài, mắt đỏ rồi!
-T- Thêm một chút nữa thôi mà… ti vi cứ níu anh lại! [cười]
+T- Thêm một chút thôi! Ti vi dính anh như keo! [cười]
 # problem|phong_khach|📺 👀 ⏰|||0
 V~ Xem lâu quá, mắt mỏi và đau đầu.
 T~ Ừ nhỉ, anh thấy mắt cay cay.
@@ -1723,12 +1723,12 @@ T. Hết giờ thì mình tắt ngay nhé.
 # explore|san_choi|⚽ 🧩 📚|||0
 V! Mình đi chơi bóng, xếp hình, đọc sách!
 T! Nhiều trò vui hơn ti vi nữa.
-V! Chơi bóng xong, anh quên luôn ti vi! [cười]
+V! Chơi bóng một hồi, ti vi tủi thân luôn! [cười]
 # interact|phong_khach|📺 ⏰ ⚽ 🧩|||4
 T? Bé chọn: tắt ti vi đi chơi, hay xem thêm nữa?
 # end|san_choi|⚽ 🧩 ⏰|||0
 V. Xem vừa đủ rồi tắt máy.
-T! Mắt khỏe, bé thêm vui. [cười chung]
+T! Ti vi nghỉ, mắt anh cũng nghỉ. Hai bên huề! [cười chung]
 
 === ky 61
 title: Em Không Cho Mượn Được, Xin Lỗi Bạn
@@ -1756,8 +1756,9 @@ V. Bạn đồng ý chơi xếp hình cùng em!
 T. Từ chối lịch sự thì bạn vẫn vui.
 # interact|phong_khach|🚗 🙏||r|5
 T? Chưa muốn cho mượn, bé nên nói thế nào?
-# end|phong_khach|🙏 🧩|||
-V! Xin lỗi bạn, mình chơi trò khác nhé! [cười chung]
+# end|phong_khach|🙏 🧩 🚗|||
+V! Xin lỗi bạn, mình chơi trò khác nhé!
+T! Xe đứng nghỉ, xếp hình ra sân khấu! [cười chung]
 
 === ky 62
 title: Hôm Nay Bà Đón Con, Mẹ Đâu Rồi?
@@ -1786,7 +1787,8 @@ T. Có nhiều người yêu thương mình lắm.
 # interact|troi_mua|👵 👩||r|5
 T? Hôm nay bà đón, tối mẹ có về nhà không?
 # end|troi_mua|👩 🏠 💖|||
-V! Mẹ có về! Bé yên tâm nhé! [cười chung]
+V! Mẹ có về! Bé yên tâm nhé!
+T! Còn cái đuôi anh thì về cùng bà! [cười chung]
 
 === ky 63
 title: Chung Tay Xây Tòa Lâu Đài

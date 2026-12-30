@@ -23,12 +23,12 @@ T! Nhẹ nhàng thôi, không dụi mạnh.
 V! Nước nhỏ tong tong từ cằm anh! [cười]
 # answer|phong_ngu|🧻 😊 ✨|||0
 V. Xong rồi, lau khô bằng khăn sạch.
-T! Mặt anh sáng bóng luôn này!
+T! Oa! Mặt anh sáng bóng luôn này!
 # interact|phong_ngu|💧 👀 👃 🙋|||5
 V? Bé thử chỉ xem rửa mắt ở đâu?
 # end|phong_ngu|💦 😊 ✨|||0
 T. Rửa mặt sạch, ngày mới thật vui.
-V! Mắt mũi má cằm đều sạch bong rồi. [cười chung]
+V! Hết lem rồi! Anh sạch như trứng bóc! [cười chung]
 
 === ky 161
 title: Sợi Dây Giày Rối Như Tổ Chim
@@ -58,7 +58,7 @@ V! Tai thỏ ơi, đứng yên nha, đừng chạy! [cười]
 V? Hai vòng dây giống cái gì nhỉ?
 # end|san_choi|👟 🎀 🐰 😊|||0
 T. Giống tai thỏ, và giày buộc xong rồi.
-V! Chậm mà chắc, bé buộc được ngay. [cười chung]
+V! Đôi tai thỏ ngoan rồi, giày không chạy trốn nữa! [cười chung]
 
 === ky 162
 title: Nuốt Vội Hay Nhai Kỹ?
@@ -87,7 +87,7 @@ V! Thức ăn nhỏ, bụng làm việc nhẹ hơn.
 # interact|bep|🦷 🍚 🐢 🙋|||5
 V? Bé ăn nhanh hay ăn chậm như rùa?
 # end|bep|🐢 🍚 🦷 😊|||0
-T. Ăn chậm như rùa, bụng khỏe vui vẻ. [cười chung]
+T! Anh ăn như rùa, bụng reo hoan hô! [cười chung]
 
 === ky 163
 title: Cái Lưng Cong Như Con Tôm
@@ -117,7 +117,7 @@ V! Giờ anh thẳng như cây tre, hết giống con tôm! [cười]
 V? Bé chỉ xem chân đặt ở đâu?
 # end|lop_hoc|🪑 🦶 😊|||0
 T. Chân chạm sàn, lưng thẳng, mắt xa sách.
-V! Học bài thật thoải mái. [cười chung]
+V! Tôm thẳng lưng đẹp hơn tôm hấp đó! [cười chung]
 
 === ky 164
 title: Kẹo Ngọt Có Vui Mãi Được Không?
@@ -147,7 +147,7 @@ V! Anh súc miệng xong, răng cười lấp lánh! [cười]
 V? Bé chọn món nào ăn nhiều hơn?
 # end|phong_khach|🍎 🥦 🍬 😊|||0
 T. Rau trái ăn nhiều, kẹo ăn vừa thôi.
-V! Răng chắc, bé khỏe mạnh. [cười chung]
+V! Răng chắc rồi, kẹo hết dọa răng được nữa! [cười chung]
 
 === ky 165
 title: Phòng Khám Ghé Chơi Nhẹ Nhàng
@@ -177,7 +177,7 @@ V! Tim anh thì thầm với ống nghe: bình tĩnh nào! [cười]
 V? Bé thử hít thở thật chậm cùng anh nhé?
 # end|phong_khach|🏥 😊 💓|||0
 T. Bớt lo rồi, tim đập chậm lại.
-V! Có mẹ bên cạnh, bé thật dũng cảm. [cười chung]
+V! Bác sĩ Vani khám xong, anh khỏe như vâm! [cười chung]
 
 === ky 166
 title: Đêm Ở Nhà Bà, Nhớ Mẹ Quá
@@ -237,7 +237,7 @@ V! Gối nghe sói hét, chỉ phì một tiếng! [cười]
 V? Bé giận thì chọn gối, vẽ hay kể?
 # end|dong_que|🐺 🛏️ 🖍️ 😊|||0
 T. Ôm gối, vẽ tranh, hoặc kể cho mẹ.
-V! Cơn giận nhỏ lại, sói thấy nhẹ lòng. [cười chung]
+V! Gối phồng lên, giận xẹp xuống, sói nhẹ lòng! [cười chung]
 
 === ky 168
 title: Khách Đến Nhà, Tôm Làm Gì?
@@ -267,7 +267,7 @@ V! Anh rót nước mời bác, đừng rót ra bàn nhé! [cười]
 V? Khách đến, bé nói gì đầu tiên?
 # end|phong_khach|🙇 🍵 😊|||0
 T. Chào bác, mời bác ngồi, mời bác uống nước.
-V! Khách vui, nhà ấm áp. [cười chung]
+V! Khách vui, nhà ấm, anh hết đứng như tượng! [cười chung]
 
 === ky 169
 title: Luật Chơi Là Của Tất Cả Mọi Người
@@ -297,7 +297,7 @@ V! Anh la 'tôi thắng!' khi chưa ai bắt đầu! [cười]
 V? Trước khi chơi, bé làm gì đầu tiên?
 # end|san_choi|📜 ⚽ 😊|||0
 T. Nói luật chơi và cùng đồng ý.
-V! Chơi công bằng, ai cũng vui. [cười chung]
+V! Có luật rồi, bóng cũng không dám chạy trốn! [cười chung]
 
 === ky 170
 title: Ly Nước Đổ Rồi, Ai Làm Đổ?
@@ -327,7 +327,7 @@ V! Ôi, bàn sạch bóng như gương! [cười]
 V? Bạn vô ý làm đổ, bé nói gì?
 # end|lop_hoc|🥛 🧻 😊|||0
 T. Không sao đâu, mình cùng lau nhé.
-V! Tha thứ làm bạn bè thêm gần. [cười chung]
+V! Tha thứ xong, vở hong khô, bạn thêm thân! [cười chung]
 
 === ky 171
 title: Nói Sau Lưng Bạn Có Đúng Không?
@@ -357,7 +357,7 @@ T! Anh khen xong, bạn cười toe luôn! [cười]
 V? Nói xấu sau lưng bạn, đúng hay sai?
 # end|san_choi|❌ 🎨 😊|||0
 T. Sai rồi, mình nói tốt hoặc nói thẳng.
-V! Bạn bè tin nhau thì chơi vui. [cười chung]
+V! Miệng anh giờ chỉ nói lời hay thôi nhé! [cười chung]
 
 === ky 172
 title: Cửa Sổ Cao Không Phải Chỗ Trèo
@@ -387,7 +387,7 @@ V! Bóng ra sân rồi, nó mừng lắm! [cười]
 V? Bóng sát cửa sổ cao, bé làm gì?
 # end|phong_khach|👩 🏀 😊|||0
 T. Không trèo, gọi người lớn giúp.
-V! Chơi ở nơi an toàn, bé nhớ nhé. [cười chung]
+V! Chơi ở nơi an toàn, bé nhớ nhé.
 
 === ky 173
 title: Hạt Nhỏ Không Bỏ Vào Mũi
@@ -507,7 +507,7 @@ V! Kim ngắn lười, đứng nghỉ giữa hai số! [cười]
 V? Kim dài chỉ số sáu là giờ gì?
 # end|lop_hoc|🕧 6️⃣ 😊|||0
 T. Kim dài số sáu là giờ rưỡi.
-V! Bé đọc giờ rưỡi giỏi quá. [cười chung]
+V! Đúng rồi! Giờ rưỡi, bụng anh reo ăn sáng! [cười chung]
 
 === ky 177
 title: Một Bó Rau Giá Bao Nhiêu Ạ?
@@ -537,7 +537,7 @@ V! Cô cười, rau cũng cười theo! [cười]
 V? Trước khi mua, bé hỏi gì?
 # end|cho_que|🥬 💰 😊|||0
 T. Hỏi giá, nói cảm ơn thật lễ phép.
-V! Đi chợ cùng mẹ vui ghê. [cười chung]
+V! Rau được hỏi giá xong, vui như được đi chơi! [cười chung]
 
 === ky 178
 title: Phụ Mẹ Nhặt Rau Từng Bước
