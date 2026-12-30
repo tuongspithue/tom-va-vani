@@ -306,7 +306,7 @@ T. Dừa còn có cơm trắng thơm.
 # interact|vuon|🥥 🌴||r|5
 V? Bé nghe nhé: dừa. Vần là ưa hay ua?
 # end|vuon|🥥 🎉|ưa||
-T! Là ưa! Dừa, dừa, dừa! [cười chung]
+T! Là ưa! Dừa ơi, cho anh xin ngụm nước nha! [cười chung]
 === chu 84
 title: Nhiệm Vụ Khẩn: Hái Hoa Tặng Cô
 cover: Vần oa
@@ -446,7 +446,7 @@ V. Hành trình thật vui! Anh bò ngang như cua! [cười]
 # interact|dong_que|🥤 🦀 🥥||r|5
 V? Bé nghe nhé: dừa. Vần là ia, ua hay ưa?
 # end|dong_que|🥥 🎉|ưa||
-T! Là ưa! Dừa, dừa, dừa! [cười chung]
+T! Là ưa! Dừa, dừa! Cua đòi uống nước dừa nữa kìa! [cười chung]
 === chu 89
 title: Chuyện Có Vần Trước Giờ Ngủ: Mẹ Có Cá
 cover: Đọc câu ba chữ

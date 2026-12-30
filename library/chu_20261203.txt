@@ -54,7 +54,7 @@ V. Chữ đầu viết hoa, trông đẹp quá!
 # interact|lop_hoc|📝 👧||r|5
 V? Tên bạn Na, viết hoa chữ nào? Bé chỉ nhé!
 # end|lop_hoc|📝 👧 🎉|Na||
-T! Chữ nờ viết hoa! Giỏi lắm! [cười chung]
+T! Chữ nờ viết hoa! Tên Na đội mũ nè! [cười chung]
 === chu 115
 title: Nhà Hàng Chợ Quê: Chuối Hay Truối?
 cover: Phân biệt ch và tr
@@ -110,7 +110,7 @@ T. Thám tử sửa bảng xong, sóc cười tít mắt! [cười]
 # interact|vuon|🪷 🚗||r|5
 V? Xe viết bằng s hay x? Bé chọn nhé!
 # end|vuon|🚗 🔍 🎉|x||
-T! Là x! Xe, xe, xe! Giỏi lắm! [cười chung]
+T! Là x! Xe chạy bon bon, sóc ngồi lắc lư! [cười chung]
 === chu 117
 title: Hộp Quà Kêu Be Be: Dê Hay Rê?
 cover: Phân biệt d, gi, r
@@ -138,7 +138,7 @@ V. Mở hộp ra, dê bông thật xinh!
 # interact|phong_khach|🐐 👟 🧺||r|5
 V? Rổ viết d, gi hay r? Bé chọn nhé!
 # end|phong_khach|🧺 🎁 🎉|r||
-T! Là r! Rổ, rổ, rổ! Giỏi lắm! [cười chung]
+T! Là r! Rổ không kêu be be đâu nha! [cười chung]
 === chu 118
 title: Máy Đọc Chữ Nhầm: Nón Hay Lón?
 cover: Phân biệt l và n
@@ -166,7 +166,7 @@ T. Máy hết hỏng rồi, còn đội nón cho vui! [cười]
 # interact|lop_hoc|👒 🍃||r|5
 V? Nón viết l hay n? Bé chọn nhé!
 # end|lop_hoc|👒 🤖 🎉|n||
-T! Là n! Nón, nón, nón! Giỏi lắm! [cười chung]
+T! Là n! Nón lá đội đầu, mát rượi! [cười chung]
 === chu 119
 title: Ngược Đời: Mặt Trời Tối Om Giữa Ngày?
 cover: Từ trái nghĩa
@@ -250,7 +250,7 @@ T. Thư viện hết lộn xộn, thẻ chữ ngủ ngon rồi! [cười]
 # interact|lop_hoc|🐱 ✏️ 🏃||r|5
 V? Chạy là con vật hay việc làm? Bé chọn nhé!
 # end|lop_hoc|🏃 🎉|chạy||
-T! Việc làm! Chạy là việc làm! Giỏi lắm! [cười chung]
+T! Việc làm! Anh chạy ba vòng luôn nè! [cười chung]
 === chu 122
 title: Thử Thách Đặt Câu: Hoa Đỏ Dài Dần Ra
 cover: Đặt câu dài dần
@@ -306,7 +306,7 @@ T. Thám tử tìm ra lý do, mũ cũng khô ráo! [cười]
 # interact|troi_mua|☂️ 🌧️||r|5
 V? Vì sao bé không ướt? Bé trả lời nhé!
 # end|troi_mua|☂️ 🎉|ô||
-T! Vì bé mang ô! Giỏi lắm! [cười chung]
+T! Vì bé mang ô! Mưa rơi, mà bé khô ráo! [cười chung]
 === chu 124
 title: Đồng Dao Bốn Câu: Anh, Anh, Anh, Anh
 cover: Thơ vần anh
@@ -418,7 +418,7 @@ V. Trứng rán vàng ươm, thơm đến nỗi anh Tôm ngó vô luôn! [cườ
 # interact|bep|🧼 🥚 🍳||r|5
 V? Việc nào làm đầu tiên? Bé chọn nhé!
 # end|bep|🧼 🎉|||
-T! Rửa tay trước! Giỏi lắm! [cười chung]
+T! Rửa tay trước! Tay sạch bong như xà phòng! [cười chung]
 === chu 128
 title: Vani Hỏi: Chữ Và Làm Nhiệm Vụ Gì?
 cover: Từ nối và
@@ -446,7 +446,7 @@ T. Có chữ và, anh với em không bị dính nhau! [cười]
 # interact|san_choi|👦 👧||r|5
 V? Tôm và Vani. Chữ nào nối hai bạn? Bé nói nhé!
 # end|san_choi|👦 👧 🎉|và||
-T! Là chữ và! Giỏi lắm! [cười chung]
+T! Là chữ và! Tôm và Vani, hai bạn thân nè! [cười chung]
 === chu 129
 title: Cô Giáo Tôm Đọc, Học Trò Vani Viết
 cover: Nghe đọc, viết câu
@@ -530,7 +530,7 @@ T. Bác nông dân rất cảm ơn bác trâu.
 # interact|dong_que|🐃 🌾||r|5
 V? Trâu giúp bác nông dân làm gì? Bé trả lời nhé!
 # end|dong_que|🐃 🌾 🎉|cày||
-T! Trâu cày ruộng! Giỏi lắm! [cười chung]
+T! Trâu cày ruộng! Bác trâu còn nhai cỏ rộp rộp! [cười chung]
 === chu 132
 title: Thử Thách Ba Vòng: Chợ, Sóc, Nón
 cover: Ôn ch, s, n
@@ -558,4 +558,4 @@ V. Nón viết n, vì nờ nón, nón!
 # interact|phong_khach|🛒 🐿️ 👒||r|5
 V? Chợ bắt đầu bằng ch hay tr? Bé chọn nhé!
 # end|phong_khach|🛒 🏅|ch||
-T! Là ch! Hai anh em nhận huy hiệu! [cười chung]
+T! Là ch! Chợ, chợ! Sóc đội nón nhận huy hiệu nữa! [cười chung]

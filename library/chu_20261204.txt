@@ -26,7 +26,7 @@ T. Thám tử phá án nhờ vần ai!
 # interact|lop_hoc|📖 ✌️ 🔍||r|5
 V? Cái, hai, bài có cùng vần gì? Bé nói nhé!
 # end|lop_hoc|📖 🔍 🎉|ai||
-T! Vần ai! Giỏi lắm! [cười chung]
+T! Vần ai! Bài nằm dưới cặp, thám tử đeo kính ngược! [cười chung]
 === chu 134
 title: Máy Bay Kìa! Tôm Vẫy Tay, Đọc Sai
 cover: Vần ay
@@ -54,7 +54,7 @@ V. Đúng rồi! Anh đọc đúng vần ay rồi.
 # interact|san_choi|✋ ✈️||r|5
 V? Tay, máy, bay cùng vần gì? Bé nói nhé!
 # end|san_choi|✋ ✈️ 🎉|ay||
-T! Vần ay! Giỏi quá! [cười chung]
+T! Vần ay! Tay vẫy, máy bay vẫy lại! [cười chung]
 === chu 135
 title: Bản Tin Nóng: Cá Quẫy Trong Ao
 cover: Vần ao
@@ -138,7 +138,7 @@ T. Mèo, heo, leo đều có vần eo.
 # interact|phong_ngu|🐱 🐷 🌳||r|5
 V? Mèo, heo, leo cùng vần gì? Bé nói nhé!
 # end|phong_ngu|🐱 🐷 🎉|eo||
-T! Vần eo! Giỏi lắm! [cười chung]
+T! Vần eo! Mèo meo meo, heo cũng meo theo! [cười chung]
 === chu 138
 title: Đố Vui Ba Vòng: Hai, Tay, Sao
 cover: Ôn vần ai, ay, ao
@@ -166,7 +166,7 @@ V. Sao vần ao. Ba vần khác nhau nhé!
 # interact|phong_khach|✋ ⭐||r|5
 V? Tay có vần gì? Ai, ay hay ao? Bé chọn nhé!
 # end|phong_khach|✋ 🏅|ay||
-T! Là vần ay! Hai anh em nhận huy hiệu! [cười chung]
+T! Là vần ay! Tay giơ cao, huy hiệu về tay! [cười chung]
 === chu 139
 title: Dã Ngoại Trên Đồi, Quên Mang Xôi
 cover: Vần ôi
@@ -194,7 +194,7 @@ V. Vui quá, ta ăn xôi trên đồi!
 # interact|vuon|⛰️ 🍚 🙋||r|5
 V? Đồi, xôi, tôi có vần gì? Bé nói nhé!
 # end|vuon|⛰️ 🍚 🎉|ôi||
-T! Vần ôi! Giỏi lắm! [cười chung]
+T! Vần ôi! Xôi ơi, anh đói bụng rồi! [cười chung]
 === chu 140
 title: Ra Biển Bơi, Áo Mới Phải Có Vần
 cover: Vần ơi

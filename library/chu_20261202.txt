@@ -166,7 +166,7 @@ V. Gà đẻ hoài, mình làm bánh khỏi hết! [cười]
 # interact|vuon|🐔 🥚||r|5
 V? Gà đẻ gì? Bé đọc câu hai nhé!
 # end|vuon|🥚 🎉|||
-T! Gà đẻ trứng! Giỏi lắm! [cười chung]
+T! Gà đẻ trứng! Cục tác, cục tác, trứng tròn xoe! [cười chung]
 === chu 99
 title: Bình Nước Bị Dán Sai Nhãn Nóng Lạnh
 cover: Từ trái nghĩa nóng lạnh
@@ -502,7 +502,7 @@ V. Thám tử nhí trả lời đúng hết!
 # interact|vuon|👧 🌷 🌳||r|5
 V? Bé Na ở đâu? Bé trả lời nhé!
 # end|vuon|🌷 🌳 🎉|||
-T! Bé Na ở vườn! Giỏi lắm! [cười chung]
+T! Bé Na ở vườn! Hoa no nước, giày cũng no nước! [cười chung]
 === chu 111
 title: Thư Của Bà Có Dấu Gì Lạ Thế?
 cover: Dấu chấm hỏi
@@ -530,7 +530,7 @@ T. Câu trả lời thì có dấu chấm, tròn như hạt đậu! [cười]
 # interact|dong_que|✉️ ❓||r|5
 V? Câu hỏi cuối có dấu gì? Bé nói nhé!
 # end|dong_que|❓ 🎉|||
-T! Dấu chấm hỏi! Giỏi lắm! [cười chung]
+T! Dấu chấm hỏi! Cong cong như cái móc câu! [cười chung]
 === chu 112
 title: Đố Vui Ba Vòng: Nghe, Ghế, Kéo
 cover: Ôn luật ngh, gh, k
