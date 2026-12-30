@@ -1,5 +1,5 @@
 {
- "n": 145,
+ "n": 146,
  "episodes": [
   {
    "code": "TV001",
@@ -2464,10 +2464,30 @@
    "topic": "BÉ HỌC KỸ NĂNG — Em Thấy Mệt Rồi, Mẹ Ơi",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-29"
+  },
+  {
+   "code": "TV146",
+   "series": "kham",
+   "opening": "Hạt đậu nhỏ xíu à anh? Bằng hạt bụi! [cười]",
+   "bg": "vuon",
+   "emoji": [
+    "🫘",
+    "🪴",
+    "💧",
+    "☀️",
+    "🌱",
+    "🌿",
+    "🌳",
+    "👋"
+   ],
+   "title": "Hạt Đậu Biết Làm Phép",
+   "topic": "BÉ KHÁM PHÁ — Hạt Đậu Biết Làm Phép",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-30"
   }
  ],
  "series": {
-  "kham": 31,
+  "kham": 32,
   "ky": 51,
   "dem": 26,
   "chu": 21
