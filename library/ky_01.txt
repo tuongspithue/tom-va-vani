@@ -1569,7 +1569,7 @@ look: default,default|book,flower
 tags: #AnToànChoBé
 # hook|san_choi|🍭||||
 V? Có chú kia cho em kẹo kìa!
-T? Dừng lại, em có biết chú đó không?
+T? Khoan! Em có biết chú đó không? Kẹo đâu có tự chạy tới! [cười]
 # problem|san_choi|🍭 ❓||||
 T~ Chú đó là người lạ, mình chưa quen.
 V. Chú rủ em đi lấy kẹo nhiều hơn.
@@ -1579,12 +1579,12 @@ V! Rồi chạy ngay đến chỗ mẹ.
 T. Kể mẹ nghe chuyện vừa xảy ra.
 V! Em nói không thật to, rồi chạy về chỗ mẹ!
 # answer|san_choi|👩 🤗 💖||||
-V. Em nói không rồi, em an toàn. Tim hết đập thình thịch! [cười]
+V. Em nói không rồi, em an toàn. Tim hết đập thình thịch.
 T. Chỉ đi khi mẹ hay người thân đồng ý.
 # interact|san_choi|🙅 👩||r|4
 V? Có người lạ rủ bé đi, bé nói gì?
 # end|san_choi|👩 🤗|||
-T! Không! Rồi tìm mẹ ngay! Mẹ ôm em chặt cứng! [cười chung]
+T! Không! Rồi tìm mẹ ngay! Mẹ ôm em chặt như bánh chưng! [cười chung]
 
 === ky 56
 title: Nói Thật Để Không Phải Giấu
@@ -1598,7 +1598,7 @@ look: chef,chef|book,flower
 tags: #NóiThật
 # hook|bep|🍰||||
 T? Bánh của anh mọc chân chạy rồi à? [cười]
-V? Hu hu, em lỡ ăn mất...
+V? Hu hu, em lỡ ăn mất... Bánh ngon quá, em quên luôn!
 # problem|bep|🍰 😟||||
 V~ Em sợ anh giận.
 T. Em nghĩ xem, nên nói thật hay nói dối?
@@ -1613,7 +1613,7 @@ V. Lần sau em sẽ hỏi trước khi lấy.
 # interact|bep|🍰||r|4
 T? Bé lỡ làm sai, nói thật hay nói dối?
 # end|bep|🤗 💖|||
-V! Nói thật! Bé giỏi lắm! [cười chung]
+V! Nói thật! Bụng nhẹ tênh như bánh bông lan! [cười chung]
 
 === ky 57
 title: Ngồi Xe Phải Làm Gì Nhỉ?
@@ -1637,10 +1637,10 @@ T. Đi ô tô thì ngồi ghế và cài dây an toàn.
 V! Cài kêu tách một tiếng là xong!
 T! Tách! Dây ôm chặt như gấu bông! [cười]
 # interact|san_choi|⛑️ 🚗 🔒|||4
-T? Bé thử làm động tác cài dây an toàn nào!
+T? Bé thử làm động tác cài dây an toàn nào! Tách!
 # end|san_choi|⛑️ 💺 🔒|||0
 V. Đội mũ, cài dây, ngồi ngoan.
-T! An toàn là trên hết. [cười chung]
+T! Mũ đội đầu, dây ôm bụng, an toàn là số một! [cười chung]
 
 === ky 58
 title: Bạn Rủ Chạy Ra Đường, Em Nói Không
@@ -1662,14 +1662,14 @@ T. Làm điều nguy hiểm không phải dũng cảm.
 T! Em nói to: mình không đi, nguy hiểm lắm!
 V! Em rủ bạn chơi trong sân thôi.
 T! Nếu bóng ra đường, mình gọi người lớn.
-V! Bóng ơi, ở yên trong sân với tụi mình nhé!
+V! Bóng ơi, ở yên trong sân với tụi mình nhé! Đừng chạy ra đường nha! [cười]
 # answer|san_choi|🧒 ⚽ 😊||||
-V. Các bạn đồng ý ở lại trong sân. Bóng lăn tròn vui ghê! [cười]
+V. Các bạn đồng ý ở lại trong sân. Bóng ngoan như cún con, không chạy nữa! [cười]
 T. Dám nói không là dũng cảm thật sự.
 # interact|san_choi|🛣️ 🙅||r|5
 V? Bạn rủ chạy ra đường, bé nên nói gì?
 # end|san_choi|🙅 🛑|||
-T! Không đi! Nguy hiểm lắm! Bé dũng cảm! [cười chung]
+T! Không đi! Nguy hiểm lắm! Bé dũng cảm thật!
 
 === ky 59
 title: Sáng Mai Đi Học Mà Cặp Trống Không
@@ -1682,7 +1682,7 @@ field: Tự phục vụ
 look: sport,default|book,balloon
 tags: #TựLập #CặpSách
 # hook|phong_khach|🎒||||
-T? Ối! Cặp trống trơn, chỉ có gió! [cười]
+T? Ối! Cặp trống, gió thổi vù vù! [cười]
 V? Vở của anh đâu? Bút đâu rồi?
 # problem|phong_khach|📓 ✏️ ⏰||||
 T~ Anh cứ tìm mãi, càng tìm càng rối.
@@ -1750,7 +1750,7 @@ T. Em có thể từ chối thật nhẹ nhàng.
 T! Nói: mình xin lỗi, mình chưa muốn cho mượn.
 V! Rồi nói: mình chơi xếp hình nhé?
 T! Giọng dịu dàng, mắt nhìn bạn.
-V! Em nói dịu như kẹo bông đó! [cười]
+V! Ôi, nói dịu như kẹo bông, bạn tan chảy luôn! [cười]
 # answer|phong_khach|🧩 😊||||
 V. Bạn đồng ý chơi xếp hình cùng em!
 T. Từ chối lịch sự thì bạn vẫn vui.
@@ -1801,7 +1801,7 @@ field: Bạn bè & xã hội
 look: explorer,explorer|magnifier,flag
 tags: #LàmViệcNhóm
 # hook|bien|🏰||||
-T? Ôi! Lâu đài cát sập cái ào, như bánh tan! [cười]
+T? Ôi! Lâu đài sập cái ào! [cười]
 V? Anh xây một mình mệt lắm!
 # problem|bien|🏖️ 😓||||
 T~ Anh vừa múc cát vừa đắp, chậm quá.
@@ -1986,8 +1986,8 @@ V. Em chọn táo, em thấy hài lòng.
 T. Chọn có suy nghĩ làm mình vui lâu.
 # interact|bep|🍬 🍎||r|4
 V? Bé sẽ chọn gì? Nói lý do nhé!
-# end|bep|🍎 😋|||
-T! Táo giòn rụm, ai nghe cũng thèm! [cười chung]
+# end|bep|🍎 🍬 😋|||
+T! Cắn táo kêu rộp rộp, kẹo ngồi nhìn thèm! [cười chung]
 
 === ky 70
 title: Có Khói, Chạy Đi Gọi Người Lớn!
@@ -2009,12 +2009,12 @@ V. Việc hai: đi ra khỏi nhà thật nhanh.
 # explore|san_choi|🚪 🏃 📞|||0
 T. Đứng ngoài, người lớn gọi một một bốn.
 V! Chú cứu hỏa sẽ đến ngay!
-T! Chú cứu hỏa sẽ đến ngay, xe kêu ú ù!
+T! Ú ù! Xe cứu hỏa kêu to chưa kìa! [cười]
 # interact|san_choi|🗣️ 🚪 📞|||4
 T? Bé nhớ: thấy khói, bé hô to cho ai biết?
 # end|san_choi|🚒 🚪 👪|||0
 V. Không chơi với lửa, thấy khói là báo.
-T! Mình tập thôi nhé, ra ngoài nhanh như tên lửa! [cười chung]
+T! Mình tập thôi nhé, ra ngoài nhanh như thỏ con! [cười chung]
 
 === ky 71
 title: Ngã Ở Sân Trường, Mặt Nóng Bừng
