@@ -1,5 +1,5 @@
 {
- "n": 151,
+ "n": 152,
  "episodes": [
   {
    "code": "TV001",
@@ -2581,11 +2581,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Nói Nhỏ Thôi, Đây Là Thư Viện",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-31"
+  },
+  {
+   "code": "TV152",
+   "series": "ky",
+   "opening": "Á! Bình hoa của mẹ rơi vỡ rồi!",
+   "bg": "phong_khach",
+   "emoji": [
+    "💥",
+    "🏺",
+    "💔",
+    "👩",
+    "🤗",
+    "🌸",
+    "💖",
+    "👋"
+   ],
+   "title": "Lỡ Làm Vỡ Bình, Phải Làm Sao?",
+   "topic": "BÉ HỌC KỸ NĂNG — Lỡ Làm Vỡ Bình, Phải Làm Sao?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-31"
   }
  ],
  "series": {
   "kham": 35,
-  "ky": 53,
+  "ky": 54,
   "dem": 26,
   "chu": 21
  }
