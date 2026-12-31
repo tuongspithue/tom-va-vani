@@ -1,5 +1,5 @@
 {
- "n": 149,
+ "n": 150,
  "episodes": [
   {
    "code": "TV001",
@@ -2542,10 +2542,29 @@
    "topic": "BÉ KHÁM PHÁ — Thình Thịch, Tim Đang Đập",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-30"
+  },
+  {
+   "code": "TV150",
+   "series": "kham",
+   "opening": "Ơ, kẹp giấy tự nhảy lên rồi!",
+   "bg": "lop_hoc",
+   "emoji": [
+    "🧲",
+    "📎",
+    "📌",
+    "📄",
+    "🧸",
+    "👋",
+    "💛"
+   ],
+   "title": "Nam Châm Hút Được Gì?",
+   "topic": "BÉ KHÁM PHÁ — Nam Châm Hút Được Gì?",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-31"
   }
  ],
  "series": {
-  "kham": 34,
+  "kham": 35,
   "ky": 52,
   "dem": 26,
   "chu": 21
