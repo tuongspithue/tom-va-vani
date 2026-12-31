@@ -1,5 +1,5 @@
 {
- "n": 150,
+ "n": 151,
  "episodes": [
   {
    "code": "TV001",
@@ -2561,11 +2561,31 @@
    "topic": "BÉ KHÁM PHÁ — Nam Châm Hút Được Gì?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-31"
+  },
+  {
+   "code": "TV151",
+   "series": "ky",
+   "opening": "Chạy thi nào Vani ơi, hô hô!",
+   "bg": "lop_hoc",
+   "emoji": [
+    "📚",
+    "🏃",
+    "🔊",
+    "🤫",
+    "😠",
+    "🚶",
+    "📖",
+    "⭐"
+   ],
+   "title": "Nói Nhỏ Thôi, Đây Là Thư Viện",
+   "topic": "BÉ HỌC KỸ NĂNG — Nói Nhỏ Thôi, Đây Là Thư Viện",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-31"
   }
  ],
  "series": {
   "kham": 35,
-  "ky": 52,
+  "ky": 53,
   "dem": 26,
   "chu": 21
  }
