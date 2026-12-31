@@ -1,5 +1,5 @@
 {
- "n": 152,
+ "n": 153,
  "episodes": [
   {
    "code": "TV001",
@@ -2601,11 +2601,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Lỡ Làm Vỡ Bình, Phải Làm Sao?",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-31"
+  },
+  {
+   "code": "TV153",
+   "series": "ky",
+   "opening": "Có chú kia cho em kẹo kìa!",
+   "bg": "san_choi",
+   "emoji": [
+    "🍭",
+    "❓",
+    "🙅",
+    "🏃",
+    "👩",
+    "🤗",
+    "💖",
+    "👋"
+   ],
+   "title": "Có Người Lạ Rủ Đi Chơi",
+   "topic": "BÉ HỌC KỸ NĂNG — Có Người Lạ Rủ Đi Chơi",
+   "age": "B (4–5 tuổi)",
+   "date": "2026-12-31"
   }
  ],
  "series": {
   "kham": 35,
-  "ky": 54,
+  "ky": 55,
   "dem": 26,
   "chu": 21
  }
