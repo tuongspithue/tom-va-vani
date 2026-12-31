@@ -301,7 +301,7 @@ tags: #TừHaiTiếng #LáCờ #CáCờ
 mau: Câu chuyện có vần
 # hook|phong_khach|🍃 🚩 🐠||||
 V? Em thấy lá cờ và cá cờ kìa!
-T? Hai từ này nghe giống nhau thế!
+T? Ô! Hai từ này nghe giống nhau ghê!
 # problem|phong_khach|🚩 🐠||||
 T~ Cả hai đều có tiếng cờ.
 V. Mỗi từ gồm hai tiếng ghép lại.
@@ -312,7 +312,7 @@ T. Hai tiếng ghép thành một từ.
 V! Ô, cá cờ bay, lá cờ bơi à? Ngược đời quá! [cười]
 # answer|phong_khach|🚩 🐠|cá cờ||
 V. Lá cờ bay phấp phới, cá cờ bơi thảnh thơi.
-T. Hai anh em cùng vui chơi!
+T! Anh vẫy lá cờ, cá cờ vẫy đuôi theo! [cười]
 # interact|phong_khach|🐠 🚩||r|5
 V? Bé nghe nhé: cá cờ. Có mấy tiếng?
 # end|phong_khach|🐠 🚩|cá cờ||
@@ -369,12 +369,12 @@ V! Ba tiếng này đều có vần an!
 T. Tiếng chung vần nghe cuối giống nhau.
 V! Ba tiếng cùng vần, như anh em nhà đàn! [cười]
 # answer|vuon|🎸 🖥️ 🪸|an||
-V. Anh nói đúng rồi, em xin lỗi!
+V! Ồ, anh nói đúng rồi! Em cãi nhầm, ngại quá! [cười]
 T. Không sao, mình thử thêm nhé!
 # interact|vuon|🎸 🖥️ 🍊||r|5
 V? Tiếng nào chung vần với đàn: màn hay cam?
 # end|vuon|🖥️ 🎸 🍊|an||
-T! Màn chung vần an với đàn! Còn cam thì khác! [cười chung]
+T! Màn chung vần an với đàn! Cam thì vần khác, đứng riêng một mình! [cười chung]
 
 === chu 66
 title: Chó Kêu Meo Meo? Tôm Nói Sai Rồi!
@@ -417,7 +417,7 @@ tags: #ChữTr #TiếngTrà
 mau: Nhập vai tiệc trà
 # hook|phong_khach|🍵 👵||||
 V? Bà mời mình uống trà đó!
-T? Trà gì mà thơm thế nhỉ?
+T? Oa! Trà thơm đến nỗi mũi anh bay theo! [cười]
 # problem|phong_khach|🍵 ❓||||
 T~ Chữ đầu của trà là gì?
 V. Là trờ, do tờ và rờ ghép lại.
@@ -427,7 +427,7 @@ T! Trà nóng bốc khói thơm lừng.
 V. Bé đọc theo: trờ, trà, trà!
 T! Anh thổi trà phù phù, bay cả râu bà! [cười]
 # answer|phong_khach|🍵 👵|trà||
-T. Bà rót trà ra chén rồi.
+T! Bà rót trà, anh ngồi ngay ngắn như ông cụ! [cười]
 V. Mình cảm ơn bà nhé!
 # interact|phong_khach|🍵||r|5
 V? Bé nghe nhé: trà. Bắt đầu bằng trờ hay chờ?
@@ -446,7 +446,7 @@ tags: #ChữKh #TiếngKhỉ
 mau: Điện thoại, thư từ
 # hook|san_choi|📞 🐒||||
 T? Điện thoại reo! Ai gọi vậy ta?
-V? Alo! Là chú khỉ gọi đó!
+V? Alo alo! Ô, chú khỉ gọi đó!
 # problem|san_choi|📞 🐒||||
 V~ Khỉ bắt đầu bằng chữ khờ.
 T. Khờ do cờ và hờ ghép lại.
@@ -456,12 +456,12 @@ T! Khỉ thích ăn chuối lắm.
 V. Bé đọc theo: khờ, khỉ, khỉ!
 T! Alo alo! Khỉ ăn chuối, nói ú ớ trong máy! [cười]
 # answer|san_choi|🐒 🍌|khỉ||
-T. Khỉ mời hai bạn tới chơi.
-V. Mình mang chuối tặng khỉ nhé!
+T! Khỉ mời mình tới chơi, nhớ mang chuối nhé!
+V! Em mang cả buồng chuối, khỉ vui tít mắt! [cười]
 # interact|san_choi|🐒||r|5
 T? Bé nghe nhé: khỉ. Bắt đầu bằng khờ hay chờ?
 # end|san_choi|🐒 🍌|kh||
-V! Là khờ! Khỉ nói: chuối ngon quá! [cười chung]
+V! Là khờ! Khỉ cầm máy, ăn chuối chóp chép! [cười chung]
 
 === chu 69
 title: Chim Non Lạc Đường Đi Tìm Nhà
@@ -485,8 +485,8 @@ T! Mình đi qua ruộng, qua cầu, tới nhà!
 V. Bé đọc theo: nhờ, nhà, nhà!
 T! Ối, anh dẫn đường mà đi nhầm trước! [cười]
 # answer|dong_que|🐥 🏠|nhà||
-V. Mẹ chim đang đợi trong nhà.
-T. Chim non về nhà rồi, vui quá!
+V! Mẹ chim đang đợi trong nhà kìa!
+T! Chim non chíp chíp, chui tọt vào ổ! [cười]
 # interact|dong_que|🏠||r|5
 V? Bé nghe nhé: nhà. Bắt đầu bằng nhờ hay chờ?
 # end|dong_que|🐥 🏠|nh||
@@ -514,8 +514,8 @@ T! Thỏ ăn cà rốt, nhảy tưng tưng.
 V. Bé đọc theo: thờ, thỏ, thỏ!
 T! Anh nhảy tưng tưng như thỏ nè! Ối, ngã rồi! [cười]
 # answer|vuon|🐰 🥕 🕳️|thỏ||
-T. Cà rốt rơi xuống hang rồi!
-V. Anh nhặt lên trả thỏ nhé!
+T? Ối! Cà rốt rơi xuống hang rồi!
+V! Anh chui vào hang nhặt đi! Đừng bị kẹt nhé! [cười]
 # interact|vuon|🐰||r|5
 V? Bé nghe nhé: thỏ. Bắt đầu bằng thờ hay trờ?
 # end|vuon|🐰 🥕|th||

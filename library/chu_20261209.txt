@@ -398,13 +398,13 @@ T! Viết vần iêt. Chuột vần uôt.
 V! Ướt vần ươt. Mỗi tiếng một vần riêng!
 T. Bé đọc theo: viết, chuột, ướt!
 V! Hộp quà rung rung, nó sốt ruột rồi! [cười]
-# answer|phong_khach|🎁 🔓 😊|||
+# answer|phong_khach|🎁 🔓 🏆^0.5|||
 V. Tách! Hộp mở ra rồi!
-T. Oa, trong hộp có chiếc cúp nhỏ!
+T! Oa, trong hộp có chiếc cúp nhỏ xíu! [cười]
 # interact|phong_khach|🐭 ✏️ 💧||r|5
 V? Chuột vần iêt, uôt hay ươt? Bé chọn nhé!
 # end|phong_khach|🎁 🐭 🎉|uôt||
-T! Vần uôt! Bé mở được hộp rồi! [cười chung]
+T! Vần uôt! Chuột chui vào hộp trước cả anh! [cười chung]
 
 === chu 227
 title: Thư Gửi Bà: Mua Quả Hay Mua Trái?
@@ -549,7 +549,7 @@ V. Câu ba nói cả nhà vui Tết.
 # interact|vuon|🌸 🏡 ❓||r|5
 V? Trong đoạn văn, hoa gì nở? Bé nói nhé!
 # end|vuon|🌸 🧧 🎉|mai||
-T! Hoa mai! Cả nhà vui Tết, hoa mai cũng vui! [cười chung]
+T! Hoa mai! Anh ngửi hoa mai, hắt xì ba cái liền! [cười chung]
 
 === chu 232
 title: Bốn Trạm Về Đích: Cúp, Chuột, Nóng, Mừng

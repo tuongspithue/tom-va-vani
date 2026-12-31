@@ -385,12 +385,12 @@ V! Thờ ân thân, như thân cây. Cùng vần ân!
 T. Bé đọc theo: chân, cân, thân!
 T! Bác sĩ Tôm đeo ống nghe ngược rồi! [cười]
 # answer|phong_ngu|🦶 🛏️ 😊|||
-T. Bác dặn: ăn ngon và nghỉ chân.
-V. Em cảm ơn bác sĩ ạ!
+T! Bác dặn: ăn ngon, ngủ kỹ, chân hết mỏi!
+V! Em khỏi rồi! Em nhảy cho bác xem nè! [cười]
 # interact|phong_ngu|⚖️ 🦶 🌳||r|5
 V? Chân, cân, thân có vần gì? Bé nói nhé!
 # end|phong_ngu|🦶 🩺 🎉|ân||
-T! Vần ân! Giỏi lắm! [cười chung]
+T! Vần ân! Bác sĩ Tôm tự khám chân mình, nhột quá! [cười chung]
 === chu 147
 title: Bạn Tặng Bút, Sao Anh Không Nói Gì?
 cover: Vần ơn, cảm ơn
@@ -402,7 +402,7 @@ look: default,rain|book,umbrella
 tags: #VầnƠn #CảmƠn
 mau: Tranh luận Tôm sai Vani sửa
 # hook|lop_hoc|🖍️ 🎁 😶|||
-T. Bạn tặng bút màu, anh im luôn.
+T. Bạn tặng bút màu, anh im như tượng! [cười]
 V? Anh quên nói cảm ơn rồi!
 # problem|lop_hoc|🖍️ 🖌️ 🌧️ ❓|||
 T~ Anh chỉ biết sơn, cơn, không biết ơn.
@@ -414,11 +414,11 @@ V. Bé đọc theo: ơn, sơn, cơn!
 T! Anh cảm ơn cả cơn mưa luôn! [cười]
 # answer|lop_hoc|🖍️ 🙏 😊|||
 T. Cảm ơn bạn đã tặng bút!
-V. Nghe lễ phép quá, bạn vui lắm.
+V! Oa, lễ phép quá! Bạn cười tít mắt!
 # interact|lop_hoc|🖌️ 🌧️ 🙏||r|5
 V? Cảm ơn có vần gì? Bé nói nhé!
 # end|lop_hoc|🙏 🖍️ 🎉|ơn||
-T! Vần ơn! Cảm ơn bé! [cười chung]
+T! Vần ơn! Anh cảm ơn bạn tới ba lần luôn! [cười chung]
 === chu 148
 title: Nhiệm Vụ Khẩn: Cứu Quyển Sách Bị Bẩn
 cover: Vần ach
@@ -441,12 +441,12 @@ T! Sờ ach sach, nặng sạch. Cùng vần ach!
 V. Bé đọc theo: sách, gạch, sạch!
 T! Anh lau mạnh, gạch cũng sạch bong! [cười]
 # answer|phong_khach|📚 🧽 😊|||
-T. Lau xong rồi, sách sạch bong!
+T! Tèn ten! Sách sạch bong, gạch cũng bóng loáng!
 V. Nhiệm vụ khẩn đã hoàn thành!
 # interact|phong_khach|📚 🧱 🧽||r|5
 V? Sách, gạch, sạch có vần gì? Bé nói nhé!
 # end|phong_khach|📚 🧽 🎉|ach||
-T! Vần ach! Giỏi lắm! [cười chung]
+T! Vần ach! Sách sạch bong, tay anh lại lem luốc! [cười chung]
 === chu 149
 title: Đồng Dao Bên Sông: Bông, Sông, Không
 cover: Vần ông
@@ -469,12 +469,12 @@ T! Khờ ông không. Cùng vần ông!
 V. Bé đọc theo: bông, sông, không!
 T! Cá bơi không ngừng, mệt chưa nè! [cười]
 # answer|dong_que|🌸 🏞️ 🐟 😊|||
-T. Hoa nở bên sông, đẹp biết bao.
+T! Hoa nở bên sông, đẹp biết bao! Cá cũng ngó theo!
 V. Cá bơi mãi, không dừng lại.
 # interact|dong_que|🌸 🏞️||r|5
 V? Bông, sông, không có vần gì? Bé nói nhé!
-# end|dong_que|🌸 🏞️ 🎉|ông||
-T! Vần ông! Giỏi lắm! [cười chung]
+# end|dong_que|🌸 🏞️ 🐟 🎉|ông||
+T! Vần ông! Cá bơi không ngừng, bơi tới tận nhà em! [cười chung]
 === chu 150
 title: Phóng Viên Tôm Hỏi Chú Cá Nhỏ
 cover: Đọc câu năm chữ
@@ -498,11 +498,11 @@ T. Bé đọc theo năm chữ nhé!
 V! Cá nhỏ nói gì cũng sủi bong bóng! [cười]
 # answer|vuon|🐟 🏞️ 😊|||
 V. Chú cá nhỏ bơi ở ao.
-T. Phóng viên đã có câu trả lời.
+T! Tin nóng đây: cá nhỏ bơi ở ao!
 # interact|vuon|🐟 🏞️||r|5
 V? Cá nhỏ bơi ở đâu? Bé đọc nhé!
 # end|vuon|🐟 🎤 🎉|ao||
-T! Cá nhỏ bơi ở ao! Giỏi lắm! [cười chung]
+T! Cá nhỏ bơi ở ao! Phóng viên Tôm ướt cả giày! [cười chung]
 === chu 151
 title: Chú Ong Nhỏ Đi Tìm Mật
 cover: Đọc đoạn ba câu
@@ -530,7 +530,7 @@ T. Rồi chú mang mật về tổ.
 # interact|dong_que|🐝 🌸||r|5
 V? Ong đậu trên gì? Bé trả lời nhé!
 # end|dong_que|🐝 🌸 🎉|hoa||
-T! Ong đậu trên bông hoa! Giỏi lắm! [cười chung]
+T! Ong đậu trên bông hoa! Ong mang mật, anh chỉ mang cái bụng đói! [cười chung]
 === chu 152
 title: Thử Thách Leo Thang: Chân, Sách, Bông
 cover: Ôn ân, ach, ông
@@ -557,5 +557,5 @@ T. Chân vần ân, sách vần ach.
 V. Bông vần ông. Ba vần khác nhau!
 # interact|lop_hoc|🦶 📚 🌸||r|5
 V? Sách có vần gì? Ân, ach hay ông? Bé chọn nhé!
-# end|lop_hoc|📚 🏅 🎉|ach||
-T! Là vần ach! Hai anh em nhận huy hiệu! [cười chung]
+# end|lop_hoc|📚 🏅^1.8 🎉|ach||
+T! Là vần ach! Anh đeo huy hiệu to hơn cả mặt! [cười chung]
