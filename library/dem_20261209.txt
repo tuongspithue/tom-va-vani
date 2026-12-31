@@ -356,7 +356,7 @@ T! Hai bên giống nhau gọi là đối xứng.
 V! Gập đôi mặt anh Tôm cũng đối xứng đó! [cười]
 # answer|vuon|🦋 🔴x6|6||
 V. Ba cộng ba bằng sáu chấm.
-T. Chú bướm có tất cả sáu chấm.
+T. Chú bướm có tất cả sáu chấm. Bướm diện áo chấm bi đẹp ghê! [cười]
 # interact|vuon|🦋 🔴x4|||5
 T? Cánh trái bốn chấm. Cánh phải có mấy chấm?
 # end|vuon|🦋 🔴x4|4||
@@ -376,14 +376,14 @@ mau: Nhà hàng đi chợ gọi món
 # hook|cho_que|✏️ 💵|||
 T? Ba cây bút, trả bao nhiêu tiền?
 V. Mỗi cây bút giá năm nghìn đồng.
-T! Anh cầm làm kiếm hiệp luôn! [cười]
+T! Anh cầm hai cây bút làm kiếm, chiu chiu! [cười]
 # problem|cho_que|✏️x3 🛒|||
 V~ Ba cây, mỗi cây năm nghìn.
 T~ Mình cộng ba lần năm nghìn.
 # explore|cho_que|✏️x3|3x5|r
 T. Năm nghìn, mười nghìn, mười lăm nghìn.
 V! Ba lần năm bằng mười lăm!
-T! Anh nhẩm tiền rổn rảng, cả chợ nghe thấy luôn! [cười]
+T! Anh nhẩm rổn rảng, bác bán hàng nghe luôn! [cười]
 # answer|cho_que|✏️x3 💵|15||
 T. Phải trả mười lăm nghìn đồng.
 V. Trả một tờ mười nghìn và một tờ năm nghìn.
@@ -446,7 +446,7 @@ V. Bước ba. Hai cây bút, mỗi cây năm nghìn, hết mấy nghìn?
 T. Mười nghìn!
 V! Anh đếm tiền to đến nỗi cá cũng nghe! [cười]
 # answer|bien|🗺️ ✅|||
-T. Bản đồ ghép lại rồi!
+T. Bản đồ ghép lại rồi! Nhìn như tấm vá quần! [cười]
 V. Còn một bước cuối nữa.
 # interact|bien|🍎x12 🗺️|||5
 V? Mười hai quả táo chia ba bạn. Mỗi bạn mấy quả?
@@ -481,7 +481,7 @@ V. Máy đã được sửa xong rồi.
 # interact|dong_que|🧮 ❓|||5
 V? Mười hai trừ hai cộng ba bằng mấy?
 # end|dong_que|🧮 ✅|13||
-T! Mười hai trừ hai bằng mười, cộng ba là mười ba! Máy kêu bíp bíp vui ghê! [cười chung]
+T! Mười hai trừ hai bằng mười, cộng ba là mười ba! Máy bíp bíp, tỉnh ngủ rồi! [cười chung]
 
 === dem 247
 title: Tin Nhắn Của Mẹ Bị Che Mất Số
@@ -512,7 +512,7 @@ T. Đúng rồi! Cộng ngược để tìm số đầu.
 # interact|phong_khach|📱 🍬x8 ❓|||5
 V? Cho đi bốn viên, còn tám viên. Lúc đầu có mấy viên?
 # end|phong_khach|📱 🍬x12|12||
-T! Tám cộng bốn bằng mười hai viên! Kẹo của mẹ đây rồi! [cười chung]
+T! Tám cộng bốn bằng mười hai viên! Mẹ giấu kẹo, anh tìm ra rồi! [cười chung]
 
 === dem 248
 title: Chín Giờ Kém Mười Lăm Là Mấy Giờ?

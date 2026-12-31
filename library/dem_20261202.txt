@@ -425,14 +425,14 @@ V. Ơ, như vậy đo sai rồi! Phải đặt từ số không.
 # explore|lop_hoc|✏️ 📏|10cm||
 V! Đầu bút chì chạm số không.
 T! Đầu kia chạm số mười. Dài mười xăng-ti-mét!
-V! Bút chì thẳng đuôi như lính đứng nghiêm! [cười]
+V! Ô, bút chì đứng thẳng như chú lính nghiêm! Chào thước đi! [cười]
 # answer|lop_hoc|✏️ 📏|10cm||
 V. Cây bút dài mười xăng-ti-mét.
-T. Nhớ đặt số không ở đầu nhé!
+T. Nhớ đặt số không ở đầu, đừng cho bút nằm võng nữa nhé! [cười]
 # interact|lop_hoc|🖍️ 📏|||5
 V? Cây bút sáp chạm số tám. Nó dài mấy xăng-ti-mét?
 # end|lop_hoc|🖍️ 📏|8cm||
-T! Bút sáp dài tám xăng-ti-mét! [cười chung]
+T! Bút sáp dài tám xăng-ti-mét! Lùn hơn bút chì, em út đó! [cười chung]
 
 === dem 106
 title: Mẹ Hẹn Ba Giờ Rưỡi Đi Công Viên
@@ -447,7 +447,7 @@ field:
 mau: Thư từ điện thoại
 # hook|phong_ngu|🕞 🌳||||
 T? Mẹ nhắn đi công viên lúc ba giờ rưỡi!
-V? Ba giờ rưỡi là lúc nào nhỉ?
+V? Ba giờ rưỡi là lúc nào nhỉ? Anh mừng quá, nhảy tưng tưng! [cười]
 # problem|phong_ngu|🕞||||
 T~ Giờ đúng thì kim dài chỉ số mười hai.
 V. Giờ rưỡi thì kim dài đi nửa vòng rồi.
@@ -461,7 +461,7 @@ T. Thay áo thôi! Đừng mặc ngược như hôm qua nhé! [cười]
 # interact|phong_ngu|🕟|||5
 T? Kim dài chỉ số sáu, kim ngắn giữa bốn và năm. Là mấy giờ?
 # end|phong_ngu|🕟|4:30||
-V! Bốn giờ rưỡi! [cười chung]
+V! Bốn giờ rưỡi! Kim ngắn nhích một tí, kim dài chạy nửa vòng! [cười chung]
 
 === dem 107
 title: Hai Tuần Nữa Ông Bà Mới Về Quê

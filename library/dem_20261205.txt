@@ -139,12 +139,12 @@ T! Bốn, tám, mười hai. Ba lần bốn bằng mười hai!
 V! Ôi, mắt anh Tôm tròn xoe như viên sô-cô-la! [cười]
 # answer|phong_khach|🍫x12|12||
 V. Xoay hộp lại thành bốn hàng, mỗi hàng ba viên.
-T. Bốn lần ba cũng bằng mười hai. Đổi chỗ vẫn đủ!
+T. Bốn lần ba cũng bằng mười hai. Đổi chỗ vẫn đủ, sô-cô-la không chạy mất đâu! [cười]
 # interact|phong_khach|🍫x5 🍫x5|||5
 T? Hai hàng, mỗi hàng năm viên. Tất cả mấy viên?
 # end|phong_khach|🍫x10|10||
 V! Hai lần năm bằng mười viên sô-cô-la!
-T. Năm lần hai cũng bằng mười! [cười chung]
+T. Năm lần hai cũng bằng mười! Thèm quá, anh nuốt nước bọt ực một cái! [cười chung]
 
 === dem 156
 title: Mười Tám Cái Bánh Chia Ba, Sao Ra Sáu?
@@ -361,7 +361,7 @@ tags: #KiLôGam #CânNặng
 field:
 mau: Chuyến đi nhập vai
 # hook|cho_que|🛒 🍚x2||||
-T! Hai túi gạo, em xách mệt quá!
+T! Hai túi gạo, anh xách mệt quá!
 V? Trong xe đẩy nặng bao nhiêu nhỉ? Xe kêu ì ạch kìa! [cười]
 # problem|cho_que|🍚 🍚||||
 T. Một túi gạo hai ki-lô-gam.
@@ -376,7 +376,7 @@ T. Ki-lô-gam là đơn vị để cân đồ nặng nhẹ.
 # interact|cho_que|🛒 🍚x4 🍚x2|||5
 T? Túi bốn ki-lô-gam và túi hai ki-lô-gam. Nặng mấy ki-lô-gam?
 # end|cho_que|🍚x6|6||
-V! Bốn cộng hai bằng sáu ki-lô-gam! [cười chung]
+V! Bốn cộng hai bằng sáu ki-lô-gam! Xe đẩy ì ạch kêu ái ái! [cười chung]
 
 === dem 164
 title: Chai Cao Hay Bình Thấp Chứa Nhiều Nước?
@@ -401,11 +401,11 @@ T! Rót bình thấp vào, đầy hai ca!
 V! Ôi, bình lùn mà đầy hai ca, ngộ chưa! [cười]
 # answer|vuon|🏺 🥛x2|2||
 V. Bình thấp chứa hai lít, nhiều hơn một lít.
-T. Hóa ra thấp mà chứa nhiều, em nhận sai!
+T. Hóa ra thấp mà chứa nhiều, anh nhận sai! Bình lùn mà bụng to ghê! [cười]
 # interact|vuon|🥛x3 🥛x2|||5
 V? Ba lít và hai lít, bên nào nhiều nước hơn?
 # end|vuon|🥛x3|3||
-T! Ba lít nhiều hơn hai lít! [cười chung]
+T! Ba lít nhiều hơn hai lít! Hết cãi nhau rồi nhé! [cười chung]
 
 === dem 165
 title: Trận Chung Kết Của Hai Nhà Thông Thái

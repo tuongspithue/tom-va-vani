@@ -113,7 +113,7 @@ T. Lan có tám bông hoa. Giải xong vụ án rồi! [cười]
 # interact|vuon|🍎x5 🍐x3|||5
 V? Nam có năm quả táo. Hà nhiều hơn Nam ba quả. Hà có mấy quả?
 # end|vuon|🍎x5 🍐x3|8||
-T! Năm cộng ba bằng tám quả! [cười chung]
+T! Năm cộng ba bằng tám quả! Vụ án xong, thám tử đi ăn táo! [cười chung]
 
 === dem 135
 title: Đua Xe Đạp Qua Bốn Trạm Đố Vui
@@ -455,14 +455,14 @@ V? Ơ, ba bóng tặng bạn thì sao?
 # explore|san_choi|🎈x12 🎈x3|15-3|r|
 T~ À quên! Mười lăm trừ ba.
 V! Mười lăm trừ ba bằng mười hai!
-T! Hihi, anh quên bước hai, mấy quả bóng bay đang cười anh đó! [cười]
+T! Ôi, anh quên bước hai! Bóng bay bay lên cười anh kìa! [cười]
 # answer|san_choi|🎈x12|12||
 V. Có hai bước thì làm từng bước một.
 T. Hai mươi trừ năm trừ ba còn mười hai bóng!
 # interact|san_choi|🎈x10|||5
 V? Mười bóng, năm bóng bay đi, hai bóng tặng bạn. Còn mấy?
 # end|san_choi|🎈x3|3||
-T! Mười trừ năm bằng năm, năm trừ hai bằng ba! [cười chung]
+T! Mười trừ năm bằng năm, năm trừ hai bằng ba! Còn ba quả, bay cao nè! [cười chung]
 
 === dem 147
 title: Vỏ Sò Của Ai Nhiều Hơn?

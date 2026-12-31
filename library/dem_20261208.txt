@@ -313,7 +313,7 @@ field:
 mau: Tranh luận Tôm sai Vani sửa
 # hook|lop_hoc|✏️ 📏|||
 T! Bút chì dài hơn thước đấy!
-V? Không đúng! Thước dài hơn bút!
+V? Không đúng! Thước dài hơn bút! Chắc bút kiễng chân! [cười]
 # problem|lop_hoc|✏️ 📏|||
 T~ Vậy mình đo bằng thước kẻ nhé.
 V~ Đặt đầu bút đúng vạch không rồi đọc số.
@@ -328,7 +328,7 @@ V. Thước dài hơn bút sáu xăng-ti-mét.
 # interact|lop_hoc|✏️ 📏|||5
 V? Cục tẩy dài ba xăng-ti-mét, bút dài chín. Bút dài hơn mấy xăng-ti-mét?
 # end|lop_hoc|✏️ 🧽|9-3||
-T! Chín trừ ba bằng sáu xăng-ti-mét! [cười chung]
+T! Chín trừ ba bằng sáu xăng-ti-mét! Cục tẩy bé tí, thua cả bút! [cười chung]
 
 === dem 222
 title: Cuộn Ruy Băng Hai Mét Bằng Mấy Xăng-ti-mét?
@@ -358,7 +358,7 @@ V. Dài hơn thước kẻ rất nhiều!
 # interact|vuon|🎀 📏|||5
 V? Một mét bằng bao nhiêu xăng-ti-mét?
 # end|vuon|🎀 📏|100||
-T! Một trăm xăng-ti-mét là một mét! [cười chung]
+T! Một trăm xăng-ti-mét là một mét! Ruy băng dài thế, quấn cả nhà luôn! [cười chung]
 
 === dem 223
 title: Bản Tin: Lát Nền Nhà Hết Mấy Viên Gạch?
@@ -522,7 +522,7 @@ tags: #Phút #MộtGiờ
 field:
 mau: Thách đố ba vòng leo thang
 # hook|lop_hoc|⏰ 🔔 📚|||
-T! Reng reng! Hết tiết học rồi!
+T! Reng reng! Hết tiết học, anh ngáp dài ngoằng! [cười]
 V? Tiết học dài mấy phút nhỉ?
 # problem|lop_hoc|⏰ 📚|||
 V~ Tiết học dài bốn mươi lăm phút.
@@ -538,7 +538,7 @@ V. Chuông lại reng, vào học thôi!
 # interact|lop_hoc|⏰ ⚽|||5
 V? Ra chơi mười lăm phút, tiết học bốn mươi lăm phút. Cộng lại là mấy phút?
 # end|lop_hoc|⏰ ⚽|60||
-T! Sáu mươi phút, đúng một giờ! [cười chung]
+T! Sáu mươi phút, đúng một giờ! Giờ ra chơi chạy nhanh hơn thỏ! [cười chung]
 
 === dem 229
 title: Hình Vuông Chia Bốn Ô Có Mấy Hình Vuông?

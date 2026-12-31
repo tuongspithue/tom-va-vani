@@ -229,7 +229,7 @@ V. Cộng và trừ là đôi bạn thân, chơi trò trốn tìm! [cười]
 # interact|cho_que|🐟x8 🐠x3|||5
 V? Tám cộng ba bằng mười một. Vậy mười một trừ ba bằng mấy?
 # end|cho_que|🐟x8|8||
-T! Lấy ba ra, về lại tám! [cười chung]
+T! Ba chú cá nhảy đi chơi, về lại tám! Ùm! [cười chung]
 
 === dem 119
 title: Thám Tử Đọc Số Một Trăm Hai Mươi Ba
@@ -258,7 +258,7 @@ T. Khối xanh, thanh vàng, ô xanh lá, xếp hàng như lính! [cười]
 # interact|dong_que|🟦 🟨x4 🟩x2|||5
 T? Một khối xanh, bốn thanh vàng, hai ô xanh lá. Là số nào?
 # end|dong_que|🟦 🟨x4 🟩x2|142||
-V! Một trăm bốn mươi hai! [cười chung]
+V! Một trăm bốn mươi hai! Thám tử Tôm giải mật mã xong rồi! [cười chung]
 
 === dem 120
 title: Mười Lăm Bông Hoa Cắm Vào Năm Lọ
@@ -287,7 +287,7 @@ V. Mười lăm hoa chia năm lọ, mỗi lọ ba bông!
 # interact|phong_khach|🌸x12 🏺x4|||5
 V? Mười hai bông, bốn lọ. Mỗi lọ mấy bông?
 # end|phong_khach|🌸x3 🏺|3||
-T! Mỗi lọ ba bông, vừa đẹp! [cười chung]
+T! Mỗi lọ ba bông, lọ nào cũng diện như đi dự tiệc! [cười chung]
 
 === dem 121
 title: Bút Hay Vở, Món Nào Đắt Hơn?
@@ -432,7 +432,7 @@ T. Cột táo cao tới trần luôn! [cười]
 # interact|lop_hoc|🍇x4 🍌x3|||5
 T? Bốn bạn thích nho, ba bạn thích chuối. Nho nhiều hơn mấy bạn?
 # end|lop_hoc|🍇x4 🍌x3|1||
-V! Bốn trừ ba bằng một. Nho nhiều hơn một bạn! [cười chung]
+V! Bốn trừ ba bằng một. Nho nhiều hơn một bạn! Chuối ơi, đừng giận nhé! [cười chung]
 
 === dem 126
 title: Lẻ Cộng Lẻ Có Ra Lẻ Không?

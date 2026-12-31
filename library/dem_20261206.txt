@@ -491,7 +491,7 @@ T. Một nghìn là số rất nhiều, đếm cách trăm đến mười lần!
 # interact|cho_que|📄x10|||5
 V? Mười tờ, mỗi tờ một trăm. Tổng cộng là bao nhiêu?
 # end|cho_que|📄x10|1000||
-T! Mười trăm, vậy là một nghìn! [cười chung]
+T! Mười trăm, vậy là một nghìn! Giàu to rồi, anh mua cả chợ! [cười chung]
 
 === dem 188
 title: Gấp Đôi Hay Thêm Hai, Cái Nào Nhiều Hơn?
