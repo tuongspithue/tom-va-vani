@@ -659,7 +659,7 @@ tags: #ChữG
 V? Ò ó o! Oa, gà gáy to quá!
 T? Ô! Gà quên tên mình, nhờ mình tìm chữ! [cười]
 # problem|dong_que|🐔||||
-T~ Gà nói: gờ, gà. Gờ, gà.
+T~ Gà nói: gờ, gà. Gờ, gà. Gáy gấp quá, líu cả lưỡi! [cười]
 V. Chữ đầu tên gà là chữ gì ạ?
 # explore|dong_que|🐔 🐻 🍚|g|r|
 T! Gà, gấu, gạo. Cùng bắt đầu bằng gờ!
@@ -688,7 +688,7 @@ V? Rùa con thi chạy với rồng kìa!
 T? Rồng chạy vù vù! Rùa mới nhấc một chân! [cười]
 # problem|dong_que|🐢 🐉||||
 T~ Rùa ơi, nói: rờ, rùa. Rờ, rồng.
-V. Có chữ nào giống nhau không?
+V. Có chữ nào giống nhau không? Rùa nói rờ, thở phì phò! [cười]
 # explore|dong_que|🐢 🐉 🥬|r|r|
 V! Rùa, rồng, rau. Cùng bắt đầu bằng rờ!
 T! Chữ r có một gậy đứng và một cái móc nhỏ.
@@ -744,7 +744,7 @@ V? Vịt và voi đòi đi du lịch!
 T? Voi nhét cả vòi vào va li! [cười]
 # problem|dong_que|🧳||||
 T~ Chỉ chọn đồ bắt đầu bằng vờ.
-V! Vờ, vịt! Vờ, voi! Hai bạn chen nhau, va li kêu ái ái!
+V! Vờ, vịt! Vờ, voi! Hai bạn chen nhau, va li kêu ái ái! [cười]
 # explore|dong_que|🦆 🐘 🧳|v|r|
 T! Vịt, voi, va li. Cùng bắt đầu bằng vờ!
 V! Chữ v như cái ly, hay hai nét chạm nhau.
@@ -799,7 +799,7 @@ tags: #ChữP
 V? Đèn pin tắt rồi, tối quá!
 T? Hết pin rồi! Đèn ngủ gật luôn! [cười]
 # problem|phong_ngu|🔋||||
-T~ Ủa, pin bắt đầu bằng chữ gì nhỉ? Anh quên mất!
+T~ Ủa, pin bắt đầu bằng chữ gì nhỉ? Đầu anh cũng hết pin rồi! [cười]
 V. Em đọc: pờ, pin. Pờ, pin.
 # explore|phong_ngu|🔋 🍕 🎹|p|r|
 T! Pin, pizza, pi-a-nô. Cùng bắt đầu bằng pờ!
@@ -828,7 +828,7 @@ V? Quà sinh nhật của em đến rồi!
 T? Ô! Quà rung rung, có gì nhảy trong đó! [cười]
 # problem|phong_khach|🎁||||
 T~ Ơ, mật mã là chữ q.
-V. Chữ q hình gì hả anh?
+V. Chữ q hình gì hả anh? Em tưởng là số chín nằm ngang! [cười]
 # explore|phong_khach|🎁 👖 🍊|q|r|
 T! Quà, quần, quả cam. Có chữ q đi với u!
 V! Chữ q có vòng tròn và cái đuôi ở dưới.
@@ -881,7 +881,7 @@ look: party,party|book,flag
 tags: #BảngChữCái
 # hook|lop_hoc|💨||||
 V? Ôi! Gió thổi tung bảng chữ cái rồi!
-T? Ối! Chữ bay vòng vòng như bầy chim, anh bắt không kịp!
+T? Ối! Chữ bay vòng vòng như bầy chim, anh chụp trượt hoài! [cười]
 # problem|lop_hoc|🔤||||
 T~ Bảng có hai mươi chín chữ cái.
 V. Mình xếp lại từng nhóm nhé!

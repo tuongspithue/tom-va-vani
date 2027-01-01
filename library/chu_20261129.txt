@@ -39,7 +39,7 @@ tags: #ChữP #ChữQ
 V? Hộp quà này có hai chiếc tem lạ!
 T? Ô! Hai tem giống nhau như hai giọt nước!
 # problem|phong_khach|📦 🔍||||
-T~ Thám tử phải soi thật kỹ! Kính lúp đâu?
+T~ Thám tử phải soi thật kỹ! Kính lúp đâu? Ối, anh kẹp trên mũi nãy giờ! [cười]
 V. Gậy chui xuống dưới, bụng quay đi đâu?
 # explore|phong_khach|🔋 🎹 👖 🎁|p|r|
 T! Chữ pờ: bụng quay sang phải. Pin, pi-a-nô.
@@ -67,7 +67,7 @@ tags: #ChữM #ChữN
 V? Bác bán hàng bảo chữ trên bảng bị nhòe!
 T? Em đọc là nón, mà bác nói là mũ!
 # problem|cho_que|🧢 👒||||
-T~ Một cái là mũ, một cái là nón.
+T~ Một cái là mũ, một cái là nón. Nhìn hoài, hai cái cùng tròn tròn! [cười]
 V! Mình soi chữ đầu của từng cái, như thám tử!
 # explore|cho_que|🧢 👒 🐱 🎀|m|r|
 T! Chữ mờ có hai cái cầu. Mũ, mèo.
@@ -121,7 +121,7 @@ look: pajama,pajama|book,balloon
 tags: #ChữE #ChữÊ
 # hook|phong_ngu|🐸||||
 T! Anh biết rồi! Ếch bắt đầu bằng chữ e!
-V? Ơ! Ếch nghe thấy kìa! Anh nói đúng chưa nhỉ?
+V? Ơ! Anh chắc chưa? Ếch đang nhìn anh kìa! [cười]
 # problem|phong_ngu|🐸 🚗||||
 V~ Em thấy con ếch đội mũ nhỏ.
 T. Thế thì mình xem lại từng chữ nhé.
@@ -233,7 +233,7 @@ look: default,default|book,wand
 tags: #GhépChữ #Ba
 # hook|phong_khach|👨||||
 V? Em gọi ba hoài mà ba không nghe!
-T? Ơ! Em gọi bằng tiếng gì thế? Ba nghe không rõ à?
+T? Ơ! Em gọi bằng tiếng gì thế? Ba tưởng gió thổi cửa kêu! [cười]
 # problem|phong_khach|👨||||
 V. Em gọi: bờ... a... Mà ba không đến.
 T~ Phải ghép hai chữ lại thành một tiếng.
@@ -273,7 +273,7 @@ T. Ghép cờ với a thì ra tiếng ca.
 V. Bé nào đọc to, máy chạy nhanh hơn!
 T! Máy kêu cờ cờ nghe như gà con mắc nghẹn! [cười]
 # answer|lop_hoc|🤖 🥤 ✨|ca||
-V. Máy kêu ca rồi! Máy chạy được rồi!
+V. Tèn ten! Máy kêu ca rồi! Máy chạy ro ro, rung cả bàn! [cười]
 T. Cái ca nước cũng sáng lấp lánh.
 # interact|lop_hoc|🥤||r|5
 T? Bé đọc theo máy nhé: cờ a ca!
