@@ -1,5 +1,5 @@
 {
- "n": 154,
+ "n": 155,
  "episodes": [
   {
    "code": "TV001",
@@ -2640,11 +2640,30 @@
    "topic": "BÉ KHÁM PHÁ — Mưa Từ Đâu Rơi Xuống?",
    "age": "B (4–5 tuổi)",
    "date": "2027-01-01"
+  },
+  {
+   "code": "TV155",
+   "series": "ky",
+   "opening": "Bánh của anh mọc chân chạy rồi à? [cười]",
+   "bg": "bep",
+   "emoji": [
+    "🍰",
+    "😟",
+    "💬",
+    "💖",
+    "🤗",
+    "👋",
+    "💛"
+   ],
+   "title": "Nói Thật Để Không Phải Giấu",
+   "topic": "BÉ HỌC KỸ NĂNG — Nói Thật Để Không Phải Giấu",
+   "age": "B (4–5 tuổi)",
+   "date": "2027-01-01"
   }
  ],
  "series": {
   "kham": 36,
-  "ky": 55,
+  "ky": 56,
   "dem": 26,
   "chu": 21
  }
