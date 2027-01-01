@@ -1,5 +1,5 @@
 {
- "n": 156,
+ "n": 157,
  "episodes": [
   {
    "code": "TV001",
@@ -2676,12 +2676,28 @@
    "topic": "BÉ TẬP ĐẾM — Đếm Bằng Tai: Tiếng Gõ Cửa",
    "age": "B (4–5 tuổi)",
    "date": "2027-01-01"
+  },
+  {
+   "code": "TV157",
+   "series": "dem",
+   "opening": "Hai bạn gấu đang giành kẹo kìa!",
+   "bg": "phong_khach",
+   "emoji": [
+    "🧸",
+    "🍬",
+    "👋",
+    "💛"
+   ],
+   "title": "Chia Kẹo Cho Hai Bạn Gấu",
+   "topic": "BÉ TẬP ĐẾM — Chia Kẹo Cho Hai Bạn Gấu",
+   "age": "B (4–5 tuổi)",
+   "date": "2027-01-01"
   }
  ],
  "series": {
   "kham": 36,
   "ky": 56,
-  "dem": 27,
+  "dem": 28,
   "chu": 21
  }
 }
