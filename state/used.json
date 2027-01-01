@@ -1,5 +1,5 @@
 {
- "n": 153,
+ "n": 154,
  "episodes": [
   {
    "code": "TV001",
@@ -2621,10 +2621,29 @@
    "topic": "BÉ HỌC KỸ NĂNG — Có Người Lạ Rủ Đi Chơi",
    "age": "B (4–5 tuổi)",
    "date": "2026-12-31"
+  },
+  {
+   "code": "TV154",
+   "series": "kham",
+   "opening": "Ơ! Mưa ở đâu rơi xuống thế?",
+   "bg": "troi_mua",
+   "emoji": [
+    "🌧️",
+    "☁️",
+    "☀️",
+    "💧",
+    "🌱",
+    "👋",
+    "💛"
+   ],
+   "title": "Mưa Từ Đâu Rơi Xuống?",
+   "topic": "BÉ KHÁM PHÁ — Mưa Từ Đâu Rơi Xuống?",
+   "age": "B (4–5 tuổi)",
+   "date": "2027-01-01"
   }
  ],
  "series": {
-  "kham": 35,
+  "kham": 36,
   "ky": 55,
   "dem": 26,
   "chu": 21
