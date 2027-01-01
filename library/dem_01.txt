@@ -800,7 +800,7 @@ look: sport,sport|flag,balloon
 tags: #ÔnTậpĐếm
 # hook|san_choi|🏆||||
 V? Ôi! Cúp vô địch bị khoá rồi!
-T? Anh ôm cúp mãi, cúp lì ra không chịu mở! Cúp nặng như con voi! [cười]
+T? Anh lắc mãi, cúp lì ra như con trâu! Không chịu mở! [cười]
 V. Phải trả lời ba câu hỏi mới mở!
 # problem|san_choi|🔒||||
 T~ Câu một: đếm sao.
@@ -816,7 +816,7 @@ V! Năm, bốn, ba, hai, một!
 # interact|san_choi|🏆|||5
 T? Còn thử thách cho bé: năm cộng hai là mấy?
 # end|san_choi|🏆 ⭐ ✨||||
-V! Là bảy! Cúp bật nắp, kêu cạch một tiếng! [cười chung]
+V! Là bảy! Cạch! Cúp mở, bắn ra cả mưa sao! [cười chung]
 
 === dem 30
 title: Kho Báu Mười Viên Ngọc
@@ -836,8 +836,8 @@ V. Còn thiếu mấy viên nữa nhỉ?
 # explore|bien|💎 💎 💎 💎 💎 💎 💎||c|
 V! Em tìm thêm bốn viên nữa. Ba thêm bốn là bảy.
 T! Còn thiếu ba viên. Mười trừ bảy là ba.
-V. Em thấy viên lấp lánh trên cát! Ồ, là con cua nhỏ!
-T! Ôi, đó là vỏ sò! Cua còn kẹp dép anh, đau quá trời! [cười]
+V. Em thấy viên lấp lánh trên cát! Ồ, là vỏ sò!
+T! Ôi, trong vỏ sò có cua! Nó kẹp dép anh, ái ái! [cười]
 # answer|bien|💎 💎 💎 💎 💎 💎 💎 💎 💎 💎|10||
 T. Thêm ba viên, đủ mười viên!
 V! Đếm lại một lần: một đến mười!

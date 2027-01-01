@@ -15,7 +15,7 @@ T? Chú lái tàu nói thiếu toa! Tàu xì xì, phụng phịu giận dỗi! [
 T~ Tàu cần đủ hai mươi toa mới chạy.
 V. Mình đếm xem có đủ không nhé. Đừng đếm sót toa đuôi nha! [cười]
 # explore|dong_que|🚃x20|20|c|
-T! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười. Tàu dài như con rồng! [cười]
+T! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười. Toa nào cũng xì khói phì phò! [cười]
 V! Mười một, mười hai, mười ba, mười bốn, mười lăm.
 T. Mười sáu, mười bảy, mười tám, mười chín, hai mươi!
 V! Oa, đếm tới hai mươi, em líu cả lưỡi, nói thành hai mươi mươi! [cười]
@@ -47,7 +47,7 @@ V! Mười lăm, mười bốn, mười ba, mười hai, mười một!
 T. Mười! Anh đi tìm đây!
 V! Em trốn sau gốc cây, ôi, đuôi tóc lòi ra ngoài! [cười]
 # answer|san_choi|🙈|||
-V. Đếm ngược là bớt đi một mỗi lần. Anh đếm lẹ, em chạy sao kịp! [cười]
+V. Đếm ngược là bớt một mỗi lần. Anh đếm lẹ quá, em chưa kịp trốn! [cười]
 T. Từ hai mươi về mười.
 # interact|san_choi|🙈 🙈|||5
 V? Mười lăm, mười bốn, mười ba, tiếp theo là số mấy?
@@ -73,7 +73,7 @@ T! Ba lớn hơn hai, nên miệng há về bên ba.
 V! Hai bé hơn ba, nên đuôi quay về bên hai.
 T! Oạp! Cá sấu ngoạm cả ba bánh quy, ợ một cái to đùng! [cười]
 # answer|vuon|🐊 🍪 🍪 🍪|3>2||
-V. Miệng há rộng về phía số lớn. Cá sấu chọn bên nhiều, tham ghê! [cười]
+V. Miệng há rộng về phía số lớn. Hai bánh vòng tủi thân, lăn đi mất! [cười]
 T. Ba lớn hơn hai, hai bé hơn ba.
 # interact|vuon|🐊 🍪 🍪 🍪 🍪 🍪|||5
 T? Năm và bốn, số nào lớn hơn?
@@ -105,7 +105,7 @@ T. Liền sau là số lớn hơn một.
 # interact|san_choi|🏠 🏠|5||4
 T? Nhà số năm. Nhà liền sau là số mấy?
 # end|san_choi|✉️ 🏠|6||
-V! Nhà số sáu! Thư đến nơi, cô mèo vẫy đuôi meo meo! [cười chung]
+V! Nhà số sáu! Cô mèo ký nhận, đóng dấu bằng chân! [cười chung]
 === dem 35
 title: Ếch Nhảy Cách Hai Lá Sen
 cover: Đếm cách hai: 2, 4, 6
@@ -125,14 +125,14 @@ V. Nhảy đến lá hai, rồi lá bốn, lá sáu.
 T! Hai, bốn, sáu, tám, mười! Ếch nhảy như lò xo, tưng tưng! [cười]
 V! Mỗi bước ếch nhảy qua hai lá.
 T. Đếm cách hai nhanh hơn đếm từng lá.
-V! Tùm! Ôi, lá sen rung như xích đu, ếch chóng cả mặt! [cười]
+V! Tùm! Ôi, ếch nhảy quá đà, rơi xuống nước! [cười]
 # answer|dong_que|🐸 🍃 🍃|||
 V. Hai, bốn, sáu, tám, mười.
 T. Ếch qua ao chỉ với năm bước nhảy.
 # interact|dong_que|🐸 🍃|||5
 T? Hai, bốn, sáu, rồi là số mấy?
 # end|dong_que|🐸 🍃 🍃|8||
-V! Số tám! Ếch qua ao, ộp ộp reo như hát! [cười chung]
+V! Số tám! Ộp ộp! Ếch lên bờ đòi tắm nắng! [cười chung]
 === dem 36
 title: Kẹo Nhiều Quá, Đếm Sao Đây?
 cover: Đếm cách năm cho nhanh
@@ -198,7 +198,7 @@ look: chef,chef|wand,balloon
 tags: #HaiCộngBa
 # hook|cho_que|🍦||||
 V? Có khách tới quán kem rồi!
-T? Khách gọi hai kem dâu và ba kem sô cô la! Oa, lạnh buốt răng luôn! [cười]
+T? Khách gọi hai kem dâu, ba kem sô cô la! Anh nghe mà răng run cầm cập! [cười]
 # problem|cho_que|🍨 🍨 🍦 🍦 🍦||||
 V~ Mình cần bao nhiêu cây kem tất cả?
 T. Gộp hai nhóm lại rồi đếm nhé.
@@ -209,7 +209,7 @@ T. Hai cộng ba bằng năm!
 V! Oa, năm cây kem! Anh Tôm đừng ăn vụng nha, em đếm đó! [cười]
 # answer|cho_que|🍨 🍨 🍦 🍦 🍦|2+3||
 V. Hai cộng ba bằng năm.
-T. Cộng là gộp hai nhóm lại thành một nhóm. Kem dâu gặp kem sô cô la, vui ghê! [cười]
+T. Cộng là gộp hai nhóm lại thành một nhóm. Kem dâu bắt tay kem sô cô la! [cười]
 # interact|cho_que|🍨 🍨 🍨 🍦|||5
 T? Ba kem dâu, thêm một kem sô cô la. Mấy cây kem?
 # end|cho_que|🍨 🍨 🍨 🍦|3+1||
@@ -224,8 +224,8 @@ age: B
 look: party,party|balloon,flower
 tags: #PhépTrừ
 # hook|san_choi|🎈 🎈 🎈 🎈 🎈||||
-V? Ôi! Gió thổi bóng bay đi mất! Vèo vèo! [cười]
-T? Hai quả bay lên trời, anh níu theo không kịp!
+V? Ôi! Gió thổi bóng bay đi mất! Vèo vèo!
+T? Hai quả bay mất! Anh nhảy lên chụp, chụp trúng không khí! [cười]
 # problem|san_choi|🎈 🎈 🎈 🌬️||||
 T~ Lúc đầu có năm bóng bay.
 V. Bay mất hai quả, còn lại mấy quả?
@@ -262,7 +262,7 @@ V! Một, hai, ba, bốn! Bốn quả!
 T. Hai cộng hai bằng bốn!
 V! Oa, táo chuối đủ làm sinh tố rồi! [cười]
 # answer|phong_khach|🎈 🎈 🎈 🎈 🎈|5-3||
-V. Câu hai: năm bóng bay, bay mất ba, còn hai.
+V. Câu hai: năm bóng bay, bay mất ba, còn hai. Bóng bay vẫy tay bye bye! [cười]
 T. Câu ba: một cộng bốn bằng năm!
 # interact|phong_khach|🎁 🔑|||5
 V? Câu cuối: ba cộng hai bằng mấy?
@@ -294,7 +294,7 @@ T. Em tính nhanh quá, thưa quý khán giả! Micro đâu rồi nhỉ? [cườ
 # interact|vuon|🌸 🌸 🌸 🌷 🌷 🌷 🌷|||5
 V? Ba bông đào và bốn bông tulip. Cộng lại mấy bông?
 # end|vuon|🌸 🌸 🌸 🌷 🌷 🌷 🌷|3+4||
-T! Ba cộng bốn bằng bảy bông! Hoa vẫy cánh chào hết bản tin! [cười chung]
+T! Ba cộng bốn bằng bảy bông! Hoa nghiêng đầu chào hết bản tin! [cười chung]
 === dem 42
 title: Sáu Bánh Cộng Ba Bánh
 cover: Bếp trưởng tính bánh
@@ -306,7 +306,7 @@ look: chef,chef|book,balloon
 tags: #SáuCộngBa
 # hook|bep|🧁 🧁 🧁||||
 V? Oa, thơm quá! Bánh nướng xong rồi!
-T? Nhưng anh quên mất nướng mấy cái! Bụng anh còn nhớ giùm! [cười]
+T? Nhưng anh quên mất nướng mấy cái! Quên sạch như quên tên mình! [cười]
 # problem|bep|🧁 🧁 🧁 🧁 🧁 🧁 🍰 🍰 🍰||||
 T~ Khay đầu có sáu cái bánh nhỏ.
 V. Khay sau có ba cái bánh kem.
@@ -321,7 +321,7 @@ V. Đếm tiếp từ số lớn là nhanh nhất.
 # interact|bep|🧁 🧁 🧁 🧁 🧁 🍰 🍰|||5
 T? Năm bánh nhỏ, thêm hai bánh kem. Mấy cái bánh?
 # end|bep|🧁 🧁 🧁 🧁 🧁 🍰 🍰|5+2||
-V! Năm cộng hai bằng bảy cái bánh! Bụng anh Tôm reo ục ục! [cười chung]
+V! Năm cộng hai bằng bảy cái bánh! Anh Tôm nuốt nước miếng ực! [cười chung]
 === dem 43
 title: Tôm Ăn Ba Quả Táo, Còn Mấy?
 cover: Bắt lỗi trừ giúp Vani
@@ -336,7 +336,7 @@ T! Tám quả táo. Anh ăn ba, còn chín!
 V? Ơ! Ăn rồi mà táo nhiều lên? Táo biết đẻ sao anh! [cười]
 # problem|lop_hoc|🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎||||
 V~ Ăn rồi thì phải ít đi chứ.
-T. Ừ nhỉ, anh nói sai thật. Em đếm giúp anh nhé.
+T. Ừ nhỉ! Anh ăn táo mà hoá ra đói hơn! Em đếm giúp nhé! [cười]
 # explore|lop_hoc|🍎 🍎 🍎 🍎 🍎|8-3|c|
 V! Bỏ đi ba quả, còn lại những quả này.
 T! Một, hai, ba, bốn, năm.
@@ -367,7 +367,7 @@ V. Vậy túi xanh có mấy viên?
 # explore|phong_khach|🍬 🍬 🍭 🍭 🍭|2+3|c|
 V! Đếm những viên còn lại: một, hai, ba.
 T! Hai viên kẹo bông, ba viên kẹo mút.
-V. Năm gồm hai và ba. Em thích ba, vì kẹo mút có que! [cười]
+V. Năm gồm hai và ba. Kẹo mút có que, như cờ nhỏ! [cười]
 T! Ô, kẹo bông mềm như mây! Anh muốn ăn trước! [cười]
 # answer|phong_khach|🍬 🍭 🍭 🍭 🍭|1+4||
 T. Còn cách khác: một và bốn.
@@ -394,7 +394,7 @@ T. Vậy rổ phải cần mấy quả để đủ mười?
 # explore|cho_que|🍓 🍓 🍓 🍓 🍇 🍇 🍇 🍇 🍇 🍇|4+6|c|
 T! Bốn quả dâu, rồi nho: một, hai, ba, bốn, năm, sáu.
 V! Bốn cộng sáu bằng mười!
-T! Dâu chua chua, nho ngọt ngọt, anh ăn thử cả hai! [cười]
+T! Dâu chua chua, nho ngọt ngọt, anh nhăn mặt rồi cười! [cười]
 # answer|cho_que|🍓 🍓 🍓 🍓 🍇 🍇 🍇 🍇 🍇 🍇|4+6||
 T. Mười có thể tách thành bốn và sáu. Dâu bốn người, nho sáu người, chung một nhà! [cười]
 V. Gộp lại vẫn đủ mười quả.
@@ -416,7 +416,7 @@ V? Các số đang tìm bạn ghép đôi! Như chơi trò tìm bạn nhảy v�
 T? Mỗi cặp phải cộng lại thành mười!
 # problem|lop_hoc|🧩 🧩||||
 T~ Số bảy cần bạn nào để thành mười?
-V. Mình thử đếm tiếp từ bảy lên mười. Ong bảy con xếp hàng, chờ bướm! [cười]
+V. Mình đếm tiếp từ bảy lên mười. Ong xếp hàng chờ bướm! [cười]
 # explore|lop_hoc|🐝 🐝 🐝 🐝 🐝 🐝 🐝 🦋 🦋 🦋|7+3|c|
 V! Bảy, rồi tám, chín, mười!
 T! Đếm thêm ba số nữa. Bảy cộng ba bằng mười!
@@ -428,7 +428,7 @@ V. Mỗi cặp cộng lại đều bằng mười.
 # interact|lop_hoc|🧩 🧩|||5
 V? Số sáu cần bạn nào để thành mười?
 # end|lop_hoc|🧩 🔟|6+4||
-T! Số bốn! Sáu cộng bốn bằng mười! [cười chung]
+T! Số bốn! Sáu cộng bốn bằng mười! Ong bướm nắm tay nhảy tưng tưng! [cười chung]
 === dem 47
 title: Hộp Rỗng Và Số Không
 cover: Số không trong phép tính
@@ -446,12 +446,12 @@ T~ Có ba gấu bông. Thêm không gấu bông nữa.
 V. Không thêm gì thì vẫn là ba!
 # explore|phong_ngu|🧸 🧸 🧸|3+0|c|
 V! Một, hai, ba. Ba cộng không bằng ba.
-T! Ba trừ không cũng bằng ba.
+T! Ba trừ không cũng bằng ba. Gấu bông thở phào nhẹ nhõm! [cười]
 V. Không cộng thêm gì, không bớt đi gì.
 T! Ô, thêm không gấu mà gấu bông ngó quanh tìm bạn mới! [cười]
 # answer|phong_ngu|📦 🧸|3-3||
 T. Còn nếu bớt cả ba gấu bông thì sao?
-V. Ba trừ ba bằng không. Hộp trống rỗng!
+V. Ba trừ ba bằng không. Hộp trống rỗng, chỉ còn gió thổi vù vù!
 # interact|phong_ngu|🧸 🧸 🧸 🧸|||5
 T? Bốn gấu bông, bớt đi không gấu bông. Còn mấy?
 # end|phong_ngu|🧸 🧸 🧸 🧸|4-0||
@@ -470,7 +470,7 @@ T! Cuộc đua bắt đầu! Vroom vroom! Anh kêu vang cả sân đua! [cười
 V? Trả lời sai là xe không chạy được!
 # problem|san_choi|🏎️ 🏁||||
 V~ Vòng một: sáu cộng ba bằng mấy?
-T. Chín! Xe chạy vèo vèo!
+T. Chín! Xe chạy vèo vèo, khói bay mù mịt! [cười]
 # explore|san_choi|🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗|8-3||
 T! Vòng hai: có tám xe, ba xe vào trạm.
 V! Tám trừ ba bằng năm xe còn đua.
@@ -482,7 +482,7 @@ T. Mười tách thành bốn và sáu.
 # interact|san_choi|🏎️ 🏁|||5
 V? Câu cuối về đích: bảy cộng ba bằng mấy?
 # end|san_choi|🏆 🏁|10||
-T! Bằng mười! Chúng ta về đích rồi! [cười chung]
+T! Bằng mười! Về đích rồi! Xe nào cũng bóp còi pin pin! [cười chung]
 === dem 49
 title: Hồ Cá Nhà Bác Hải
 cover: Bài toán: thêm cá vào hồ
@@ -509,7 +509,7 @@ V. Hồ có bảy chú cá.
 # interact|bien|🐟 🐟 🐟 🐠 🐠|||5
 T? Hồ có ba chú cá, bác thả thêm hai chú. Có mấy chú?
 # end|bien|🐟 🐟 🐟 🐠 🐠|3+2||
-V! Ba cộng hai bằng năm chú cá! Tõm tõm tõm! [cười chung]
+V! Ba cộng hai bằng năm chú cá! Cá quẫy đuôi, nước bắn ướt mặt anh Tôm! [cười chung]
 === dem 50
 title: Sau Mưa, Ốc Sên Bò Đi Bớt
 cover: Bài toán: bớt đi còn mấy?
@@ -521,7 +521,7 @@ look: rain,rain|umbrella,brush
 tags: #BàiToánBớtĐi
 # hook|troi_mua|🐌 🐌 🐌 🐌 🐌 🐌||||
 V? Mưa tạnh rồi! Có sáu bạn ốc sên!
-T? Ơ! Hai bạn bò đi rồi! Nhanh như chớp, nhanh hơn cả anh! [cười]
+T? Ơ! Hai bạn bò đi rồi! Ốc sên mà cũng biết trốn! [cười]
 # problem|troi_mua|🐌 🐌 🐌 🐌 🍃||||
 T~ Có hai bạn ốc sên bò đi tìm lá.
 V. Hỏi còn lại mấy bạn ốc sên?
@@ -536,4 +536,4 @@ V. Còn lại bốn bạn ốc sên.
 # interact|troi_mua|🐌 🐌 🐌 🐌 🐌|||5
 V? Có năm ốc sên, bò đi hai bạn. Còn mấy bạn?
 # end|troi_mua|🐌 🐌 🐌|5-2||
-T! Còn ba bạn! Năm trừ hai bằng ba! [cười chung]
+T! Còn ba bạn! Hai bạn kia bò tới lá chắc trời tối! [cười chung]
