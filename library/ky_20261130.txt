@@ -239,13 +239,13 @@ T! Đúng rồi, việc đó cần đợi mẹ biết.
 # explore|phong_khach|📱 👩 🤗|||0
 V. Em đưa điện thoại cho mẹ xem nhé.
 T. Mẹ sẽ giúp mình xử lý an toàn.
-T! Anh đưa nhầm cái dép cho mẹ! [cười]
-V! Mẹ bảo: dép đâu mà nghe máy! Điện thoại cơ! [cười]
+T! Anh cầm điện thoại bằng hai tay, chắc như cầm bánh! [cười]
+V! Mẹ bấm một cái, người lạ biến mất như ảo thuật! [cười]
 # interact|phong_khach|📱 👩 🙅|||4
 T? Bé nghĩ, người lạ nhắn tin thì kể với ai?
 # end|phong_khach|📱 👩 💛|||0
 V. Người lạ nhắn thì báo mẹ ngay.
-T! Báo người lớn là em giỏi lắm. [cười chung]
+T! Báo mẹ xong, điện thoại ngủ ngon, không ai làm phiền! [cười chung]
 
 === ky 88
 title: Lá Thư Kế Hoạch Của Một Ngày
@@ -276,7 +276,7 @@ V! Anh nhớ chen việc ăn bánh vào giữa nữa nhé! [cười]
 T? Bé nói xem, đánh răng buổi sáng hay buổi tối?
 # end|lop_hoc|📋 ✅ 😊|||0
 V! Kế hoạch giúp mình làm đủ việc.
-T. Làm xong là mình tự hào ghê! [cười chung]
+T! Xong hết thư của mẹ, còn mỗi việc ăn bánh! [cười chung]
 
 === ky 89
 title: Chú Chó Lạ Ngoài Cổng
@@ -307,7 +307,7 @@ V! Chú chó còn nghiêng đầu ngắm anh như ngắm tượng! [cười]
 T? Bé chọn xem, thấy chó lạ thì chạy hay đứng yên?
 # end|dong_que|🐕 🧍 👩|||0
 V! Đứng yên và gọi người lớn.
-T. Mình bình tĩnh là mình an toàn. [cười chung]
+T! Chú chó vẫy đuôi, anh vẫy tay chào từ xa! [cười chung]
 
 === ky 90
 title: Thấy Bạn Bị Đẩy, Mình Làm Gì?

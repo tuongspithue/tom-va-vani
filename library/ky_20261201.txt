@@ -135,7 +135,7 @@ mau: Tôm làm sai Vani sửa
 T! Chết rồi, trời tối mà bài vẽ chưa xong!
 V. Tại anh mải chơi xe đó.
 # problem|phong_khach|🚗 🧩 🎨|||0
-T~ Anh chơi xe, ghép hình, quên luôn cả vẽ! [cười]
+T~ Anh chơi xe, ghép hình, quên luôn cả vẽ! Đồng hồ nhìn anh mà thở dài! [cười]
 V. Việc cần làm thì làm trước nhé.
 # explore|phong_khach|⏰ 🔔 🎨|||0
 V! Mình hẹn đồng hồ, vẽ cho đến khi chuông reo.
@@ -146,9 +146,9 @@ V. Giờ anh chơi xe thoải mái nhé.
 T! Anh vẽ nhanh quá, con mèo có tám cái chân! [cười]
 # interact|phong_khach|⏰ 🎨 🚗 🙋|||5
 T? Bé nên làm bài trước hay chơi trước?
-# end|phong_khach|⏰ 🎨 ✅|||0
+# end|phong_khach|⏰ 🎨 ✅ 🚗|||0
 V. Làm bài trước, chơi sau.
-T! Hẹn giờ rồi, anh vẽ xong trước cả khi ngáp! [cười chung]
+T! Hẹn giờ rồi, anh vẽ xong trước khi xe kịp nhớ anh! [cười chung]
 
 === ky 105
 title: Cặp Của Con, Con Tự Xách
