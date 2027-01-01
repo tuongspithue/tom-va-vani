@@ -1,5 +1,5 @@
 {
- "n": 155,
+ "n": 156,
  "episodes": [
   {
    "code": "TV001",
@@ -2659,12 +2659,29 @@
    "topic": "BÉ HỌC KỸ NĂNG — Nói Thật Để Không Phải Giấu",
    "age": "B (4–5 tuổi)",
    "date": "2027-01-01"
+  },
+  {
+   "code": "TV156",
+   "series": "dem",
+   "opening": "Cốc cốc! Ai gõ cửa nhà mình đó?",
+   "bg": "phong_khach",
+   "emoji": [
+    "🚪",
+    "🔔",
+    "🥁",
+    "👋",
+    "💛"
+   ],
+   "title": "Đếm Bằng Tai: Tiếng Gõ Cửa",
+   "topic": "BÉ TẬP ĐẾM — Đếm Bằng Tai: Tiếng Gõ Cửa",
+   "age": "B (4–5 tuổi)",
+   "date": "2027-01-01"
   }
  ],
  "series": {
   "kham": 36,
   "ky": 56,
-  "dem": 26,
+  "dem": 27,
   "chu": 21
  }
 }
