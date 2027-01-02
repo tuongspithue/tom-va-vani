@@ -1,5 +1,5 @@
 {
- "n": 157,
+ "n": 158,
  "episodes": [
   {
    "code": "TV001",
@@ -2692,10 +2692,30 @@
    "topic": "BÉ TẬP ĐẾM — Chia Kẹo Cho Hai Bạn Gấu",
    "age": "B (4–5 tuổi)",
    "date": "2027-01-01"
+  },
+  {
+   "code": "TV158",
+   "series": "kham",
+   "opening": "Cơm này từ đâu ra vậy anh?",
+   "bg": "bep",
+   "emoji": [
+    "🍚",
+    "🥛",
+    "🥚",
+    "🌾",
+    "🌱",
+    "🐔",
+    "🐄",
+    "👋"
+   ],
+   "title": "Hạt Gạo Từ Đâu Mà Có?",
+   "topic": "BÉ KHÁM PHÁ — Hạt Gạo Từ Đâu Mà Có?",
+   "age": "B (4–5 tuổi)",
+   "date": "2027-01-02"
   }
  ],
  "series": {
-  "kham": 36,
+  "kham": 37,
   "ky": 56,
   "dem": 28,
   "chu": 21
