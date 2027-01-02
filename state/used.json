@@ -1,5 +1,5 @@
 {
- "n": 159,
+ "n": 160,
  "episodes": [
   {
    "code": "TV001",
@@ -2730,11 +2730,31 @@
    "topic": "BÉ KHÁM PHÁ — Cây Cầu Bên Dòng Sông Quê Em",
    "age": "C (6–7 tuổi)",
    "date": "2027-01-02"
+  },
+  {
+   "code": "TV160",
+   "series": "ky",
+   "opening": "Alo alo! Bản tin an toàn giao thông!",
+   "bg": "san_choi",
+   "emoji": [
+    "🚲",
+    "🛵",
+    "🚗",
+    "⛑️",
+    "💺",
+    "🔒",
+    "👋",
+    "💛"
+   ],
+   "title": "Ngồi Xe Phải Làm Gì Nhỉ?",
+   "topic": "BÉ HỌC KỸ NĂNG — Ngồi Xe Phải Làm Gì Nhỉ?",
+   "age": "B (4–5 tuổi)",
+   "date": "2027-01-02"
   }
  ],
  "series": {
   "kham": 38,
-  "ky": 56,
+  "ky": 57,
   "dem": 28,
   "chu": 21
  }
