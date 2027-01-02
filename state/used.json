@@ -1,5 +1,5 @@
 {
- "n": 158,
+ "n": 159,
  "episodes": [
   {
    "code": "TV001",
@@ -2712,10 +2712,28 @@
    "topic": "BÉ KHÁM PHÁ — Hạt Gạo Từ Đâu Mà Có?",
    "age": "B (4–5 tuổi)",
    "date": "2027-01-02"
+  },
+  {
+   "code": "TV159",
+   "series": "kham",
+   "opening": "Anh ơi, cây cầu này tên là gì?",
+   "bg": "dong_que",
+   "emoji": [
+    "🌉",
+    "🌊",
+    "🚩",
+    "🕊️",
+    "👋",
+    "💛"
+   ],
+   "title": "Cây Cầu Bên Dòng Sông Quê Em",
+   "topic": "BÉ KHÁM PHÁ — Cây Cầu Bên Dòng Sông Quê Em",
+   "age": "C (6–7 tuổi)",
+   "date": "2027-01-02"
   }
  ],
  "series": {
-  "kham": 37,
+  "kham": 38,
   "ky": 56,
   "dem": 28,
   "chu": 21
