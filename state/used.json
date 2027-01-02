@@ -1,5 +1,5 @@
 {
- "n": 160,
+ "n": 161,
  "episodes": [
   {
    "code": "TV001",
@@ -2750,11 +2750,31 @@
    "topic": "BÉ HỌC KỸ NĂNG — Ngồi Xe Phải Làm Gì Nhỉ?",
    "age": "B (4–5 tuổi)",
    "date": "2027-01-02"
+  },
+  {
+   "code": "TV161",
+   "series": "ky",
+   "opening": "Bạn rủ em chạy ra đường lấy bóng!",
+   "bg": "san_choi",
+   "emoji": [
+    "⚽",
+    "🚗",
+    "🧒",
+    "🛣️",
+    "😟",
+    "🛑",
+    "🙅",
+    "👩"
+   ],
+   "title": "Bạn Rủ Chạy Ra Đường, Em Nói Không",
+   "topic": "BÉ HỌC KỸ NĂNG — Bạn Rủ Chạy Ra Đường, Em Nói Không",
+   "age": "C (6–7 tuổi)",
+   "date": "2027-01-02"
   }
  ],
  "series": {
   "kham": 38,
-  "ky": 57,
+  "ky": 58,
   "dem": 28,
   "chu": 21
  }
