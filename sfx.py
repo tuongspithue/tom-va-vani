@@ -152,11 +152,26 @@ def duck_gain(voice, floor=0.38, attack=0.04, release=0.35):
     return np.repeat(g, hop)[: len(voice)] if len(voice) >= m * hop else g
 
 
+JINGLE = {"dem": (0, 4, 7, 12, 16), "chu": (7, 11, 14, 19, 23), "kham": (2, 9, 14, 17, 21), "ky": (5, 9, 12, 17, 21)}
+
+
+def make_jingle(series):
+    """Nhạc hiệu 0,8 giây mở đầu: bốn nốt đi lên rồi một hợp âm ngân, mỗi chuyên mục một giai điệu."""
+    notes = JINGLE.get(series, JINGLE["dem"]); j = np.zeros(int(1.1 * SR))
+    for k, semi in enumerate(notes[:4]):
+        put(j, pluck(hz(semi + 12), 0.35, 0.42, 0.5), 0.085 * k)
+    for semi in (notes[0], notes[2], notes[4]):
+        put(j, pluck(hz(semi + 12), 0.7, 0.3, 0.3), 0.36)
+    put(j, pluck(hz(notes[0]), 0.7, 0.3, 0.1), 0.36)
+    return j
+
+
 def mix(voice, events, series, music_path=None, music_vol=0.15, sfx_vol=2.4):
     """voice: mảng giọng đọc; events: [(giây, tên_sfx, độ_to)] ; trả về mảng đã trộn."""
     n = len(voice); S = make_sfx()
     out = voice.copy()
     sfx = np.zeros(n)
+    S["jingle"] = make_jingle(series)
     for t, name, g in events:
         if name in S:
             put(sfx, S[name] * g, t)

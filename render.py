@@ -125,7 +125,7 @@ def _env(path, hz=30):
         return None
 
 PRAISE = ["Bé giỏi quá!", "Hoan hô bé!", "Đúng rồi, tuyệt vời!", "Bé thông minh ghê!", "Giỏi lắm, vỗ tay nào!"]
-LEAD = 0.55  # giây dạo đầu: tiếng "tách" mở màn trước câu thoại đầu tiên
+LEAD = 0.3  # giây dạo đầu: tiếng "tách" mở màn trước câu thoại đầu tiên
 
 
 
@@ -195,6 +195,10 @@ def add_extras(script):
         sc[0]["lines"].append({"who": b[0], "emotion": "excited", "text": b[1], "_bump": True})
     outro = OUTRO.get(ser_, [("tom", "excited", "Hẹn gặp lại bé nhé!"), ("vani", "happy", "Bye bye bé!")])
     outro = outro[ep % len(outro)] if isinstance(outro[0], list) else outro
+    FOLLOW = ["Ba mẹ nhớ bấm theo dõi nhé!", "Ba mẹ bấm theo dõi, mai có video mới nè!", "Bấm theo dõi để không lỡ tập mới nhé ba mẹ!"]
+    outro = list(outro)
+    if len(outro) >= 2:
+        outro.insert(1, ("tom" if outro[0][0] == "vani" else "vani", "excited", FOLLOW[ep % len(FOLLOW)]))
     last = sc[-1]
     sc.append({"phase": "outro", "bg": last.get("bg", "sky"), "props": ["👋", "💛"], "big": "", "count_up": False,
                "pause_seconds": 0, "lines": [{"who": w_, "emotion": e_, "text": t_} for w_, e_, t_ in outro]})
@@ -205,7 +209,9 @@ def add_extras(script):
 def sfx_events(script, segs):
     ev, seen_scene = [], set()
     first = segs[0]
-    ev.append((0.05, {"sad": "uhoh", "surprised": "ooh"}.get(first.get("emotion"), "boing"), 0.9))
+    ev.append((0.02, "jingle", 1.0))
+    if first.get("emotion") in ("sad", "surprised"):
+        ev.append((0.35, {"sad": "uhoh", "surprised": "ooh"}[first["emotion"]], 0.8))
     k = 0
     for s in segs:
         si = s["scene"]; sc = script["scenes"][si]
@@ -601,6 +607,47 @@ def frame(script, segs, t, total, nosub=False):
         elif emo == "surprised" and is_sp and k0 < 0.6:
             d.text((cx + sgn * -50 + 40, hy_ - 4), "!", font=font(64 + int(14 * math.sin(k0 * 14))), fill=(255, 90, 40), anchor="mm")
 
+    # lia máy: phóng nhẹ theo từng cảnh, giật nhẹ lúc bắt đầu mỗi câu
+    k_sc = min(1.0, since_scene / 6.0)
+    z = 1 + 0.028 * k_sc
+    if seg["kind"] == "line":
+        z += 0.018 * math.exp(-(t - seg["start"]) * 9)
+    if t < 0.5:
+        z += 0.06 * (1 - t / 0.5) ** 2
+    if z > 1.001:
+        cw_, ch_ = int(W / z), int(H / z)
+        ax, ay = W // 2, 260
+        x0_ = int(ax - (ax / W) * cw_); y0_ = int(ay - (ay / H) * ch_)
+        img = img.crop((x0_, y0_, x0_ + cw_, y0_ + ch_)).resize((W, H), Image.BILINEAR)
+        d = ImageDraw.Draw(img, "RGBA")
+
+    # 2 giây đầu: câu hỏi mở màn thật to, bật lên như pháo
+    if t < 2.4 and not nosub and seg["scene"] == 0:
+        hook = script.get("cover_text") or script["title"]
+        q = min(1.0, t / 0.22)
+        sc_ = 1 + 0.28 * math.sin(q * math.pi) * (1 - q * 0.0) if t < 0.22 else 1 + 0.03 * math.sin(t * 12)
+        fade = 1.0 if t < 1.9 else max(0.0, (2.4 - t) / 0.5)
+        fh = font(int(54 * sc_)); ls_ = wrap(hook, fh, 600)
+        bh_ = 36 + 66 * len(ls_)
+        col_ = si["color"] if si else (255, 130, 30)
+        x_, y_ = int(60 + (1 - q) * -500), 176
+        d.rounded_rectangle([x_ + 6, y_ + 8, x_ + 654, y_ + bh_ + 8], 40, fill=(0, 0, 0, int(60 * fade)))
+        d.rounded_rectangle([x_, y_, x_ + 648, y_ + bh_], 40, fill=col_ + (int(245 * fade),), outline=(255, 255, 255, int(255 * fade)), width=6)
+        for i_, ln_ in enumerate(ls_):
+            d.text((x_ + 324, y_ + 18 + 33 + i_ * 66), ln_, font=fh, fill=(255, 255, 255, int(255 * fade)), anchor="mm")
+        if t < 0.18:
+            d.rectangle([0, 0, W, H], fill=(255, 255, 255, int(170 * (1 - t / 0.18))))
+
+    # cảnh chào cuối: nút theo dõi nhún nhảy
+    if sc.get("phase") == "outro" and not nosub:
+        pul = 1 + 0.07 * math.sin(t * 8)
+        bw_, bh2 = int(400 * pul), int(96 * pul)
+        cx_b, cy_b = W // 2, 330
+        d.rounded_rectangle([cx_b - bw_ // 2 + 5, cy_b - bh2 // 2 + 7, cx_b + bw_ // 2 + 5, cy_b + bh2 // 2 + 7], 48, fill=(0, 0, 0, 60))
+        d.rounded_rectangle([cx_b - bw_ // 2, cy_b - bh2 // 2, cx_b + bw_ // 2, cy_b + bh2 // 2], 48, fill=(230, 40, 40, 255), outline=(255, 255, 255, 255), width=6)
+        d.text((cx_b + 22, cy_b), "THEO DÕI", font=font(int(46 * pul)), fill="white", anchor="mm")
+        bell = emoji_img("🔔", int(66 * pul)); img.paste(bell, (cx_b - bw_ // 2 + 26, cy_b - bell.height // 2), bell)
+
     # pháo giấy khi bé được khen hoặc khi cả nhà cười
     if seg["kind"] == "line" and (seg.get("laugh") or seg.get("praise")) and not nosub:
         pal = [(255, 90, 90), (255, 190, 40), (70, 190, 120), (80, 150, 255), (190, 100, 230), (255, 120, 190)]
@@ -636,8 +683,17 @@ def frame(script, segs, t, total, nosub=False):
         d.rounded_rectangle([40, y, W - 40, y + bh + 36], 34, fill=(255, 255, 255, 235), outline=TAG[seg["who"]] + (255,), width=5)
         d.rounded_rectangle([60, y - 22, 60 + 130, y + 24], 22, fill=TAG[seg["who"]] + (255,))
         d.text((125, y + 1), NAME[seg["who"]], font=font(30), fill="white", anchor="mm")
+        allw = seg["text"].split(); nch = sum(len(w_) + 1 for w_ in allw)
+        prog = min(1.0, max(0.0, (t - seg["start"]) / max(0.3, (seg["end"] - seg["start"]) * 0.92))) if not seg.get("laugh") else 1.0
+        done_ch, cum = prog * nch, 0
         for i, ln in enumerate(ls):
-            d.text((W // 2, y + 48 + i * 46), ln, font=f, fill=(60, 40, 30), anchor="mm")
+            ws = ln.split(); widths = [f.getlength(w_ + " ") for w_ in ws]
+            x_ = W // 2 - sum(widths) / 2
+            for w_, wd in zip(ws, widths):
+                on = cum < done_ch
+                cum += len(w_) + 1
+                d.text((x_, y + 48 + i * 46), w_, font=f, fill=(255, 100, 20) if on else (60, 40, 30), anchor="lm")
+                x_ += wd
     return img
 
 
